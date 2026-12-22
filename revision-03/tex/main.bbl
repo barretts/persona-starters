@@ -1,0 +1,92 @@
+\begin{thebibliography}{10}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Chen et~al.(2026)Chen, Chen, Chen, Dou, Zhang, Ge, Ni, Gui, Zhang,
+  Huang, and Pan]{chen2026compactbench}
+Jiayi Chen, Lizhe Chen, Yujia Chen, Shihan Dou, Ming Zhang, Chendi Ge, Shiguang
+  Ni, Tao Gui, Qi~Zhang, Xuanjing Huang, and Maxm Pan.
+\newblock {CompAct-Bench: A Benchmark for Working-Context Compaction in
+  Long-Horizon Agent Tasks}.
+\newblock \href{https://arxiv.org/abs/2611.25673v1}{arXiv:2611.25673v1}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2611.25673v1}.
+
+\bibitem[KC and Budathoki(2026)]{kc2026handoff}
+Dipesh KC and Anjila Budathoki.
+\newblock {Handoff Debt: The Rediscovery Cost When Coding Agents Take Over
+  Interrupted Tasks}.
+\newblock In \emph{Proceedings of the 2026 Conference on Empirical Methods in
+  Natural Language Processing}, pages 17110--17126. Association for
+  Computational Linguistics, 2026.
+\newblock \doi{10.18653/2026.emnlp-main.738}.
+\newblock URL \url{https://aclanthology.org/2026.emnlp-main.738/}.
+
+\bibitem[Kim et~al.(2025)Kim, Lee, Park, Kim, Kim, and Kim]{kim2025cupid}
+Tae~Soo Kim, Yoonjoo Lee, Yoonah Park, Jiho Kim, Young-Ho Kim, and Juho Kim.
+\newblock {CUPID: Evaluating Personalized and Contextualized Alignment of LLMs
+  from Interactions}.
+\newblock In \emph{Conference on Language Modeling}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2508.01674v2}.
+
+\bibitem[Li et~al.(2026)Li, Chen, Luo, and Salam]{li2026mempabench}
+Jialin Li, Zhenhao Chen, Hanjun Luo, and Hanan Salam.
+\newblock {Why Bother Me Again? Benchmarking Personal Agent Memory for
+  Interaction Preferences}.
+\newblock \href{https://arxiv.org/abs/2610.30485v1}{arXiv:2610.30485v1}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2610.30485v1}.
+
+\bibitem[Liu et~al.(2024)Liu, Lin, Hewitt, Paranjape, Bevilacqua, Petroni, and
+  Liang]{liu2024middle}
+Nelson~F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua,
+  Fabio Petroni, and Percy Liang.
+\newblock {Lost in the Middle: How Language Models Use Long Contexts}.
+\newblock \emph{Transactions of the Association for Computational Linguistics},
+  12:\penalty0 157--173, 2024.
+\newblock \doi{10.1162/tacl_a_00638}.
+\newblock URL \url{https://aclanthology.org/2024.tacl-1.9/}.
+
+\bibitem[Narayanan~Venkit et~al.(2026)Narayanan~Venkit, Prabhakar, Li, Lee, and
+  Wu]{venkit2026anchor}
+Pranav Narayanan~Venkit, Akshara Prabhakar, Yu~Li, Daniel Lee, and Chien-Sheng
+  Wu.
+\newblock {Best Friends, Not Forever: Evaluating Long-Horizon Persona Collapse
+  and Behavioral Drift in AI Companions}.
+\newblock \href{https://arxiv.org/abs/2607.28818v1}{arXiv:2607.28818v1}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2607.28818v1}.
+
+\bibitem[Sclar et~al.(2024)Sclar, Choi, Tsvetkov, and Suhr]{sclar2024format}
+Melanie Sclar, Yejin Choi, Yulia Tsvetkov, and Alane Suhr.
+\newblock {Quantifying Language Models' Sensitivity to Spurious Features in
+  Prompt Design or: How I Learned to Start Worrying About Prompt Formatting}.
+\newblock In \emph{International Conference on Learning Representations}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2310.11324}.
+
+\bibitem[Prior study(2026)]{prior2026indexing}
+Prior study.
+\newblock {Named reasoning roles and prompt comparisons}.
+\newblock Technical report, 2026. Identifying reference omitted in this archive.
+
+
+\bibitem[Tejwani et~al.(2020)Tejwani, Moreno, Jeong, Park, and
+  Breazeal]{tejwani2020migration}
+Ravi Tejwani, Felipe Moreno, Sooyeon Jeong, Hae~Won Park, and Cynthia Breazeal.
+\newblock {Migratable AI: Effect of identity and information migration on
+  users' perception of conversational AI agents}.
+\newblock In \emph{IEEE International Conference on Robot and Human Interactive
+  Communication (RO-MAN)}, pages 877--884, 2020.
+\newblock \doi{10.1109/RO-MAN47096.2020.9223436}.
+\newblock URL \url{https://arxiv.org/abs/2007.05801v3}.
+
+\bibitem[Wang et~al.(2026)Wang, Mishra, Özyürek, Rubio-Fernández, and
+  Ghaleb]{wang2026aligned}
+Po-Ya~Angela Wang, Chinmaya Mishra, Asl\i{} Özyürek, Paula Rubio-Fernández,
+  and Esam Ghaleb.
+\newblock {Aligned but Not Partner-Specific: How Multimodal LLM Agents Succeed
+  in Reference Games Without Forming Conceptual Pacts}.
+\newblock \href{https://arxiv.org/abs/2606.08081v2}{arXiv:2606.08081v2}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2606.08081v2}.
+
+\end{thebibliography}

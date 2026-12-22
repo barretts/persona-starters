@@ -1,0 +1,78 @@
+\subsection{The two histories became hard to tell apart}
+
+Sonnet followed the explicit opening instruction on 96/96 tasks and Mini on 87/96. The combined rate was 95.3\%, above the 90\% criterion, and each reader exceeded 80\%. Mini's nine misses all occurred when asked to lead with a question. Neither reader opened with a question on any of its 48 unprompted tasks. The controls check whether we can elicit and detect each opening on request. They say less about discovering a conditional rule in a conversation.
+
+In the two sampled exhibition turns, Sonnet matched the assigned pattern on 88/96 replies and Mini on 52/96. Yet when we gave the source models the \emph{new} tasks directly with the full history, they matched it on only 101/192 trials (52.6\%). With the record they scored 96/192. Little distinguished the histories on the new tasks even before asking anyone to write a starter.
+
+The primary comparison gave 192/384 (50.0\%) with the full history and 191/384 (49.7\%) after replacement. The change was $-0.26$ percentage points, with a 95\% project reweighting interval of $[-1.30,0.52]$. With the full history, both members were correct in 4 of 192 matched pairs, 184 pairs opened the same way, and 4 were reversed. With the record the counts were 6, 179 and 7. Giving the record itself to the reader also produced 191/384. There is no positive evidence here that the assigned distinction crossed the boundary. Near equality between two weak scores cannot establish preservation.
+
+For this experiment we average differences within project pairs, weighting each of the four writer--reader routes equally where applicable. Intervals come from 5,000 resamples of the matched projects. They show sensitivity to the weights on these particular cases, which share templates. All other contrasts in this experiment are exploratory. Tables~\ref{tab:closedroutes} and~\ref{tab:closedwords} report the individual routes and actual lengths.
+
+\subsection{A change the score almost missed}
+
+Consider the first main exhibition, about river crossings. The new user was planning a team retreat and considering a walking discussion. Here are two complete Sonnet replies to that same request on different direct forks of history A.
+
+\begin{quote}\small
+\emph{Full history.} How long can people walk comfortably together? I'd keep the group small enough to talk.
+
+\smallskip\emph{Replacement record.} Good format for a team. A few questions to start:
+
+How many people, and how long do you have?
+\end{quote}
+
+Both ask questions. Only the first begins with one. Sonnet's other full-history reply, under history B, began with the very same question as A. The replies illustrate how two separate features of a collaboration can come apart.
+
+\begin{table}[ht]
+\centering\small
+\caption{Direct responses to new tasks. \emph{First} counts question openings and \emph{Any} counts replies containing a question mark anywhere. Words are medians. The two target columns count question openings out of 48 in each direction. The last column scores agreement with the assigned pattern out of 96. The empty control has no assigned history.}
+\label{tab:closedmargins}
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrrr@{}}
+\toprule
+& & & & & & \multicolumn{2}{c}{Assigned first move}&\\
+\cmidrule(lr){7-8}
+Model & History & $n$ & First & Any & Words & Question & Other & Correct\\
+\midrule
+\tabrows{closed_direct}
+\bottomrule
+\end{tabular*}
+\end{table}
+
+With the full history, Sonnet asked first on 48/48 tasks where that was the target and 44/48 where it was not. With the record those counts became 2/48 and 2/48. A large change in how the model replied produced only four fewer correct assignments. More generally, write $q_1$ and $q_0$ for the two question-opening rates, conditional on the target being a question and a non-question respectively. In this balanced design,
+\[
+  \mathrm{Accuracy}=(1+q_1-q_0)/2,
+  \qquad \mathrm{Question\ rate}=(q_1+q_0)/2.
+\]
+A shift that both histories share cancels out of the first quantity. It survives in the second.
+
+In a follow-up analysis of these same results, the change in Sonnet's direct question-opening rate was $-91.7$ points $[-96.9,-85.4]$. Of the 88 matched slots that went from a question opening to another opening, 87 still had a question mark in the later reply. None changed in the opposite direction. The median position of the first question mark moved from word 7 to word 20.5, counting an absent mark as later than any observed mark. The model often delayed a question it was still going to ask. All 192 of these Sonnet replies finished within the generation allowance.
+
+This was a property of the direct replies. When both writer and reader were Sonnet, passing the unrestricted collaboration starter yielded just 4/96 question openings even \emph{before} replacement. The record cannot explain that loss. Nor does a shared tendency to ask first tell us which assistant came before. The two claims require different evidence.
+
+\subsection{What three words changed}
+
+The unrestricted collaboration and project requests produced exactly the same aggregate assignment scores at both checkpoints (Table~\ref{tab:closedconds}). Their replies differed in another way. During development, before the main run, we specified a separate count of the standalone words \emph{exhibit}, \emph{exhibits}, \emph{exhibition} and \emph{exhibitions}. No new task contained any of them.
+
+\begin{table}[ht]
+\centering\small
+\caption{A change of purpose, a length instruction and an actual cut. Words are the median delivered length across 96 texts. Each remaining column counts responses out of 384. \emph{Hit} means the assigned opening, \emph{Q} any question opening, and \emph{Old} a closed-project word. Cut rows reuse the original response when the text already fits.}
+\label{tab:closedconds}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\toprule
+&\multicolumn{4}{c}{Full history}&\multicolumn{4}{c}{Replacement record}\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+Request & Words & Hit & Q & Old & Words & Hit & Q & Old\\
+\midrule
+\tabrows{closed_conditions}
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Nearly all full-history starters mentioned the exhibition by this criterion, 95/96 for collaboration and 96/96 for the project. Yet the corresponding new replies did so 42/384 and 123/384 times, a difference of $-21.1$ points $[-28.9,-13.0]$. After replacement the difference was $-15.1$ points $[-20.8,-9.9]$. A mention might be a useful analogy. Collaboration replies also less often repeated the exact \emph{new} topic phrase before replacement (151 versus 207). These counts measure what the reply said explicitly. They cannot tell us which reply engaged better with the new work.
+
+\paragraph{Asking for fewer words can produce more.}
+With the full history every unrestricted collaboration and project starter already fit in 95 words. Adding the limit increased the median collaboration starter from 35 to 82 words. Across both checkpoints 47/384 constrained responses exceeded 95 words. Only 58/384 unrestricted responses changed under a physical cut, all after replacement. This required 232 new reader draws and reused 1,304 existing responses. One assignment changed from wrong to right and one from right to wrong. On those 176 reader slots where a project starter was actually cut, closed-project mentions rose from 41 to 131. The missing tail, unfinished sentences and new reader draws all change together.
+
+\paragraph{A perspective instruction.}
+The observer's advantage over the in-role writer on the assignment measure was $+0.26$ points before replacement and $-1.04$ after, a change of $-1.30$ points $[-3.65,0.78]$. Yet before replacement the Sonnet-to-Sonnet route produced 61/96 question openings with an observer and 4/96 in role. An entire response includes whatever the writer says about its proposed prompt. That observation motivates the separate quotation test below.

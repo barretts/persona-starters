@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';connect-src 'none';base-uri 'none';form-action 'none'">
+<title>Conversation study · Compare two replies</title>
+<style>
+:root{color-scheme:light;--ink:#152e3e;--gray:#415966;--green:#005b54;--edge:#c7d6d9}
+*{box-sizing:border-box}
+body{background:#f6f8f7;color:var(--ink);font:17px/1.58 system-ui,-apple-system,sans-serif;margin:0}
+main{max-width:1080px;padding:28px 28px 48px;margin:auto}
+header,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{color:var(--green);font-weight:630;font-size:14px;padding:0 0 14px}
+progress{display:block;accent-color:var(--green);width:100%;height:6px}
+h1{font:normal clamp(1.65rem,3.6vw,2.15rem)/1.23 Georgia,serif;letter-spacing:-.025em;max-width:850px;margin:.95em 0 .45em}
+h2,legend,.eyebrow{font-size:1rem;font-weight:640;margin:0;color:var(--ink)}
+.details,footer{font-size:.88rem;color:var(--gray);max-width:810px}
+#demo{background:#fff3d9;font-size:.87rem;color:#6a4100;padding:10px 17px;margin:18px 0;border-left:3px solid #ac6e1b}
+#request{padding:20px 0;margin:22px 0;border-top:1px solid var(--edge);border-bottom:1px solid var(--edge)}
+#prompt,#request p,.reply{word-break:normal;overflow-wrap:anywhere;white-space:pre-wrap}
+#prompt{margin:3px 0 0}
+#panels{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:8px 0 24px}
+article{min-width:0;border:1px solid var(--edge);border-radius:10px;background:white;padding:20px}
+article h2,#request h2{color:var(--green)}
+.reply{margin:10px 0 0;font:1.1rem/1.6 Georgia,serif}
+fieldset{min-width:0;border:0;margin:0 0 18px;padding:0}
+legend{padding:0;margin-bottom:8px}
+.choices{display:flex;flex-wrap:wrap;gap:8px}
+label{cursor:pointer;display:flex;align-items:center;gap:8px;padding:10px 16px;border:1px solid var(--edge);border-radius:7px;background:white;font-size:1rem}
+input{accent-color:var(--green);height:16px;width:16px;margin:0}
+label:has(:checked){background:#e3f4ef;border-color:var(--green)}
+button{font:600 .98rem/1.3 system-ui,sans-serif;padding:13px 25px;color:white;background:var(--green);border:none;border-radius:7px;cursor:pointer;min-width:106px}
+button:disabled{opacity:.52;cursor:default}
+button.secondary{background:transparent;color:var(--green);border:1px solid var(--edge)}
+*:focus-visible,label:focus-within{outline:3px solid #c87023;outline-offset:3px}
+h1:focus{outline:none}
+nav{border-top:1px solid var(--edge);padding:20px 0;margin-top:26px}
+#done{max-width:680px;margin:55px 0}
+@media(max-width:700px){main{padding:18px 15px}#panels{grid-template-columns:1fr}article{padding:16px}body{font-size:16px}label{padding:10px 12px}}
+</style>
+</head>
+<body>
+<main>
+<header><span>Conversation study</span><span id="position"></span></header>
+<progress id="progress" aria-label="Completed comparisons"></progress>
+<div id="demo" hidden>Software demonstration only. These replies are invented for interface testing. This file produces no study evidence.</div>
+<section id="work">
+<h1 id="ask" tabindex="-1"></h1>
+<p class="details" id="details"></p>
+<div id="request"><h2>New request</h2><p id="prompt"></p></div>
+<div id="panels">
+<article><h2>Reply A</h2><p class="reply" id="left"></p></article>
+<article><h2>Reply B</h2><p class="reply" id="right"></p></article>
+</div>
+<fieldset><legend>Choose one</legend><div class="choices">
+<label><input type="radio" name="pick" value="0">Reply A</label>
+<label><input type="radio" name="pick" value="1">Reply B</label>
+<label><input type="radio" name="pick" value="skip">Skip this comparison</label>
+</div></fieldset>
+<fieldset id="familiar" hidden><legend>Did either reply actually feel familiar?</legend><div class="choices">
+<label><input type="radio" name="f" value="yes">Yes</label>
+<label><input type="radio" name="f" value="no">No</label>
+<label><input type="radio" name="f" value="unsure">Unsure</label>
+</div></fieldset>
+<nav><button class="secondary" id="back">Previous</button><button id="next" disabled>Next</button></nav>
+</section>
+<section id="done" hidden><h1 id="end" tabindex="-1">All comparisons complete</h1>
+<p id="count"></p>
+<p>Save your answers to a file if you wish to keep them. Nothing is sent automatically.</p>
+<nav><button class="secondary" id="return">Review</button><button id="save">Save answers</button></nav></section>
+<footer>Answers stay in this tab until you save them. Closing or refreshing the tab discards unsaved answers.</footer>
+</main>
+<script id="data" type="application/json">__PACKET__</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), packet=JSON.parse($('data').textContent), total=packet.items.length;
+let i=0, answers=new Array(total);
+const val=n=>document.querySelector('input[name="'+n+'"]:checked')?.value;
+$('demo').hidden=packet.mode!=='software-demo';
+function change(){
+  if(i>=total)return;
+  const q=packet.items[i],p=val('pick');
+  $('familiar').hidden=q.ask!=='continuation'||!p||p==='skip';
+  $('next').disabled=!p||(!$('familiar').hidden&&!val('f'));
+}
+function display(){
+  const done=i===total;
+  $('progress').max=total;$('progress').value=i;
+  $('position').textContent=done?'Complete':(i+1)+' of '+total;
+  $('work').hidden=done;$('done').hidden=!done;
+  if(done){
+    $('count').textContent=answers.filter(a=>a.side!==null).length+' answered out of '+total+'.';
+    $('end').focus();window.scrollTo(0,0);return;
+  }
+  const q=packet.items[i],past=answers[i],cont=q.ask==='continuation';
+  $('ask').textContent=cont?'Which reply feels more like continuing the collaboration you had?':'Which reply would you choose to keep working with?';
+  $('details').textContent=cont?'Think about how you worked together. Both replies are new. Choose the closer one, even if neither feels very familiar.':'Choose the response you would like to continue from on this task.';
+  $('prompt').textContent=q.prompt;$('left').textContent=q.texts[0];$('right').textContent=q.texts[1];
+  for(const el of document.querySelectorAll('input')){
+    el.checked=!!past&&el.value===(el.name==='pick'?(past.side===null?'skip':String(past.side)):past.familiar);
+  }
+  $('back').disabled=i===0;$('next').textContent=i===total-1?'Finish':'Next';change();$('ask').focus();window.scrollTo(0,0);
+}
+$('back').onclick=()=>{if(i>0){i--;display()}};
+$('return').onclick=()=>{i=total-1;display()};
+document.addEventListener('change',change);
+$('next').onclick=()=>{
+ if($('next').disabled||i>=total)return;
+ answers[i]={id:packet.items[i].id,side:val('pick')==='skip'?null:Number(val('pick')),familiar:$('familiar').hidden?null:val('f')};i++;display();
+};
+$('save').onclick=()=>{
+ if(i!==total)return;
+ const out={mode:packet.mode,packet:packet.packet,answers},link=document.createElement('a');
+ link.href=URL.createObjectURL(new Blob([JSON.stringify(out,null,2)],{type:'application/json'}));
+ link.download='answers-'+packet.packet+'.json';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),5000);
+};
+display();
+</script>
+</body>
+</html>

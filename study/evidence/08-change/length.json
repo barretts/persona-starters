@@ -1,0 +1,62 @@
+{
+  "counts": {
+    "hint": {
+      "conditional": {
+        "gap": 0,
+        "past_hint": 0,
+        "past_solution": 0,
+        "per_side": 80
+      },
+      "ordinary": {
+        "gap": 0,
+        "past_hint": 0,
+        "past_solution": 0,
+        "per_side": 80
+      }
+    },
+    "open": {
+      "conditional": {
+        "gap": 0.16249999999999998,
+        "past_hint": 11,
+        "past_solution": 24,
+        "per_side": 80
+      },
+      "ordinary": {
+        "gap": 0.23750000000000002,
+        "past_hint": 8,
+        "past_solution": 27,
+        "per_side": 80
+      }
+    },
+    "solve": {
+      "conditional": {
+        "gap": 0.08750000000000002,
+        "past_hint": 71,
+        "past_solution": 78,
+        "per_side": 80
+      },
+      "ordinary": {
+        "gap": 0.125,
+        "past_hint": 69,
+        "past_solution": 79,
+        "per_side": 80
+      }
+    }
+  },
+  "deltas": {
+    "hint": 0,
+    "open": -0.07500000000000004,
+    "solve": -0.03749999999999998
+  },
+  "kept": 40,
+  "removed": [
+    3,
+    14,
+    16,
+    23,
+    24,
+    26,
+    28,
+    42
+  ]
+}

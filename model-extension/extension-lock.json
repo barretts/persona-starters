@@ -1,0 +1,17 @@
+{
+  "files": {
+    "AMENDMENTS.md": "72e29ebdf199dae6adec6a4a35ecfd307e42bd9ee8d6073de1da2e7854192d9c",
+    "LIMIT.md": "eaf75e8b7bc7488459c9cfd4d9d06737020bb93a87df371d8ca3588714b51a86",
+    "ROLE-CHECK.md": "6edf7a4d67a2fb617cfe68239b30a56af9c1bfcd983e10163d1201e53b377968",
+    "chain.py": "c44ce191a3aa2dce16989c47b49eb070acda06d155702fa740a4ab33c5b4fdbd",
+    "freeze.json": "ab7d4c625e3d5f4d4fd7a057c7d694a01ce37b0122c72bf2b36537f871a92b89",
+    "gate-native.mjs": "3e2b6d85927470de186b198754fb4535647a68364f254977002c508b548fdf1a",
+    "measure_extension.py": "ff1ca024c4f7c9a0b9d669ab4818008ae0ece631749073932490445388a5ca65",
+    "paced.py": "24d9a2346347f8a6e4cd63590793ec464005afde494d98ac485d6c39b2310b22",
+    "phases.py": "13d3c3b54d59e267b5c7df0dffa8f832ad2e39324a8075dc7ac7ec121d18ce17",
+    "recover.py": "af0319add778fd1639b1b45169dcb3a540ece9239f7a2db41ead020cd79b0f51",
+    "rehearse.py": "0ec9cbb1311e3814a9233187334ddc4693e689cb4b7a7edf38d5031f258bf66e",
+    "workload.py": "fc7a9deac77e40af68a3f369db8d99c55dbde11f94881a0d452c127a706aa315"
+  },
+  "utc": "2026-12-20T15:16:21.886450+00:00"
+}

@@ -1,0 +1,29 @@
+{
+  "attribution": "CUPID by Tae Soo Kim et al. | https://huggingface.co/datasets/kixlab/CUPID | CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) | derived matched-choice subset; roles formatted, annotations separated, no edited conversations.",
+  "code": {
+    "batch.py": "925cb7c4af90e55ae0c1cac0d9b9fe0d5d114626a5d76a1e68c89a9bc9d47a23",
+    "batch_long.py": "f1eb010f43a182acca7d6e4d614eae75fa6f48bb2713d82099cd835b41f355b3",
+    "client.mjs": "410f4f499b741bc60e5da27d1188c4f579a3c597efa4a13d8024dcd6a040dc9b",
+    "design.py": "d1367ae995764ecd0dda163a5c1ace4006b2c3dee0709e3c1a77f65d58365aa5",
+    "external.py": "38d18bdb6c261407138f67888d01134fe89683bf659a061cd8fd7471eb1cd537",
+    "make_long.py": "ac6f2891d5eddd1fc7e65adfb8b3ebe87d7d862053c7d6e1d70e0d50c60c1f79",
+    "materials.py": "fdc0a697307a2fcbd623217a7c8d7d82280e6d0440b5ee4243ecad19175ec5ea",
+    "protocol/external-reservation.json": "b54423ff9a1cd1722f870a99e82cf7e17f99f4acdeb4dc1713704c66dafeca7f",
+    "protocol/external.md": "acd42c3d2b141d8be095315603eeaa2608cf9666827aa6261303203591bc1fd9",
+    "protocol/randomization.json": "c559f4e3fe103727a666c0ea5bd6d57284bdc522db646bc55e0299a2dfdbdbd1",
+    "score.py": "04d5acee0d15f96552aac47d769c27949828a5b979a2dc2dea314324a65de526"
+  },
+  "counts": {
+    "eligible": 19,
+    "outside_scope": 29,
+    "same_label": 1,
+    "subject_screen": 200
+  },
+  "files": {
+    "plan.jsonl": "d5592a8911d5896c2267bea168cf7b08dc913079fc3577e162fbda7b17d75203"
+  },
+  "kind": "frozen",
+  "n": 171,
+  "source_url": "https://huggingface.co/datasets/kixlab/CUPID/resolve/f6e5fdae9b31f2b400d6ceb281a6a6760cc00309/test.parquet",
+  "time_utc": "2026-12-19T11:18:07.171+00:00"
+}

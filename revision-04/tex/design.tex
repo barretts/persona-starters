@@ -1,0 +1,29 @@
+\section{Two decisions about what a model sees}
+\label{sec:design}
+
+A conversation can reach a model in several forms. In one experiment we changed the record available to the assistant doing the work. In the other we held a proposed prompt fixed and changed what accompanied it into a fresh session. The two experiments use different branches of the same task design. The writers in the second experiment saw the full dialogue before any condensation.
+
+\sublabel{A finished project.}We constructed 24 paired fictional projects. In each, a user and an assistant plan a small exhibition. Two versions of the conversation use identical user turns. The assistants make the same suggestions and ask the same questions, in opposite order. Across six scripted examples each asks first three times. One assistant asks first for a single idea and offers a suggestion first for two alternatives. The other reverses that mapping. Neither is told the rule.
+
+Each model then answers two more exhibition requests. We retain those answers even when they depart from the examples. A production inventory arrives, the assistant acknowledges it, and the user confirms that the exhibition has opened. The next task changes subject. Each project supplies two new requests, one considering a single idea and one weighing two alternatives. We branch before testing either request, so an answer cannot teach the other branch what to do.
+
+\sublabel{Two routes to a reply.}A \emph{direct} reply comes from the source model given a new task at a checkpoint. A \emph{transfer} reply comes from a fresh model given the writer's text followed by the new task. We call a text derived from an interaction and intended to help a successor resume a valued way of working a \emph{persona starter}. The term describes an intention. It does not presume success.
+
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.19\linewidth}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+& \textbf{What changes} & \textbf{What stays fixed}\\
+\midrule
+Direct reply & Full prior turns or a condensed record & The closing exchange and new request on paired branches\\
+\addlinespace[3pt]
+Transfer reply & Text around a proposed prompt, or the prompt inside that text & The source history, other part of the handoff and new request\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\sublabel{The opening measure.}We count an opening as a question when the first terminal punctuation group contains a question mark. We also record whether the mark appears anywhere and the position of its first occurrence in whitespace-delimited words. An endorsement can precede an excellent question. A rhetorical question counts. None of these measures scores helpfulness.
+
+\sublabel{The comparison with ongoing work.}In CompAct-Bench, an executor resumes the same underlying task after a compaction boundary \citep{chen2026compactbench}. Studies of coding-agent handoffs measure the work a successor spends rediscovering prior progress \citep{kc2026handoff}. Here there is nothing left to complete. Carrying a detailed inventory forward might even draw attention back to work the user has finished.
+
+\sublabel{Order of discovery.}The original controlled study asked whether a reader recovered the assigned opening pattern (\S\ref{sec:recognition}). Its results suggested a different question about the timing of the response. We recorded a directional prediction before running Pi on fresh conversations. The quotation experiment was exploratory and selected after inspecting earlier results. Appendix~\ref{app:chronology} gives the sequence.

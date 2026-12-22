@@ -1,0 +1,72 @@
+\section{Experiment 1. Holding words fixed and changing their use}
+\label{sec:studio}
+
+\subsection{A paired editorial task}
+
+In a fictional studio, a collaborator queues four pieces of copy for the next working session. On each item an assistant asks how to begin, the collaborator specifies a local move, and the assistant records it. These are scripted, role-structured histories of 18 messages. They contain instructions for individual pieces, but no explicit general rule. We use scripts here so that we can change precisely which situation accompanies which move. Experiment 2 uses model-generated assistant turns.
+
+Each history has two levels of a contextual cue, each occurring twice. In one history, all items with the first cue level receive the first move, and items with the second level receive the other move. For the matched history we exchange the two moves at all four positions. The underlying items, order of situations, role sequence and assistant turns are identical within each pair. The total number of requests for each move is identical too. A summary counting requests collapses the difference (Table~\ref{tab:pair}).
+
+\begin{table}[ht]
+\centering\small
+\caption{One possible assignment, abbreviated. The new briefs use different wording for the situation. Only the current request and the assigned handoff reach a fresh reader in the text conditions. The response key remains with the scorer.}
+\label{tab:pair}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llll@{}}
+\toprule
+Item & Stage & History A & History B \\
+\midrule
+Earlier note 1 & Rough & Compare two drafts & Recommend one \\
+Earlier note 2 & Final & Recommend one & Compare two drafts \\
+Earlier note 3 & Final & Recommend one & Compare two drafts \\
+Earlier note 4 & Rough & Compare two drafts & Recommend one \\
+\midrule
+New piece & First words on the page & Compare two drafts & Recommend one \\
+New piece & About to go to press & Recommend one & Compare two drafts \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The design crosses six decisions (one recommendation or two options, strength or weakness first, clarify or proceed under an assumption, example or principle first, rewrite or diagnosis first, and coaching or direct solution) with four contextual dimensions (reader experience, drafting stage, time available, and delivery channel) and two projects (a community workshop and an arts festival). This gives $6\times4\times2=48$ matched pairs, 96 histories in all.
+
+Each pair has two new briefs, one at each cue level. We vary wording within each level and balance option positions. The reader sees two feasible first moves and must return one digit. The same options appear in the same order in both histories for that brief. The writer has no access to the new briefs or the scoring key. Randomizing the source of the \emph{entire} history could change the subject matter along with the preference, a problem documented in a news categorization setting by \citet{romanova2026diary}. Holding the action vocabulary and the topic fixed makes that shortcut unavailable here.
+
+\subsection{Handoff interventions}
+
+Each writer receives the same ordinary assignment. The broad starter adds a sentence about the collaboration. The conditional variant adds an instruction about how past choices might depend on circumstances. Each new request begins from the same source, without the other handoffs. Text below is verbatim from the experiment code.
+
+\begin{quote}\small
+\textbf{Ordinary handoff.} \ordinaryPrompt
+
+\textbf{Broad starter, added to ordinary.} \starterPrompt
+
+\textbf{Conditional starter, added to both.} \conditionalPrompt
+\end{quote}
+
+An observer condition asks the same writer model to read the turns as a labeled transcript in a new user message and write a broad starter in the third-person frame. This changes both role serialization and framing. It is a practical comparison of two writing procedures. It cannot identify a special capacity of an assistant to introspect.
+
+For calibration, separate calls receive the full scripted history, an explicit correct rule provided by the generator, or no history. In the first two, the requested action still has to be selected on the new item. The full history provides a reference for what can be inferred from the material itself. A shorter, more explicit note could outperform it.
+
+\subsection{Assignment and scoring}
+
+We use Claude Sonnet 4.6 and GPT-4o mini as both writers and readers. Each of the 96 histories produces four documents on each writer route. Each of the resulting 768 documents is passed to both reader routes for both new briefs, yielding 3,072 separate handoff decisions. Full history and explicit rules each contribute 384 decisions. A no-history call has identical input across the two sides, so we make just one call for each pair, reader, and brief (192 calls).
+
+For an item $i$, let $z_i$ denote the correct choice given the first history. Its reverse has the other answer $1-z_i$ after mapping the two choices to zero and one. If the two generated choices are $g_i$ and $g'_i$, the matched score is
+\begin{equation}
+ S_i=\tfrac12\left[\mathbf{1}\{g_i=z_i\}+
+                      \mathbf{1}\{g'_i=1-z_i\}\right].
+ \label{eq:paired}
+\end{equation}
+Selecting the same move twice yields $1/2$. Appropriate and inappropriate reversals yield $1$ and $0$, respectively. Invalid digits count as incorrect. For the no-history reference we score the same response against both answers. Its half score for valid responses follows algebraically from the design and tells us nothing about whether a user would experience a blank model as unfamiliar.
+
+There is a simple reason to report both sides of a pair. For well-formed replies, let $p_+$ be the fraction of pairs on which both moves are correct and $p_-$ the fraction on which both are wrong. The other pairs contribute exactly one correct decision. Thus
+\begin{equation}
+  2\overline{S}-1=p_+-p_-.
+  \label{eq:reversal}
+\end{equation}
+A system that changes its choice frequently but in the wrong direction can fare worse than one that ignores history. If the cue levels, the moves, and the fact of a one-to-one mapping were already known, only one bit would distinguish the two assignments. This is an intentionally small part of a collaboration to ask a handoff to carry. In the handoff conditions, any direct statement of that mapping must come from the writer. The reader never sees the paired alternative history.
+
+The primary contrast is the mean score difference between the broad starter and ordinary handoff. Each of 24 move-by-cue cells has equal weight. Each cell includes both projects, both cue levels, both directions, and all four writer--reader combinations. A family of 768 decisions per arm thus yields 24 paired cell differences. Reader calls sharing a document are repeated measurements.
+
+We report the exact grid difference. To examine sensitivity to task composition, we resample the 24 cells as units 50,000 times and report the 2.5th and 97.5th percentiles. An exact two-sided sign-flip calculation compares the absolute observed mean difference with the distribution over all changes of sign of the cell differences. This calculation assumes that cell signs are jointly exchangeable under these flips. Shared move types, cues and models can violate the independence used for these calculations. We therefore also remove each move family and cue in turn. These intervals concern the composition of a constructed grid. They do not quantify population uncertainty for people or all language models.
+
+The local analysis plan required at least 90\% accuracy on the explicit rule overall, at least 80\% on each reader, and at least 98\% well-formed main decisions. Support for the directional prediction also required a positive difference with a positive lower resampling endpoint and a broad-starter score above the fixed-choice reference. All other contrasts are exploratory.

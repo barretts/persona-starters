@@ -1,0 +1,128 @@
+<div id="acr-first-move">
+  <style>
+    #acr-first-move { container-type:inline-size; display:grid; gap:.75rem; }
+    #acr-first-move .intro { padding-inline-end:4.8rem; display:grid; gap:.18rem; }
+    #acr-first-move .sets { display:flex; flex-wrap:wrap; gap:.65rem 1.4rem; }
+    #acr-first-move .set { display:grid; gap:.24rem; }
+    #acr-first-move .matrix { display:grid; grid-template-columns:4.1rem repeat(5,minmax(0,1fr)); gap:5px; align-items:stretch; }
+    #acr-first-move .axis { text-align:center; align-self:center; font-size:.93em; }
+    #acr-first-move .writer { text-align:start; }
+    #acr-first-move .mark { display:grid; min-width:0; min-height:40px; align-items:center; }
+    #acr-first-move .selection { display:flex; gap:.4rem 1.1rem; flex-wrap:wrap; align-items:baseline; }
+    #acr-first-move .route { font-weight:500; }
+    #acr-first-move .scale { display:inline-block; width:60px; height:.52rem; border-radius:.25rem; background:linear-gradient(90deg,color-mix(in srgb,var(--viz-series-1) 5%,transparent),color-mix(in srgb,var(--viz-series-1) 50%,transparent)); }
+    #acr-first-move .legend { display:flex; flex-wrap:wrap; align-items:center; gap:.25rem .38rem; }
+    #acr-first-move .abbr { display:none; }
+    @container (max-width:465px) {
+      #acr-first-move .matrix { grid-template-columns:3.25rem repeat(5,minmax(0,1fr)); gap:4px 3px; }
+      #acr-first-move .axis { font-size:12px; }
+      #acr-first-move .long { display:none; }
+      #acr-first-move .abbr { display:inline; }
+    }
+    @media (pointer:coarse) { #acr-first-move .mark { min-height:44px; } }
+  </style>
+  <div class="intro">
+    <h3>First moves after a handoff</h3>
+    <div class="text-small text-muted">Controlled study · Full history · 96 replies per pairing</div>
+  </div>
+  <div class="sets">
+    <div class="set">
+      <div class="text-small" id="acr-perspective">Writer’s perspective</div>
+      <div class="viz-controls" role="group" aria-labelledby="acr-perspective">
+        <button type="button" class="btn" data-arm="0" aria-pressed="true">In role</button>
+        <button type="button" class="btn" data-arm="1" aria-pressed="false">Observer</button>
+      </div>
+    </div>
+    <div class="set">
+      <div class="text-small" id="acr-measure">Reader’s opening</div>
+      <div class="viz-controls" role="group" aria-labelledby="acr-measure">
+        <button type="button" class="btn" data-measure="0" aria-pressed="true">Asked first</button>
+        <button type="button" class="btn" data-measure="1" aria-pressed="false">Matched pattern</button>
+      </div>
+    </div>
+  </div>
+  <div class="selection tabular-nums" aria-live="polite" aria-atomic="true">
+    <span class="route"></span><span class="text-small" id="acr-split"></span>
+  </div>
+  <div class="matrix tabular-nums" role="group" aria-label="Writer rows and reader columns"></div>
+  <div class="legend text-small text-muted">
+    <span>0</span><span class="scale" aria-hidden="true"></span><span>96</span>
+    <span id="acr-legend"></span>
+  </div>
+  <script>
+  (() => {
+    const root=document.getElementById("acr-first-move")
+    const mat=root.querySelector(".matrix")
+    const models=["Sonnet","Mini","Gemini","Terra","Haiku"]
+    const full=["Claude Sonnet 4.6","GPT-4o mini","Gemini 3.7 Flash","GPT-5.6 Terra","Claude Haiku 5.5"]
+    const panels=[
+      [[2,2],[2,2],[6,7],[16,13],[1,2],[0,0],[0,0],[0,0],[0,1],[0,0],[2,4],[0,0],[0,0],[0,0],[0,0],[12,11],[8,8],[3,3],[11,9],[0,1],[6,7],[0,0],[2,3],[2,3],[0,0]],
+      [[31,30],[0,0],[27,30],[22,22],[1,1],[0,0],[0,0],[0,0],[0,0],[0,0],[10,11],[0,0],[1,0],[2,2],[1,2],[9,9],[5,6],[2,1],[6,5],[2,4],[14,12],[0,0],[6,9],[9,12],[2,1]]
+    ]
+    const tiles=[]
+    const choices=root.querySelectorAll("[data-arm],[data-measure]")
+    let arm=0, measure=0, pick=2
+    function axis(name,left,abbr) {
+      const label=document.createElement("span")
+      label.className="axis"+(left?" writer":"")
+      if (abbr) {
+        const long=document.createElement("span"),short=document.createElement("span")
+        long.className="long"
+        short.className="abbr"
+        long.textContent=name
+        short.textContent=abbr
+        label.append(long,short)
+      } else label.textContent=name
+      mat.append(label)
+    }
+    axis("Writer ↓",true)
+    models.forEach((name,i)=>axis(name,false,["Son.","Mini","Gem.","Terra","Haiku"][i]))
+    models.forEach((name,w)=>{
+      axis(name,true)
+      models.forEach((reader,r)=>{
+        const j=w*5+r, slot=document.createElement("div"), b=document.createElement("button")
+        b.type="button"
+        b.className="btn viz-tile"
+        slot.className="mark"
+        slot.append(b)
+        mat.append(slot)
+        tiles.push(b)
+        b.addEventListener("click",()=>{pick=j;refresh(true)})
+      })
+    })
+    function refresh(save) {
+      choices.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.arm!==undefined?+b.dataset.arm===arm:+b.dataset.measure===measure)))
+      tiles.forEach((b,i)=>{
+        const [yes,no]=panels[arm][i], v=measure?48+yes-no:yes+no
+        b.textContent=String(v)
+        b.style.backgroundColor="color-mix(in srgb,var(--viz-series-1) "+(5+45*v/96)+"%,transparent)"
+        b.setAttribute("aria-pressed",String(i===pick))
+        b.setAttribute("aria-label",full[Math.floor(i/5)]+" to "+full[i%5]+", "+(yes+no)+" question opening"+(yes+no===1?"":"s")+", "+(48+yes-no)+" matches in 96 replies")
+      })
+      const [y,n]=panels[arm][pick], writer=models[Math.floor(pick/5)],reader=models[pick%5]
+      root.querySelector(".route").textContent=writer+" → "+reader
+      root.querySelector("#acr-split").textContent="Asked first in "+y+"/48 question cases and "+n+"/48 statement cases · "+(48+y-n)+"/96 matches"
+      root.querySelector("#acr-legend").textContent=measure?"matches · 48 for a constant opening · Readers across":"question openings · Readers across · 24 paired projects"
+      if (save && window.openai?.setWidgetState) {
+        window.openai.setWidgetState({modelContent:{writer,reader,perspective:arm?"observer":"in role",measure:measure?"matched pattern":"asked first"},privateContent:{arm,measure,pick}}).catch(()=>{})
+      }
+    }
+    choices.forEach(b=>b.addEventListener("click",()=>{
+      if (b.dataset.arm!==undefined) arm=Number(b.dataset.arm)
+      if (b.dataset.measure!==undefined) measure=Number(b.dataset.measure)
+      refresh(true)
+    }))
+    function restore(state) {
+      const v=state?.privateContent
+      arm=v?.arm===1?1:0
+      measure=v?.measure===1?1:0
+      pick=Number.isInteger(v?.pick)&&v.pick>=0&&v.pick<25?v.pick:2
+      refresh(false)
+    }
+    restore(window.openai?.widgetState)
+    window.addEventListener("openai:set_globals",e=>{
+      if (e.detail?.globals && "widgetState" in e.detail.globals) restore(e.detail.globals.widgetState)
+    })
+  })()
+  </script>
+</div>

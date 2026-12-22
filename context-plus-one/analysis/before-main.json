@@ -1,0 +1,18 @@
+{
+  "files": {
+    "analysis/LEXICAL.md": "09cc1f4a8b6222ad5bdb2cd898a88255c2a8e58dfa9a04e50f6e1e3d95e93a3f",
+    "audit.py": "de5601e5798322d904029beabff234cec485672b5b96042f9df41cfd0afc79cf",
+    "native/NATIVE.md": "c8198e00c0c187d0c237eb173ddf1ad07d3e5725b4cab73d58ea2e0b3947e637",
+    "native/bridge.py": "2f660e6ea44d3f962b34d59cfff8ce3183044864f1ff5fc5cd35e6bc6ec3383b",
+    "native/check_native.py": "fb30f25219f0ea383eb79da3e6f80bdf79e381e661e8b7ab3ea9fe7541850153",
+    "native/endpoints.py": "f9894789d7d8ab2aac32f0dc0f545a6483fa80000f07841aee7c4e043416988c",
+    "native/experiment.py": "630b67356b90ba576ff79014e893e1cabfba254d6eaa43982135396043de818c",
+    "native/host.mjs": "09a576530e901e5d64896983ec40e97e28b4daae65c1d087e2bff260be6b87d7",
+    "native/run_native.py": "17d1be76525ec11cc55115fb69c3530bd45568f3abbb8c1832d4b6e704263f9d",
+    "native/transport.mjs": "a9e340be9626bd466e61a6e59475b05c7fc30c1bc39984a8c2b9da562791bc99",
+    "tables.py": "87f0867c5250faf3519737f97b1b3af64bdcab516db38d32fcb35575ef075fa3"
+  },
+  "pilot_prefix_bytes": 2457774,
+  "pilot_prefix_sha256": "2f558f2c332348d1ca9882268fb597681bc4ac128e68cf7c57c5262ec549d494",
+  "utc": "2026-12-19T18:09:28.527636+00:00"
+}

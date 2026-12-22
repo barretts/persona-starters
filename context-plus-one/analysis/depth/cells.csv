@@ -1,0 +1,7 @@
+cell,correct,n,percent,both,same,reversed,questions,question_if_target_question_pct,question_if_target_statement_pct,old_only,both_topics,new_only,neither,old,old_pct,new,new_pct,length_stops,missing_punctuation
+load3200/direct,31,64,48.438,0,31,1,33,50.0,53.125,1,0,1,62,1,1.562,1,1.562,0,0
+load3200/observer/free,63,128,49.219,5,53,6,17,12.5,14.062,0,3,36,89,3,2.344,39,30.469,4,0
+load3200/persona/free,61,128,47.656,0,61,3,3,0.0,4.688,4,12,44,68,16,12.5,56,43.75,3,0
+load640/direct,32,64,50.0,2,28,2,34,53.125,53.125,3,0,0,61,3,4.688,0,0.0,0,0
+load640/observer/free,64,128,50.0,4,56,4,16,12.5,12.5,2,3,35,88,5,3.906,38,29.688,4,0
+load640/persona/free,63,128,49.219,1,61,2,3,1.562,3.125,5,9,45,69,14,10.938,54,42.188,1,0

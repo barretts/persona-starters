@@ -1,0 +1,5 @@
+# Single reviewed gateway rejection
+
+At 20:25 UTC on 20 December the main collector stopped following an HTTP 400 for direct/13/terra/1/post/project/95/write. The gateway returned no completion, response ID or usage. The sanitized record did not give a cause. All dispatched requests had returned. The completed replies and failed request remain in the ledger.
+
+The actual input was independently reconstructed from the archived Terra summary, fixed closing exchange and project prompt. The options matched 49 successful requests in the same condition. The unrestricted comparison for this history also succeeded. Following review, allow one retry of this specific rejected dispatch without any change to its input or settings. This is an exception to the original automatic transient error list. The gate remains closed for other HTTP 400s or a second rejection. Retain the entire first attempt reserve and retain the retry receipt. This exception does not apply to any delivered response or to the prior empty length stop. No study outcomes were used for selection.

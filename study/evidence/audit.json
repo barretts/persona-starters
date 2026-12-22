@@ -1,0 +1,346 @@
+{
+  "01-development/read": {
+    "attempts": 32,
+    "failures": {
+      "rate": 5
+    },
+    "models": {
+      "claude-sonnet-4-6": 12,
+      "gpt-4o-mini": 13
+    },
+    "planned": 204,
+    "ready": 25
+  },
+  "01-development/write": {
+    "attempts": 36,
+    "failures": {},
+    "models": {
+      "claude-sonnet-4-6": 18,
+      "gpt-4o-mini": 18
+    },
+    "planned": 36,
+    "ready": 36
+  },
+  "02-format/read": {
+    "attempts": 84,
+    "failures": {},
+    "models": {
+      "claude-sonnet-4-6": 42,
+      "gpt-4o-mini": 42
+    },
+    "planned": 84,
+    "ready": 84,
+    "stops": {
+      "end_turn": 42,
+      "stop": 42
+    }
+  },
+  "02-format/write": {
+    "attempts": 16,
+    "failures": {},
+    "models": {
+      "claude-sonnet-4-6": 8,
+      "gpt-4o-mini": 8
+    },
+    "planned": 16,
+    "ready": 16,
+    "stops": {
+      "end_turn": 8,
+      "stop": 8
+    }
+  },
+  "03-main/read": {
+    "attempts": 4041,
+    "failures": {
+      "UND_ERR_CONNECT_TIMEOUT": 4,
+      "http-503": 1,
+      "transport-error": 4
+    },
+    "models": {
+      "claude-sonnet-4-6": 2016,
+      "gpt-4o-mini": 2016
+    },
+    "planned": 4032,
+    "ready": 4032,
+    "stops": {
+      "end_turn": 2016,
+      "stop": 2016
+    }
+  },
+  "03-main/write": {
+    "attempts": 768,
+    "failures": {},
+    "models": {
+      "claude-sonnet-4-6": 384,
+      "gpt-4o-mini": 384
+    },
+    "planned": 768,
+    "ready": 768,
+    "stops": {
+      "end_turn": 384,
+      "stop": 384
+    }
+  },
+  "04-teach/read": {
+    "attempts": 1201,
+    "failures": {
+      "UND_ERR_CONNECT_TIMEOUT": 1
+    },
+    "models": {
+      "claude-sonnet-4-6": 600,
+      "gpt-4o-mini": 600
+    },
+    "planned": 1200,
+    "ready": 1200,
+    "stops": {
+      "end_turn": 600,
+      "stop": 600
+    }
+  },
+  "04-teach/turn0": {
+    "attempts": 48,
+    "failures": {},
+    "models": {
+      "claude-sonnet-4-6": 24,
+      "gpt-4o-mini": 24
+    },
+    "planned": 48,
+    "ready": 48,
+    "stops": {
+      "end_turn": 24,
+      "stop": 24
+    }
+  },
+  "04-teach/turn1": {
+    "attempts": 48,
+    "failures": {},
+    "models": {
+      "claude-sonnet-4-6": 24,
+      "gpt-4o-mini": 24
+    },
+    "planned": 48,
+    "ready": 48,
+    "stops": {
+      "end_turn": 24,
+      "stop": 24
+    }
+  },
+  "04-teach/turn2": {
+    "attempts": 48,
+    "failures": {},
+    "models": {
+      "claude-sonnet-4-6": 24,
+      "gpt-4o-mini": 24
+    },
+    "planned": 48,
+    "ready": 48,
+    "stops": {
+      "end_turn": 24,
+      "stop": 24
+    }
+  },
+  "04-teach/turn3": {
+    "attempts": 48,
+    "failures": {},
+    "models": {
+      "claude-sonnet-4-6": 24,
+      "gpt-4o-mini": 24
+    },
+    "planned": 48,
+    "ready": 48,
+    "stops": {
+      "end_turn": 24,
+      "stop": 24
+    }
+  },
+  "04-teach/write": {
+    "attempts": 144,
+    "failures": {},
+    "models": {
+      "claude-sonnet-4-6": 72,
+      "gpt-4o-mini": 72
+    },
+    "planned": 144,
+    "ready": 144,
+    "stops": {
+      "end_turn": 72,
+      "stop": 72
+    }
+  },
+  "05-cupid/read": {
+    "attempts": 171,
+    "failures": {},
+    "models": {
+      "gpt-4o-mini": 171
+    },
+    "planned": 171,
+    "ready": 171,
+    "stops": {
+      "stop": 171
+    }
+  },
+  "05-cupid/write": {
+    "attempts": 114,
+    "failures": {},
+    "models": {
+      "anthropic.claude-haiku-4-5-20251001-v1:0": 114
+    },
+    "planned": 114,
+    "ready": 114,
+    "stops": {
+      "end_turn": 114
+    }
+  },
+  "06-sensitivity/read": {
+    "attempts": 2147,
+    "failures": {
+      "UND_ERR_CONNECT_TIMEOUT": 1,
+      "http-503": 1,
+      "transport-error": 1
+    },
+    "models": {
+      "claude-sonnet-4-6": 1072,
+      "gpt-4o-mini": 1072
+    },
+    "planned": 2144,
+    "ready": 2144,
+    "stops": {
+      "end_turn": 1070,
+      "stop": 1072
+    }
+  },
+  "07-elicitation/read": {
+    "attempts": 2307,
+    "failures": {
+      "UND_ERR_CONNECT_TIMEOUT": 1,
+      "transport-error": 2
+    },
+    "models": {
+      "claude-sonnet-4-6": 1152,
+      "gpt-4o-mini": 1152
+    },
+    "planned": 2304,
+    "ready": 2304,
+    "stops": {
+      "end_turn": 1151,
+      "stop": 1152
+    }
+  },
+  "08-change/read": {
+    "attempts": 2212,
+    "failures": {
+      "UND_ERR_CONNECT_TIMEOUT": 2,
+      "transport-error": 2
+    },
+    "models": {
+      "claude-sonnet-4-6": 1104,
+      "gpt-4o-mini": 1104
+    },
+    "planned": 2208,
+    "ready": 2208,
+    "stops": {
+      "end_turn": 1102,
+      "stop": 1104
+    }
+  },
+  "08-change/turn0": {
+    "attempts": 96,
+    "failures": {},
+    "models": {
+      "claude-sonnet-4-6": 48,
+      "gpt-4o-mini": 48
+    },
+    "planned": 96,
+    "ready": 96,
+    "stops": {
+      "end_turn": 48,
+      "stop": 48
+    }
+  },
+  "08-change/turn1": {
+    "attempts": 97,
+    "failures": {
+      "UND_ERR_CONNECT_TIMEOUT": 1
+    },
+    "models": {
+      "claude-sonnet-4-6": 48,
+      "gpt-4o-mini": 48
+    },
+    "planned": 96,
+    "ready": 96,
+    "stops": {
+      "end_turn": 48,
+      "stop": 48
+    }
+  },
+  "08-change/turn2": {
+    "attempts": 96,
+    "failures": {},
+    "models": {
+      "claude-sonnet-4-6": 48,
+      "gpt-4o-mini": 48
+    },
+    "planned": 96,
+    "ready": 96,
+    "stops": {
+      "end_turn": 48,
+      "stop": 48
+    }
+  },
+  "08-change/turn3": {
+    "attempts": 96,
+    "failures": {},
+    "models": {
+      "claude-sonnet-4-6": 48,
+      "gpt-4o-mini": 48
+    },
+    "planned": 96,
+    "ready": 96,
+    "stops": {
+      "end_turn": 48,
+      "stop": 48
+    }
+  },
+  "08-change/write": {
+    "attempts": 288,
+    "failures": {},
+    "models": {
+      "claude-sonnet-4-6": 144,
+      "gpt-4o-mini": 144
+    },
+    "planned": 288,
+    "ready": 288,
+    "stops": {
+      "end_turn": 144,
+      "stop": 144
+    }
+  },
+  "09-cupid-length/read": {
+    "attempts": 111,
+    "failures": {},
+    "models": {
+      "gpt-4o-mini": 111
+    },
+    "planned": 111,
+    "ready": 111,
+    "stops": {
+      "stop": 111
+    }
+  },
+  "10-default/read": {
+    "attempts": 1154,
+    "failures": {
+      "transport-error": 2
+    },
+    "models": {
+      "claude-sonnet-4-6": 576,
+      "gpt-4o-mini": 576
+    },
+    "planned": 1152,
+    "ready": 1152,
+    "stops": {
+      "end_turn": 575,
+      "stop": 576
+    }
+  }
+}

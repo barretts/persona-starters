@@ -1,0 +1,28 @@
+\section{Where the question mark appeared in the handoff replies}
+\label{app:handoff-position}
+
+Table~\ref{tab:handoff-position} uses the same \obs{quote.projects} projects as Section~\ref{sec:quote}. P denotes in-role text and O observer text. The first letter specifies the surroundings and the second the words inside the quotation marks. We matched PP to OP and PO to OO within reader, project, source history and task. We excluded the pilot, quotations sent alone and earlier draws from the parent study. This left \obs{handoff.selected_deliveries} deliveries in \obs{handoff.total_pairs} matched comparisons.
+
+\begin{table}[!ht]
+\centering\small
+\caption{First-mark positions by fixed prompt. The two columns in each group refer to the \emph{surroundings}. Each has denominator $n$. The rows labeled Both pool the two fixed prompts equally. The last two rows use that pool with different exclusions. Mark and length columns give medians across delivered replies.}
+\label{tab:handoff-position}
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrrr@{}}
+\toprule
+&&&\multicolumn{2}{c}{By word 25}&\multicolumn{2}{c}{First mark}&\multicolumn{2}{c}{Reply words}\\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Reader & Set & $n$ & P & O & P & O & P & O\\
+\midrule
+\rows{handoff-position-rows}
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\sublabel{Estimation.}Each project supplied eight matched comparisons per reader, crossing two histories, two tasks and two fixed prompts. We located the first word containing a question mark, splitting at whitespace and counting from one. Replies without one remain in the denominator and rank last. There were three such Sonnet replies with P surroundings and one with O, and one Mini reply with P and none with O.
+
+We resampled the 23 projects as intact units, using identical indices on both sides. For each of 5,000 draws we computed the two pooled medians and subtracted P from O. The differences between pooled medians were \pairedCI{handoff.sonnet.pooled.first_word_difference} words for Sonnet and \pairedCI{handoff.mini.pooled.first_word_difference} for Mini. Brackets give the 95\% project reweighting intervals. The word-25 comparison was chosen retrospectively.
+
+\sublabel{Variation across projects.}For both readers, the share reaching a mark by word 25 increased in 22 projects and tied in one. The finding of an earlier project median in all 23 refers to the pool. Holding the in-role prompt fixed, Mini's median moved earlier in 21 projects. With the observer prompt fixed, it did so in 22. Sonnet's median moved earlier in all 23 with either prompt fixed.
+
+\sublabel{Two sensitivity checks.}The pair screen removed both responses if either stopped at its output limit or its response ID occurred more than once anywhere in the quotation ledger. Six length stops and six deliveries bearing repeated IDs affected 12 different Mini pairs. All 23 projects remained with unequal counts. The restricted rows show raw counts without reweighting. The project screen instead applied the earlier rule, removing Mini projects 02 and 12 in full because of shared IDs. It left 21 projects and kept length stops elsewhere. Neither screen changed Sonnet. These restricted counts describe selected subsets. The main results keep every delivery.

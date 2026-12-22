@@ -1,0 +1,54 @@
+2026-12-20T17:36:24.026972+00:00 global pacing 48 per minute; verified prior deliveries 6418
+2026-12-20T17:36:24.334759+00:00 pilot-sources 6417
+2026-12-20T17:36:24.424629+00:00 pilot-probes 6417
+2026-12-20T17:36:24.517621+00:00 pilot-verified 6417
+2026-12-20T17:36:24.519682+00:00 sources-21-5 6417
+2026-12-20T17:36:24.684756+00:00 sources-18-15 6417
+2026-12-20T17:36:24.854879+00:00 sources-17-7 6417
+2026-12-20T17:38:09.920807+00:00 sources-17-7 6500 deliveries
+2026-12-20T17:38:35.168325+00:00 sources-6-4 6517
+2026-12-20T17:43:27.410158+00:00 sources-6-4 6750 deliveries
+2026-12-20T17:48:46.716490+00:00 sources-6-4 7000 deliveries
+2026-12-20T17:55:18.104855+00:00 sources-6-4 7250 deliveries
+2026-12-20T17:55:18.106026+00:00 sources-12-20 7249
+2026-12-20T18:00:33.212711+00:00 sources-12-20 7500 deliveries
+2026-12-20T18:06:43.427675+00:00 sources-12-20 7750 deliveries
+2026-12-20T18:09:35.895709+00:00 provider rate limit; shared cooldown and sustained fallback to 38/min
+2026-12-20T18:13:50.955484+00:00 sources-22-23 7981
+2026-12-20T18:14:19.719672+00:00 sources-22-23 8000 deliveries
+2026-12-20T18:20:55.879774+00:00 sources-22-23 8250 deliveries
+2026-12-20T18:27:40.512676+00:00 sources-22-23 8500 deliveries
+2026-12-20T18:34:18.252570+00:00 sources-16-8 8713
+2026-12-20T18:35:15.457861+00:00 sources-16-8 8750 deliveries
+2026-12-20T18:41:56.003938+00:00 sources-16-8 9000 deliveries
+2026-12-20T18:49:15.856282+00:00 sources-16-8 9250 deliveries
+2026-12-20T18:54:52.576022+00:00 sources-2-11 9445
+2026-12-20T18:56:20.025541+00:00 sources-2-11 9500 deliveries
+2026-12-20T19:02:56.416432+00:00 sources-2-11 9750 deliveries
+2026-12-20T19:10:04.426028+00:00 sources-2-11 10000 deliveries
+2026-12-20T19:15:19.994996+00:00 sources-14-25 10177
+2026-12-20T19:17:15.482944+00:00 sources-14-25 10250 deliveries
+2026-12-20T19:23:54.933088+00:00 sources-14-25 10500 deliveries
+2026-12-20T19:31:47.186794+00:00 sources-14-25 10750 deliveries
+2026-12-20T19:35:59.970840+00:00 sources-10-9 10909
+2026-12-20T19:38:24.224085+00:00 sources-10-9 11000 deliveries
+2026-12-20T19:45:02.377087+00:00 sources-10-9 11250 deliveries
+2026-12-20T19:53:23.424787+00:00 sources-10-9 11500 deliveries
+2026-12-20T19:57:07.532981+00:00 sources-3-19 11641
+2026-12-20T20:00:00.760327+00:00 sources-3-19 11750 deliveries
+2026-12-20T20:06:40.002983+00:00 sources-3-19 12000 deliveries
+2026-12-20T20:14:52.733910+00:00 sources-3-19 12250 deliveries
+2026-12-20T20:18:06.645166+00:00 sources-13-24 12373
+2026-12-20T20:21:30.259832+00:00 sources-13-24 12500 deliveries
+Provider bridge stopped The expression evaluated to a falsy value:
+Provider bridge stopped The expression evaluated to a falsy value:
+Provider bridge stopped The expression evaluated to a falsy value:
+Provider bridge stopped The expression evaluated to a falsy value:
+Provider bridge stopped The expression evaluated to a falsy value:
+Provider bridge stopped The expression evaluated to a falsy value:
+Provider bridge stopped The expression evaluated to a falsy value:
+Provider bridge stopped The expression evaluated to a falsy value:
+Provider bridge stopped The expression evaluated to a falsy value:
+Provider bridge stopped The expression evaluated to a falsy value:
+Provider bridge stopped The expression evaluated to a falsy value:
+RuntimeError: Review technical rejection direct/13/terra/1/post/project/95/write http-400 [] None

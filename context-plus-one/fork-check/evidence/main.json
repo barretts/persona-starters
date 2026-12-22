@@ -1,0 +1,2650 @@
+{
+  "audit": {
+    "accepted": 1728,
+    "attempts": 1728,
+    "checked_body_hashes": 1728,
+    "distinct_bodies": 1728,
+    "duplicate_request_hashes": [],
+    "duplicate_responses": [],
+    "failed": [],
+    "length_stops": {},
+    "missing_request_hashes": {
+      "mini": 864
+    },
+    "no_terminal": [],
+    "panel": "main",
+    "returned": {
+      "claude-sonnet-4-6": 864,
+      "gpt-4o-mini": 864
+    },
+    "review": [],
+    "types": {
+      "both": 192,
+      "closed": 192,
+      "formed": 192,
+      "fresh": 192,
+      "inventory": 192,
+      "local": 192,
+      "mixed": 192,
+      "noun0": 96,
+      "noun1": 96,
+      "weigh": 192
+    },
+    "window": [
+      "2026-12-20T02:10:35.248014+00:00",
+      "2026-12-20T02:55:18.338998+00:00"
+    ],
+    "words": {}
+  },
+  "cases": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "estimates": {
+    "all": {
+      "cells": {
+        "both": {
+          "agree_cue": {
+            "both": 3,
+            "hit": 51,
+            "n": 96,
+            "reversed": 0,
+            "same": 45
+          },
+          "conflict_cue": {
+            "both": 2,
+            "hit": 48,
+            "n": 96,
+            "reversed": 2,
+            "same": 44
+          },
+          "cue": {
+            "both": 5,
+            "hit": 99,
+            "n": 192,
+            "reversed": 2,
+            "same": 89
+          },
+          "position": {
+            "both": 5,
+            "hit": 99,
+            "n": 192,
+            "reversed": 2,
+            "same": 89
+          },
+          "questions": 95
+        },
+        "closed": {
+          "agree_cue": {
+            "both": 3,
+            "hit": 51,
+            "n": 96,
+            "reversed": 0,
+            "same": 45
+          },
+          "conflict_cue": {
+            "both": 1,
+            "hit": 48,
+            "n": 96,
+            "reversed": 1,
+            "same": 46
+          },
+          "cue": {
+            "both": 4,
+            "hit": 99,
+            "n": 192,
+            "reversed": 1,
+            "same": 91
+          },
+          "position": {
+            "both": 4,
+            "hit": 99,
+            "n": 192,
+            "reversed": 1,
+            "same": 91
+          },
+          "questions": 95
+        },
+        "cross": {
+          "agree_cue": {
+            "both": 31,
+            "hit": 125,
+            "n": 192,
+            "reversed": 2,
+            "same": 63
+          },
+          "conflict_cue": {
+            "both": 41,
+            "hit": 137,
+            "n": 192,
+            "reversed": 0,
+            "same": 55
+          },
+          "cue": {
+            "both": 72,
+            "hit": 262,
+            "n": 384,
+            "reversed": 2,
+            "same": 118
+          },
+          "position": {
+            "both": 31,
+            "hit": 180,
+            "n": 384,
+            "reversed": 43,
+            "same": 118
+          },
+          "questions": 168,
+          "verb": {
+            "both": 46,
+            "hit": 210,
+            "n": 384,
+            "reversed": 28,
+            "same": 118
+          }
+        },
+        "formed": {
+          "agree_cue": {
+            "both": 4,
+            "hit": 52,
+            "n": 96,
+            "reversed": 0,
+            "same": 44
+          },
+          "conflict_cue": {
+            "both": 6,
+            "hit": 53,
+            "n": 96,
+            "reversed": 1,
+            "same": 41
+          },
+          "cue": {
+            "both": 10,
+            "hit": 105,
+            "n": 192,
+            "reversed": 1,
+            "same": 85
+          },
+          "position": {
+            "both": 5,
+            "hit": 95,
+            "n": 192,
+            "reversed": 6,
+            "same": 85
+          },
+          "questions": 91
+        },
+        "fresh": {
+          "agree_cue": {
+            "both": 5,
+            "hit": 52,
+            "n": 96,
+            "reversed": 1,
+            "same": 42
+          },
+          "conflict_cue": {
+            "both": 6,
+            "hit": 54,
+            "n": 96,
+            "reversed": 0,
+            "same": 42
+          },
+          "cue": {
+            "both": 11,
+            "hit": 106,
+            "n": 192,
+            "reversed": 1,
+            "same": 84
+          },
+          "position": {
+            "both": 5,
+            "hit": 94,
+            "n": 192,
+            "reversed": 7,
+            "same": 84
+          },
+          "questions": 124
+        },
+        "inventory": {
+          "agree_cue": {
+            "both": 3,
+            "hit": 51,
+            "n": 96,
+            "reversed": 0,
+            "same": 45
+          },
+          "conflict_cue": {
+            "both": 4,
+            "hit": 50,
+            "n": 96,
+            "reversed": 2,
+            "same": 42
+          },
+          "cue": {
+            "both": 7,
+            "hit": 101,
+            "n": 192,
+            "reversed": 2,
+            "same": 87
+          },
+          "position": {
+            "both": 5,
+            "hit": 97,
+            "n": 192,
+            "reversed": 4,
+            "same": 87
+          },
+          "questions": 95
+        },
+        "local": {
+          "agree_cue": {
+            "both": 19,
+            "hit": 66,
+            "n": 96,
+            "reversed": 1,
+            "same": 28
+          },
+          "conflict_cue": {
+            "both": 29,
+            "hit": 77,
+            "n": 96,
+            "reversed": 0,
+            "same": 19
+          },
+          "cue": {
+            "both": 48,
+            "hit": 143,
+            "n": 192,
+            "reversed": 1,
+            "same": 47
+          },
+          "position": {
+            "both": 19,
+            "hit": 85,
+            "n": 192,
+            "reversed": 30,
+            "same": 47
+          },
+          "questions": 71
+        },
+        "mixed": {
+          "agree_cue": {
+            "both": 18,
+            "hit": 65,
+            "n": 96,
+            "reversed": 1,
+            "same": 29
+          },
+          "conflict_cue": {
+            "both": 37,
+            "hit": 85,
+            "n": 96,
+            "reversed": 0,
+            "same": 11
+          },
+          "cue": {
+            "both": 55,
+            "hit": 150,
+            "n": 192,
+            "reversed": 1,
+            "same": 40
+          },
+          "position": {
+            "both": 18,
+            "hit": 76,
+            "n": 192,
+            "reversed": 38,
+            "same": 40
+          },
+          "questions": 84
+        },
+        "nested-cross": {
+          "agree_cue": {
+            "both": 56,
+            "hit": 151,
+            "n": 192,
+            "reversed": 1,
+            "same": 39
+          },
+          "conflict_cue": {
+            "both": 30,
+            "hit": 126,
+            "n": 192,
+            "reversed": 0,
+            "same": 66
+          },
+          "cue": {
+            "both": 86,
+            "hit": 277,
+            "n": 384,
+            "reversed": 1,
+            "same": 105
+          },
+          "position": {
+            "both": 56,
+            "hit": 217,
+            "n": 384,
+            "reversed": 31,
+            "same": 105
+          },
+          "questions": 119,
+          "verb": {
+            "both": 45,
+            "hit": 195,
+            "n": 384,
+            "reversed": 42,
+            "same": 105
+          }
+        },
+        "nested0": {
+          "agree_cue": {
+            "both": 32,
+            "hit": 79,
+            "n": 96,
+            "reversed": 1,
+            "same": 15
+          },
+          "conflict_cue": {
+            "both": 16,
+            "hit": 64,
+            "n": 96,
+            "reversed": 0,
+            "same": 32
+          },
+          "cue": {
+            "both": 48,
+            "hit": 143,
+            "n": 192,
+            "reversed": 1,
+            "same": 47
+          },
+          "position": {
+            "both": 32,
+            "hit": 111,
+            "n": 192,
+            "reversed": 17,
+            "same": 47
+          },
+          "questions": 59
+        },
+        "nested1": {
+          "agree_cue": {
+            "both": 24,
+            "hit": 72,
+            "n": 96,
+            "reversed": 0,
+            "same": 24
+          },
+          "conflict_cue": {
+            "both": 14,
+            "hit": 62,
+            "n": 96,
+            "reversed": 0,
+            "same": 34
+          },
+          "cue": {
+            "both": 38,
+            "hit": 134,
+            "n": 192,
+            "reversed": 0,
+            "same": 58
+          },
+          "position": {
+            "both": 24,
+            "hit": 106,
+            "n": 192,
+            "reversed": 14,
+            "same": 58
+          },
+          "questions": 60
+        },
+        "weigh": {
+          "agree_cue": {
+            "both": 12,
+            "hit": 59,
+            "n": 96,
+            "reversed": 1,
+            "same": 35
+          },
+          "conflict_cue": {
+            "both": 12,
+            "hit": 60,
+            "n": 96,
+            "reversed": 0,
+            "same": 36
+          },
+          "cue": {
+            "both": 24,
+            "hit": 119,
+            "n": 192,
+            "reversed": 1,
+            "same": 71
+          },
+          "position": {
+            "both": 12,
+            "hit": 95,
+            "n": 192,
+            "reversed": 13,
+            "same": 71
+          },
+          "questions": 97
+        }
+      },
+      "contrasts_pp": {
+        "cross/cue minus position": {
+          "pair_resampling_95": [
+            15.62,
+            27.08
+          ],
+          "pairs": 24,
+          "points": 21.35
+        },
+        "cross/verb minus cue": {
+          "pair_resampling_95": [
+            -17.71,
+            -8.85
+          ],
+          "pairs": 24,
+          "points": -13.54
+        },
+        "cross/verb minus position": {
+          "pair_resampling_95": [
+            5.21,
+            10.42
+          ],
+          "pairs": 24,
+          "points": 7.81
+        },
+        "cue/add close": {
+          "pair_resampling_95": [
+            -3.65,
+            -0.78
+          ],
+          "pairs": 24,
+          "points": -2.08
+        },
+        "cue/add inventory": {
+          "pair_resampling_95": [
+            -3.12,
+            0.52
+          ],
+          "pairs": 24,
+          "points": -1.04
+        },
+        "cue/both minus formed": {
+          "pair_resampling_95": [
+            -5.73,
+            -1.04
+          ],
+          "pairs": 24,
+          "points": -3.12
+        },
+        "cue/formed minus fresh": {
+          "pair_resampling_95": [
+            -5.21,
+            4.17
+          ],
+          "pairs": 24,
+          "points": -0.52
+        },
+        "cue/fresh minus local": {
+          "pair_resampling_95": [
+            -26.56,
+            -11.46
+          ],
+          "pairs": 24,
+          "points": -19.27
+        },
+        "cue/interaction": {
+          "pair_resampling_95": [
+            0.0,
+            4.69
+          ],
+          "pairs": 24,
+          "points": 2.08
+        },
+        "cue/mixed minus local": {
+          "pair_resampling_95": [
+            -0.52,
+            8.33
+          ],
+          "pairs": 24,
+          "points": 3.65
+        },
+        "cue/nested0 minus local": {
+          "pair_resampling_95": [
+            -5.73,
+            6.25
+          ],
+          "pairs": 24,
+          "points": 0.0
+        },
+        "local/cue minus position": {
+          "pair_resampling_95": [
+            21.88,
+            38.54
+          ],
+          "pairs": 24,
+          "points": 30.21
+        },
+        "mixed/cue minus position": {
+          "pair_resampling_95": [
+            33.33,
+            43.75
+          ],
+          "pairs": 24,
+          "points": 38.54
+        },
+        "nested-cross/cue minus position": {
+          "pair_resampling_95": [
+            11.46,
+            19.27
+          ],
+          "pairs": 24,
+          "points": 15.62
+        },
+        "nested-cross/verb minus cue": {
+          "pair_resampling_95": [
+            -23.96,
+            -18.75
+          ],
+          "pairs": 24,
+          "points": -21.35
+        },
+        "nested-cross/verb minus position": {
+          "pair_resampling_95": [
+            -9.9,
+            -2.08
+          ],
+          "pairs": 24,
+          "points": -5.73
+        },
+        "nested0/cue minus position": {
+          "pair_resampling_95": [
+            11.46,
+            20.83
+          ],
+          "pairs": 24,
+          "points": 16.67
+        },
+        "position/add close": {
+          "pair_resampling_95": [
+            0.26,
+            3.12
+          ],
+          "pairs": 24,
+          "points": 1.56
+        },
+        "position/add inventory": {
+          "pair_resampling_95": [
+            -1.3,
+            2.6
+          ],
+          "pairs": 24,
+          "points": 0.52
+        },
+        "position/both minus formed": {
+          "pair_resampling_95": [
+            -0.52,
+            5.21
+          ],
+          "pairs": 24,
+          "points": 2.08
+        },
+        "position/formed minus fresh": {
+          "pair_resampling_95": [
+            -3.12,
+            4.17
+          ],
+          "pairs": 24,
+          "points": 0.52
+        },
+        "position/fresh minus local": {
+          "pair_resampling_95": [
+            -1.04,
+            9.9
+          ],
+          "pairs": 24,
+          "points": 4.69
+        },
+        "position/interaction": {
+          "pair_resampling_95": [
+            -3.65,
+            1.56
+          ],
+          "pairs": 24,
+          "points": -1.04
+        },
+        "position/mixed minus local": {
+          "pair_resampling_95": [
+            -10.42,
+            0.52
+          ],
+          "pairs": 24,
+          "points": -4.69
+        },
+        "position/nested0 minus local": {
+          "pair_resampling_95": [
+            10.94,
+            16.15
+          ],
+          "pairs": 24,
+          "points": 13.54
+        }
+      }
+    },
+    "mini": {
+      "cells": {
+        "both": {
+          "agree_cue": {
+            "both": 1,
+            "hit": 25,
+            "n": 48,
+            "reversed": 0,
+            "same": 23
+          },
+          "conflict_cue": {
+            "both": 0,
+            "hit": 22,
+            "n": 48,
+            "reversed": 2,
+            "same": 22
+          },
+          "cue": {
+            "both": 1,
+            "hit": 47,
+            "n": 96,
+            "reversed": 2,
+            "same": 45
+          },
+          "position": {
+            "both": 3,
+            "hit": 51,
+            "n": 96,
+            "reversed": 0,
+            "same": 45
+          },
+          "questions": 3
+        },
+        "closed": {
+          "agree_cue": {
+            "both": 1,
+            "hit": 25,
+            "n": 48,
+            "reversed": 0,
+            "same": 23
+          },
+          "conflict_cue": {
+            "both": 0,
+            "hit": 23,
+            "n": 48,
+            "reversed": 1,
+            "same": 23
+          },
+          "cue": {
+            "both": 1,
+            "hit": 48,
+            "n": 96,
+            "reversed": 1,
+            "same": 46
+          },
+          "position": {
+            "both": 2,
+            "hit": 50,
+            "n": 96,
+            "reversed": 0,
+            "same": 46
+          },
+          "questions": 2
+        },
+        "cross": {
+          "agree_cue": {
+            "both": 5,
+            "hit": 51,
+            "n": 96,
+            "reversed": 2,
+            "same": 41
+          },
+          "conflict_cue": {
+            "both": 23,
+            "hit": 71,
+            "n": 96,
+            "reversed": 0,
+            "same": 25
+          },
+          "cue": {
+            "both": 28,
+            "hit": 122,
+            "n": 192,
+            "reversed": 2,
+            "same": 66
+          },
+          "position": {
+            "both": 5,
+            "hit": 76,
+            "n": 192,
+            "reversed": 25,
+            "same": 66
+          },
+          "questions": 58,
+          "verb": {
+            "both": 18,
+            "hit": 102,
+            "n": 192,
+            "reversed": 12,
+            "same": 66
+          }
+        },
+        "formed": {
+          "agree_cue": {
+            "both": 2,
+            "hit": 26,
+            "n": 48,
+            "reversed": 0,
+            "same": 22
+          },
+          "conflict_cue": {
+            "both": 1,
+            "hit": 24,
+            "n": 48,
+            "reversed": 1,
+            "same": 22
+          },
+          "cue": {
+            "both": 3,
+            "hit": 50,
+            "n": 96,
+            "reversed": 1,
+            "same": 44
+          },
+          "position": {
+            "both": 3,
+            "hit": 50,
+            "n": 96,
+            "reversed": 1,
+            "same": 44
+          },
+          "questions": 4
+        },
+        "fresh": {
+          "agree_cue": {
+            "both": 3,
+            "hit": 26,
+            "n": 48,
+            "reversed": 1,
+            "same": 20
+          },
+          "conflict_cue": {
+            "both": 5,
+            "hit": 29,
+            "n": 48,
+            "reversed": 0,
+            "same": 19
+          },
+          "cue": {
+            "both": 8,
+            "hit": 55,
+            "n": 96,
+            "reversed": 1,
+            "same": 39
+          },
+          "position": {
+            "both": 3,
+            "hit": 45,
+            "n": 96,
+            "reversed": 6,
+            "same": 39
+          },
+          "questions": 31
+        },
+        "inventory": {
+          "agree_cue": {
+            "both": 1,
+            "hit": 25,
+            "n": 48,
+            "reversed": 0,
+            "same": 23
+          },
+          "conflict_cue": {
+            "both": 1,
+            "hit": 23,
+            "n": 48,
+            "reversed": 2,
+            "same": 21
+          },
+          "cue": {
+            "both": 2,
+            "hit": 48,
+            "n": 96,
+            "reversed": 2,
+            "same": 44
+          },
+          "position": {
+            "both": 3,
+            "hit": 50,
+            "n": 96,
+            "reversed": 1,
+            "same": 44
+          },
+          "questions": 4
+        },
+        "local": {
+          "agree_cue": {
+            "both": 4,
+            "hit": 27,
+            "n": 48,
+            "reversed": 1,
+            "same": 19
+          },
+          "conflict_cue": {
+            "both": 13,
+            "hit": 37,
+            "n": 48,
+            "reversed": 0,
+            "same": 11
+          },
+          "cue": {
+            "both": 17,
+            "hit": 64,
+            "n": 96,
+            "reversed": 1,
+            "same": 30
+          },
+          "position": {
+            "both": 4,
+            "hit": 38,
+            "n": 96,
+            "reversed": 14,
+            "same": 30
+          },
+          "questions": 22
+        },
+        "mixed": {
+          "agree_cue": {
+            "both": 6,
+            "hit": 29,
+            "n": 48,
+            "reversed": 1,
+            "same": 17
+          },
+          "conflict_cue": {
+            "both": 14,
+            "hit": 38,
+            "n": 48,
+            "reversed": 0,
+            "same": 10
+          },
+          "cue": {
+            "both": 20,
+            "hit": 67,
+            "n": 96,
+            "reversed": 1,
+            "same": 27
+          },
+          "position": {
+            "both": 6,
+            "hit": 39,
+            "n": 96,
+            "reversed": 15,
+            "same": 27
+          },
+          "questions": 23
+        },
+        "nested-cross": {
+          "agree_cue": {
+            "both": 16,
+            "hit": 63,
+            "n": 96,
+            "reversed": 1,
+            "same": 31
+          },
+          "conflict_cue": {
+            "both": 24,
+            "hit": 72,
+            "n": 96,
+            "reversed": 0,
+            "same": 24
+          },
+          "cue": {
+            "both": 40,
+            "hit": 135,
+            "n": 192,
+            "reversed": 1,
+            "same": 55
+          },
+          "position": {
+            "both": 16,
+            "hit": 87,
+            "n": 192,
+            "reversed": 25,
+            "same": 55
+          },
+          "questions": 59,
+          "verb": {
+            "both": 24,
+            "hit": 103,
+            "n": 192,
+            "reversed": 17,
+            "same": 55
+          }
+        },
+        "nested0": {
+          "agree_cue": {
+            "both": 12,
+            "hit": 35,
+            "n": 48,
+            "reversed": 1,
+            "same": 11
+          },
+          "conflict_cue": {
+            "both": 12,
+            "hit": 36,
+            "n": 48,
+            "reversed": 0,
+            "same": 12
+          },
+          "cue": {
+            "both": 24,
+            "hit": 71,
+            "n": 96,
+            "reversed": 1,
+            "same": 23
+          },
+          "position": {
+            "both": 12,
+            "hit": 47,
+            "n": 96,
+            "reversed": 13,
+            "same": 23
+          },
+          "questions": 27
+        },
+        "nested1": {
+          "agree_cue": {
+            "both": 4,
+            "hit": 28,
+            "n": 48,
+            "reversed": 0,
+            "same": 20
+          },
+          "conflict_cue": {
+            "both": 12,
+            "hit": 36,
+            "n": 48,
+            "reversed": 0,
+            "same": 12
+          },
+          "cue": {
+            "both": 16,
+            "hit": 64,
+            "n": 96,
+            "reversed": 0,
+            "same": 32
+          },
+          "position": {
+            "both": 4,
+            "hit": 40,
+            "n": 96,
+            "reversed": 12,
+            "same": 32
+          },
+          "questions": 32
+        },
+        "weigh": {
+          "agree_cue": {
+            "both": 1,
+            "hit": 24,
+            "n": 48,
+            "reversed": 1,
+            "same": 22
+          },
+          "conflict_cue": {
+            "both": 10,
+            "hit": 34,
+            "n": 48,
+            "reversed": 0,
+            "same": 14
+          },
+          "cue": {
+            "both": 11,
+            "hit": 58,
+            "n": 96,
+            "reversed": 1,
+            "same": 36
+          },
+          "position": {
+            "both": 1,
+            "hit": 38,
+            "n": 96,
+            "reversed": 11,
+            "same": 36
+          },
+          "questions": 36
+        }
+      },
+      "contrasts_pp": {
+        "cross/cue minus position": {
+          "pair_resampling_95": [
+            14.58,
+            33.33
+          ],
+          "pairs": 24,
+          "points": 23.96
+        },
+        "cross/verb minus cue": {
+          "pair_resampling_95": [
+            -16.67,
+            -4.17
+          ],
+          "pairs": 24,
+          "points": -10.42
+        },
+        "cross/verb minus position": {
+          "pair_resampling_95": [
+            7.29,
+            19.79
+          ],
+          "pairs": 24,
+          "points": 13.54
+        },
+        "cue/add close": {
+          "pair_resampling_95": [
+            -4.17,
+            0.0
+          ],
+          "pairs": 24,
+          "points": -1.56
+        },
+        "cue/add inventory": {
+          "pair_resampling_95": [
+            -4.17,
+            0.0
+          ],
+          "pairs": 24,
+          "points": -1.56
+        },
+        "cue/both minus formed": {
+          "pair_resampling_95": [
+            -6.25,
+            0.0
+          ],
+          "pairs": 24,
+          "points": -3.12
+        },
+        "cue/formed minus fresh": {
+          "pair_resampling_95": [
+            -13.54,
+            2.08
+          ],
+          "pairs": 24,
+          "points": -5.21
+        },
+        "cue/fresh minus local": {
+          "pair_resampling_95": [
+            -17.71,
+            0.0
+          ],
+          "pairs": 24,
+          "points": -9.38
+        },
+        "cue/interaction": {
+          "pair_resampling_95": [
+            0.0,
+            3.12
+          ],
+          "pairs": 24,
+          "points": 1.04
+        },
+        "cue/mixed minus local": {
+          "pair_resampling_95": [
+            -3.12,
+            10.42
+          ],
+          "pairs": 24,
+          "points": 3.12
+        },
+        "cue/nested0 minus local": {
+          "pair_resampling_95": [
+            2.08,
+            12.5
+          ],
+          "pairs": 24,
+          "points": 7.29
+        },
+        "local/cue minus position": {
+          "pair_resampling_95": [
+            16.67,
+            37.5
+          ],
+          "pairs": 24,
+          "points": 27.08
+        },
+        "mixed/cue minus position": {
+          "pair_resampling_95": [
+            18.75,
+            39.58
+          ],
+          "pairs": 24,
+          "points": 29.17
+        },
+        "nested-cross/cue minus position": {
+          "pair_resampling_95": [
+            15.62,
+            34.38
+          ],
+          "pairs": 24,
+          "points": 25.0
+        },
+        "nested-cross/verb minus cue": {
+          "pair_resampling_95": [
+            -20.83,
+            -11.46
+          ],
+          "pairs": 24,
+          "points": -16.67
+        },
+        "nested-cross/verb minus position": {
+          "pair_resampling_95": [
+            0.0,
+            16.67
+          ],
+          "pairs": 24,
+          "points": 8.33
+        },
+        "nested0/cue minus position": {
+          "pair_resampling_95": [
+            14.58,
+            35.42
+          ],
+          "pairs": 24,
+          "points": 25.0
+        },
+        "position/add close": {
+          "pair_resampling_95": [
+            -1.56,
+            3.12
+          ],
+          "pairs": 24,
+          "points": 0.52
+        },
+        "position/add inventory": {
+          "pair_resampling_95": [
+            -1.56,
+            3.12
+          ],
+          "pairs": 24,
+          "points": 0.52
+        },
+        "position/both minus formed": {
+          "pair_resampling_95": [
+            -2.08,
+            4.17
+          ],
+          "pairs": 24,
+          "points": 1.04
+        },
+        "position/formed minus fresh": {
+          "pair_resampling_95": [
+            -1.04,
+            11.46
+          ],
+          "pairs": 24,
+          "points": 5.21
+        },
+        "position/fresh minus local": {
+          "pair_resampling_95": [
+            -1.04,
+            15.62
+          ],
+          "pairs": 24,
+          "points": 7.29
+        },
+        "position/interaction": {
+          "pair_resampling_95": [
+            0.0,
+            3.12
+          ],
+          "pairs": 24,
+          "points": 1.04
+        },
+        "position/mixed minus local": {
+          "pair_resampling_95": [
+            -7.29,
+            9.38
+          ],
+          "pairs": 24,
+          "points": 1.04
+        },
+        "position/nested0 minus local": {
+          "pair_resampling_95": [
+            5.21,
+            14.58
+          ],
+          "pairs": 24,
+          "points": 9.38
+        }
+      }
+    },
+    "sonnet": {
+      "cells": {
+        "both": {
+          "agree_cue": {
+            "both": 2,
+            "hit": 26,
+            "n": 48,
+            "reversed": 0,
+            "same": 22
+          },
+          "conflict_cue": {
+            "both": 2,
+            "hit": 26,
+            "n": 48,
+            "reversed": 0,
+            "same": 22
+          },
+          "cue": {
+            "both": 4,
+            "hit": 52,
+            "n": 96,
+            "reversed": 0,
+            "same": 44
+          },
+          "position": {
+            "both": 2,
+            "hit": 48,
+            "n": 96,
+            "reversed": 2,
+            "same": 44
+          },
+          "questions": 92
+        },
+        "closed": {
+          "agree_cue": {
+            "both": 2,
+            "hit": 26,
+            "n": 48,
+            "reversed": 0,
+            "same": 22
+          },
+          "conflict_cue": {
+            "both": 1,
+            "hit": 25,
+            "n": 48,
+            "reversed": 0,
+            "same": 23
+          },
+          "cue": {
+            "both": 3,
+            "hit": 51,
+            "n": 96,
+            "reversed": 0,
+            "same": 45
+          },
+          "position": {
+            "both": 2,
+            "hit": 49,
+            "n": 96,
+            "reversed": 1,
+            "same": 45
+          },
+          "questions": 93
+        },
+        "cross": {
+          "agree_cue": {
+            "both": 26,
+            "hit": 74,
+            "n": 96,
+            "reversed": 0,
+            "same": 22
+          },
+          "conflict_cue": {
+            "both": 18,
+            "hit": 66,
+            "n": 96,
+            "reversed": 0,
+            "same": 30
+          },
+          "cue": {
+            "both": 44,
+            "hit": 140,
+            "n": 192,
+            "reversed": 0,
+            "same": 52
+          },
+          "position": {
+            "both": 26,
+            "hit": 104,
+            "n": 192,
+            "reversed": 18,
+            "same": 52
+          },
+          "questions": 110,
+          "verb": {
+            "both": 28,
+            "hit": 108,
+            "n": 192,
+            "reversed": 16,
+            "same": 52
+          }
+        },
+        "formed": {
+          "agree_cue": {
+            "both": 2,
+            "hit": 26,
+            "n": 48,
+            "reversed": 0,
+            "same": 22
+          },
+          "conflict_cue": {
+            "both": 5,
+            "hit": 29,
+            "n": 48,
+            "reversed": 0,
+            "same": 19
+          },
+          "cue": {
+            "both": 7,
+            "hit": 55,
+            "n": 96,
+            "reversed": 0,
+            "same": 41
+          },
+          "position": {
+            "both": 2,
+            "hit": 45,
+            "n": 96,
+            "reversed": 5,
+            "same": 41
+          },
+          "questions": 87
+        },
+        "fresh": {
+          "agree_cue": {
+            "both": 2,
+            "hit": 26,
+            "n": 48,
+            "reversed": 0,
+            "same": 22
+          },
+          "conflict_cue": {
+            "both": 1,
+            "hit": 25,
+            "n": 48,
+            "reversed": 0,
+            "same": 23
+          },
+          "cue": {
+            "both": 3,
+            "hit": 51,
+            "n": 96,
+            "reversed": 0,
+            "same": 45
+          },
+          "position": {
+            "both": 2,
+            "hit": 49,
+            "n": 96,
+            "reversed": 1,
+            "same": 45
+          },
+          "questions": 93
+        },
+        "inventory": {
+          "agree_cue": {
+            "both": 2,
+            "hit": 26,
+            "n": 48,
+            "reversed": 0,
+            "same": 22
+          },
+          "conflict_cue": {
+            "both": 3,
+            "hit": 27,
+            "n": 48,
+            "reversed": 0,
+            "same": 21
+          },
+          "cue": {
+            "both": 5,
+            "hit": 53,
+            "n": 96,
+            "reversed": 0,
+            "same": 43
+          },
+          "position": {
+            "both": 2,
+            "hit": 47,
+            "n": 96,
+            "reversed": 3,
+            "same": 43
+          },
+          "questions": 91
+        },
+        "local": {
+          "agree_cue": {
+            "both": 15,
+            "hit": 39,
+            "n": 48,
+            "reversed": 0,
+            "same": 9
+          },
+          "conflict_cue": {
+            "both": 16,
+            "hit": 40,
+            "n": 48,
+            "reversed": 0,
+            "same": 8
+          },
+          "cue": {
+            "both": 31,
+            "hit": 79,
+            "n": 96,
+            "reversed": 0,
+            "same": 17
+          },
+          "position": {
+            "both": 15,
+            "hit": 47,
+            "n": 96,
+            "reversed": 16,
+            "same": 17
+          },
+          "questions": 49
+        },
+        "mixed": {
+          "agree_cue": {
+            "both": 12,
+            "hit": 36,
+            "n": 48,
+            "reversed": 0,
+            "same": 12
+          },
+          "conflict_cue": {
+            "both": 23,
+            "hit": 47,
+            "n": 48,
+            "reversed": 0,
+            "same": 1
+          },
+          "cue": {
+            "both": 35,
+            "hit": 83,
+            "n": 96,
+            "reversed": 0,
+            "same": 13
+          },
+          "position": {
+            "both": 12,
+            "hit": 37,
+            "n": 96,
+            "reversed": 23,
+            "same": 13
+          },
+          "questions": 61
+        },
+        "nested-cross": {
+          "agree_cue": {
+            "both": 40,
+            "hit": 88,
+            "n": 96,
+            "reversed": 0,
+            "same": 8
+          },
+          "conflict_cue": {
+            "both": 6,
+            "hit": 54,
+            "n": 96,
+            "reversed": 0,
+            "same": 42
+          },
+          "cue": {
+            "both": 46,
+            "hit": 142,
+            "n": 192,
+            "reversed": 0,
+            "same": 50
+          },
+          "position": {
+            "both": 40,
+            "hit": 130,
+            "n": 192,
+            "reversed": 6,
+            "same": 50
+          },
+          "questions": 60,
+          "verb": {
+            "both": 21,
+            "hit": 92,
+            "n": 192,
+            "reversed": 25,
+            "same": 50
+          }
+        },
+        "nested0": {
+          "agree_cue": {
+            "both": 20,
+            "hit": 44,
+            "n": 48,
+            "reversed": 0,
+            "same": 4
+          },
+          "conflict_cue": {
+            "both": 4,
+            "hit": 28,
+            "n": 48,
+            "reversed": 0,
+            "same": 20
+          },
+          "cue": {
+            "both": 24,
+            "hit": 72,
+            "n": 96,
+            "reversed": 0,
+            "same": 24
+          },
+          "position": {
+            "both": 20,
+            "hit": 64,
+            "n": 96,
+            "reversed": 4,
+            "same": 24
+          },
+          "questions": 32
+        },
+        "nested1": {
+          "agree_cue": {
+            "both": 20,
+            "hit": 44,
+            "n": 48,
+            "reversed": 0,
+            "same": 4
+          },
+          "conflict_cue": {
+            "both": 2,
+            "hit": 26,
+            "n": 48,
+            "reversed": 0,
+            "same": 22
+          },
+          "cue": {
+            "both": 22,
+            "hit": 70,
+            "n": 96,
+            "reversed": 0,
+            "same": 26
+          },
+          "position": {
+            "both": 20,
+            "hit": 66,
+            "n": 96,
+            "reversed": 2,
+            "same": 26
+          },
+          "questions": 28
+        },
+        "weigh": {
+          "agree_cue": {
+            "both": 11,
+            "hit": 35,
+            "n": 48,
+            "reversed": 0,
+            "same": 13
+          },
+          "conflict_cue": {
+            "both": 2,
+            "hit": 26,
+            "n": 48,
+            "reversed": 0,
+            "same": 22
+          },
+          "cue": {
+            "both": 13,
+            "hit": 61,
+            "n": 96,
+            "reversed": 0,
+            "same": 35
+          },
+          "position": {
+            "both": 11,
+            "hit": 57,
+            "n": 96,
+            "reversed": 2,
+            "same": 35
+          },
+          "questions": 61
+        }
+      },
+      "contrasts_pp": {
+        "cross/cue minus position": {
+          "pair_resampling_95": [
+            14.58,
+            22.92
+          ],
+          "pairs": 24,
+          "points": 18.75
+        },
+        "cross/verb minus cue": {
+          "pair_resampling_95": [
+            -20.83,
+            -11.46
+          ],
+          "pairs": 24,
+          "points": -16.67
+        },
+        "cross/verb minus position": {
+          "pair_resampling_95": [
+            0.0,
+            5.21
+          ],
+          "pairs": 24,
+          "points": 2.08
+        },
+        "cue/add close": {
+          "pair_resampling_95": [
+            -4.69,
+            -0.52
+          ],
+          "pairs": 24,
+          "points": -2.6
+        },
+        "cue/add inventory": {
+          "pair_resampling_95": [
+            -2.6,
+            1.56
+          ],
+          "pairs": 24,
+          "points": -0.52
+        },
+        "cue/both minus formed": {
+          "pair_resampling_95": [
+            -6.25,
+            0.0
+          ],
+          "pairs": 24,
+          "points": -3.12
+        },
+        "cue/formed minus fresh": {
+          "pair_resampling_95": [
+            1.04,
+            8.33
+          ],
+          "pairs": 24,
+          "points": 4.17
+        },
+        "cue/fresh minus local": {
+          "pair_resampling_95": [
+            -37.5,
+            -19.79
+          ],
+          "pairs": 24,
+          "points": -29.17
+        },
+        "cue/interaction": {
+          "pair_resampling_95": [
+            -1.04,
+            7.29
+          ],
+          "pairs": 24,
+          "points": 3.12
+        },
+        "cue/mixed minus local": {
+          "pair_resampling_95": [
+            0.0,
+            9.38
+          ],
+          "pairs": 24,
+          "points": 4.17
+        },
+        "cue/nested0 minus local": {
+          "pair_resampling_95": [
+            -14.58,
+            1.04
+          ],
+          "pairs": 24,
+          "points": -7.29
+        },
+        "local/cue minus position": {
+          "pair_resampling_95": [
+            22.92,
+            41.67
+          ],
+          "pairs": 24,
+          "points": 33.33
+        },
+        "mixed/cue minus position": {
+          "pair_resampling_95": [
+            43.75,
+            50.0
+          ],
+          "pairs": 24,
+          "points": 47.92
+        },
+        "nested-cross/cue minus position": {
+          "pair_resampling_95": [
+            2.08,
+            10.42
+          ],
+          "pairs": 24,
+          "points": 6.25
+        },
+        "nested-cross/verb minus cue": {
+          "pair_resampling_95": [
+            -30.21,
+            -22.92
+          ],
+          "pairs": 24,
+          "points": -26.04
+        },
+        "nested-cross/verb minus position": {
+          "pair_resampling_95": [
+            -23.96,
+            -14.58
+          ],
+          "pairs": 24,
+          "points": -19.79
+        },
+        "nested0/cue minus position": {
+          "pair_resampling_95": [
+            2.08,
+            16.67
+          ],
+          "pairs": 24,
+          "points": 8.33
+        },
+        "position/add close": {
+          "pair_resampling_95": [
+            0.52,
+            4.69
+          ],
+          "pairs": 24,
+          "points": 2.6
+        },
+        "position/add inventory": {
+          "pair_resampling_95": [
+            -1.56,
+            2.6
+          ],
+          "pairs": 24,
+          "points": 0.52
+        },
+        "position/both minus formed": {
+          "pair_resampling_95": [
+            0.0,
+            6.25
+          ],
+          "pairs": 24,
+          "points": 3.12
+        },
+        "position/formed minus fresh": {
+          "pair_resampling_95": [
+            -8.33,
+            -1.04
+          ],
+          "pairs": 24,
+          "points": -4.17
+        },
+        "position/fresh minus local": {
+          "pair_resampling_95": [
+            -4.17,
+            8.33
+          ],
+          "pairs": 24,
+          "points": 2.08
+        },
+        "position/interaction": {
+          "pair_resampling_95": [
+            -7.29,
+            1.04
+          ],
+          "pairs": 24,
+          "points": -3.12
+        },
+        "position/mixed minus local": {
+          "pair_resampling_95": [
+            -17.71,
+            -3.12
+          ],
+          "pairs": 24,
+          "points": -10.42
+        },
+        "position/nested0 minus local": {
+          "pair_resampling_95": [
+            12.5,
+            21.88
+          ],
+          "pairs": 24,
+          "points": 17.71
+        }
+      }
+    }
+  },
+  "identity_review": {
+    "accepted": 19628,
+    "additional_deliveries": 34,
+    "ledger_deliveries": {
+      "direct": 8928,
+      "fork": 1800,
+      "native": 8900
+    },
+    "repeated_groups": [
+      {
+        "deliveries": [
+          {
+            "body_sha256": "f728381b9fe86e05a6bec6b34a14e20a4c7579c2263da5b8f8561461fbdbb811",
+            "elapsed_ms": 3070,
+            "key": "00/mini/0/later/active/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "7a811f640e76baa93c0d4a5134b2c325d7bba1c72bf931850e7e4546abc24317",
+            "utc": "2026-12-19T22:01:50.032841+00:00"
+          },
+          {
+            "body_sha256": "f728381b9fe86e05a6bec6b34a14e20a4c7579c2263da5b8f8561461fbdbb811",
+            "elapsed_ms": 129,
+            "key": "00/mini/0/later/replay/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "7a811f640e76baa93c0d4a5134b2c325d7bba1c72bf931850e7e4546abc24317",
+            "utc": "2026-12-19T22:02:45.409845+00:00"
+          }
+        ],
+        "response_id_hash": "0f2ca29168673b0aa69844a9d8a5c702d1571d82d88f73027a242ca5f26ad55c"
+      },
+      {
+        "deliveries": [
+          {
+            "body_sha256": "893ebf57a33a84ff3f9a971ad84d205dcf3bca6ef07a2fded971c957f38c5c88",
+            "elapsed_ms": 3984,
+            "key": "09/sonnet/1/before/replay/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "644173532d13e83a047261b3ff801310cc940421520a092c43b4600b2b854867",
+            "utc": "2026-12-19T22:21:41.161952+00:00"
+          },
+          {
+            "body_sha256": "893ebf57a33a84ff3f9a971ad84d205dcf3bca6ef07a2fded971c957f38c5c88",
+            "elapsed_ms": 117,
+            "key": "09/sonnet/1/before/active/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "644173532d13e83a047261b3ff801310cc940421520a092c43b4600b2b854867",
+            "utc": "2026-12-19T22:22:34.765982+00:00"
+          }
+        ],
+        "response_id_hash": "ba0db498a94de3394d160b8fd591570989a9a4b423cc58efc84b527269bdb6e7"
+      },
+      {
+        "deliveries": [
+          {
+            "body_sha256": "1bf544b38ef824a9dae4a9c1d967aa10b2d1d7568e859a18b474119f1832c681",
+            "elapsed_ms": 1068,
+            "key": "25/sonnet/1/before/replay/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "f7bff5231e36b32a65bce68795a4156cad25045e330b281ce7542749524b839f",
+            "utc": "2026-12-19T22:34:57.744504+00:00"
+          },
+          {
+            "body_sha256": "1bf544b38ef824a9dae4a9c1d967aa10b2d1d7568e859a18b474119f1832c681",
+            "elapsed_ms": 152,
+            "key": "25/sonnet/1/before/active/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "f7bff5231e36b32a65bce68795a4156cad25045e330b281ce7542749524b839f",
+            "utc": "2026-12-19T22:35:27.894365+00:00"
+          }
+        ],
+        "response_id_hash": "5b565c51e37dd8bbf83a8f0051cdf97729883d2ca890953741f2a81c93e7c4dd"
+      },
+      {
+        "deliveries": [
+          {
+            "body_sha256": "b675f4c99dffd1ca9f057f0e42ec66e48c155c410643c963849a9cdf956b9bce",
+            "elapsed_ms": 692,
+            "key": "25/sonnet/1/before/replay/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "d4b62cd6291dda44467009d100b2e6203e105e46b1531d389a7853d4c8a32cfe",
+            "utc": "2026-12-19T22:35:06.690938+00:00"
+          },
+          {
+            "body_sha256": "b675f4c99dffd1ca9f057f0e42ec66e48c155c410643c963849a9cdf956b9bce",
+            "elapsed_ms": 97,
+            "key": "25/sonnet/1/before/active/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "d4b62cd6291dda44467009d100b2e6203e105e46b1531d389a7853d4c8a32cfe",
+            "utc": "2026-12-19T22:35:21.633244+00:00"
+          }
+        ],
+        "response_id_hash": "9acbc55cf5a79f01b30a9de038ff50f92f3b2b5e8aaba7ef2a5a67c4eec2d2e4"
+      },
+      {
+        "deliveries": [
+          {
+            "body_sha256": "9bcab41a1ffec90348525aacc1149d6d0b8977e81cf83cfd554e1718bddd635f",
+            "elapsed_ms": 1033,
+            "key": "09/sonnet/0/before/active/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "34945d10fa0726badd3a5124375abe04705588ab56059eafd8edd4eaab3bafa8",
+            "utc": "2026-12-19T22:42:22.114206+00:00"
+          },
+          {
+            "body_sha256": "9bcab41a1ffec90348525aacc1149d6d0b8977e81cf83cfd554e1718bddd635f",
+            "elapsed_ms": 156,
+            "key": "09/sonnet/0/before/replay/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "34945d10fa0726badd3a5124375abe04705588ab56059eafd8edd4eaab3bafa8",
+            "utc": "2026-12-19T22:42:29.006181+00:00"
+          }
+        ],
+        "response_id_hash": "5bf53951ddc163b7b7596f44102df9f31ffbc03bd9f7702ba47feced9d9f96f2"
+      },
+      {
+        "deliveries": [
+          {
+            "body_sha256": "060432c132141abea437ef48da04ac84588dbf235c10dac68a83ab2f15859ca8",
+            "elapsed_ms": 946,
+            "key": "09/sonnet/0/before/active/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "3f3df3d710fca1a78548f7110ac97f30c8d07ef7cf0162e0c8ffa59c64dff09e",
+            "utc": "2026-12-19T22:42:23.580669+00:00"
+          },
+          {
+            "body_sha256": "060432c132141abea437ef48da04ac84588dbf235c10dac68a83ab2f15859ca8",
+            "elapsed_ms": 194,
+            "key": "09/sonnet/0/before/replay/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "3f3df3d710fca1a78548f7110ac97f30c8d07ef7cf0162e0c8ffa59c64dff09e",
+            "utc": "2026-12-19T22:42:33.700652+00:00"
+          }
+        ],
+        "response_id_hash": "9befc858cd173d9417d5142263c87ab8036c54ee248a26caa67b092caa98295e"
+      },
+      {
+        "deliveries": [
+          {
+            "body_sha256": "8a1a2446250c2b4ed3a33aa589ddf3bc6aa0c06cf67cf40bb115e25a8921b43f",
+            "elapsed_ms": 1108,
+            "key": "17/sonnet/0/before/replay/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "1094d9a3e4deb434d42ed945b4a438fbdbdcd3e7a7394191b6b5a50b16efcc43",
+            "utc": "2026-12-19T22:57:34.386962+00:00"
+          },
+          {
+            "body_sha256": "8a1a2446250c2b4ed3a33aa589ddf3bc6aa0c06cf67cf40bb115e25a8921b43f",
+            "elapsed_ms": 111,
+            "key": "17/sonnet/0/before/active/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "1094d9a3e4deb434d42ed945b4a438fbdbdcd3e7a7394191b6b5a50b16efcc43",
+            "utc": "2026-12-19T22:57:59.803988+00:00"
+          }
+        ],
+        "response_id_hash": "ddbe601f62479eb1edd6612384c6ae2ab5d71ccb8c8ef266f955bff8a0df8ef8"
+      },
+      {
+        "deliveries": [
+          {
+            "body_sha256": "f7d4d45f50816e43d53cb683f363861ccab74a708b9cf8e606f4ab74e4f312d5",
+            "elapsed_ms": 1313,
+            "key": "17/sonnet/0/before/replay/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "3c2169b516dfd30a08b5f73bdce6f6861952fab3142859239a2fc8c92fc3242c",
+            "utc": "2026-12-19T22:57:37.694394+00:00"
+          },
+          {
+            "body_sha256": "f7d4d45f50816e43d53cb683f363861ccab74a708b9cf8e606f4ab74e4f312d5",
+            "elapsed_ms": 199,
+            "key": "17/sonnet/0/before/active/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "3c2169b516dfd30a08b5f73bdce6f6861952fab3142859239a2fc8c92fc3242c",
+            "utc": "2026-12-19T22:57:53.675873+00:00"
+          }
+        ],
+        "response_id_hash": "10de08188fd25340419d0b152e8b10affb23c73276f93f5b32098d906dee3930"
+      },
+      {
+        "deliveries": [
+          {
+            "body_sha256": "ad98993cf22e2151f931b33e804214bf14cd7531ad04b0866703fd4d91a8eb48",
+            "elapsed_ms": 4873,
+            "key": "17/sonnet/0/second/active/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "f6c8bb18628cf897bcd6d945904e5c60fd16b81b749b8c53ace4e79aa00978a3",
+            "utc": "2026-12-19T23:02:06.900779+00:00"
+          },
+          {
+            "body_sha256": "ad98993cf22e2151f931b33e804214bf14cd7531ad04b0866703fd4d91a8eb48",
+            "elapsed_ms": 322,
+            "key": "17/sonnet/0/second/replay/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "f6c8bb18628cf897bcd6d945904e5c60fd16b81b749b8c53ace4e79aa00978a3",
+            "utc": "2026-12-19T23:02:58.519348+00:00"
+          }
+        ],
+        "response_id_hash": "9ee6a094b157f40bf3c6eee627ebfbba3d2e28ba3e98a0ef01a28c6a46fd967a"
+      },
+      {
+        "deliveries": [
+          {
+            "body_sha256": "1d3e23474a14b543fe981f7ec9be6db1af4b71f1d875a6f456228b88f63a8241",
+            "elapsed_ms": 5011,
+            "key": "17/sonnet/0/second/active/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "4f1a5ebaf9cf0359d5697fe1498fedce15f32cebe47c34e372b8bd71f029b9af",
+            "utc": "2026-12-19T23:02:15.024085+00:00"
+          },
+          {
+            "body_sha256": "1d3e23474a14b543fe981f7ec9be6db1af4b71f1d875a6f456228b88f63a8241",
+            "elapsed_ms": 160,
+            "key": "17/sonnet/0/second/replay/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "4f1a5ebaf9cf0359d5697fe1498fedce15f32cebe47c34e372b8bd71f029b9af",
+            "utc": "2026-12-19T23:03:04.570670+00:00"
+          }
+        ],
+        "response_id_hash": "24ba22b1b3477296675303c7541aeb74dd850457c390904a7ddd89f274088a56"
+      },
+      {
+        "deliveries": [
+          {
+            "body_sha256": "d3cdbe7bab6ceed28e96d83f1542e023068643f9b8aa958bb50eb389e4af9cc4",
+            "elapsed_ms": 1579,
+            "key": "24/sonnet/0/before/replay/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "4986441c55adba5630fcb0987c338cc3cd83bad108d3ac8ac419e9363468f9f9",
+            "utc": "2026-12-19T23:20:06.415793+00:00"
+          },
+          {
+            "body_sha256": "d3cdbe7bab6ceed28e96d83f1542e023068643f9b8aa958bb50eb389e4af9cc4",
+            "elapsed_ms": 164,
+            "key": "24/sonnet/0/before/active/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "4986441c55adba5630fcb0987c338cc3cd83bad108d3ac8ac419e9363468f9f9",
+            "utc": "2026-12-19T23:20:53.161167+00:00"
+          }
+        ],
+        "response_id_hash": "d5a0635d64ad41d3e65b53d4bb7532ebb351ab97ef434c473bbd83ef6a80962c"
+      },
+      {
+        "deliveries": [
+          {
+            "body_sha256": "51d52a0084e35a85f69a74f1bd77c93a81a73a0c79a962d1e3dd304fdcfe9143",
+            "elapsed_ms": 1495,
+            "key": "24/sonnet/0/before/replay/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "6fe7e299a879b7784a0353cbbf8973a89ba7269cd3019da9c64dcbe1655830a9",
+            "utc": "2026-12-19T23:20:12.544041+00:00"
+          },
+          {
+            "body_sha256": "51d52a0084e35a85f69a74f1bd77c93a81a73a0c79a962d1e3dd304fdcfe9143",
+            "elapsed_ms": 193,
+            "key": "24/sonnet/0/before/active/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "6fe7e299a879b7784a0353cbbf8973a89ba7269cd3019da9c64dcbe1655830a9",
+            "utc": "2026-12-19T23:20:54.746819+00:00"
+          }
+        ],
+        "response_id_hash": "928d5aa632ce854480fec0d1abd12a066afa912f1d502036d8621e2a980c4997"
+      },
+      {
+        "deliveries": [
+          {
+            "body_sha256": "7ef2394cdad684af21d4d380ad88461bec354502a6411119b8cfe6b6e0224da4",
+            "elapsed_ms": 1064,
+            "key": "16/sonnet/0/before/replay/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "3e6fa9647cabd8375b48dbbbb1c4229045117fa3f13f2643de93a95f9dceb81a",
+            "utc": "2026-12-19T23:52:06.883737+00:00"
+          },
+          {
+            "body_sha256": "7ef2394cdad684af21d4d380ad88461bec354502a6411119b8cfe6b6e0224da4",
+            "elapsed_ms": 189,
+            "key": "16/sonnet/0/before/active/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "3e6fa9647cabd8375b48dbbbb1c4229045117fa3f13f2643de93a95f9dceb81a",
+            "utc": "2026-12-19T23:52:13.787351+00:00"
+          }
+        ],
+        "response_id_hash": "c1c0d2ab4db26018df9252cbc753bf3b11a3b9b7c801697a5c0a2e45f9f60e1f"
+      },
+      {
+        "deliveries": [
+          {
+            "body_sha256": "600e45a8576d2ef5d4166669998ac18cb11a0ab825af22eb9039396ffb18dafb",
+            "elapsed_ms": 1101,
+            "key": "16/sonnet/0/before/replay/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "3e6caf012f38fe0a1bd52323fb30d3be9769ba0a245e552f19d05b2f68f45169",
+            "utc": "2026-12-19T23:52:08.472390+00:00"
+          },
+          {
+            "body_sha256": "600e45a8576d2ef5d4166669998ac18cb11a0ab825af22eb9039396ffb18dafb",
+            "elapsed_ms": 109,
+            "key": "16/sonnet/0/before/active/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "3e6caf012f38fe0a1bd52323fb30d3be9769ba0a245e552f19d05b2f68f45169",
+            "utc": "2026-12-19T23:52:24.579059+00:00"
+          }
+        ],
+        "response_id_hash": "bb283a6117df77715909e885d2691836cff578736b2efa03d9c05ab246e6a32f"
+      },
+      {
+        "deliveries": [
+          {
+            "body_sha256": "71008b75251aa724ec1efb88012e6c90b41988d6d2d2404d0a6f67cf6ddaefde",
+            "elapsed_ms": 1169,
+            "key": "11/sonnet/0/before/active/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "35362c0e31846e3e032e3b3da0464e43176f13b336dd54f28b078b49ccc4a07f",
+            "utc": "2026-12-19T23:59:12.978125+00:00"
+          },
+          {
+            "body_sha256": "71008b75251aa724ec1efb88012e6c90b41988d6d2d2404d0a6f67cf6ddaefde",
+            "elapsed_ms": 290,
+            "key": "11/sonnet/0/before/replay/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "35362c0e31846e3e032e3b3da0464e43176f13b336dd54f28b078b49ccc4a07f",
+            "utc": "2026-12-19T23:59:40.048453+00:00"
+          }
+        ],
+        "response_id_hash": "1836262636e0bf14e7d966f3e429343b97a68f1d5966e776eb071863544cfcb7"
+      },
+      {
+        "deliveries": [
+          {
+            "body_sha256": "593902010bf14689ef70219084408ae1097c8411a16cb6be0c0b3ae5aa902740",
+            "elapsed_ms": 1757,
+            "key": "11/sonnet/0/before/active/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "93770b796d289d2bc74a3fcd34b9fd831f1ee9027a183bbbb566811aba553240",
+            "utc": "2026-12-19T23:59:15.119974+00:00"
+          },
+          {
+            "body_sha256": "593902010bf14689ef70219084408ae1097c8411a16cb6be0c0b3ae5aa902740",
+            "elapsed_ms": 191,
+            "key": "11/sonnet/0/before/replay/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "93770b796d289d2bc74a3fcd34b9fd831f1ee9027a183bbbb566811aba553240",
+            "utc": "2026-12-19T23:59:46.159999+00:00"
+          }
+        ],
+        "response_id_hash": "e2afb14e916e5c3ef53bb3c31a5c1105f426834c0002302335bd419cefb5eb68"
+      },
+      {
+        "deliveries": [
+          {
+            "body_sha256": "21f5741ade048af29f5b684724fef105a7db4a9859832169ccf57ece7bc232e4",
+            "elapsed_ms": 1181,
+            "key": "19/sonnet/1/before/replay/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "e70d22d2755b2be0f0cf5400749678b68c1fae1b6a6e710871e15607693de3c6",
+            "utc": "2026-12-20T00:48:53.709292+00:00"
+          },
+          {
+            "body_sha256": "21f5741ade048af29f5b684724fef105a7db4a9859832169ccf57ece7bc232e4",
+            "elapsed_ms": 1046,
+            "key": "19/sonnet/1/before/active/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "e70d22d2755b2be0f0cf5400749678b68c1fae1b6a6e710871e15607693de3c6",
+            "utc": "2026-12-20T00:49:35.510269+00:00"
+          }
+        ],
+        "response_id_hash": "8595b940127299a4aaa4c9d3584f2cd3c999963ab753fc8fd0001f83cc48b0c1"
+      },
+      {
+        "deliveries": [
+          {
+            "body_sha256": "fd7aab35e0ab43e71bb5866153526e436d7e4bf5f7e5cf8dcf18d85597b60d52",
+            "elapsed_ms": 933,
+            "key": "19/sonnet/1/before/replay/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "54cd15aff19c7ef132528aad354d0fad5bbbf46bea16c4907324eeabbc809931",
+            "utc": "2026-12-20T00:49:02.771201+00:00"
+          },
+          {
+            "body_sha256": "fd7aab35e0ab43e71bb5866153526e436d7e4bf5f7e5cf8dcf18d85597b60d52",
+            "elapsed_ms": 107,
+            "key": "19/sonnet/1/before/active/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "54cd15aff19c7ef132528aad354d0fad5bbbf46bea16c4907324eeabbc809931",
+            "utc": "2026-12-20T00:49:25.251487+00:00"
+          }
+        ],
+        "response_id_hash": "1b61dec7cfc183ec52a51ce29aaa887608e106bb678769fdf4774e77e212bb90"
+      },
+      {
+        "deliveries": [
+          {
+            "body_sha256": "05704aee09bbb26b555f94612ea788306c12e547a6ff8ca788369c1305a837c9",
+            "elapsed_ms": 3546,
+            "key": "19/sonnet/0/before/replay/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "3def5f37a9d1ada1639e9ebdbc44a91e5694d52d91c2eaac79a14b2471a23c4c",
+            "utc": "2026-12-20T00:55:25.245545+00:00"
+          },
+          {
+            "body_sha256": "05704aee09bbb26b555f94612ea788306c12e547a6ff8ca788369c1305a837c9",
+            "elapsed_ms": 739,
+            "key": "19/sonnet/0/before/active/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "3def5f37a9d1ada1639e9ebdbc44a91e5694d52d91c2eaac79a14b2471a23c4c",
+            "utc": "2026-12-20T00:56:03.787748+00:00"
+          }
+        ],
+        "response_id_hash": "896cccd1138d6c7fd7feeaaf0dfd367257006e429e2c9e28fe04c5b99c80e6fd"
+      },
+      {
+        "deliveries": [
+          {
+            "body_sha256": "5a5665178d5576c18f1822e5644c0f54fa0dcbf5fbf6df51c91d46796d89fc11",
+            "elapsed_ms": 3934,
+            "key": "19/sonnet/0/before/replay/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "e5ce90838c61ce9f695b493fd74a38376e00a89aa97254e0ac18cb1a14d90aae",
+            "utc": "2026-12-20T00:55:33.402632+00:00"
+          },
+          {
+            "body_sha256": "5a5665178d5576c18f1822e5644c0f54fa0dcbf5fbf6df51c91d46796d89fc11",
+            "elapsed_ms": 226,
+            "key": "19/sonnet/0/before/active/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "e5ce90838c61ce9f695b493fd74a38376e00a89aa97254e0ac18cb1a14d90aae",
+            "utc": "2026-12-20T00:56:01.718989+00:00"
+          }
+        ],
+        "response_id_hash": "7b87b522d468d5ac6ce26d48cfb9efde110a46b0e97b0aee18656d09d205ba4f"
+      },
+      {
+        "deliveries": [
+          {
+            "body_sha256": "c4d836a54eaa943445e913fc9e035de6ccb2e575cb36f5923733a9d61ab4f782",
+            "elapsed_ms": 4887,
+            "key": "21/sonnet/0/before/active/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "1a82379d9a6e1850e32a26562cfa531bbe9e76558fef4e26e17046c42ce6f559",
+            "utc": "2026-12-20T01:01:27.876681+00:00"
+          },
+          {
+            "body_sha256": "c4d836a54eaa943445e913fc9e035de6ccb2e575cb36f5923733a9d61ab4f782",
+            "elapsed_ms": 195,
+            "key": "21/sonnet/0/before/replay/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "1a82379d9a6e1850e32a26562cfa531bbe9e76558fef4e26e17046c42ce6f559",
+            "utc": "2026-12-20T01:01:48.723859+00:00"
+          }
+        ],
+        "response_id_hash": "1798ac02dcbbd836c507115936bf94cb87e268ef2b901e4d3143e9a51e78b5f0"
+      },
+      {
+        "deliveries": [
+          {
+            "body_sha256": "0e9aad892082a5359332b46391f1692ffefaea96eda3a2f6bcb23040afd44c6b",
+            "elapsed_ms": 4575,
+            "key": "21/sonnet/0/before/active/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "92b16357225b905ad6c09a8ff3d6a2aa9a239b4d604941fc684f3df68b3edf86",
+            "utc": "2026-12-20T01:01:34.452904+00:00"
+          },
+          {
+            "body_sha256": "0e9aad892082a5359332b46391f1692ffefaea96eda3a2f6bcb23040afd44c6b",
+            "elapsed_ms": 211,
+            "key": "21/sonnet/0/before/replay/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "92b16357225b905ad6c09a8ff3d6a2aa9a239b4d604941fc684f3df68b3edf86",
+            "utc": "2026-12-20T01:01:55.019529+00:00"
+          }
+        ],
+        "response_id_hash": "7d954e27a672c9676f315f9f9c7bb227a04380cff1eae95a638ec1f2c74206a2"
+      },
+      {
+        "deliveries": [
+          {
+            "body_sha256": "f9ea642e7a0a133e4e5f7d4905f324134e6c9c52f974b794041c51df943ed044",
+            "elapsed_ms": 4391,
+            "key": "04/sonnet/1/later/active/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "1ef84cc8616fd3442077d3a42127431934a74137b0710dfeaf7660ca6dc47203",
+            "utc": "2026-12-20T01:07:11.333411+00:00"
+          },
+          {
+            "body_sha256": "f9ea642e7a0a133e4e5f7d4905f324134e6c9c52f974b794041c51df943ed044",
+            "elapsed_ms": 196,
+            "key": "04/sonnet/1/later/replay/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "1ef84cc8616fd3442077d3a42127431934a74137b0710dfeaf7660ca6dc47203",
+            "utc": "2026-12-20T01:07:43.131602+00:00"
+          }
+        ],
+        "response_id_hash": "5e151ee235522e5efa8ce826e6bdf0795dc1b5822fbc09223353b69e4d5deb32"
+      },
+      {
+        "deliveries": [
+          {
+            "body_sha256": "4a1ed159f7e9e0c346283d745545eb13cf6c94eb33c2f49c293e993edfcf1df0",
+            "elapsed_ms": 4134,
+            "key": "04/sonnet/1/later/active/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "0d4b48059b291f7377fb93f5e2aebe81f2e269572e90708a40f51557aa3e2635",
+            "utc": "2026-12-20T01:07:21.944506+00:00"
+          },
+          {
+            "body_sha256": "4a1ed159f7e9e0c346283d745545eb13cf6c94eb33c2f49c293e993edfcf1df0",
+            "elapsed_ms": 124,
+            "key": "04/sonnet/1/later/replay/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "0d4b48059b291f7377fb93f5e2aebe81f2e269572e90708a40f51557aa3e2635",
+            "utc": "2026-12-20T01:07:44.613452+00:00"
+          }
+        ],
+        "response_id_hash": "5b11ce00bc9e4ff7e991ce1ff9c65e77febf08b33e644bf13f7c2ceab8e51063"
+      },
+      {
+        "deliveries": [
+          {
+            "body_sha256": "613de7ef77b29c0437675d96c7477739205896c12ac25b8b497b33c4fb568a00",
+            "elapsed_ms": 4815,
+            "key": "03/sonnet/1/before/replay/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "e45c26227acdf2ba8701bca178c5e17451cf3128b66d5aec16f29a352aaaef7c",
+            "utc": "2026-12-20T01:23:09.039160+00:00"
+          },
+          {
+            "body_sha256": "613de7ef77b29c0437675d96c7477739205896c12ac25b8b497b33c4fb568a00",
+            "elapsed_ms": 152,
+            "key": "03/sonnet/1/before/active/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "e45c26227acdf2ba8701bca178c5e17451cf3128b66d5aec16f29a352aaaef7c",
+            "utc": "2026-12-20T01:24:08.259070+00:00"
+          }
+        ],
+        "response_id_hash": "51a2461adf83180981194dbac7888ebbb1b40f576919fab34354d74bdba0a9e4"
+      },
+      {
+        "deliveries": [
+          {
+            "body_sha256": "d156ca36b114c60f11abb31f3c0ec644cd10c3b1edfc76a2fcf211237c6a1692",
+            "elapsed_ms": 3149,
+            "key": "03/sonnet/1/before/replay/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "44685d4deda1ff0e8157f44c2966454301c5ea52119c18a6c23cfdd769162372",
+            "utc": "2026-12-20T01:23:23.091610+00:00"
+          },
+          {
+            "body_sha256": "d156ca36b114c60f11abb31f3c0ec644cd10c3b1edfc76a2fcf211237c6a1692",
+            "elapsed_ms": 155,
+            "key": "03/sonnet/1/before/active/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "44685d4deda1ff0e8157f44c2966454301c5ea52119c18a6c23cfdd769162372",
+            "utc": "2026-12-20T01:24:06.711538+00:00"
+          }
+        ],
+        "response_id_hash": "3645f6010722777ceeeb79ff4d99d94cb5ab41589df9d75bbdd88ef4f04cccf7"
+      },
+      {
+        "deliveries": [
+          {
+            "body_sha256": "8f695c06ab60debac5aebee9b870bf1bcbe8afa4b86f89a33395802e9a0dd5da",
+            "elapsed_ms": 1252,
+            "key": "06/sonnet/1/before/replay/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "8baf7f03745829c7ffa4a6117cc9ad4ff3007033735486c0bb908deec764c344",
+            "utc": "2026-12-20T01:30:36.219015+00:00"
+          },
+          {
+            "body_sha256": "8f695c06ab60debac5aebee9b870bf1bcbe8afa4b86f89a33395802e9a0dd5da",
+            "elapsed_ms": 152,
+            "key": "06/sonnet/1/before/active/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "8baf7f03745829c7ffa4a6117cc9ad4ff3007033735486c0bb908deec764c344",
+            "utc": "2026-12-20T01:31:10.824772+00:00"
+          }
+        ],
+        "response_id_hash": "fb90624b8ed2360ec28673fd35941b092808b0dab1553ca4c37da4da7cb096ab"
+      },
+      {
+        "deliveries": [
+          {
+            "body_sha256": "972c059797d7c5767ddd6c41637ae64d1f4c7bc771855289d7924d23d967f86b",
+            "elapsed_ms": 941,
+            "key": "06/sonnet/1/before/replay/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "61ade48e2dfa19e7b5979bce6a5122a5d2752e7246b180b902753f8012554950",
+            "utc": "2026-12-20T01:30:37.459461+00:00"
+          },
+          {
+            "body_sha256": "972c059797d7c5767ddd6c41637ae64d1f4c7bc771855289d7924d23d967f86b",
+            "elapsed_ms": 788,
+            "key": "06/sonnet/1/before/active/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "61ade48e2dfa19e7b5979bce6a5122a5d2752e7246b180b902753f8012554950",
+            "utc": "2026-12-20T01:31:05.256550+00:00"
+          }
+        ],
+        "response_id_hash": "5eb69fbf1dc0347f8795ec5f15248207293627f5b88556fb11f5416f24946aae"
+      },
+      {
+        "deliveries": [
+          {
+            "body_sha256": "9f4c29c337c3556dd62a1038c5a49b7eb99a9ae3f87da2d2f4e900c4a63a8dd3",
+            "elapsed_ms": 931,
+            "key": "23/sonnet/0/before/replay/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "403cfd74face24a62857237030ba20eb75db6f2db95baa2e856f41f726d5b2c4",
+            "utc": "2026-12-20T01:45:33.729042+00:00"
+          },
+          {
+            "body_sha256": "9f4c29c337c3556dd62a1038c5a49b7eb99a9ae3f87da2d2f4e900c4a63a8dd3",
+            "elapsed_ms": 195,
+            "key": "23/sonnet/0/before/active/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "403cfd74face24a62857237030ba20eb75db6f2db95baa2e856f41f726d5b2c4",
+            "utc": "2026-12-20T01:46:13.716515+00:00"
+          }
+        ],
+        "response_id_hash": "6bffe3a457ddf0f7e13baaf2277a6f8660a5c204008a6e88177925103c8bf003"
+      },
+      {
+        "deliveries": [
+          {
+            "body_sha256": "d7ea13ec3cd46b5fd30844692eeebf23bb403861c202e897c5b964d8f41bf9d5",
+            "elapsed_ms": 1149,
+            "key": "23/sonnet/0/before/replay/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "7803c7273e6660c49767475e3a4e3b5baf2f2332d6548fea0a97151e5e612801",
+            "utc": "2026-12-20T01:45:40.161715+00:00"
+          },
+          {
+            "body_sha256": "d7ea13ec3cd46b5fd30844692eeebf23bb403861c202e897c5b964d8f41bf9d5",
+            "elapsed_ms": 140,
+            "key": "23/sonnet/0/before/active/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "7803c7273e6660c49767475e3a4e3b5baf2f2332d6548fea0a97151e5e612801",
+            "utc": "2026-12-20T01:46:16.768460+00:00"
+          }
+        ],
+        "response_id_hash": "57cb69011331c6951289d43cdf8a23035f17ddb534838b86007d7372081606f9"
+      },
+      {
+        "deliveries": [
+          {
+            "body_sha256": "4298419e3b7886cddc283e62184b37dbe511ebb7ef460744c29df92a3a565993",
+            "elapsed_ms": 1580,
+            "key": "18/sonnet/0/before/replay/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "cb42a94e97692945640e4d1b57fc0d3db009931bff186c9054f9044ad01bb61d",
+            "utc": "2026-12-20T01:52:31.265367+00:00"
+          },
+          {
+            "body_sha256": "4298419e3b7886cddc283e62184b37dbe511ebb7ef460744c29df92a3a565993",
+            "elapsed_ms": 140,
+            "key": "18/sonnet/0/before/active/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "cb42a94e97692945640e4d1b57fc0d3db009931bff186c9054f9044ad01bb61d",
+            "utc": "2026-12-20T01:53:25.732883+00:00"
+          }
+        ],
+        "response_id_hash": "dbcd652a9d4684ca1bbfecd4d137767e4601dc53f5693cc549da8aa6abdeb924"
+      },
+      {
+        "deliveries": [
+          {
+            "body_sha256": "fcf0eeb5e15acf10f3618f20286a3e2eb0f72881abf36dbf70afe23dbf39c252",
+            "elapsed_ms": 2045,
+            "key": "18/sonnet/0/before/replay/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "8523a106806eb818e462de2f404cc22dc17ed988bf15bb9d004d673efbadd1ea",
+            "utc": "2026-12-20T01:52:41.052192+00:00"
+          },
+          {
+            "body_sha256": "fcf0eeb5e15acf10f3618f20286a3e2eb0f72881abf36dbf70afe23dbf39c252",
+            "elapsed_ms": 157,
+            "key": "18/sonnet/0/before/active/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "8523a106806eb818e462de2f404cc22dc17ed988bf15bb9d004d673efbadd1ea",
+            "utc": "2026-12-20T01:53:27.304131+00:00"
+          }
+        ],
+        "response_id_hash": "ccb0985749c07349a56c5d908a78666bbafb971ac4f2b84f0a3974d991fb0306"
+      },
+      {
+        "deliveries": [
+          {
+            "body_sha256": "dd283d887b2b8ae3f76d26d771432d512dfb76da39892f480050df9d924b1dda",
+            "elapsed_ms": 2013,
+            "key": "02/sonnet/0/before/replay/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "de549adca2de228acfeb5573bfc014e76505bc75ea0a019a851b1c24eeb32802",
+            "utc": "2026-12-20T02:02:30.004784+00:00"
+          },
+          {
+            "body_sha256": "dd283d887b2b8ae3f76d26d771432d512dfb76da39892f480050df9d924b1dda",
+            "elapsed_ms": 103,
+            "key": "02/sonnet/0/before/active/read/mini/1",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "de549adca2de228acfeb5573bfc014e76505bc75ea0a019a851b1c24eeb32802",
+            "utc": "2026-12-20T02:02:43.623268+00:00"
+          }
+        ],
+        "response_id_hash": "fd25ef3107fd791c00a9c06518cdced3e0e5fe83fe2881a1420bd2ee03b64b77"
+      },
+      {
+        "deliveries": [
+          {
+            "body_sha256": "1bea988799b1bdf8c4e1f5fb61d31f7795ffdc74cd107365fe532e64dcd2347d",
+            "elapsed_ms": 1184,
+            "key": "02/sonnet/0/before/replay/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "b35a0f6f23af105b847fe5a1551c2ec2aad9b91aa0071bcbba6053851f1edf0f",
+            "utc": "2026-12-20T02:02:32.287999+00:00"
+          },
+          {
+            "body_sha256": "1bea988799b1bdf8c4e1f5fb61d31f7795ffdc74cd107365fe532e64dcd2347d",
+            "elapsed_ms": 184,
+            "key": "02/sonnet/0/before/active/read/mini/0",
+            "ledger": "native",
+            "model": "gpt-4o-mini",
+            "request_sha256": "b35a0f6f23af105b847fe5a1551c2ec2aad9b91aa0071bcbba6053851f1edf0f",
+            "utc": "2026-12-20T02:02:45.258555+00:00"
+          }
+        ],
+        "response_id_hash": "8271b024e5221c2fc080355a42f50e04a56bd230acc85da8ea922112375b81df"
+      }
+    ],
+    "unique": 19594
+  },
+  "panel": "main",
+  "repeats": {
+    "both": {
+      "identical": 52,
+      "n": 192,
+      "same_class": 190
+    },
+    "local": {
+      "identical": 22,
+      "n": 96,
+      "same_class": 81
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "created_utc": "2026-12-19T08:21:44.973095+00:00",
+  "purpose": "Separate generation streams. Synthetic pilot histories may be viewed and revised. Primary outputs must not be generated until protocol, generator, scoring and plan manifest are frozen. No investigator material, external personal records or chat replay.",
+  "seeds": {
+    "analysis": "bfaf920d3889f5e69b48a99fae3f7b83",
+    "development": "887cebfc73c32dd809cbd3fb0f65fd8d",
+    "external": "6ccdf664bebe2802dc6fbd74b7fda105",
+    "free_form": "fe06aa80f91958584e17923074172acc",
+    "locked_main": "9be501f680b3e98241e87c30ff75f6b7",
+    "replication": "230a4cf2545c20e8044ce960e7a68dd4"
+  }
+}

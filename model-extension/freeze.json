@@ -1,0 +1,30 @@
+{
+  "manifest": {
+    "files": {
+      "context-plus-one/audit.py": "de5601e5798322d904029beabff234cec485672b5b96042f9df41cfd0afc79cf",
+      "context-plus-one/depot.mjs": "675632f73dadc2406d0355181360b1b033e7841deaea1922c1b5ee966720edd9",
+      "context-plus-one/design.py": "fa7586617277d04926b328db64e1943e21c996ac2fb38843bd115be7fee51e9a",
+      "context-plus-one/evidence/calls.jsonl": "cc5eebeb88e243fd266eb05b3df45f3d591e7e5bd72afb211a2c885675aae480",
+      "context-plus-one/native/bridge.py": "2f660e6ea44d3f962b34d59cfff8ce3183044864f1ff5fc5cd35e6bc6ec3383b",
+      "context-plus-one/native/evidence/calls.jsonl": "8bec4bfee09e91912c7d533dc77f62a09dc109105b3e4cd5687065913ec50af8",
+      "context-plus-one/native/experiment.py": "630b67356b90ba576ff79014e893e1cabfba254d6eaa43982135396043de818c",
+      "context-plus-one/quote-check/evidence/calls.jsonl": "d8a630a1ab10c39141a184b382fab28ddcfe43c975ac63d9d22ce8e6d6d1b3d2",
+      "context-plus-one/run.py": "20cf2c4396dede24ac1601e7c19d86b0fbe308bb1d6e6e86ea89b3029a24b22d",
+      "model-extension/PROTOCOL.md": "f01d5be4298bccc52f597c9e7c751d638b1c2d494325744dc072dbe9ec37036f",
+      "model-extension/collect.py": "3100c19d2b5979eee15a958e284872ca96854f1efdb09e0cd86cf0a0ad0918de",
+      "model-extension/forks.py": "30945b979e074a9d8223049b855299adf551a8f044d9f9ab166da338d56cd04c",
+      "model-extension/gate.mjs": "d141fb4f3b80d5e61230198296eec220b0a2d6cf7cf561a499106dc564a8c7db",
+      "model-extension/host.mjs": "c0a8e988303fe37502289a375b6bf3fcc0281686b8a990b58f884e60e2b85f2d",
+      "model-extension/meter.py": "a130045178b09488b6403f316ec294c0a2cc779f93dd51d4c1af49d4f63894e2",
+      "model-extension/preflight.jsonl": "265e6b1cb13d2568bc2be046edc8c88d77147287e3e9d7e3d07036d7010330ce",
+      "model-extension/suite.py": "797049ab6971587ff7a3fc5c31733434c48d25e9ce95b895d737f60a8f7566d4",
+      "retained-exchanges/panel.py": "95891c4f44845461e5e627a9fcdeaea17eed6b87a104ba0bb981142f02482a47"
+    },
+    "new": [
+      "gemini",
+      "terra",
+      "haiku"
+    ]
+  },
+  "utc": "2026-12-20T15:09:05.259122+00:00"
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "arm": "conditional",
+    "invalid": 0,
+    "k": 24,
+    "n": 38,
+    "rate": 0.631578947368421,
+    "reused": 0,
+    "switched": 2
+  },
+  {
+    "arm": "ordinary",
+    "invalid": 0,
+    "k": 24,
+    "n": 38,
+    "rate": 0.631578947368421,
+    "reused": 1,
+    "switched": 1
+  },
+  {
+    "arm": "starter",
+    "invalid": 0,
+    "k": 25,
+    "n": 38,
+    "rate": 0.6578947368421053,
+    "reused": 2,
+    "switched": 0
+  }
+]

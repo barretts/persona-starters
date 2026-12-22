@@ -1,0 +1,13 @@
+{
+  "scope": "Before reading any reserved CUPID dialogue text, no main outcome rows yet",
+  "source": {
+    "batch_long.py": "f1eb010f43a182acca7d6e4d614eae75fa6f48bb2713d82099cd835b41f355b3",
+    "external.py": "38d18bdb6c261407138f67888d01134fe89683bf659a061cd8fd7471eb1cd537",
+    "make_long.py": "ac6f2891d5eddd1fc7e65adfb8b3ebe87d7d862053c7d6e1d70e0d50c60c1f79",
+    "protocol/external-reservation.json": "b54423ff9a1cd1722f870a99e82cf7e17f99f4acdeb4dc1713704c66dafeca7f",
+    "protocol/external.md": "acd42c3d2b141d8be095315603eeaa2608cf9666827aa6261303203591bc1fd9",
+    "protocol/teach.md": "7c58d4b3f43196f7e16eba3cc2ff071b834022053944eb115180fbaa7149aea1",
+    "teach.py": "ae80ba87e0e2eed1722ead417fdaf1cceb9e55c8ff86debb9d0e9e65d68e9abc"
+  },
+  "when": "2026-12-19T08:35:42.966+00:00"
+}

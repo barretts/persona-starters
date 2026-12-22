@@ -1,0 +1,21 @@
+{
+  "attempts": 48,
+  "failures": {},
+  "files": {
+    "frozen.json": "543126da6752b058ed77b7b5493638e6d07d537fc81a6cced58f6a840e55d085",
+    "plan.jsonl": "f6738ec039fcfde359e81fd69cdb1363dc70eb69916a29057259f5dde37bcc12",
+    "receipts.jsonl": "e8e6dec538155d48e15c5aa71eaf863af288934f4c51da5a53d3476a11c0beab"
+  },
+  "kind": "closed",
+  "models": {
+    "claude-sonnet-4-6": 24,
+    "gpt-4o-mini": 24
+  },
+  "planned": 48,
+  "ready": 48,
+  "stops": {
+    "end_turn": 24,
+    "stop": 24
+  },
+  "time_utc": "2026-12-19T10:37:45.724+00:00"
+}

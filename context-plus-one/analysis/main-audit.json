@@ -1,0 +1,112 @@
+{
+  "accepted": 7528,
+  "attempts": 7531,
+  "calibration": true,
+  "checked_body_hashes": 7528,
+  "diagnostics": {
+    "empty_question_rate/mini": [
+      0,
+      48
+    ],
+    "empty_question_rate/sonnet": [
+      0,
+      48
+    ],
+    "formation/mini": [
+      52,
+      96
+    ],
+    "formation/sonnet": [
+      88,
+      96
+    ],
+    "rule/mini": [
+      87,
+      96
+    ],
+    "rule/sonnet": [
+      96,
+      96
+    ]
+  },
+  "distinct_bodies": 7459,
+  "duplicate_request_hashes": [],
+  "duplicate_responses": [],
+  "failed": [
+    {
+      "error": "http-503",
+      "key": "22/mini/1/post/persona/95/read/sonnet/1",
+      "panel": "main"
+    },
+    {
+      "error": "transport-error",
+      "key": "11/mini/1/post/project/free/read/sonnet/1",
+      "panel": "main"
+    },
+    {
+      "error": "transport-error",
+      "key": "17/sonnet/1/short/observer/free/read/mini/0",
+      "panel": "main"
+    }
+  ],
+  "length_stop_missing_mark": [],
+  "length_stops": {
+    "mini/direct": 1,
+    "mini/empty": 15,
+    "mini/reader": 356,
+    "sonnet/reader": 8
+  },
+  "missing_request_hashes": {
+    "mini": 3764
+  },
+  "no_terminal": [],
+  "panel": "main",
+  "returned": {
+    "claude-sonnet-4-6": 3764,
+    "gpt-4o-mini": 3764
+  },
+  "review": [],
+  "types": {
+    "direct": 576,
+    "empty": 96,
+    "formation": 192,
+    "reader": 5224,
+    "rule": 192,
+    "summary": 96,
+    "writer": 1152
+  },
+  "window": [
+    "2026-12-19T18:13:24.504664+00:00",
+    "2026-12-19T21:36:39.050177+00:00"
+  ],
+  "words": {
+    "mini/95": {
+      "max": 93,
+      "median": 76.0,
+      "min": 57,
+      "n": 192,
+      "over95": 0
+    },
+    "mini/free": {
+      "max": 68,
+      "median": 50.0,
+      "min": 25,
+      "n": 384,
+      "over95": 0
+    },
+    "sonnet/95": {
+      "max": 108,
+      "median": 91.0,
+      "min": 72,
+      "n": 192,
+      "over95": 47
+    },
+    "sonnet/free": {
+      "max": 352,
+      "median": 73.0,
+      "min": 10,
+      "n": 384,
+      "over95": 106
+    }
+  }
+}

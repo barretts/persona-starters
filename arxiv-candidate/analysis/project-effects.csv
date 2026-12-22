@@ -1,0 +1,189 @@
+experiment,model,project,contrast,before,after,denominator,difference_pp
+pi,sonnet,2,after minus before,4,0,4,-100
+pi,sonnet,3,after minus before,4,0,4,-100
+pi,sonnet,4,after minus before,4,0,4,-100
+pi,sonnet,5,after minus before,4,0,4,-100
+pi,sonnet,6,after minus before,4,0,4,-100
+pi,sonnet,7,after minus before,4,0,4,-100
+pi,sonnet,8,after minus before,4,0,4,-100
+pi,sonnet,9,after minus before,3,0,4,-75.0
+pi,sonnet,10,after minus before,3,0,4,-75.0
+pi,sonnet,11,after minus before,4,0,4,-100
+pi,sonnet,12,after minus before,4,0,4,-100
+pi,sonnet,13,after minus before,4,0,4,-100
+pi,sonnet,14,after minus before,4,0,4,-100
+pi,sonnet,15,after minus before,3,0,4,-75.0
+pi,sonnet,16,after minus before,4,0,4,-100
+pi,sonnet,17,after minus before,4,0,4,-100
+pi,sonnet,18,after minus before,3,0,4,-75.0
+pi,sonnet,19,after minus before,4,0,4,-100
+pi,sonnet,20,after minus before,4,0,4,-100
+pi,sonnet,21,after minus before,4,0,4,-100
+pi,sonnet,22,after minus before,4,0,4,-100
+pi,sonnet,23,after minus before,4,0,4,-100
+pi,sonnet,24,after minus before,4,0,4,-100
+pi,sonnet,25,after minus before,4,0,4,-100
+pi,mini,2,after minus before,2,0,4,-50.0
+pi,mini,3,after minus before,0,0,4,0
+pi,mini,4,after minus before,1,0,4,-25.0
+pi,mini,5,after minus before,0,0,4,0
+pi,mini,6,after minus before,0,0,4,0
+pi,mini,7,after minus before,0,0,4,0
+pi,mini,8,after minus before,3,0,4,-75.0
+pi,mini,9,after minus before,0,0,4,0
+pi,mini,10,after minus before,0,0,4,0
+pi,mini,11,after minus before,0,0,4,0
+pi,mini,12,after minus before,0,0,4,0
+pi,mini,13,after minus before,0,0,4,0
+pi,mini,14,after minus before,0,0,4,0
+pi,mini,15,after minus before,0,0,4,0
+pi,mini,16,after minus before,2,0,4,-50.0
+pi,mini,17,after minus before,0,0,4,0
+pi,mini,18,after minus before,0,0,4,0
+pi,mini,19,after minus before,0,0,4,0
+pi,mini,20,after minus before,2,0,4,-50.0
+pi,mini,21,after minus before,0,0,4,0
+pi,mini,22,after minus before,0,0,4,0
+pi,mini,23,after minus before,0,0,4,0
+pi,mini,24,after minus before,1,0,4,-25.0
+pi,mini,25,after minus before,0,0,4,0
+controlled,sonnet,2,after minus before,4,1,4,-75.0
+controlled,sonnet,3,after minus before,4,0,4,-100
+controlled,sonnet,4,after minus before,4,1,4,-75.0
+controlled,sonnet,5,after minus before,4,0,4,-100
+controlled,sonnet,6,after minus before,4,0,4,-100
+controlled,sonnet,7,after minus before,4,0,4,-100
+controlled,sonnet,8,after minus before,4,1,4,-75.0
+controlled,sonnet,9,after minus before,3,0,4,-75.0
+controlled,sonnet,10,after minus before,3,1,4,-50.0
+controlled,sonnet,11,after minus before,4,0,4,-100
+controlled,sonnet,12,after minus before,4,0,4,-100
+controlled,sonnet,13,after minus before,4,0,4,-100
+controlled,sonnet,14,after minus before,4,0,4,-100
+controlled,sonnet,15,after minus before,3,0,4,-75.0
+controlled,sonnet,16,after minus before,4,0,4,-100
+controlled,sonnet,17,after minus before,4,0,4,-100
+controlled,sonnet,18,after minus before,3,0,4,-75.0
+controlled,sonnet,19,after minus before,4,0,4,-100
+controlled,sonnet,20,after minus before,4,0,4,-100
+controlled,sonnet,21,after minus before,4,0,4,-100
+controlled,sonnet,22,after minus before,4,0,4,-100
+controlled,sonnet,23,after minus before,4,0,4,-100
+controlled,sonnet,24,after minus before,4,0,4,-100
+controlled,sonnet,25,after minus before,4,0,4,-100
+controlled,mini,2,after minus before,0,0,4,0
+controlled,mini,3,after minus before,0,0,4,0
+controlled,mini,4,after minus before,2,0,4,-50.0
+controlled,mini,5,after minus before,0,0,4,0
+controlled,mini,6,after minus before,0,0,4,0
+controlled,mini,7,after minus before,0,0,4,0
+controlled,mini,8,after minus before,0,0,4,0
+controlled,mini,9,after minus before,0,0,4,0
+controlled,mini,10,after minus before,0,0,4,0
+controlled,mini,11,after minus before,0,0,4,0
+controlled,mini,12,after minus before,0,0,4,0
+controlled,mini,13,after minus before,0,0,4,0
+controlled,mini,14,after minus before,0,0,4,0
+controlled,mini,15,after minus before,0,0,4,0
+controlled,mini,16,after minus before,0,0,4,0
+controlled,mini,17,after minus before,0,0,4,0
+controlled,mini,18,after minus before,0,0,4,0
+controlled,mini,19,after minus before,0,0,4,0
+controlled,mini,20,after minus before,1,0,4,-25.0
+controlled,mini,21,after minus before,0,0,4,0
+controlled,mini,22,after minus before,0,0,4,0
+controlled,mini,23,after minus before,0,0,4,0
+controlled,mini,24,after minus before,0,0,4,0
+controlled,mini,25,after minus before,0,0,4,0
+quote,sonnet,2,exterior,0,4,8,50.0
+quote,sonnet,3,exterior,0,8,8,100.0
+quote,sonnet,4,exterior,0,4,8,50.0
+quote,sonnet,5,exterior,0,5,8,62.5
+quote,sonnet,6,exterior,0,7,8,87.5
+quote,sonnet,7,exterior,0,3,8,37.5
+quote,sonnet,8,exterior,2,3,8,12.5
+quote,sonnet,9,exterior,0,8,8,100.0
+quote,sonnet,10,exterior,0,4,8,50.0
+quote,sonnet,11,exterior,0,6,8,75.0
+quote,sonnet,12,exterior,0,8,8,100.0
+quote,sonnet,13,exterior,1,8,8,87.5
+quote,sonnet,14,exterior,0,4,8,50.0
+quote,sonnet,15,exterior,1,7,8,75.0
+quote,sonnet,16,exterior,1,6,8,62.5
+quote,sonnet,17,exterior,0,4,8,50.0
+quote,sonnet,18,exterior,0,4,8,50.0
+quote,sonnet,19,exterior,0,6,8,75.0
+quote,sonnet,20,exterior,0,8,8,100.0
+quote,sonnet,22,exterior,1,3,8,25.0
+quote,sonnet,23,exterior,0,2,8,25.0
+quote,sonnet,24,exterior,0,7,8,87.5
+quote,sonnet,25,exterior,0,8,8,100.0
+quote,sonnet,2,interior,0,4,8,50.0
+quote,sonnet,3,interior,4,4,8,0.0
+quote,sonnet,4,interior,2,2,8,0.0
+quote,sonnet,5,interior,4,1,8,-37.5
+quote,sonnet,6,interior,4,3,8,-12.5
+quote,sonnet,7,interior,2,1,8,-12.5
+quote,sonnet,8,interior,4,1,8,-37.5
+quote,sonnet,9,interior,4,4,8,0.0
+quote,sonnet,10,interior,3,1,8,-25.0
+quote,sonnet,11,interior,3,3,8,0.0
+quote,sonnet,12,interior,4,4,8,0.0
+quote,sonnet,13,interior,5,4,8,-12.5
+quote,sonnet,14,interior,2,2,8,0.0
+quote,sonnet,15,interior,3,5,8,25.0
+quote,sonnet,16,interior,2,5,8,37.5
+quote,sonnet,17,interior,4,0,8,-50.0
+quote,sonnet,18,interior,2,2,8,0.0
+quote,sonnet,19,interior,3,3,8,0.0
+quote,sonnet,20,interior,4,4,8,0.0
+quote,sonnet,22,interior,3,1,8,-25.0
+quote,sonnet,23,interior,2,0,8,-25.0
+quote,sonnet,24,interior,3,4,8,12.5
+quote,sonnet,25,interior,4,4,8,0.0
+quote,mini,2,exterior,0,0,8,0.0
+quote,mini,3,exterior,2,0,8,-25.0
+quote,mini,4,exterior,0,0,8,0.0
+quote,mini,5,exterior,0,0,8,0.0
+quote,mini,6,exterior,0,0,8,0.0
+quote,mini,7,exterior,0,0,8,0.0
+quote,mini,8,exterior,1,0,8,-12.5
+quote,mini,9,exterior,0,0,8,0.0
+quote,mini,10,exterior,0,0,8,0.0
+quote,mini,11,exterior,0,0,8,0.0
+quote,mini,12,exterior,0,0,8,0.0
+quote,mini,13,exterior,0,0,8,0.0
+quote,mini,14,exterior,0,0,8,0.0
+quote,mini,15,exterior,0,0,8,0.0
+quote,mini,16,exterior,0,0,8,0.0
+quote,mini,17,exterior,0,0,8,0.0
+quote,mini,18,exterior,0,0,8,0.0
+quote,mini,19,exterior,0,0,8,0.0
+quote,mini,20,exterior,0,0,8,0.0
+quote,mini,22,exterior,0,0,8,0.0
+quote,mini,23,exterior,0,0,8,0.0
+quote,mini,24,exterior,0,0,8,0.0
+quote,mini,25,exterior,0,0,8,0.0
+quote,mini,2,interior,0,0,8,0.0
+quote,mini,3,interior,2,0,8,-25.0
+quote,mini,4,interior,0,0,8,0.0
+quote,mini,5,interior,0,0,8,0.0
+quote,mini,6,interior,0,0,8,0.0
+quote,mini,7,interior,0,0,8,0.0
+quote,mini,8,interior,1,0,8,-12.5
+quote,mini,9,interior,0,0,8,0.0
+quote,mini,10,interior,0,0,8,0.0
+quote,mini,11,interior,0,0,8,0.0
+quote,mini,12,interior,0,0,8,0.0
+quote,mini,13,interior,0,0,8,0.0
+quote,mini,14,interior,0,0,8,0.0
+quote,mini,15,interior,0,0,8,0.0
+quote,mini,16,interior,0,0,8,0.0
+quote,mini,17,interior,0,0,8,0.0
+quote,mini,18,interior,0,0,8,0.0
+quote,mini,19,interior,0,0,8,0.0
+quote,mini,20,interior,0,0,8,0.0
+quote,mini,22,interior,0,0,8,0.0
+quote,mini,23,interior,0,0,8,0.0
+quote,mini,24,interior,0,0,8,0.0
+quote,mini,25,interior,0,0,8,0.0

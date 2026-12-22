@@ -1,0 +1,12 @@
+{
+  "absent_response_attempts": {
+    "UND_ERR_CONNECT_TIMEOUT": 10,
+    "http-503": 2,
+    "transport-error": 11
+  },
+  "delivered_by_returned_id": {
+    "anthropic.claude-haiku-4-5-20251001-v1:0": 114,
+    "claude-sonnet-4-6": 7408,
+    "gpt-4o-mini": 7690
+  }
+}

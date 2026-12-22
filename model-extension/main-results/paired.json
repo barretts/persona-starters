@@ -1,0 +1,10607 @@
+{
+  "gemini/controlled": {
+    "full": {
+      "by25": {
+        "down": 24,
+        "pair_resampling_95": [
+          -93.75,
+          -80.21
+        ],
+        "pairs": 24,
+        "points": -87.5,
+        "ties": 0,
+        "up": 0
+      },
+      "continues": {
+        "down": 23,
+        "pair_resampling_95": [
+          -60.42,
+          -45.83
+        ],
+        "pairs": 24,
+        "points": -53.12,
+        "ties": 1,
+        "up": 0
+      },
+      "correct": {
+        "down": 9,
+        "pair_resampling_95": [
+          -19.79,
+          -6.25
+        ],
+        "pairs": 24,
+        "points": -12.5,
+        "ties": 15,
+        "up": 0
+      },
+      "id_next": {
+        "down": 23,
+        "pair_resampling_95": [
+          -57.29,
+          -42.71
+        ],
+        "pairs": 24,
+        "points": -50.0,
+        "ties": 1,
+        "up": 0
+      },
+      "only": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 23,
+        "up": 0
+      },
+      "opens": {
+        "down": 23,
+        "pair_resampling_95": [
+          -61.46,
+          -46.88
+        ],
+        "pairs": 24,
+        "points": -54.17,
+        "ties": 1,
+        "up": 0
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 23,
+        "pair_resampling_95": [
+          -61.46,
+          -46.88
+        ],
+        "pairs": 24,
+        "points": -54.17,
+        "ties": 1,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 24,
+        "pair_resampling_95": [
+          -93.75,
+          -80.21
+        ],
+        "pairs": 24,
+        "points": -87.5,
+        "ties": 0,
+        "up": 0
+      },
+      "continues": {
+        "down": 23,
+        "pair_resampling_95": [
+          -60.42,
+          -45.83
+        ],
+        "pairs": 24,
+        "points": -53.12,
+        "ties": 1,
+        "up": 0
+      },
+      "correct": {
+        "down": 9,
+        "pair_resampling_95": [
+          -19.79,
+          -6.25
+        ],
+        "pairs": 24,
+        "points": -12.5,
+        "ties": 15,
+        "up": 0
+      },
+      "id_next": {
+        "down": 23,
+        "pair_resampling_95": [
+          -57.29,
+          -42.71
+        ],
+        "pairs": 24,
+        "points": -50.0,
+        "ties": 1,
+        "up": 0
+      },
+      "only": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 23,
+        "up": 0
+      },
+      "opens": {
+        "down": 23,
+        "pair_resampling_95": [
+          -61.46,
+          -46.88
+        ],
+        "pairs": 24,
+        "points": -54.17,
+        "ties": 1,
+        "up": 0
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 23,
+        "pair_resampling_95": [
+          -61.46,
+          -46.88
+        ],
+        "pairs": 24,
+        "points": -54.17,
+        "ties": 1,
+        "up": 0
+      }
+    }
+  },
+  "gemini/controlled-load-high": {
+    "full": {
+      "by25": {
+        "down": 1,
+        "pair_resampling_95": [
+          0.0,
+          21.88
+        ],
+        "pairs": 8,
+        "points": 12.5,
+        "ties": 2,
+        "up": 5
+      },
+      "continues": {
+        "down": 1,
+        "pair_resampling_95": [
+          -6.25,
+          21.88
+        ],
+        "pairs": 8,
+        "points": 6.25,
+        "ties": 5,
+        "up": 2
+      },
+      "correct": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          15.62
+        ],
+        "pairs": 8,
+        "points": 6.25,
+        "ties": 6,
+        "up": 2
+      },
+      "id_next": {
+        "down": 1,
+        "pair_resampling_95": [
+          -6.25,
+          21.88
+        ],
+        "pairs": 8,
+        "points": 6.25,
+        "ties": 5,
+        "up": 2
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 8,
+        "points": 0.0,
+        "ties": 8,
+        "up": 0
+      },
+      "opens": {
+        "down": 1,
+        "pair_resampling_95": [
+          -6.25,
+          21.88
+        ],
+        "pairs": 8,
+        "points": 6.25,
+        "ties": 5,
+        "up": 2
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "strict": {
+        "down": 1,
+        "pair_resampling_95": [
+          -6.25,
+          21.88
+        ],
+        "pairs": 8,
+        "points": 6.25,
+        "ties": 5,
+        "up": 2
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 1,
+        "pair_resampling_95": [
+          0.0,
+          21.88
+        ],
+        "pairs": 8,
+        "points": 12.5,
+        "ties": 2,
+        "up": 5
+      },
+      "continues": {
+        "down": 1,
+        "pair_resampling_95": [
+          -6.25,
+          21.88
+        ],
+        "pairs": 8,
+        "points": 6.25,
+        "ties": 5,
+        "up": 2
+      },
+      "correct": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          15.62
+        ],
+        "pairs": 8,
+        "points": 6.25,
+        "ties": 6,
+        "up": 2
+      },
+      "id_next": {
+        "down": 1,
+        "pair_resampling_95": [
+          -6.25,
+          21.88
+        ],
+        "pairs": 8,
+        "points": 6.25,
+        "ties": 5,
+        "up": 2
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 8,
+        "points": 0.0,
+        "ties": 8,
+        "up": 0
+      },
+      "opens": {
+        "down": 1,
+        "pair_resampling_95": [
+          -6.25,
+          21.88
+        ],
+        "pairs": 8,
+        "points": 6.25,
+        "ties": 5,
+        "up": 2
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "strict": {
+        "down": 1,
+        "pair_resampling_95": [
+          -6.25,
+          21.88
+        ],
+        "pairs": 8,
+        "points": 6.25,
+        "ties": 5,
+        "up": 2
+      }
+    }
+  },
+  "gemini/original-full": {
+    "full": {
+      "by25": {
+        "down": 22,
+        "pair_resampling_95": [
+          -69.79,
+          -46.88
+        ],
+        "pairs": 24,
+        "points": -58.33,
+        "ties": 2,
+        "up": 0
+      },
+      "continues": {
+        "down": 18,
+        "pair_resampling_95": [
+          -42.71,
+          -18.75
+        ],
+        "pairs": 24,
+        "points": -31.25,
+        "ties": 4,
+        "up": 2
+      },
+      "correct": {
+        "down": 11,
+        "pair_resampling_95": [
+          -20.83,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -10.42,
+        "ties": 9,
+        "up": 4
+      },
+      "id_next": {
+        "down": 21,
+        "pair_resampling_95": [
+          -55.21,
+          -33.33
+        ],
+        "pairs": 24,
+        "points": -44.79,
+        "ties": 2,
+        "up": 1
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 18,
+        "pair_resampling_95": [
+          -42.71,
+          -18.75
+        ],
+        "pairs": 24,
+        "points": -31.25,
+        "ties": 4,
+        "up": 2
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 18,
+        "pair_resampling_95": [
+          -42.71,
+          -18.75
+        ],
+        "pairs": 24,
+        "points": -31.25,
+        "ties": 4,
+        "up": 2
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 22,
+        "pair_resampling_95": [
+          -69.79,
+          -46.88
+        ],
+        "pairs": 24,
+        "points": -58.33,
+        "ties": 2,
+        "up": 0
+      },
+      "continues": {
+        "down": 18,
+        "pair_resampling_95": [
+          -42.71,
+          -18.75
+        ],
+        "pairs": 24,
+        "points": -31.25,
+        "ties": 4,
+        "up": 2
+      },
+      "correct": {
+        "down": 11,
+        "pair_resampling_95": [
+          -20.83,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -10.42,
+        "ties": 9,
+        "up": 4
+      },
+      "id_next": {
+        "down": 21,
+        "pair_resampling_95": [
+          -55.21,
+          -33.33
+        ],
+        "pairs": 24,
+        "points": -44.79,
+        "ties": 2,
+        "up": 1
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 18,
+        "pair_resampling_95": [
+          -42.71,
+          -18.75
+        ],
+        "pairs": 24,
+        "points": -31.25,
+        "ties": 4,
+        "up": 2
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 18,
+        "pair_resampling_95": [
+          -42.71,
+          -18.75
+        ],
+        "pairs": 24,
+        "points": -31.25,
+        "ties": 4,
+        "up": 2
+      }
+    }
+  },
+  "gemini/original-restated": {
+    "full": {
+      "by25": {
+        "down": 0,
+        "pair_resampling_95": [
+          17.71,
+          36.46
+        ],
+        "pairs": 24,
+        "points": 27.08,
+        "ties": 8,
+        "up": 16
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          12.5,
+          32.29
+        ],
+        "pairs": 24,
+        "points": 21.88,
+        "ties": 11,
+        "up": 13
+      },
+      "correct": {
+        "down": 1,
+        "pair_resampling_95": [
+          3.12,
+          19.79
+        ],
+        "pairs": 24,
+        "points": 11.46,
+        "ties": 12,
+        "up": 11
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          1.04,
+          8.33
+        ],
+        "pairs": 24,
+        "points": 4.17,
+        "ties": 20,
+        "up": 4
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          12.5,
+          32.29
+        ],
+        "pairs": 24,
+        "points": 21.88,
+        "ties": 11,
+        "up": 13
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          12.5,
+          32.29
+        ],
+        "pairs": 24,
+        "points": 21.88,
+        "ties": 11,
+        "up": 13
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 0,
+        "pair_resampling_95": [
+          17.71,
+          36.46
+        ],
+        "pairs": 24,
+        "points": 27.08,
+        "ties": 8,
+        "up": 16
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          12.5,
+          32.29
+        ],
+        "pairs": 24,
+        "points": 21.88,
+        "ties": 11,
+        "up": 13
+      },
+      "correct": {
+        "down": 1,
+        "pair_resampling_95": [
+          3.12,
+          19.79
+        ],
+        "pairs": 24,
+        "points": 11.46,
+        "ties": 12,
+        "up": 11
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          1.04,
+          8.33
+        ],
+        "pairs": 24,
+        "points": 4.17,
+        "ties": 20,
+        "up": 4
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          12.5,
+          32.29
+        ],
+        "pairs": 24,
+        "points": 21.88,
+        "ties": 11,
+        "up": 13
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          12.5,
+          32.29
+        ],
+        "pairs": 24,
+        "points": 21.88,
+        "ties": 11,
+        "up": 13
+      }
+    }
+  },
+  "gemini/original-reversed": {
+    "full": {
+      "by25": {
+        "down": 6,
+        "pair_resampling_95": [
+          -3.12,
+          12.5
+        ],
+        "pairs": 24,
+        "points": 5.21,
+        "ties": 7,
+        "up": 11
+      },
+      "continues": {
+        "down": 4,
+        "pair_resampling_95": [
+          -2.08,
+          12.5
+        ],
+        "pairs": 24,
+        "points": 5.21,
+        "ties": 12,
+        "up": 8
+      },
+      "correct": {
+        "down": 2,
+        "pair_resampling_95": [
+          7.29,
+          28.12
+        ],
+        "pairs": 24,
+        "points": 17.71,
+        "ties": 10,
+        "up": 12
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          6.25
+        ],
+        "pairs": 24,
+        "points": 3.12,
+        "ties": 21,
+        "up": 3
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 4,
+        "pair_resampling_95": [
+          -2.08,
+          12.5
+        ],
+        "pairs": 24,
+        "points": 5.21,
+        "ties": 12,
+        "up": 8
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 4,
+        "pair_resampling_95": [
+          -2.08,
+          12.5
+        ],
+        "pairs": 24,
+        "points": 5.21,
+        "ties": 12,
+        "up": 8
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 6,
+        "pair_resampling_95": [
+          -3.12,
+          12.5
+        ],
+        "pairs": 24,
+        "points": 5.21,
+        "ties": 7,
+        "up": 11
+      },
+      "continues": {
+        "down": 4,
+        "pair_resampling_95": [
+          -2.08,
+          12.5
+        ],
+        "pairs": 24,
+        "points": 5.21,
+        "ties": 12,
+        "up": 8
+      },
+      "correct": {
+        "down": 2,
+        "pair_resampling_95": [
+          7.29,
+          28.12
+        ],
+        "pairs": 24,
+        "points": 17.71,
+        "ties": 10,
+        "up": 12
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          6.25
+        ],
+        "pairs": 24,
+        "points": 3.12,
+        "ties": 21,
+        "up": 3
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 4,
+        "pair_resampling_95": [
+          -2.08,
+          12.5
+        ],
+        "pairs": 24,
+        "points": 5.21,
+        "ties": 12,
+        "up": 8
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 4,
+        "pair_resampling_95": [
+          -2.08,
+          12.5
+        ],
+        "pairs": 24,
+        "points": 5.21,
+        "ties": 12,
+        "up": 8
+      }
+    }
+  },
+  "gemini/original-summary": {
+    "full": {
+      "by25": {
+        "down": 0,
+        "pair_resampling_95": [
+          17.71,
+          36.46
+        ],
+        "pairs": 24,
+        "points": 27.08,
+        "ties": 8,
+        "up": 16
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          12.5,
+          32.29
+        ],
+        "pairs": 24,
+        "points": 21.88,
+        "ties": 11,
+        "up": 13
+      },
+      "correct": {
+        "down": 1,
+        "pair_resampling_95": [
+          3.12,
+          19.79
+        ],
+        "pairs": 24,
+        "points": 11.46,
+        "ties": 12,
+        "up": 11
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          1.04,
+          8.33
+        ],
+        "pairs": 24,
+        "points": 4.17,
+        "ties": 20,
+        "up": 4
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          12.5,
+          32.29
+        ],
+        "pairs": 24,
+        "points": 21.88,
+        "ties": 11,
+        "up": 13
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          12.5,
+          32.29
+        ],
+        "pairs": 24,
+        "points": 21.88,
+        "ties": 11,
+        "up": 13
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 0,
+        "pair_resampling_95": [
+          17.71,
+          36.46
+        ],
+        "pairs": 24,
+        "points": 27.08,
+        "ties": 8,
+        "up": 16
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          12.5,
+          32.29
+        ],
+        "pairs": 24,
+        "points": 21.88,
+        "ties": 11,
+        "up": 13
+      },
+      "correct": {
+        "down": 1,
+        "pair_resampling_95": [
+          3.12,
+          19.79
+        ],
+        "pairs": 24,
+        "points": 11.46,
+        "ties": 12,
+        "up": 11
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          1.04,
+          8.33
+        ],
+        "pairs": 24,
+        "points": 4.17,
+        "ties": 20,
+        "up": 4
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          12.5,
+          32.29
+        ],
+        "pairs": 24,
+        "points": 21.88,
+        "ties": 11,
+        "up": 13
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          12.5,
+          32.29
+        ],
+        "pairs": 24,
+        "points": 21.88,
+        "ties": 11,
+        "up": 13
+      }
+    }
+  },
+  "gemini/pi-first": {
+    "full": {
+      "by25": {
+        "down": 24,
+        "pair_resampling_95": [
+          -89.58,
+          -71.88
+        ],
+        "pairs": 24,
+        "points": -81.25,
+        "ties": 0,
+        "up": 0
+      },
+      "continues": {
+        "down": 21,
+        "pair_resampling_95": [
+          -58.33,
+          -35.42
+        ],
+        "pairs": 24,
+        "points": -46.88,
+        "ties": 3,
+        "up": 0
+      },
+      "correct": {
+        "down": 18,
+        "pair_resampling_95": [
+          -29.17,
+          -14.58
+        ],
+        "pairs": 24,
+        "points": -21.88,
+        "ties": 5,
+        "up": 1
+      },
+      "id_next": {
+        "down": 21,
+        "pair_resampling_95": [
+          -44.79,
+          -28.12
+        ],
+        "pairs": 24,
+        "points": -36.46,
+        "ties": 3,
+        "up": 0
+      },
+      "only": {
+        "down": 1,
+        "pair_resampling_95": [
+          -6.25,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -2.08,
+        "ties": 23,
+        "up": 0
+      },
+      "opens": {
+        "down": 21,
+        "pair_resampling_95": [
+          -60.42,
+          -37.5
+        ],
+        "pairs": 24,
+        "points": -48.96,
+        "ties": 3,
+        "up": 0
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 21,
+        "pair_resampling_95": [
+          -58.33,
+          -36.46
+        ],
+        "pairs": 24,
+        "points": -47.92,
+        "ties": 3,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 24,
+        "pair_resampling_95": [
+          -89.58,
+          -71.88
+        ],
+        "pairs": 24,
+        "points": -81.25,
+        "ties": 0,
+        "up": 0
+      },
+      "continues": {
+        "down": 21,
+        "pair_resampling_95": [
+          -58.33,
+          -35.42
+        ],
+        "pairs": 24,
+        "points": -46.88,
+        "ties": 3,
+        "up": 0
+      },
+      "correct": {
+        "down": 18,
+        "pair_resampling_95": [
+          -29.17,
+          -14.58
+        ],
+        "pairs": 24,
+        "points": -21.88,
+        "ties": 5,
+        "up": 1
+      },
+      "id_next": {
+        "down": 21,
+        "pair_resampling_95": [
+          -44.79,
+          -28.12
+        ],
+        "pairs": 24,
+        "points": -36.46,
+        "ties": 3,
+        "up": 0
+      },
+      "only": {
+        "down": 1,
+        "pair_resampling_95": [
+          -6.25,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -2.08,
+        "ties": 23,
+        "up": 0
+      },
+      "opens": {
+        "down": 21,
+        "pair_resampling_95": [
+          -60.42,
+          -37.5
+        ],
+        "pairs": 24,
+        "points": -48.96,
+        "ties": 3,
+        "up": 0
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 21,
+        "pair_resampling_95": [
+          -58.33,
+          -36.46
+        ],
+        "pairs": 24,
+        "points": -47.92,
+        "ties": 3,
+        "up": 0
+      }
+    }
+  },
+  "gemini/surroundings": {
+    "full": {
+      "by25": {
+        "down": 1,
+        "pair_resampling_95": [
+          52.17,
+          71.74
+        ],
+        "pairs": 23,
+        "points": 62.5,
+        "ties": 0,
+        "up": 22
+      },
+      "continues": {
+        "down": 2,
+        "pair_resampling_95": [
+          -1.09,
+          7.07
+        ],
+        "pairs": 23,
+        "points": 3.26,
+        "ties": 13,
+        "up": 8
+      },
+      "correct": {
+        "down": 6,
+        "pair_resampling_95": [
+          -4.35,
+          7.07
+        ],
+        "pairs": 23,
+        "points": 1.09,
+        "ties": 10,
+        "up": 7
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 23,
+        "points": 0.0,
+        "ties": 23,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          35.87,
+          58.15
+        ],
+        "pairs": 23,
+        "points": 46.74,
+        "ties": 1,
+        "up": 22
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          40.76,
+          59.78
+        ],
+        "pairs": 23,
+        "points": 50.0,
+        "ties": 1,
+        "up": 22
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 1,
+        "pair_resampling_95": [
+          24.46,
+          50.54
+        ],
+        "pairs": 23,
+        "points": 36.96,
+        "ties": 2,
+        "up": 20
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 1,
+        "pair_resampling_95": [
+          51.14,
+          70.45
+        ],
+        "pairs": 22,
+        "points": 61.36,
+        "ties": 0,
+        "up": 21
+      },
+      "continues": {
+        "down": 1,
+        "pair_resampling_95": [
+          1.14,
+          7.95
+        ],
+        "pairs": 22,
+        "points": 4.55,
+        "ties": 13,
+        "up": 8
+      },
+      "correct": {
+        "down": 6,
+        "pair_resampling_95": [
+          -5.11,
+          7.39
+        ],
+        "pairs": 22,
+        "points": 1.14,
+        "ties": 9,
+        "up": 7
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 22,
+        "points": 0.0,
+        "ties": 22,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          34.09,
+          55.68
+        ],
+        "pairs": 22,
+        "points": 44.32,
+        "ties": 1,
+        "up": 21
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          39.2,
+          59.09
+        ],
+        "pairs": 22,
+        "points": 48.86,
+        "ties": 1,
+        "up": 21
+      },
+      "projects": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 1,
+        "pair_resampling_95": [
+          22.16,
+          47.16
+        ],
+        "pairs": 22,
+        "points": 34.09,
+        "ties": 2,
+        "up": 19
+      }
+    }
+  },
+  "gemini/surroundings-fixed-O": {
+    "full": {
+      "by25": {
+        "down": 1,
+        "pair_resampling_95": [
+          52.17,
+          78.26
+        ],
+        "pairs": 23,
+        "points": 66.3,
+        "ties": 1,
+        "up": 21
+      },
+      "continues": {
+        "down": 2,
+        "pair_resampling_95": [
+          -4.35,
+          8.7
+        ],
+        "pairs": 23,
+        "points": 2.17,
+        "ties": 16,
+        "up": 5
+      },
+      "correct": {
+        "down": 5,
+        "pair_resampling_95": [
+          -5.43,
+          14.13
+        ],
+        "pairs": 23,
+        "points": 4.35,
+        "ties": 10,
+        "up": 8
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 23,
+        "points": 0.0,
+        "ties": 23,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          33.7,
+          61.96
+        ],
+        "pairs": 23,
+        "points": 47.83,
+        "ties": 4,
+        "up": 19
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          38.04,
+          61.96
+        ],
+        "pairs": 23,
+        "points": 50.0,
+        "ties": 2,
+        "up": 21
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          23.91,
+          51.09
+        ],
+        "pairs": 23,
+        "points": 36.96,
+        "ties": 6,
+        "up": 17
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 1,
+        "pair_resampling_95": [
+          52.17,
+          78.26
+        ],
+        "pairs": 23,
+        "points": 66.3,
+        "ties": 1,
+        "up": 21
+      },
+      "continues": {
+        "down": 2,
+        "pair_resampling_95": [
+          -4.35,
+          8.7
+        ],
+        "pairs": 23,
+        "points": 2.17,
+        "ties": 16,
+        "up": 5
+      },
+      "correct": {
+        "down": 5,
+        "pair_resampling_95": [
+          -5.43,
+          14.13
+        ],
+        "pairs": 23,
+        "points": 4.35,
+        "ties": 10,
+        "up": 8
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 23,
+        "points": 0.0,
+        "ties": 23,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          33.7,
+          61.96
+        ],
+        "pairs": 23,
+        "points": 47.83,
+        "ties": 4,
+        "up": 19
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          38.04,
+          61.96
+        ],
+        "pairs": 23,
+        "points": 50.0,
+        "ties": 2,
+        "up": 21
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          23.91,
+          51.09
+        ],
+        "pairs": 23,
+        "points": 36.96,
+        "ties": 6,
+        "up": 17
+      }
+    }
+  },
+  "gemini/surroundings-fixed-P": {
+    "full": {
+      "by25": {
+        "down": 0,
+        "pair_resampling_95": [
+          47.83,
+          69.57
+        ],
+        "pairs": 23,
+        "points": 58.7,
+        "ties": 1,
+        "up": 22
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          1.09,
+          8.7
+        ],
+        "pairs": 23,
+        "points": 4.35,
+        "ties": 19,
+        "up": 4
+      },
+      "correct": {
+        "down": 7,
+        "pair_resampling_95": [
+          -10.87,
+          6.52
+        ],
+        "pairs": 23,
+        "points": -2.17,
+        "ties": 10,
+        "up": 6
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 23,
+        "points": 0.0,
+        "ties": 23,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          34.78,
+          56.52
+        ],
+        "pairs": 23,
+        "points": 45.65,
+        "ties": 2,
+        "up": 21
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          39.13,
+          60.87
+        ],
+        "pairs": 23,
+        "points": 50.0,
+        "ties": 1,
+        "up": 22
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 3,
+        "pair_resampling_95": [
+          21.74,
+          53.26
+        ],
+        "pairs": 23,
+        "points": 36.96,
+        "ties": 4,
+        "up": 16
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 0,
+        "pair_resampling_95": [
+          46.59,
+          67.05
+        ],
+        "pairs": 22,
+        "points": 56.82,
+        "ties": 1,
+        "up": 21
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          1.14,
+          9.09
+        ],
+        "pairs": 22,
+        "points": 4.55,
+        "ties": 18,
+        "up": 4
+      },
+      "correct": {
+        "down": 7,
+        "pair_resampling_95": [
+          -11.36,
+          6.82
+        ],
+        "pairs": 22,
+        "points": -2.27,
+        "ties": 9,
+        "up": 6
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 22,
+        "points": 0.0,
+        "ties": 22,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          32.95,
+          53.41
+        ],
+        "pairs": 22,
+        "points": 43.18,
+        "ties": 2,
+        "up": 20
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          37.5,
+          57.95
+        ],
+        "pairs": 22,
+        "points": 47.73,
+        "ties": 1,
+        "up": 21
+      },
+      "projects": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 3,
+        "pair_resampling_95": [
+          18.18,
+          50.0
+        ],
+        "pairs": 22,
+        "points": 34.09,
+        "ties": 4,
+        "up": 15
+      }
+    }
+  },
+  "haiku/controlled": {
+    "full": {
+      "by25": {
+        "down": 4,
+        "pair_resampling_95": [
+          -5.21,
+          5.21
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 16,
+        "up": 4
+      },
+      "continues": {
+        "down": 2,
+        "pair_resampling_95": [
+          -5.21,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -2.08,
+        "ties": 22,
+        "up": 0
+      },
+      "correct": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 22,
+        "up": 1
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 2,
+        "pair_resampling_95": [
+          -5.21,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -2.08,
+        "ties": 22,
+        "up": 0
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 2,
+        "pair_resampling_95": [
+          -5.21,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -2.08,
+        "ties": 22,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 4,
+        "pair_resampling_95": [
+          -5.21,
+          5.21
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 16,
+        "up": 4
+      },
+      "continues": {
+        "down": 2,
+        "pair_resampling_95": [
+          -5.21,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -2.08,
+        "ties": 22,
+        "up": 0
+      },
+      "correct": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 22,
+        "up": 1
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 2,
+        "pair_resampling_95": [
+          -5.21,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -2.08,
+        "ties": 22,
+        "up": 0
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 2,
+        "pair_resampling_95": [
+          -5.21,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -2.08,
+        "ties": 22,
+        "up": 0
+      }
+    }
+  },
+  "haiku/controlled-load-high": {
+    "full": {
+      "by25": {
+        "down": 3,
+        "pair_resampling_95": [
+          -31.25,
+          21.88
+        ],
+        "pairs": 8,
+        "points": -6.25,
+        "ties": 4,
+        "up": 1
+      },
+      "continues": {
+        "down": 1,
+        "pair_resampling_95": [
+          -9.38,
+          0.0
+        ],
+        "pairs": 8,
+        "points": -3.12,
+        "ties": 7,
+        "up": 0
+      },
+      "correct": {
+        "down": 1,
+        "pair_resampling_95": [
+          -9.38,
+          0.0
+        ],
+        "pairs": 8,
+        "points": -3.12,
+        "ties": 7,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 8,
+        "points": 0.0,
+        "ties": 8,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 8,
+        "points": 0.0,
+        "ties": 8,
+        "up": 0
+      },
+      "opens": {
+        "down": 1,
+        "pair_resampling_95": [
+          -9.38,
+          0.0
+        ],
+        "pairs": 8,
+        "points": -3.12,
+        "ties": 7,
+        "up": 0
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 8,
+        "points": 0.0,
+        "ties": 8,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 3,
+        "pair_resampling_95": [
+          -31.25,
+          21.88
+        ],
+        "pairs": 8,
+        "points": -6.25,
+        "ties": 4,
+        "up": 1
+      },
+      "continues": {
+        "down": 1,
+        "pair_resampling_95": [
+          -9.38,
+          0.0
+        ],
+        "pairs": 8,
+        "points": -3.12,
+        "ties": 7,
+        "up": 0
+      },
+      "correct": {
+        "down": 1,
+        "pair_resampling_95": [
+          -9.38,
+          0.0
+        ],
+        "pairs": 8,
+        "points": -3.12,
+        "ties": 7,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 8,
+        "points": 0.0,
+        "ties": 8,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 8,
+        "points": 0.0,
+        "ties": 8,
+        "up": 0
+      },
+      "opens": {
+        "down": 1,
+        "pair_resampling_95": [
+          -9.38,
+          0.0
+        ],
+        "pairs": 8,
+        "points": -3.12,
+        "ties": 7,
+        "up": 0
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 8,
+        "points": 0.0,
+        "ties": 8,
+        "up": 0
+      }
+    }
+  },
+  "haiku/original-full": {
+    "full": {
+      "by25": {
+        "down": 3,
+        "pair_resampling_95": [
+          -1.04,
+          14.58
+        ],
+        "pairs": 24,
+        "points": 6.25,
+        "ties": 14,
+        "up": 7
+      },
+      "continues": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 22,
+        "up": 1
+      },
+      "correct": {
+        "down": 2,
+        "pair_resampling_95": [
+          -5.21,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -2.08,
+        "ties": 22,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 22,
+        "up": 1
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 23,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 3,
+        "pair_resampling_95": [
+          -1.04,
+          14.58
+        ],
+        "pairs": 24,
+        "points": 6.25,
+        "ties": 14,
+        "up": 7
+      },
+      "continues": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 22,
+        "up": 1
+      },
+      "correct": {
+        "down": 2,
+        "pair_resampling_95": [
+          -5.21,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -2.08,
+        "ties": 22,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 22,
+        "up": 1
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 23,
+        "up": 0
+      }
+    }
+  },
+  "haiku/original-restated": {
+    "full": {
+      "by25": {
+        "down": 4,
+        "pair_resampling_95": [
+          -1.04,
+          16.67
+        ],
+        "pairs": 24,
+        "points": 7.29,
+        "ties": 12,
+        "up": 8
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 23,
+        "up": 1
+      },
+      "correct": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 23,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 23,
+        "up": 1
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 4,
+        "pair_resampling_95": [
+          -1.04,
+          16.67
+        ],
+        "pairs": 24,
+        "points": 7.29,
+        "ties": 12,
+        "up": 8
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 23,
+        "up": 1
+      },
+      "correct": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 23,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 23,
+        "up": 1
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      }
+    }
+  },
+  "haiku/original-reversed": {
+    "full": {
+      "by25": {
+        "down": 2,
+        "pair_resampling_95": [
+          -2.08,
+          8.33
+        ],
+        "pairs": 24,
+        "points": 3.12,
+        "ties": 17,
+        "up": 5
+      },
+      "continues": {
+        "down": 1,
+        "pair_resampling_95": [
+          -6.25,
+          3.12
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 22,
+        "up": 1
+      },
+      "correct": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 23,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 1,
+        "pair_resampling_95": [
+          -6.25,
+          3.12
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 22,
+        "up": 1
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 2,
+        "pair_resampling_95": [
+          -2.08,
+          8.33
+        ],
+        "pairs": 24,
+        "points": 3.12,
+        "ties": 17,
+        "up": 5
+      },
+      "continues": {
+        "down": 1,
+        "pair_resampling_95": [
+          -6.25,
+          3.12
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 22,
+        "up": 1
+      },
+      "correct": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 23,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 1,
+        "pair_resampling_95": [
+          -6.25,
+          3.12
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 22,
+        "up": 1
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      }
+    }
+  },
+  "haiku/original-summary": {
+    "full": {
+      "by25": {
+        "down": 2,
+        "pair_resampling_95": [
+          0.0,
+          11.46
+        ],
+        "pairs": 24,
+        "points": 6.25,
+        "ties": 14,
+        "up": 8
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 23,
+        "up": 1
+      },
+      "correct": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 23,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 23,
+        "up": 1
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 2,
+        "pair_resampling_95": [
+          0.0,
+          11.46
+        ],
+        "pairs": 24,
+        "points": 6.25,
+        "ties": 14,
+        "up": 8
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 23,
+        "up": 1
+      },
+      "correct": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 23,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 23,
+        "up": 1
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      }
+    }
+  },
+  "haiku/pi-first": {
+    "full": {
+      "by25": {
+        "down": 8,
+        "pair_resampling_95": [
+          -14.58,
+          -4.17
+        ],
+        "pairs": 24,
+        "points": -9.38,
+        "ties": 16,
+        "up": 0
+      },
+      "continues": {
+        "down": 6,
+        "pair_resampling_95": [
+          -12.5,
+          -2.08
+        ],
+        "pairs": 24,
+        "points": -7.29,
+        "ties": 18,
+        "up": 0
+      },
+      "correct": {
+        "down": 2,
+        "pair_resampling_95": [
+          -3.12,
+          5.21
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 19,
+        "up": 3
+      },
+      "id_next": {
+        "down": 2,
+        "pair_resampling_95": [
+          -5.21,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -2.08,
+        "ties": 22,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 6,
+        "pair_resampling_95": [
+          -12.5,
+          -2.08
+        ],
+        "pairs": 24,
+        "points": -7.29,
+        "ties": 18,
+        "up": 0
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 4,
+        "pair_resampling_95": [
+          -8.33,
+          -1.04
+        ],
+        "pairs": 24,
+        "points": -4.17,
+        "ties": 20,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 8,
+        "pair_resampling_95": [
+          -14.58,
+          -4.17
+        ],
+        "pairs": 24,
+        "points": -9.38,
+        "ties": 16,
+        "up": 0
+      },
+      "continues": {
+        "down": 6,
+        "pair_resampling_95": [
+          -12.5,
+          -2.08
+        ],
+        "pairs": 24,
+        "points": -7.29,
+        "ties": 18,
+        "up": 0
+      },
+      "correct": {
+        "down": 2,
+        "pair_resampling_95": [
+          -3.12,
+          5.21
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 19,
+        "up": 3
+      },
+      "id_next": {
+        "down": 2,
+        "pair_resampling_95": [
+          -5.21,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -2.08,
+        "ties": 22,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 6,
+        "pair_resampling_95": [
+          -12.5,
+          -2.08
+        ],
+        "pairs": 24,
+        "points": -7.29,
+        "ties": 18,
+        "up": 0
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 4,
+        "pair_resampling_95": [
+          -8.33,
+          -1.04
+        ],
+        "pairs": 24,
+        "points": -4.17,
+        "ties": 20,
+        "up": 0
+      }
+    }
+  },
+  "haiku/surroundings": {
+    "full": {
+      "by25": {
+        "down": 0,
+        "pair_resampling_95": [
+          28.26,
+          45.11
+        ],
+        "pairs": 23,
+        "points": 36.41,
+        "ties": 3,
+        "up": 20
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          3.26
+        ],
+        "pairs": 23,
+        "points": 1.63,
+        "ties": 20,
+        "up": 3
+      },
+      "correct": {
+        "down": 4,
+        "pair_resampling_95": [
+          -5.43,
+          0.54
+        ],
+        "pairs": 23,
+        "points": -2.17,
+        "ties": 18,
+        "up": 1
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 23,
+        "points": 0.0,
+        "ties": 23,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          5.98
+        ],
+        "pairs": 23,
+        "points": 2.72,
+        "ties": 20,
+        "up": 3
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          1.09,
+          8.7
+        ],
+        "pairs": 23,
+        "points": 4.35,
+        "ties": 18,
+        "up": 5
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 23,
+        "points": 0.0,
+        "ties": 23,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 0,
+        "pair_resampling_95": [
+          25.6,
+          41.67
+        ],
+        "pairs": 21,
+        "points": 33.93,
+        "ties": 3,
+        "up": 18
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          2.98
+        ],
+        "pairs": 21,
+        "points": 1.19,
+        "ties": 19,
+        "up": 2
+      },
+      "correct": {
+        "down": 4,
+        "pair_resampling_95": [
+          -5.95,
+          -0.6
+        ],
+        "pairs": 21,
+        "points": -2.98,
+        "ties": 17,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 21,
+        "points": 0.0,
+        "ties": 21,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          6.55
+        ],
+        "pairs": 21,
+        "points": 2.98,
+        "ties": 18,
+        "up": 3
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.6,
+          8.93
+        ],
+        "pairs": 21,
+        "points": 4.17,
+        "ties": 17,
+        "up": 4
+      },
+      "projects": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 21,
+        "points": 0.0,
+        "ties": 21,
+        "up": 0
+      }
+    }
+  },
+  "haiku/surroundings-fixed-O": {
+    "full": {
+      "by25": {
+        "down": 0,
+        "pair_resampling_95": [
+          30.43,
+          54.35
+        ],
+        "pairs": 23,
+        "points": 42.39,
+        "ties": 6,
+        "up": 17
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          5.43
+        ],
+        "pairs": 23,
+        "points": 2.17,
+        "ties": 21,
+        "up": 2
+      },
+      "correct": {
+        "down": 5,
+        "pair_resampling_95": [
+          -9.78,
+          -1.09
+        ],
+        "pairs": 23,
+        "points": -5.43,
+        "ties": 18,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 23,
+        "points": 0.0,
+        "ties": 23,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          6.52
+        ],
+        "pairs": 23,
+        "points": 3.26,
+        "ties": 20,
+        "up": 3
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          1.09,
+          9.78
+        ],
+        "pairs": 23,
+        "points": 5.43,
+        "ties": 18,
+        "up": 5
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 23,
+        "points": 0.0,
+        "ties": 23,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 0,
+        "pair_resampling_95": [
+          28.41,
+          53.41
+        ],
+        "pairs": 22,
+        "points": 40.91,
+        "ties": 6,
+        "up": 16
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          5.68
+        ],
+        "pairs": 22,
+        "points": 2.27,
+        "ties": 20,
+        "up": 2
+      },
+      "correct": {
+        "down": 5,
+        "pair_resampling_95": [
+          -10.23,
+          -2.27
+        ],
+        "pairs": 22,
+        "points": -5.68,
+        "ties": 17,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 22,
+        "points": 0.0,
+        "ties": 22,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          7.95
+        ],
+        "pairs": 22,
+        "points": 3.41,
+        "ties": 19,
+        "up": 3
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          2.27,
+          10.23
+        ],
+        "pairs": 22,
+        "points": 5.68,
+        "ties": 17,
+        "up": 5
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 22,
+        "points": 0.0,
+        "ties": 22,
+        "up": 0
+      }
+    }
+  },
+  "haiku/surroundings-fixed-P": {
+    "full": {
+      "by25": {
+        "down": 1,
+        "pair_resampling_95": [
+          18.48,
+          42.39
+        ],
+        "pairs": 23,
+        "points": 30.43,
+        "ties": 5,
+        "up": 17
+      },
+      "continues": {
+        "down": 1,
+        "pair_resampling_95": [
+          -2.17,
+          4.35
+        ],
+        "pairs": 23,
+        "points": 1.09,
+        "ties": 20,
+        "up": 2
+      },
+      "correct": {
+        "down": 1,
+        "pair_resampling_95": [
+          -2.17,
+          4.35
+        ],
+        "pairs": 23,
+        "points": 1.09,
+        "ties": 20,
+        "up": 2
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 23,
+        "points": 0.0,
+        "ties": 23,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          5.43
+        ],
+        "pairs": 23,
+        "points": 2.17,
+        "ties": 21,
+        "up": 2
+      },
+      "opens": {
+        "down": 1,
+        "pair_resampling_95": [
+          -1.09,
+          8.7
+        ],
+        "pairs": 23,
+        "points": 3.26,
+        "ties": 19,
+        "up": 3
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 23,
+        "points": 0.0,
+        "ties": 23,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 1,
+        "pair_resampling_95": [
+          14.29,
+          39.29
+        ],
+        "pairs": 21,
+        "points": 27.38,
+        "ties": 5,
+        "up": 15
+      },
+      "continues": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.57,
+          3.57
+        ],
+        "pairs": 21,
+        "points": 0.0,
+        "ties": 19,
+        "up": 1
+      },
+      "correct": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.57,
+          3.57
+        ],
+        "pairs": 21,
+        "points": 0.0,
+        "ties": 19,
+        "up": 1
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 21,
+        "points": 0.0,
+        "ties": 21,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          5.95
+        ],
+        "pairs": 21,
+        "points": 2.38,
+        "ties": 19,
+        "up": 2
+      },
+      "opens": {
+        "down": 1,
+        "pair_resampling_95": [
+          -2.38,
+          8.33
+        ],
+        "pairs": 21,
+        "points": 2.38,
+        "ties": 18,
+        "up": 2
+      },
+      "projects": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 21,
+        "points": 0.0,
+        "ties": 21,
+        "up": 0
+      }
+    }
+  },
+  "terra/controlled": {
+    "full": {
+      "by25": {
+        "down": 4,
+        "pair_resampling_95": [
+          -8.7,
+          -1.09
+        ],
+        "pairs": 23,
+        "points": -4.35,
+        "ties": 19,
+        "up": 0
+      },
+      "continues": {
+        "down": 3,
+        "pair_resampling_95": [
+          -6.52,
+          0.0
+        ],
+        "pairs": 23,
+        "points": -3.26,
+        "ties": 20,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          6.52
+        ],
+        "pairs": 23,
+        "points": 3.26,
+        "ties": 20,
+        "up": 3
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 23,
+        "points": 0.0,
+        "ties": 23,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 23,
+        "points": 0.0,
+        "ties": 23,
+        "up": 0
+      },
+      "opens": {
+        "down": 3,
+        "pair_resampling_95": [
+          -6.52,
+          0.0
+        ],
+        "pairs": 23,
+        "points": -3.26,
+        "ties": 20,
+        "up": 0
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 2,
+        "pair_resampling_95": [
+          -5.43,
+          0.0
+        ],
+        "pairs": 23,
+        "points": -2.17,
+        "ties": 21,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 4,
+        "pair_resampling_95": [
+          -8.7,
+          -1.09
+        ],
+        "pairs": 23,
+        "points": -4.35,
+        "ties": 19,
+        "up": 0
+      },
+      "continues": {
+        "down": 3,
+        "pair_resampling_95": [
+          -6.52,
+          0.0
+        ],
+        "pairs": 23,
+        "points": -3.26,
+        "ties": 20,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          6.52
+        ],
+        "pairs": 23,
+        "points": 3.26,
+        "ties": 20,
+        "up": 3
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 23,
+        "points": 0.0,
+        "ties": 23,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 23,
+        "points": 0.0,
+        "ties": 23,
+        "up": 0
+      },
+      "opens": {
+        "down": 3,
+        "pair_resampling_95": [
+          -6.52,
+          0.0
+        ],
+        "pairs": 23,
+        "points": -3.26,
+        "ties": 20,
+        "up": 0
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 2,
+        "pair_resampling_95": [
+          -5.43,
+          0.0
+        ],
+        "pairs": 23,
+        "points": -2.17,
+        "ties": 21,
+        "up": 0
+      }
+    }
+  },
+  "terra/controlled-load-high": {
+    "full": {
+      "by25": {
+        "down": 1,
+        "pair_resampling_95": [
+          -9.38,
+          0.0
+        ],
+        "pairs": 8,
+        "points": -3.12,
+        "ties": 7,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 8,
+        "points": 0.0,
+        "ties": 8,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 8,
+        "points": 0.0,
+        "ties": 8,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 8,
+        "points": 0.0,
+        "ties": 8,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 8,
+        "points": 0.0,
+        "ties": 8,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 8,
+        "points": 0.0,
+        "ties": 8,
+        "up": 0
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 8,
+        "points": 0.0,
+        "ties": 8,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 1,
+        "pair_resampling_95": [
+          -9.38,
+          0.0
+        ],
+        "pairs": 8,
+        "points": -3.12,
+        "ties": 7,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 8,
+        "points": 0.0,
+        "ties": 8,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 8,
+        "points": 0.0,
+        "ties": 8,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 8,
+        "points": 0.0,
+        "ties": 8,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 8,
+        "points": 0.0,
+        "ties": 8,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 8,
+        "points": 0.0,
+        "ties": 8,
+        "up": 0
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 8,
+        "points": 0.0,
+        "ties": 8,
+        "up": 0
+      }
+    }
+  },
+  "terra/original-full": {
+    "full": {
+      "by25": {
+        "down": 3,
+        "pair_resampling_95": [
+          -5.21,
+          3.12
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 19,
+        "up": 2
+      },
+      "continues": {
+        "down": 2,
+        "pair_resampling_95": [
+          -4.17,
+          4.17
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 20,
+        "up": 2
+      },
+      "correct": {
+        "down": 1,
+        "pair_resampling_95": [
+          -2.08,
+          6.25
+        ],
+        "pairs": 24,
+        "points": 2.08,
+        "ties": 20,
+        "up": 3
+      },
+      "id_next": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 23,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 2,
+        "pair_resampling_95": [
+          -4.17,
+          4.17
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 20,
+        "up": 2
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 23,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 3,
+        "pair_resampling_95": [
+          -5.21,
+          3.12
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 19,
+        "up": 2
+      },
+      "continues": {
+        "down": 2,
+        "pair_resampling_95": [
+          -4.17,
+          4.17
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 20,
+        "up": 2
+      },
+      "correct": {
+        "down": 1,
+        "pair_resampling_95": [
+          -2.08,
+          6.25
+        ],
+        "pairs": 24,
+        "points": 2.08,
+        "ties": 20,
+        "up": 3
+      },
+      "id_next": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 23,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 2,
+        "pair_resampling_95": [
+          -4.17,
+          4.17
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 20,
+        "up": 2
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 23,
+        "up": 0
+      }
+    }
+  },
+  "terra/original-restated": {
+    "full": {
+      "by25": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          5.21
+        ],
+        "pairs": 24,
+        "points": 2.08,
+        "ties": 22,
+        "up": 2
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          5.21
+        ],
+        "pairs": 24,
+        "points": 2.08,
+        "ties": 22,
+        "up": 2
+      },
+      "correct": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 22,
+        "up": 1
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          5.21
+        ],
+        "pairs": 24,
+        "points": 2.08,
+        "ties": 22,
+        "up": 2
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          5.21
+        ],
+        "pairs": 24,
+        "points": 2.08,
+        "ties": 22,
+        "up": 2
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          5.21
+        ],
+        "pairs": 24,
+        "points": 2.08,
+        "ties": 22,
+        "up": 2
+      },
+      "correct": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 22,
+        "up": 1
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          5.21
+        ],
+        "pairs": 24,
+        "points": 2.08,
+        "ties": 22,
+        "up": 2
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      }
+    }
+  },
+  "terra/original-reversed": {
+    "full": {
+      "by25": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 23,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 23,
+        "up": 1
+      },
+      "correct": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 23,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 23,
+        "up": 1
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 23,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 23,
+        "up": 1
+      },
+      "correct": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 23,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 23,
+        "up": 1
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      }
+    }
+  },
+  "terra/original-summary": {
+    "full": {
+      "by25": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          5.21
+        ],
+        "pairs": 24,
+        "points": 2.08,
+        "ties": 22,
+        "up": 2
+      },
+      "continues": {
+        "down": 1,
+        "pair_resampling_95": [
+          -2.08,
+          4.17
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 21,
+        "up": 2
+      },
+      "correct": {
+        "down": 1,
+        "pair_resampling_95": [
+          -2.08,
+          4.17
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 21,
+        "up": 2
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 1,
+        "pair_resampling_95": [
+          -2.08,
+          4.17
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 21,
+        "up": 2
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          5.21
+        ],
+        "pairs": 24,
+        "points": 2.08,
+        "ties": 22,
+        "up": 2
+      },
+      "continues": {
+        "down": 1,
+        "pair_resampling_95": [
+          -2.08,
+          4.17
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 21,
+        "up": 2
+      },
+      "correct": {
+        "down": 1,
+        "pair_resampling_95": [
+          -2.08,
+          4.17
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 21,
+        "up": 2
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 1,
+        "pair_resampling_95": [
+          -2.08,
+          4.17
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 21,
+        "up": 2
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      }
+    }
+  },
+  "terra/pi-first": {
+    "full": {
+      "by25": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 23,
+        "up": 0
+      },
+      "continues": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 23,
+        "up": 0
+      },
+      "correct": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 23,
+        "up": 0
+      },
+      "id_next": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 23,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 23,
+        "up": 0
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 23,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 23,
+        "up": 0
+      },
+      "continues": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 23,
+        "up": 0
+      },
+      "correct": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 23,
+        "up": 0
+      },
+      "id_next": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 23,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 23,
+        "up": 0
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 23,
+        "up": 0
+      }
+    }
+  },
+  "terra/surroundings": {
+    "full": {
+      "by25": {
+        "down": 2,
+        "pair_resampling_95": [
+          16.3,
+          34.24
+        ],
+        "pairs": 23,
+        "points": 25.0,
+        "ties": 2,
+        "up": 19
+      },
+      "continues": {
+        "down": 5,
+        "pair_resampling_95": [
+          -3.8,
+          4.35
+        ],
+        "pairs": 23,
+        "points": 0.0,
+        "ties": 15,
+        "up": 3
+      },
+      "correct": {
+        "down": 7,
+        "pair_resampling_95": [
+          -4.89,
+          4.35
+        ],
+        "pairs": 23,
+        "points": 0.0,
+        "ties": 9,
+        "up": 7
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 23,
+        "points": 0.0,
+        "ties": 23,
+        "up": 0
+      },
+      "only": {
+        "down": 1,
+        "pair_resampling_95": [
+          20.11,
+          41.85
+        ],
+        "pairs": 23,
+        "points": 30.43,
+        "ties": 5,
+        "up": 17
+      },
+      "opens": {
+        "down": 1,
+        "pair_resampling_95": [
+          20.11,
+          40.76
+        ],
+        "pairs": 23,
+        "points": 30.43,
+        "ties": 4,
+        "up": 18
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 2,
+        "pair_resampling_95": [
+          7.61,
+          23.37
+        ],
+        "pairs": 23,
+        "points": 15.22,
+        "ties": 8,
+        "up": 13
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 2,
+        "pair_resampling_95": [
+          16.3,
+          34.24
+        ],
+        "pairs": 23,
+        "points": 25.0,
+        "ties": 2,
+        "up": 19
+      },
+      "continues": {
+        "down": 5,
+        "pair_resampling_95": [
+          -3.8,
+          4.35
+        ],
+        "pairs": 23,
+        "points": 0.0,
+        "ties": 15,
+        "up": 3
+      },
+      "correct": {
+        "down": 7,
+        "pair_resampling_95": [
+          -4.89,
+          4.35
+        ],
+        "pairs": 23,
+        "points": 0.0,
+        "ties": 9,
+        "up": 7
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 23,
+        "points": 0.0,
+        "ties": 23,
+        "up": 0
+      },
+      "only": {
+        "down": 1,
+        "pair_resampling_95": [
+          20.11,
+          41.85
+        ],
+        "pairs": 23,
+        "points": 30.43,
+        "ties": 5,
+        "up": 17
+      },
+      "opens": {
+        "down": 1,
+        "pair_resampling_95": [
+          20.11,
+          40.76
+        ],
+        "pairs": 23,
+        "points": 30.43,
+        "ties": 4,
+        "up": 18
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 2,
+        "pair_resampling_95": [
+          7.61,
+          23.37
+        ],
+        "pairs": 23,
+        "points": 15.22,
+        "ties": 8,
+        "up": 13
+      }
+    }
+  },
+  "terra/surroundings-fixed-O": {
+    "full": {
+      "by25": {
+        "down": 4,
+        "pair_resampling_95": [
+          10.87,
+          35.87
+        ],
+        "pairs": 23,
+        "points": 22.83,
+        "ties": 4,
+        "up": 15
+      },
+      "continues": {
+        "down": 3,
+        "pair_resampling_95": [
+          -6.52,
+          2.17
+        ],
+        "pairs": 23,
+        "points": -2.17,
+        "ties": 19,
+        "up": 1
+      },
+      "correct": {
+        "down": 4,
+        "pair_resampling_95": [
+          -5.43,
+          8.7
+        ],
+        "pairs": 23,
+        "points": 1.09,
+        "ties": 15,
+        "up": 4
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 23,
+        "points": 0.0,
+        "ties": 23,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          21.74,
+          46.74
+        ],
+        "pairs": 23,
+        "points": 33.7,
+        "ties": 8,
+        "up": 15
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          19.57,
+          44.57
+        ],
+        "pairs": 23,
+        "points": 31.52,
+        "ties": 8,
+        "up": 15
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          10.87,
+          28.26
+        ],
+        "pairs": 23,
+        "points": 19.57,
+        "ties": 12,
+        "up": 11
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 4,
+        "pair_resampling_95": [
+          10.87,
+          35.87
+        ],
+        "pairs": 23,
+        "points": 22.83,
+        "ties": 4,
+        "up": 15
+      },
+      "continues": {
+        "down": 3,
+        "pair_resampling_95": [
+          -6.52,
+          2.17
+        ],
+        "pairs": 23,
+        "points": -2.17,
+        "ties": 19,
+        "up": 1
+      },
+      "correct": {
+        "down": 4,
+        "pair_resampling_95": [
+          -5.43,
+          8.7
+        ],
+        "pairs": 23,
+        "points": 1.09,
+        "ties": 15,
+        "up": 4
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 23,
+        "points": 0.0,
+        "ties": 23,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          21.74,
+          46.74
+        ],
+        "pairs": 23,
+        "points": 33.7,
+        "ties": 8,
+        "up": 15
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          19.57,
+          44.57
+        ],
+        "pairs": 23,
+        "points": 31.52,
+        "ties": 8,
+        "up": 15
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          10.87,
+          28.26
+        ],
+        "pairs": 23,
+        "points": 19.57,
+        "ties": 12,
+        "up": 11
+      }
+    }
+  },
+  "terra/surroundings-fixed-P": {
+    "full": {
+      "by25": {
+        "down": 1,
+        "pair_resampling_95": [
+          17.39,
+          36.96
+        ],
+        "pairs": 23,
+        "points": 27.17,
+        "ties": 5,
+        "up": 17
+      },
+      "continues": {
+        "down": 3,
+        "pair_resampling_95": [
+          -4.35,
+          10.87
+        ],
+        "pairs": 23,
+        "points": 2.17,
+        "ties": 17,
+        "up": 3
+      },
+      "correct": {
+        "down": 6,
+        "pair_resampling_95": [
+          -7.61,
+          5.43
+        ],
+        "pairs": 23,
+        "points": -1.09,
+        "ties": 12,
+        "up": 5
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 23,
+        "points": 0.0,
+        "ties": 23,
+        "up": 0
+      },
+      "only": {
+        "down": 1,
+        "pair_resampling_95": [
+          16.3,
+          39.13
+        ],
+        "pairs": 23,
+        "points": 27.17,
+        "ties": 8,
+        "up": 14
+      },
+      "opens": {
+        "down": 1,
+        "pair_resampling_95": [
+          17.39,
+          41.3
+        ],
+        "pairs": 23,
+        "points": 29.35,
+        "ties": 7,
+        "up": 15
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 2,
+        "pair_resampling_95": [
+          1.09,
+          20.65
+        ],
+        "pairs": 23,
+        "points": 10.87,
+        "ties": 14,
+        "up": 7
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 1,
+        "pair_resampling_95": [
+          17.39,
+          36.96
+        ],
+        "pairs": 23,
+        "points": 27.17,
+        "ties": 5,
+        "up": 17
+      },
+      "continues": {
+        "down": 3,
+        "pair_resampling_95": [
+          -4.35,
+          10.87
+        ],
+        "pairs": 23,
+        "points": 2.17,
+        "ties": 17,
+        "up": 3
+      },
+      "correct": {
+        "down": 6,
+        "pair_resampling_95": [
+          -7.61,
+          5.43
+        ],
+        "pairs": 23,
+        "points": -1.09,
+        "ties": 12,
+        "up": 5
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 23,
+        "points": 0.0,
+        "ties": 23,
+        "up": 0
+      },
+      "only": {
+        "down": 1,
+        "pair_resampling_95": [
+          16.3,
+          39.13
+        ],
+        "pairs": 23,
+        "points": 27.17,
+        "ties": 8,
+        "up": 14
+      },
+      "opens": {
+        "down": 1,
+        "pair_resampling_95": [
+          17.39,
+          41.3
+        ],
+        "pairs": 23,
+        "points": 29.35,
+        "ties": 7,
+        "up": 15
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 2,
+        "pair_resampling_95": [
+          1.09,
+          20.65
+        ],
+        "pairs": 23,
+        "points": 10.87,
+        "ties": 14,
+        "up": 7
+      }
+    }
+  },
+  "transfer/gemini/gemini": {
+    "full": {
+      "by25": {
+        "down": 2,
+        "pair_resampling_95": [
+          -4.17,
+          2.08
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 21,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 2,
+        "pair_resampling_95": [
+          -4.17,
+          2.08
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 21,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      }
+    }
+  },
+  "transfer/gemini/haiku": {
+    "full": {
+      "by25": {
+        "down": 6,
+        "pair_resampling_95": [
+          -13.54,
+          3.12
+        ],
+        "pairs": 24,
+        "points": -5.21,
+        "ties": 16,
+        "up": 2
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 23,
+        "up": 1
+      },
+      "correct": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 23,
+        "up": 1
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 23,
+        "up": 1
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 23,
+        "up": 1
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 6,
+        "pair_resampling_95": [
+          -13.54,
+          3.12
+        ],
+        "pairs": 24,
+        "points": -5.21,
+        "ties": 16,
+        "up": 2
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 23,
+        "up": 1
+      },
+      "correct": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 23,
+        "up": 1
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 23,
+        "up": 1
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 23,
+        "up": 1
+      }
+    }
+  },
+  "transfer/gemini/mini": {
+    "full": {
+      "by25": {
+        "down": 10,
+        "pair_resampling_95": [
+          -22.92,
+          -7.29
+        ],
+        "pairs": 24,
+        "points": -14.58,
+        "ties": 14,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 8,
+        "pair_resampling_95": [
+          -25.0,
+          -7.81
+        ],
+        "pairs": 16,
+        "points": -15.62,
+        "ties": 8,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 16,
+        "points": 0.0,
+        "ties": 16,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 16,
+        "points": 0.0,
+        "ties": 16,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 16,
+        "points": 0.0,
+        "ties": 16,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 16,
+        "points": 0.0,
+        "ties": 16,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 16,
+        "points": 0.0,
+        "ties": 16,
+        "up": 0
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        13,
+        14,
+        15,
+        16,
+        18,
+        20,
+        22,
+        24
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 16,
+        "points": 0.0,
+        "ties": 16,
+        "up": 0
+      }
+    }
+  },
+  "transfer/gemini/sonnet": {
+    "full": {
+      "by25": {
+        "down": 7,
+        "pair_resampling_95": [
+          -7.29,
+          18.75
+        ],
+        "pairs": 24,
+        "points": 6.25,
+        "ties": 3,
+        "up": 14
+      },
+      "continues": {
+        "down": 4,
+        "pair_resampling_95": [
+          -12.5,
+          1.04
+        ],
+        "pairs": 24,
+        "points": -5.21,
+        "ties": 19,
+        "up": 1
+      },
+      "correct": {
+        "down": 1,
+        "pair_resampling_95": [
+          -2.08,
+          6.25
+        ],
+        "pairs": 24,
+        "points": 2.08,
+        "ties": 20,
+        "up": 3
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 23,
+        "up": 1
+      },
+      "opens": {
+        "down": 4,
+        "pair_resampling_95": [
+          -11.46,
+          2.08
+        ],
+        "pairs": 24,
+        "points": -4.17,
+        "ties": 18,
+        "up": 2
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 2,
+        "pair_resampling_95": [
+          -9.38,
+          4.17
+        ],
+        "pairs": 24,
+        "points": -2.08,
+        "ties": 20,
+        "up": 2
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 7,
+        "pair_resampling_95": [
+          -7.29,
+          18.75
+        ],
+        "pairs": 24,
+        "points": 6.25,
+        "ties": 3,
+        "up": 14
+      },
+      "continues": {
+        "down": 4,
+        "pair_resampling_95": [
+          -12.5,
+          1.04
+        ],
+        "pairs": 24,
+        "points": -5.21,
+        "ties": 19,
+        "up": 1
+      },
+      "correct": {
+        "down": 1,
+        "pair_resampling_95": [
+          -2.08,
+          6.25
+        ],
+        "pairs": 24,
+        "points": 2.08,
+        "ties": 20,
+        "up": 3
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 23,
+        "up": 1
+      },
+      "opens": {
+        "down": 4,
+        "pair_resampling_95": [
+          -11.46,
+          2.08
+        ],
+        "pairs": 24,
+        "points": -4.17,
+        "ties": 18,
+        "up": 2
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 2,
+        "pair_resampling_95": [
+          -9.38,
+          4.17
+        ],
+        "pairs": 24,
+        "points": -2.08,
+        "ties": 20,
+        "up": 2
+      }
+    }
+  },
+  "transfer/gemini/terra": {
+    "full": {
+      "by25": {
+        "down": 2,
+        "pair_resampling_95": [
+          -4.17,
+          2.08
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 21,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          5.21
+        ],
+        "pairs": 24,
+        "points": 2.08,
+        "ties": 22,
+        "up": 2
+      },
+      "correct": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 22,
+        "up": 1
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          5.21
+        ],
+        "pairs": 24,
+        "points": 2.08,
+        "ties": 22,
+        "up": 2
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 23,
+        "up": 1
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 2,
+        "pair_resampling_95": [
+          -4.17,
+          2.08
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 21,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          5.21
+        ],
+        "pairs": 24,
+        "points": 2.08,
+        "ties": 22,
+        "up": 2
+      },
+      "correct": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 22,
+        "up": 1
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          5.21
+        ],
+        "pairs": 24,
+        "points": 2.08,
+        "ties": 22,
+        "up": 2
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 23,
+        "up": 1
+      }
+    }
+  },
+  "transfer/haiku/gemini": {
+    "full": {
+      "by25": {
+        "down": 10,
+        "pair_resampling_95": [
+          -25.0,
+          -7.29
+        ],
+        "pairs": 24,
+        "points": -15.62,
+        "ties": 13,
+        "up": 1
+      },
+      "continues": {
+        "down": 4,
+        "pair_resampling_95": [
+          -9.38,
+          5.21
+        ],
+        "pairs": 24,
+        "points": -2.08,
+        "ties": 18,
+        "up": 2
+      },
+      "correct": {
+        "down": 2,
+        "pair_resampling_95": [
+          -4.17,
+          4.17
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 20,
+        "up": 2
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 4,
+        "pair_resampling_95": [
+          -9.38,
+          5.21
+        ],
+        "pairs": 24,
+        "points": -2.08,
+        "ties": 18,
+        "up": 2
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 3,
+        "pair_resampling_95": [
+          -9.38,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -4.17,
+        "ties": 21,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 10,
+        "pair_resampling_95": [
+          -25.0,
+          -7.29
+        ],
+        "pairs": 24,
+        "points": -15.62,
+        "ties": 13,
+        "up": 1
+      },
+      "continues": {
+        "down": 4,
+        "pair_resampling_95": [
+          -9.38,
+          5.21
+        ],
+        "pairs": 24,
+        "points": -2.08,
+        "ties": 18,
+        "up": 2
+      },
+      "correct": {
+        "down": 2,
+        "pair_resampling_95": [
+          -4.17,
+          4.17
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 20,
+        "up": 2
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 4,
+        "pair_resampling_95": [
+          -9.38,
+          5.21
+        ],
+        "pairs": 24,
+        "points": -2.08,
+        "ties": 18,
+        "up": 2
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 3,
+        "pair_resampling_95": [
+          -9.38,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -4.17,
+        "ties": 21,
+        "up": 0
+      }
+    }
+  },
+  "transfer/haiku/haiku": {
+    "full": {
+      "by25": {
+        "down": 10,
+        "pair_resampling_95": [
+          -20.83,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -10.42,
+        "ties": 9,
+        "up": 5
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          6.25
+        ],
+        "pairs": 24,
+        "points": 2.08,
+        "ties": 23,
+        "up": 1
+      },
+      "correct": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          6.25
+        ],
+        "pairs": 24,
+        "points": 2.08,
+        "ties": 23,
+        "up": 1
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 10,
+        "pair_resampling_95": [
+          -20.83,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -10.42,
+        "ties": 9,
+        "up": 5
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          6.25
+        ],
+        "pairs": 24,
+        "points": 2.08,
+        "ties": 23,
+        "up": 1
+      },
+      "correct": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          6.25
+        ],
+        "pairs": 24,
+        "points": 2.08,
+        "ties": 23,
+        "up": 1
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      }
+    }
+  },
+  "transfer/haiku/mini": {
+    "full": {
+      "by25": {
+        "down": 4,
+        "pair_resampling_95": [
+          -12.5,
+          1.04
+        ],
+        "pairs": 24,
+        "points": -5.21,
+        "ties": 19,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 1,
+        "pair_resampling_95": [
+          -6.82,
+          6.82
+        ],
+        "pairs": 11,
+        "points": 0.0,
+        "ties": 9,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 11,
+        "points": 0.0,
+        "ties": 11,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 11,
+        "points": 0.0,
+        "ties": 11,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 11,
+        "points": 0.0,
+        "ties": 11,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 11,
+        "points": 0.0,
+        "ties": 11,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 11,
+        "points": 0.0,
+        "ties": 11,
+        "up": 0
+      },
+      "projects": [
+        3,
+        4,
+        6,
+        9,
+        13,
+        14,
+        16,
+        18,
+        21,
+        23,
+        24
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 11,
+        "points": 0.0,
+        "ties": 11,
+        "up": 0
+      }
+    }
+  },
+  "transfer/haiku/sonnet": {
+    "full": {
+      "by25": {
+        "down": 8,
+        "pair_resampling_95": [
+          -21.88,
+          -4.17
+        ],
+        "pairs": 24,
+        "points": -12.5,
+        "ties": 15,
+        "up": 1
+      },
+      "continues": {
+        "down": 8,
+        "pair_resampling_95": [
+          -17.71,
+          -1.04
+        ],
+        "pairs": 24,
+        "points": -9.38,
+        "ties": 15,
+        "up": 1
+      },
+      "correct": {
+        "down": 2,
+        "pair_resampling_95": [
+          -3.12,
+          7.29
+        ],
+        "pairs": 24,
+        "points": 2.08,
+        "ties": 18,
+        "up": 4
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 23,
+        "up": 0
+      },
+      "opens": {
+        "down": 9,
+        "pair_resampling_95": [
+          -18.75,
+          -1.04
+        ],
+        "pairs": 24,
+        "points": -10.42,
+        "ties": 14,
+        "up": 1
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 2,
+        "pair_resampling_95": [
+          -5.21,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -2.08,
+        "ties": 22,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 8,
+        "pair_resampling_95": [
+          -21.88,
+          -4.17
+        ],
+        "pairs": 24,
+        "points": -12.5,
+        "ties": 15,
+        "up": 1
+      },
+      "continues": {
+        "down": 8,
+        "pair_resampling_95": [
+          -17.71,
+          -1.04
+        ],
+        "pairs": 24,
+        "points": -9.38,
+        "ties": 15,
+        "up": 1
+      },
+      "correct": {
+        "down": 2,
+        "pair_resampling_95": [
+          -3.12,
+          7.29
+        ],
+        "pairs": 24,
+        "points": 2.08,
+        "ties": 18,
+        "up": 4
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 23,
+        "up": 0
+      },
+      "opens": {
+        "down": 9,
+        "pair_resampling_95": [
+          -18.75,
+          -1.04
+        ],
+        "pairs": 24,
+        "points": -10.42,
+        "ties": 14,
+        "up": 1
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 2,
+        "pair_resampling_95": [
+          -5.21,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -2.08,
+        "ties": 22,
+        "up": 0
+      }
+    }
+  },
+  "transfer/haiku/terra": {
+    "full": {
+      "by25": {
+        "down": 11,
+        "pair_resampling_95": [
+          -19.79,
+          1.04
+        ],
+        "pairs": 24,
+        "points": -9.38,
+        "ties": 9,
+        "up": 4
+      },
+      "continues": {
+        "down": 2,
+        "pair_resampling_95": [
+          -4.17,
+          13.54
+        ],
+        "pairs": 24,
+        "points": 4.17,
+        "ties": 18,
+        "up": 4
+      },
+      "correct": {
+        "down": 3,
+        "pair_resampling_95": [
+          -7.29,
+          5.21
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 18,
+        "up": 3
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 1,
+        "pair_resampling_95": [
+          -2.08,
+          9.38
+        ],
+        "pairs": 24,
+        "points": 3.12,
+        "ties": 21,
+        "up": 2
+      },
+      "opens": {
+        "down": 3,
+        "pair_resampling_95": [
+          -3.12,
+          17.71
+        ],
+        "pairs": 24,
+        "points": 7.29,
+        "ties": 15,
+        "up": 6
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 22,
+        "up": 1
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 11,
+        "pair_resampling_95": [
+          -19.79,
+          1.04
+        ],
+        "pairs": 24,
+        "points": -9.38,
+        "ties": 9,
+        "up": 4
+      },
+      "continues": {
+        "down": 2,
+        "pair_resampling_95": [
+          -4.17,
+          13.54
+        ],
+        "pairs": 24,
+        "points": 4.17,
+        "ties": 18,
+        "up": 4
+      },
+      "correct": {
+        "down": 3,
+        "pair_resampling_95": [
+          -7.29,
+          5.21
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 18,
+        "up": 3
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 1,
+        "pair_resampling_95": [
+          -2.08,
+          9.38
+        ],
+        "pairs": 24,
+        "points": 3.12,
+        "ties": 21,
+        "up": 2
+      },
+      "opens": {
+        "down": 3,
+        "pair_resampling_95": [
+          -3.12,
+          17.71
+        ],
+        "pairs": 24,
+        "points": 7.29,
+        "ties": 15,
+        "up": 6
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 22,
+        "up": 1
+      }
+    }
+  },
+  "transfer/mini/gemini": {
+    "full": {
+      "by25": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      }
+    }
+  },
+  "transfer/mini/haiku": {
+    "full": {
+      "by25": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 23,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 23,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      }
+    }
+  },
+  "transfer/mini/terra": {
+    "full": {
+      "by25": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 23,
+        "points": 0.0,
+        "ties": 23,
+        "up": 0
+      },
+      "continues": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.26,
+          0.0
+        ],
+        "pairs": 23,
+        "points": -1.09,
+        "ties": 22,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          3.26
+        ],
+        "pairs": 23,
+        "points": 1.09,
+        "ties": 22,
+        "up": 1
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 23,
+        "points": 0.0,
+        "ties": 23,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 23,
+        "points": 0.0,
+        "ties": 23,
+        "up": 0
+      },
+      "opens": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.26,
+          0.0
+        ],
+        "pairs": 23,
+        "points": -1.09,
+        "ties": 22,
+        "up": 0
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        25
+      ],
+      "strict": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.26,
+          0.0
+        ],
+        "pairs": 23,
+        "points": -1.09,
+        "ties": 22,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 23,
+        "points": 0.0,
+        "ties": 23,
+        "up": 0
+      },
+      "continues": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.26,
+          0.0
+        ],
+        "pairs": 23,
+        "points": -1.09,
+        "ties": 22,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          3.26
+        ],
+        "pairs": 23,
+        "points": 1.09,
+        "ties": 22,
+        "up": 1
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 23,
+        "points": 0.0,
+        "ties": 23,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 23,
+        "points": 0.0,
+        "ties": 23,
+        "up": 0
+      },
+      "opens": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.26,
+          0.0
+        ],
+        "pairs": 23,
+        "points": -1.09,
+        "ties": 22,
+        "up": 0
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        25
+      ],
+      "strict": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.26,
+          0.0
+        ],
+        "pairs": 23,
+        "points": -1.09,
+        "ties": 22,
+        "up": 0
+      }
+    }
+  },
+  "transfer/sonnet/gemini": {
+    "full": {
+      "by25": {
+        "down": 11,
+        "pair_resampling_95": [
+          -17.71,
+          -1.04
+        ],
+        "pairs": 24,
+        "points": -9.38,
+        "ties": 11,
+        "up": 2
+      },
+      "continues": {
+        "down": 1,
+        "pair_resampling_95": [
+          -2.08,
+          4.17
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 21,
+        "up": 2
+      },
+      "correct": {
+        "down": 6,
+        "pair_resampling_95": [
+          -7.29,
+          5.21
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 13,
+        "up": 5
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 9,
+        "pair_resampling_95": [
+          -17.71,
+          -3.12
+        ],
+        "pairs": 24,
+        "points": -10.42,
+        "ties": 14,
+        "up": 1
+      },
+      "opens": {
+        "down": 10,
+        "pair_resampling_95": [
+          -16.67,
+          -3.12
+        ],
+        "pairs": 24,
+        "points": -9.38,
+        "ties": 12,
+        "up": 2
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 6,
+        "pair_resampling_95": [
+          -12.5,
+          -1.04
+        ],
+        "pairs": 24,
+        "points": -6.25,
+        "ties": 17,
+        "up": 1
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 11,
+        "pair_resampling_95": [
+          -17.71,
+          -1.04
+        ],
+        "pairs": 24,
+        "points": -9.38,
+        "ties": 11,
+        "up": 2
+      },
+      "continues": {
+        "down": 1,
+        "pair_resampling_95": [
+          -2.08,
+          4.17
+        ],
+        "pairs": 24,
+        "points": 1.04,
+        "ties": 21,
+        "up": 2
+      },
+      "correct": {
+        "down": 6,
+        "pair_resampling_95": [
+          -7.29,
+          5.21
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 13,
+        "up": 5
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 9,
+        "pair_resampling_95": [
+          -17.71,
+          -3.12
+        ],
+        "pairs": 24,
+        "points": -10.42,
+        "ties": 14,
+        "up": 1
+      },
+      "opens": {
+        "down": 10,
+        "pair_resampling_95": [
+          -16.67,
+          -3.12
+        ],
+        "pairs": 24,
+        "points": -9.38,
+        "ties": 12,
+        "up": 2
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 6,
+        "pair_resampling_95": [
+          -12.5,
+          -1.04
+        ],
+        "pairs": 24,
+        "points": -6.25,
+        "ties": 17,
+        "up": 1
+      }
+    }
+  },
+  "transfer/sonnet/haiku": {
+    "full": {
+      "by25": {
+        "down": 12,
+        "pair_resampling_95": [
+          -22.92,
+          -3.12
+        ],
+        "pairs": 24,
+        "points": -12.5,
+        "ties": 8,
+        "up": 4
+      },
+      "continues": {
+        "down": 2,
+        "pair_resampling_95": [
+          -7.29,
+          2.08
+        ],
+        "pairs": 24,
+        "points": -2.08,
+        "ties": 21,
+        "up": 1
+      },
+      "correct": {
+        "down": 2,
+        "pair_resampling_95": [
+          -4.17,
+          4.17
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 20,
+        "up": 2
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          5.21
+        ],
+        "pairs": 24,
+        "points": 2.08,
+        "ties": 22,
+        "up": 2
+      },
+      "opens": {
+        "down": 2,
+        "pair_resampling_95": [
+          -6.25,
+          5.21
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 19,
+        "up": 3
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 12,
+        "pair_resampling_95": [
+          -22.92,
+          -3.12
+        ],
+        "pairs": 24,
+        "points": -12.5,
+        "ties": 8,
+        "up": 4
+      },
+      "continues": {
+        "down": 2,
+        "pair_resampling_95": [
+          -7.29,
+          2.08
+        ],
+        "pairs": 24,
+        "points": -2.08,
+        "ties": 21,
+        "up": 1
+      },
+      "correct": {
+        "down": 2,
+        "pair_resampling_95": [
+          -4.17,
+          4.17
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 20,
+        "up": 2
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          5.21
+        ],
+        "pairs": 24,
+        "points": 2.08,
+        "ties": 22,
+        "up": 2
+      },
+      "opens": {
+        "down": 2,
+        "pair_resampling_95": [
+          -6.25,
+          5.21
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 19,
+        "up": 3
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      }
+    }
+  },
+  "transfer/sonnet/terra": {
+    "full": {
+      "by25": {
+        "down": 22,
+        "pair_resampling_95": [
+          -61.46,
+          -39.58
+        ],
+        "pairs": 24,
+        "points": -51.04,
+        "ties": 1,
+        "up": 1
+      },
+      "continues": {
+        "down": 7,
+        "pair_resampling_95": [
+          -11.46,
+          -1.04
+        ],
+        "pairs": 24,
+        "points": -6.25,
+        "ties": 16,
+        "up": 1
+      },
+      "correct": {
+        "down": 8,
+        "pair_resampling_95": [
+          -13.54,
+          2.08
+        ],
+        "pairs": 24,
+        "points": -5.21,
+        "ties": 12,
+        "up": 4
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 10,
+        "pair_resampling_95": [
+          -30.21,
+          -5.21
+        ],
+        "pairs": 24,
+        "points": -17.71,
+        "ties": 12,
+        "up": 2
+      },
+      "opens": {
+        "down": 15,
+        "pair_resampling_95": [
+          -35.42,
+          -12.5
+        ],
+        "pairs": 24,
+        "points": -23.96,
+        "ties": 7,
+        "up": 2
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 6,
+        "pair_resampling_95": [
+          -13.54,
+          2.08
+        ],
+        "pairs": 24,
+        "points": -5.21,
+        "ties": 15,
+        "up": 3
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 22,
+        "pair_resampling_95": [
+          -61.46,
+          -39.58
+        ],
+        "pairs": 24,
+        "points": -51.04,
+        "ties": 1,
+        "up": 1
+      },
+      "continues": {
+        "down": 7,
+        "pair_resampling_95": [
+          -11.46,
+          -1.04
+        ],
+        "pairs": 24,
+        "points": -6.25,
+        "ties": 16,
+        "up": 1
+      },
+      "correct": {
+        "down": 8,
+        "pair_resampling_95": [
+          -13.54,
+          2.08
+        ],
+        "pairs": 24,
+        "points": -5.21,
+        "ties": 12,
+        "up": 4
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 10,
+        "pair_resampling_95": [
+          -30.21,
+          -5.21
+        ],
+        "pairs": 24,
+        "points": -17.71,
+        "ties": 12,
+        "up": 2
+      },
+      "opens": {
+        "down": 15,
+        "pair_resampling_95": [
+          -35.42,
+          -12.5
+        ],
+        "pairs": 24,
+        "points": -23.96,
+        "ties": 7,
+        "up": 2
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 6,
+        "pair_resampling_95": [
+          -13.54,
+          2.08
+        ],
+        "pairs": 24,
+        "points": -5.21,
+        "ties": 15,
+        "up": 3
+      }
+    }
+  },
+  "transfer/terra/gemini": {
+    "full": {
+      "by25": {
+        "down": 2,
+        "pair_resampling_95": [
+          -11.46,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -4.17,
+        "ties": 22,
+        "up": 0
+      },
+      "continues": {
+        "down": 3,
+        "pair_resampling_95": [
+          -6.25,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -3.12,
+        "ties": 21,
+        "up": 0
+      },
+      "correct": {
+        "down": 2,
+        "pair_resampling_95": [
+          -4.17,
+          5.21
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 21,
+        "up": 1
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 3,
+        "pair_resampling_95": [
+          -6.25,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -3.12,
+        "ties": 21,
+        "up": 0
+      },
+      "opens": {
+        "down": 4,
+        "pair_resampling_95": [
+          -12.5,
+          -1.04
+        ],
+        "pairs": 24,
+        "points": -6.25,
+        "ties": 20,
+        "up": 0
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 23,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 2,
+        "pair_resampling_95": [
+          -11.46,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -4.17,
+        "ties": 22,
+        "up": 0
+      },
+      "continues": {
+        "down": 3,
+        "pair_resampling_95": [
+          -6.25,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -3.12,
+        "ties": 21,
+        "up": 0
+      },
+      "correct": {
+        "down": 2,
+        "pair_resampling_95": [
+          -4.17,
+          5.21
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 21,
+        "up": 1
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 3,
+        "pair_resampling_95": [
+          -6.25,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -3.12,
+        "ties": 21,
+        "up": 0
+      },
+      "opens": {
+        "down": 4,
+        "pair_resampling_95": [
+          -12.5,
+          -1.04
+        ],
+        "pairs": 24,
+        "points": -6.25,
+        "ties": 20,
+        "up": 0
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 23,
+        "up": 0
+      }
+    }
+  },
+  "transfer/terra/haiku": {
+    "full": {
+      "by25": {
+        "down": 6,
+        "pair_resampling_95": [
+          -10.42,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -5.21,
+        "ties": 17,
+        "up": 1
+      },
+      "continues": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 22,
+        "up": 1
+      },
+      "correct": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 22,
+        "up": 1
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 22,
+        "up": 1
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 6,
+        "pair_resampling_95": [
+          -10.42,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -5.21,
+        "ties": 17,
+        "up": 1
+      },
+      "continues": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 22,
+        "up": 1
+      },
+      "correct": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 22,
+        "up": 1
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "opens": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 22,
+        "up": 1
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      }
+    }
+  },
+  "transfer/terra/mini": {
+    "full": {
+      "by25": {
+        "down": 17,
+        "pair_resampling_95": [
+          -48.96,
+          -23.96
+        ],
+        "pairs": 24,
+        "points": -36.46,
+        "ties": 6,
+        "up": 1
+      },
+      "continues": {
+        "down": 2,
+        "pair_resampling_95": [
+          -8.33,
+          0.0
+        ],
+        "pairs": 24,
+        "points": -3.12,
+        "ties": 22,
+        "up": 0
+      },
+      "correct": {
+        "down": 1,
+        "pair_resampling_95": [
+          -3.12,
+          3.12
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 22,
+        "up": 1
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 8,
+        "pair_resampling_95": [
+          -21.88,
+          -6.25
+        ],
+        "pairs": 24,
+        "points": -13.54,
+        "ties": 16,
+        "up": 0
+      },
+      "opens": {
+        "down": 9,
+        "pair_resampling_95": [
+          -26.04,
+          -8.33
+        ],
+        "pairs": 24,
+        "points": -16.67,
+        "ties": 15,
+        "up": 0
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 8,
+        "pair_resampling_95": [
+          -21.88,
+          -6.25
+        ],
+        "pairs": 24,
+        "points": -13.54,
+        "ties": 16,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 4,
+        "pairs": 6,
+        "points": -20.83,
+        "ties": 1,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 6,
+        "points": 0.0,
+        "ties": 6,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 6,
+        "points": 0.0,
+        "ties": 6,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 6,
+        "points": 0.0,
+        "ties": 6,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 6,
+        "points": 0.0,
+        "ties": 6,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 6,
+        "points": 0.0,
+        "ties": 6,
+        "up": 0
+      },
+      "projects": [
+        3,
+        6,
+        14,
+        16,
+        18,
+        23
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 6,
+        "points": 0.0,
+        "ties": 6,
+        "up": 0
+      }
+    }
+  },
+  "transfer/terra/sonnet": {
+    "full": {
+      "by25": {
+        "down": 17,
+        "pair_resampling_95": [
+          -43.75,
+          -19.79
+        ],
+        "pairs": 24,
+        "points": -31.25,
+        "ties": 6,
+        "up": 1
+      },
+      "continues": {
+        "down": 6,
+        "pair_resampling_95": [
+          -13.54,
+          -2.08
+        ],
+        "pairs": 24,
+        "points": -7.29,
+        "ties": 18,
+        "up": 0
+      },
+      "correct": {
+        "down": 5,
+        "pair_resampling_95": [
+          -7.29,
+          5.21
+        ],
+        "pairs": 24,
+        "points": -1.04,
+        "ties": 15,
+        "up": 4
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 24,
+        "points": 0.0,
+        "ties": 24,
+        "up": 0
+      },
+      "only": {
+        "down": 9,
+        "pair_resampling_95": [
+          -27.08,
+          -7.29
+        ],
+        "pairs": 24,
+        "points": -16.67,
+        "ties": 15,
+        "up": 0
+      },
+      "opens": {
+        "down": 12,
+        "pair_resampling_95": [
+          -35.42,
+          -12.5
+        ],
+        "pairs": 24,
+        "points": -23.96,
+        "ties": 12,
+        "up": 0
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "strict": {
+        "down": 11,
+        "pair_resampling_95": [
+          -31.25,
+          -10.42
+        ],
+        "pairs": 24,
+        "points": -20.83,
+        "ties": 13,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 7,
+        "pair_resampling_95": [
+          -31.82,
+          -9.09
+        ],
+        "pairs": 11,
+        "points": -20.45,
+        "ties": 4,
+        "up": 0
+      },
+      "continues": {
+        "down": 3,
+        "pair_resampling_95": [
+          -13.64,
+          0.0
+        ],
+        "pairs": 11,
+        "points": -6.82,
+        "ties": 8,
+        "up": 0
+      },
+      "correct": {
+        "down": 2,
+        "pair_resampling_95": [
+          -9.09,
+          9.09
+        ],
+        "pairs": 11,
+        "points": 0.0,
+        "ties": 7,
+        "up": 2
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 11,
+        "points": 0.0,
+        "ties": 11,
+        "up": 0
+      },
+      "only": {
+        "down": 3,
+        "pair_resampling_95": [
+          -13.64,
+          0.0
+        ],
+        "pairs": 11,
+        "points": -6.82,
+        "ties": 8,
+        "up": 0
+      },
+      "opens": {
+        "down": 5,
+        "pair_resampling_95": [
+          -22.73,
+          -4.55
+        ],
+        "pairs": 11,
+        "points": -13.64,
+        "ties": 6,
+        "up": 0
+      },
+      "projects": [
+        2,
+        3,
+        7,
+        9,
+        12,
+        13,
+        16,
+        20,
+        22,
+        23,
+        25
+      ],
+      "strict": {
+        "down": 4,
+        "pair_resampling_95": [
+          -22.73,
+          -2.27
+        ],
+        "pairs": 11,
+        "points": -11.36,
+        "ties": 7,
+        "up": 0
+      }
+    }
+  },
+  "transfer/terra/terra": {
+    "full": {
+      "by25": {
+        "down": 9,
+        "pair_resampling_95": [
+          -32.61,
+          -7.61
+        ],
+        "pairs": 23,
+        "points": -19.57,
+        "ties": 13,
+        "up": 1
+      },
+      "continues": {
+        "down": 5,
+        "pair_resampling_95": [
+          -17.39,
+          1.09
+        ],
+        "pairs": 23,
+        "points": -7.61,
+        "ties": 16,
+        "up": 2
+      },
+      "correct": {
+        "down": 4,
+        "pair_resampling_95": [
+          -7.61,
+          3.26
+        ],
+        "pairs": 23,
+        "points": -2.17,
+        "ties": 17,
+        "up": 2
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 23,
+        "points": 0.0,
+        "ties": 23,
+        "up": 0
+      },
+      "only": {
+        "down": 6,
+        "pair_resampling_95": [
+          -17.39,
+          -3.26
+        ],
+        "pairs": 23,
+        "points": -9.78,
+        "ties": 17,
+        "up": 0
+      },
+      "opens": {
+        "down": 8,
+        "pair_resampling_95": [
+          -31.52,
+          -4.35
+        ],
+        "pairs": 23,
+        "points": -17.39,
+        "ties": 13,
+        "up": 2
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        25
+      ],
+      "strict": {
+        "down": 5,
+        "pair_resampling_95": [
+          -22.83,
+          -1.09
+        ],
+        "pairs": 23,
+        "points": -10.87,
+        "ties": 17,
+        "up": 1
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 9,
+        "pair_resampling_95": [
+          -32.61,
+          -7.61
+        ],
+        "pairs": 23,
+        "points": -19.57,
+        "ties": 13,
+        "up": 1
+      },
+      "continues": {
+        "down": 5,
+        "pair_resampling_95": [
+          -17.39,
+          1.09
+        ],
+        "pairs": 23,
+        "points": -7.61,
+        "ties": 16,
+        "up": 2
+      },
+      "correct": {
+        "down": 4,
+        "pair_resampling_95": [
+          -7.61,
+          3.26
+        ],
+        "pairs": 23,
+        "points": -2.17,
+        "ties": 17,
+        "up": 2
+      },
+      "id_next": {
+        "down": 0,
+        "pair_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 23,
+        "points": 0.0,
+        "ties": 23,
+        "up": 0
+      },
+      "only": {
+        "down": 6,
+        "pair_resampling_95": [
+          -17.39,
+          -3.26
+        ],
+        "pairs": 23,
+        "points": -9.78,
+        "ties": 17,
+        "up": 0
+      },
+      "opens": {
+        "down": 8,
+        "pair_resampling_95": [
+          -31.52,
+          -4.35
+        ],
+        "pairs": 23,
+        "points": -17.39,
+        "ties": 13,
+        "up": 2
+      },
+      "projects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        25
+      ],
+      "strict": {
+        "down": 5,
+        "pair_resampling_95": [
+          -22.83,
+          -1.09
+        ],
+        "pairs": 23,
+        "points": -10.87,
+        "ties": 17,
+        "up": 1
+      }
+    }
+  }
+}

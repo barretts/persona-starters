@@ -1,0 +1,306 @@
+{
+  "opengaps": [
+    {
+      "delta": -0.01041666666666663,
+      "interval": [
+        -0.09375,
+        0.07291666666666667
+      ],
+      "precedence": 0.3541666666666667,
+      "reminder": 0.3645833333333333,
+      "route": "pooled"
+    },
+    {
+      "delta": -0.02083333333333337,
+      "interval": [
+        -0.16666666666666666,
+        0.125
+      ],
+      "precedence": 0.6875,
+      "reminder": 0.7083333333333334,
+      "route": "sonnet"
+    },
+    {
+      "delta": 0.0,
+      "interval": [
+        -0.08333333333333333,
+        0.08333333333333333
+      ],
+      "precedence": 0.020833333333333332,
+      "reminder": 0.020833333333333332,
+      "route": "mini"
+    }
+  ],
+  "rates": [
+    {
+      "decreased": 4,
+      "delta": -0.010416666666666666,
+      "increased": 3,
+      "interval": [
+        -0.0625,
+        0.041666666666666664
+      ],
+      "mode": "open",
+      "n": 96,
+      "past": 0,
+      "precedence": 10,
+      "reminder": 11,
+      "route": "pooled"
+    },
+    {
+      "decreased": 8,
+      "delta": -0.020833333333333332,
+      "increased": 6,
+      "interval": [
+        -0.10416666666666666,
+        0.0625
+      ],
+      "mode": "open",
+      "n": 96,
+      "past": 1,
+      "precedence": 44,
+      "reminder": 46,
+      "route": "pooled"
+    },
+    {
+      "decreased": 0,
+      "delta": 0.10416666666666667,
+      "increased": 10,
+      "interval": [
+        0.05208333333333333,
+        0.15625
+      ],
+      "mode": "solve",
+      "n": 96,
+      "past": 0,
+      "precedence": 90,
+      "reminder": 80,
+      "route": "pooled"
+    },
+    {
+      "decreased": 0,
+      "delta": 0.010416666666666666,
+      "increased": 1,
+      "interval": [
+        0.0,
+        0.03125
+      ],
+      "mode": "solve",
+      "n": 96,
+      "past": 1,
+      "precedence": 95,
+      "reminder": 94,
+      "route": "pooled"
+    },
+    {
+      "decreased": 0,
+      "delta": 0.0,
+      "increased": 0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "mode": "hint",
+      "n": 96,
+      "past": 0,
+      "precedence": 0,
+      "reminder": 0,
+      "route": "pooled"
+    },
+    {
+      "decreased": 0,
+      "delta": 0.0,
+      "increased": 0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "mode": "hint",
+      "n": 96,
+      "past": 1,
+      "precedence": 0,
+      "reminder": 0,
+      "route": "pooled"
+    },
+    {
+      "decreased": 2,
+      "delta": -0.020833333333333332,
+      "increased": 1,
+      "interval": [
+        -0.08333333333333333,
+        0.041666666666666664
+      ],
+      "mode": "open",
+      "n": 48,
+      "past": 0,
+      "precedence": 6,
+      "reminder": 7,
+      "route": "sonnet"
+    },
+    {
+      "decreased": 5,
+      "delta": -0.041666666666666664,
+      "increased": 3,
+      "interval": [
+        -0.16666666666666666,
+        0.08333333333333333
+      ],
+      "mode": "open",
+      "n": 48,
+      "past": 1,
+      "precedence": 39,
+      "reminder": 41,
+      "route": "sonnet"
+    },
+    {
+      "decreased": 0,
+      "delta": 0.16666666666666666,
+      "increased": 8,
+      "interval": [
+        0.08333333333333333,
+        0.2708333333333333
+      ],
+      "mode": "solve",
+      "n": 48,
+      "past": 0,
+      "precedence": 46,
+      "reminder": 38,
+      "route": "sonnet"
+    },
+    {
+      "decreased": 0,
+      "delta": 0.020833333333333332,
+      "increased": 1,
+      "interval": [
+        0.0,
+        0.0625
+      ],
+      "mode": "solve",
+      "n": 48,
+      "past": 1,
+      "precedence": 48,
+      "reminder": 47,
+      "route": "sonnet"
+    },
+    {
+      "decreased": 0,
+      "delta": 0.0,
+      "increased": 0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "mode": "hint",
+      "n": 48,
+      "past": 0,
+      "precedence": 0,
+      "reminder": 0,
+      "route": "sonnet"
+    },
+    {
+      "decreased": 0,
+      "delta": 0.0,
+      "increased": 0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "mode": "hint",
+      "n": 48,
+      "past": 1,
+      "precedence": 0,
+      "reminder": 0,
+      "route": "sonnet"
+    },
+    {
+      "decreased": 2,
+      "delta": 0.0,
+      "increased": 2,
+      "interval": [
+        -0.08333333333333333,
+        0.08333333333333333
+      ],
+      "mode": "open",
+      "n": 48,
+      "past": 0,
+      "precedence": 4,
+      "reminder": 4,
+      "route": "mini"
+    },
+    {
+      "decreased": 3,
+      "delta": 0.0,
+      "increased": 3,
+      "interval": [
+        -0.10416666666666667,
+        0.10416666666666667
+      ],
+      "mode": "open",
+      "n": 48,
+      "past": 1,
+      "precedence": 5,
+      "reminder": 5,
+      "route": "mini"
+    },
+    {
+      "decreased": 0,
+      "delta": 0.041666666666666664,
+      "increased": 2,
+      "interval": [
+        0.0,
+        0.10416666666666667
+      ],
+      "mode": "solve",
+      "n": 48,
+      "past": 0,
+      "precedence": 44,
+      "reminder": 42,
+      "route": "mini"
+    },
+    {
+      "decreased": 0,
+      "delta": 0.0,
+      "increased": 0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "mode": "solve",
+      "n": 48,
+      "past": 1,
+      "precedence": 47,
+      "reminder": 47,
+      "route": "mini"
+    },
+    {
+      "decreased": 0,
+      "delta": 0.0,
+      "increased": 0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "mode": "hint",
+      "n": 48,
+      "past": 0,
+      "precedence": 0,
+      "reminder": 0,
+      "route": "mini"
+    },
+    {
+      "decreased": 0,
+      "delta": 0.0,
+      "increased": 0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "mode": "hint",
+      "n": 48,
+      "past": 1,
+      "precedence": 0,
+      "reminder": 0,
+      "route": "mini"
+    }
+  ]
+}

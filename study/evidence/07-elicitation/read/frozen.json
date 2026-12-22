@@ -1,0 +1,20 @@
+{
+  "code": {
+    "batch.py": "925cb7c4af90e55ae0c1cac0d9b9fe0d5d114626a5d76a1e68c89a9bc9d47a23",
+    "client.mjs": "410f4f499b741bc60e5da27d1188c4f579a3c597efa4a13d8024dcd6a040dc9b",
+    "design.py": "d1367ae995764ecd0dda163a5c1ace4006b2c3dee0709e3c1a77f65d58365aa5",
+    "elicitation.py": "739991bc6f7f9becdc7abea9f9d83fab928ce37d7f426575ac246760996c4e10",
+    "materials.py": "fdc0a697307a2fcbd623217a7c8d7d82280e6d0440b5ee4243ecad19175ec5ea",
+    "protocol/elicitation.md": "37cac0df99b39eab2a5d7058adc60732d478187ac678041edeb09d93c729d811",
+    "protocol/randomization.json": "c559f4e3fe103727a666c0ea5bd6d57284bdc522db646bc55e0299a2dfdbdbd1",
+    "score.py": "04d5acee0d15f96552aac47d769c27949828a5b979a2dc2dea314324a65de526"
+  },
+  "files": {
+    "plan.jsonl": "ff342f2f89d51ab0ec6a0a06e5327b4eb62f0b6595ebad04efbbf850c0c80af9"
+  },
+  "kind": "frozen",
+  "main_result_digest": "62d003b7839cfa84bb2fdbe971c9234c8e12a7b7d8478a5a99523629532612da",
+  "n": 2304,
+  "status": "post-primary diagnostic",
+  "time_utc": "2026-12-19T10:37:15.210+00:00"
+}

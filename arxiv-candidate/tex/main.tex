@@ -1,0 +1,87 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[left=1.02in,right=1.02in,top=1in,bottom=1in,headheight=19pt,headsep=15pt,footskip=29pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,amsmath,booktabs,tabularx,graphicx,xcolor,fancyhdr}
+\usepackage[authoryear,round]{natbib}
+\usepackage[hyphens]{url}
+\usepackage[hidelinks]{hyperref}
+\definecolor{ink}{HTML}{18354A}
+\definecolor{slate}{HTML}{435C6C}
+\definecolor{sea}{HTML}{00685F}
+\definecolor{ruleline}{HTML}{C4D5D9}
+\title{A Considerable Resemblance: How~Summaries and Handoffs Shape Question Placement in AI Replies}
+\author{}
+\date{}
+\hypersetup{pdftitle={A Considerable Resemblance: How Summaries and Handoffs Shape Question Placement in AI Replies},pdfsubject={Conversation compaction and model-written handoffs},pdfkeywords={language models, conversational agents, question placement, context compaction, handoffs}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{slate}A CONSIDERABLE RESEMBLANCE}
+\fancyhead[R]{\sffamily\footnotesize\color{slate}QUESTION PLACEMENT IN AI REPLIES}
+\fancyfoot[C]{\sffamily\small\color{slate}\thepage}
+\renewcommand{\headrulewidth}{.4pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus .8pt minus .5pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\intextsep}{13pt plus 1pt minus 2pt}
+\setlength{\textfloatsep}{15pt plus 1pt minus 3pt}
+\setlength{\abovecaptionskip}{6pt}
+\setlength{\belowcaptionskip}{2pt}
+\setcounter{topnumber}{3}
+\renewcommand{\topfraction}{.93}
+\renewcommand{\bottomfraction}{.85}
+\renewcommand{\textfraction}{.08}
+\renewcommand{\arraystretch}{1.12}
+\clubpenalty=7000
+\widowpenalty=7000
+\raggedbottom
+\urlstyle{same}
+\newcommand{\sublabel}[1]{\textbf{#1}\enspace}
+\newcommand{\quoteitem}[2]{\par\begingroup\leftskip=14pt\rightskip=9pt\relax\small\textcolor{sea}{\sffamily\bfseries #1}\quad #2\par\endgroup}
+\makeatletter
+\renewcommand{\@maketitle}{%
+  \begingroup
+  \centering
+  {\color{ink}\fontsize{21}{25}\selectfont\bfseries\@title\par}
+  {\large\begin{tabular}[t]{@{}c@{}}\@author\end{tabular}\par}
+  \endgroup
+}
+\renewenvironment{abstract}{\par\small\noindent{\color{sea}\sffamily\bfseries Abstract}\quad\ignorespaces}{\par\medskip\hrule height .45pt\relax}
+\renewcommand{\section}{\@startsection{section}{1}{0pt}{12pt plus 2pt minus 2pt}{4pt plus 1pt}{\normalfont\Large\bfseries\color{ink}}}
+\renewcommand{\subsection}{\@startsection{subsection}{2}{0pt}{8pt plus 2pt minus 1pt}{3pt plus 1pt}{\normalfont\large\bfseries\color{ink}}}
+\makeatother
+\input{values}
+\begin{document}
+\maketitle
+\begin{abstract}
+\input{abstract}
+\end{abstract}
+
+\input{opening}
+\clearpage
+\input{design}
+\clearpage
+\input{timing-study}
+\input{handoff-study}
+\clearpage
+\input{handoff-position}
+\clearpage
+\input{recognition}
+\clearpage
+\input{interpretation}
+\clearpage
+\appendix
+\input{handoff-checks}
+\clearpage
+\input{protocol}
+\input{additional}
+\input{earlier}
+\input{record}
+\clearpage
+\begingroup
+\small
+\setlength{\bibsep}{5pt}
+\bibliographystyle{plainnat}
+\bibliography{references}
+\endgroup
+\end{document}

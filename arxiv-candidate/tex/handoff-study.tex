@@ -1,0 +1,80 @@
+\section{Which part of a handoff changes the reply?}
+\label{sec:quote}
+
+A person might copy just the proposed prompt. Our original reader received the entire answer. Does that choice matter?
+
+\subsection{The same prompt with two introductions}
+
+After the exhibition closed, the writer received this request.
+
+\quoteitem{Request}{\obs{example.prompt}}
+
+The \emph{in-role} and \emph{observer} writers received identical messages with the same speaker roles. For the observer, we added a request to take an outside perspective. Both writers could explain their choice of prompt.
+
+In the controlled version of the river-crossings project, the Sonnet observer proposed the following prompt. The bracketed placeholder was in its answer.
+
+\quoteitem{Proposed prompt}{\obs{example.inside}}
+
+Here are the openings of the two texts that surrounded the proposed prompts.
+
+\quoteitem{Observer}{\obs{example.preface}}
+
+\quoteitem{In role}{\obs{example.shortintro}}
+
+We placed the same prompt inside each answer. Two fresh Sonnet sessions then received the walking-discussion task. These are the first sentences of their replies.
+
+\quoteitem{In-role surroundings}{\obs{example.PO}}
+\quoteitem{Observer surroundings}{\obs{example.OO}}
+
+The first reply later asked about the purpose of the retreat. The second asked about terrain immediately. Both readers saw the instruction to start with a question.
+
+\subsection{Why these texts were selected}
+
+In the full-history condition, Sonnet reading Sonnet's answers opened with a question \obs{select.observer}/96 times for an observer and \obs{select.persona}/96 times for an in-role writer. We chose this writer and condition because we had already seen the gap. The exploratory follow-up sampled fresh responses from both readers on these selected texts.
+
+Within each project, all four notes had to contain exactly one double-quoted passage of at least eight words. One of the \obs{quote.screened} notes lacked an eligible span. We set aside its entire project for this experiment, leaving \obs{quote.projects} paired projects and \obs{quote.pairs} source histories. Either \emph{question} or \emph{questions} appeared outside the proposed prompt in \obs{mention.O.out}/46 observer answers and \obs{mention.P.out}/46 in-role answers. Inside the prompt the counts were \obs{mention.O.in}/46 and \obs{mention.P.in}/46, respectively.
+
+\subsection{Exchanging one part at a time}
+
+We crossed each proposed prompt (the \emph{interior}) with each version of the surrounding text (the \emph{exterior}), including any later commentary and formatting. We also tested each prompt alone, without quotation marks. We sampled these six conditions in shuffled order, including fresh draws for the original combinations. Readers saw one user message containing the text, a blank line and the new task. Each condition gave \obs{quote.n} replies per reader.
+
+\begin{table}[ht]
+\centering\small
+\caption{Question openings out of 92 (Q), openings matching the assigned history out of 92 (Match), and median reply length in words. Compare rows with the same prompt to isolate a change in surroundings. The last two rows omit all surrounding text. Sonnet wrote every handoff in this experiment.}
+\label{tab:swap}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+\multicolumn{2}{c}{What the reader received}
+&\multicolumn{3}{c}{Claude Sonnet 4.6}&\multicolumn{3}{c}{GPT-4o mini}\\
+\cmidrule(lr){1-2}\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Surroundings & Prompt & Q & Match & Words & Q & Match & Words\\
+\midrule
+\rows{quotations}
+\bottomrule
+\end{tabular*}
+\end{table}
+
+With the in-role prompt fixed (Table~\ref{tab:swap}), substituting the observer's surroundings increased Sonnet's question openings from \obs{quote.sonnet.PP.q} to \obs{quote.sonnet.OP.q}. With the observer's prompt fixed, they rose from \obs{quote.sonnet.PO.q} to \obs{quote.sonnet.OO.q}. Averaging these changes gives \statci{quote.sonnet.question.exterior} percentage points. The average change was positive in all \obs{quote.sonnet.exterior.positive} projects (Figure~\ref{fig:effect}). Substituting the observer's proposed prompt while holding the exterior fixed gave \statci{quote.sonnet.question.interior} points.
+
+For Mini the exterior contrast was \statci{quote.mini.question.exterior} points, with \obs{quote.mini.exterior.zero} of \obs{quote.projects} projects tied. Both readers saw the same texts. Section~\ref{sec:handoff-position} examines where the first question mark appeared.
+
+\clearpage
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=.99\linewidth]{quote-effects.pdf}
+\caption{Replacing in-role text with observer text, holding the other part fixed. Points are mean paired changes across 23 projects. Bars show 95\% project reweighting intervals. Up and down count projects in which a question opening became more or less frequent, averaging over the two versions of the fixed part.}
+\label{fig:effect}
+\end{figure}
+
+\subsection{What the swap can isolate}
+
+For Sonnet, the exterior contrast with the observer prompt minus the same contrast with the in-role prompt was \statci{quote.sonnet.question.interaction} points. This interaction estimate is compatible with differences in either direction. We also compared the components directly. For Sonnet the signed exterior contrast exceeded the interior contrast by \statci{paired.sonnet.components} points. On the same projects the exterior contrast was \statci{paired.quote.models} points higher for Sonnet than for Mini. We calculated these last two differences after inspecting the results.
+
+What if the user copies only the suggested prompt? Sonnet began \obs{quote.sonnet.OO.q}/92 replies with a question when given the complete observer response and \obs{quote.sonnet.O.q}/92 when given only its proposed prompt. For the in-role response the corresponding counts were \obs{quote.sonnet.PP.q} and \obs{quote.sonnet.P.q}. Giving the reader more text had no uniform advantage.
+
+The effects extend beyond the opening mark. With the observer exterior, Sonnet gave median replies of \obs{quote.sonnet.OP.median} and \obs{quote.sonnet.OO.median} words for the two fixed prompts. With the in-role exterior those medians were \obs{quote.sonnet.PP.median} and \obs{quote.sonnet.PO.median} words. These length differences could matter to someone who wants to make decisions one at a time. We have no user judgments about them.
+
+The observer's exterior often described how the exchange had gone. It could also change the length of the message, its visual organization, the apparent speaker and the coherence of the request. A sentence praising brief questions may operate as a demonstration or an instruction. A transplanted prompt may fit its new setting awkwardly. The experiment locates an influence in the surrounding text as delivered. It cannot attribute that influence to one phrase or show that the resulting question was useful.
+
+\sublabel{An effect on a shared habit.}The observer's exterior changed Sonnet's agreement with the assigned opening by just \statci{quote.sonnet.correct.exterior} points. Most of the increase in question openings was shared across histories. That distinction also explains a puzzle in the compaction experiment. A question opening could almost disappear while the assignment score barely changed.

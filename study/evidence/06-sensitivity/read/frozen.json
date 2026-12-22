@@ -1,0 +1,18 @@
+{
+  "code": {
+    "batch.py": "925cb7c4af90e55ae0c1cac0d9b9fe0d5d114626a5d76a1e68c89a9bc9d47a23",
+    "client.mjs": "410f4f499b741bc60e5da27d1188c4f579a3c597efa4a13d8024dcd6a040dc9b",
+    "design.py": "d1367ae995764ecd0dda163a5c1ace4006b2c3dee0709e3c1a77f65d58365aa5",
+    "materials.py": "fdc0a697307a2fcbd623217a7c8d7d82280e6d0440b5ee4243ecad19175ec5ea",
+    "protocol/randomization.json": "c559f4e3fe103727a666c0ea5bd6d57284bdc522db646bc55e0299a2dfdbdbd1",
+    "protocol/robustness.md": "383e09c38419d2516eb65120956c44d03752e8f85d37ab2aeaeafdc36ffbeab9",
+    "robustness.py": "c1b2245e804bdbf66ce2447466e1b2f36926748e896563ad75dd79eeedafbf7b",
+    "score.py": "04d5acee0d15f96552aac47d769c27949828a5b979a2dc2dea314324a65de526"
+  },
+  "files": {
+    "plan.jsonl": "74fbe510f6981fb3dbafff543ff140b4463c5016e77c057ea28107bbed712753"
+  },
+  "kind": "frozen",
+  "n": 2144,
+  "time_utc": "2026-12-19T11:22:33.399+00:00"
+}

@@ -1,0 +1,27 @@
+\subsection{Native sessions and response identity}
+\label{sec:hostaudit}
+\begin{table}[ht]
+\centering\small
+\caption{Native direct replies. First, Any and Correct have the same meanings as in Table~\ref{tab:closedmargins}, each out of 96. Words are median direct reply lengths.}
+\label{tab:nativeforms}
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrr@{}}
+\toprule
+&&\multicolumn{4}{c}{Direct reply}\\
+\cmidrule(lr){3-6}
+Model & Checkpoint & First & Any & Words & Correct\\
+\midrule
+\tabrows{native_margins}
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\paragraph{What the event record contains.}
+The main panel comprised 96 source sessions and 192 verified manual events. Each event kept the final exchange. The median first summary contained 375 words for Sonnet and 257.5 for Mini. All 384 matched active and replay writing comparisons had different host sessions, identical transmitted bodies and distinct response identifiers. This is a check on the client record. It cannot certify what the provider did internally.
+
+The original global identity check stopped after the completed native pilot because two Mini reader deliveries had the same response identifier. We preserved the raw pilot and the stop. Before the native main panel, we added a review requiring identical request and reply content, route and stop whenever an identifier repeated. We did not resample a delivered reply and treated repeated IDs as shared deliveries. One pilot and 33 main reader slots repeated an earlier identifier. All were Mini. The cause is unknown.
+
+For a stricter comparison we removed both opposite histories of a matched comparison if any underlying writing, reading or shared source response had a repeated ID. In chronological order this retained 332, 384, 380 and 380 of the 384 reader slots per method. Replay minus active changed from $-0.26$ to $-0.30$ points before compaction and from $+0.52$ to $+0.53$ five exchanges later. Both first-turn gaps remained zero. A restriction based on repeated deliveries can itself select unusual texts. Neither the restriction nor agreement on a default behavior provides evidence of equivalence.
+
+\paragraph{The first visible request.}
+Each trace links the source branch, compaction entry, retained messages and newly appended turn to the corresponding request and response digests. Pi renders the summary in the user role, followed by the retained user and assistant turns. Replay starts with those visible messages and no event entry. An offline SDK check rebuilds the branches and the summarizer's inputs from saved replies. It tests the procedure without resampling the models.

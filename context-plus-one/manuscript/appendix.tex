@@ -1,0 +1,24 @@
+\section{Reproduction and scope}
+\label{sec:repro}
+\paragraph{Source and recipient.}
+In the original preference studies each main handoff is produced by appending a user request to a reconstructed dialogue, except in the observer condition. Each subsequent reader operates in a fresh text request. Handoffs are inserted at the beginning of the user message, under the same instructions as in control calls. The model does not see the name of the intervention, although the note may make its purpose apparent. The term \emph{writer} denotes the model receiving the text, and implies no enduring process. The prompts, role histories and sampling parameters are available in the accompanying study directory.
+
+\paragraph{Clocks and provenance.}
+A local generation plan and code digests precede each batch. Each record links the request digest to the route, returned model identifier, completion status, body digest, hashed provider identifiers and textual reply. Errors remain in their original time order. A retry follows an absent response, never a wrong choice. The local record can be checked for internal consistency and replayed without generation. Local hashes do not provide independent time attestation, and a new call to the same route need not reproduce a stored answer.
+
+\paragraph{Materials and attribution.}
+The fictional editorial, tutoring and exhibition materials were programmed for this study. The CUPID adaptation uses the public dataset by \citet{kim2025cupid}, distributed under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. The accompanying files record the source revision, selected histories, role serialization, candidate construction and lexical exclusions. The answer choices are drawn from the dataset's annotations. No actual collaborator's private letters, prior conversations, personal persona files or reactions serve as stimuli, labels, validation or empirical data. The browser instrument was checked with software fixtures only.
+
+\paragraph{Research process.}
+Generative AI assisted with research design, literature search, reading, software implementation, execution, analysis and drafting. The model routes evaluated are distinct from the research conversation. Scoring uses programmed labels and numeric tests. The present draft awaits human verification and authorship review before circulation. The author of the earlier semantic-indexing report participated in developing the present research question. 
+
+\input{record}
+
+\input{checks}
+
+\input{accounting}
+
+\input{closed-details}
+
+\clearpage
+\input{extension-record}

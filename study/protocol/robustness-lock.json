@@ -1,0 +1,8 @@
+{
+  "scope": "Before main reader calls",
+  "source": {
+    "protocol/robustness.md": "383e09c38419d2516eb65120956c44d03752e8f85d37ab2aeaeafdc36ffbeab9",
+    "robustness.py": "c1b2245e804bdbf66ce2447466e1b2f36926748e896563ad75dd79eeedafbf7b"
+  },
+  "when": "2026-12-19T08:37:46.095+00:00"
+}

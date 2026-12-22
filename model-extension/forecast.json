@@ -1,0 +1,24 @@
+{
+  "main_by_group_calls": {
+    "direct": 3456,
+    "fork": 2592,
+    "load.read.offdiag": 2304,
+    "load.read.same": 384,
+    "load.source": 384,
+    "native": 5328,
+    "offdiag": 48432,
+    "quote": 1656,
+    "retained": 1440,
+    "same": 8256
+  },
+  "main_per_model_calls": {
+    "gemini": 18984,
+    "haiku": 18984,
+    "mini": 8640,
+    "sonnet": 8640,
+    "terra": 18984
+  },
+  "pilot_n": 4322,
+  "projected_full_calls": 78554,
+  "utc": "2026-12-20T16:45:45.058077+00:00"
+}

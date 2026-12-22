@@ -1,0 +1,23 @@
+\subsection{How much difference does a different history make?}
+
+A different answer can arise from sampling even when nothing else has changed. We repeated a fixed subset of the original decisions: the first cue level of each pair, both sides, within-route handoffs and full context. The client submitted 768 identical request bodies again. All had new provider response identifiers. This checks the client record, not service-side independence.
+
+\begin{table}[ht]
+\centering\small
+\caption{Two ways for a decision to change. The first comparison repeats an identical request once for each side. The second exchanges the context-to-move assignment between sides on the same new brief. Both use the same within-route subset. The final column is a separate, all-route analysis of uncapped documents.}
+\label{tab:stability}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{Identical request}&\multicolumn{2}{c}{Reversed history}&All routes\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-6}
+Input & Changed & \% & Changed & \% & Uncapped correct (\%)\\
+\midrule
+\tabrows{stabilityrows}
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Under the broad request, 2 of 192 repeated decisions changed. Reversing the history produced different choices in 32 of 96 pairs: 26 appropriate and six inappropriate reversals. Ordinary handoffs gave 23 appropriate and seven inappropriate reversals. The observations support a distinction between sensitivity to prior information and a specific advantage from requesting continuity. The history comparison also includes a new draw of the handoff text. We cannot attribute every switch to a change of practice alone.
+
+The primary cap removed text from 344 of 768 notes. We reissued the 1,376 affected reader requests with the entire returned document, reusing unchanged decisions for shorter notes. Ordinary accuracy rose to 444/768 and broad accuracy to 458/768. The difference was $+1.8$ points, with a cell-resampling interval of [$-2.0$, $+5.5$]. Two reissued replies reached the generation limit. Allowing a leading digit in longer replies gave the same contrast to one decimal place. Thus removing the delivery cap did not resolve the primary uncertainty. The cap and repeat analyses use different subsets. A change under the uncapped condition can reflect both added text and sampling variation.

@@ -1,0 +1,25 @@
+# Two exchanges after summary replacement
+
+This is a separate, model-only follow-up to the controlled replacement study. This local plan precedes new responses. It is not a public preregistration. Earlier results suggested these comparisons. This run does not modify or extend the original ledger.
+
+## Design
+
+Use all 24 main fictional projects (02–25), both opposite histories per project and both unrelated tasks per history. Use the archived direct request inputs, including the two sampled formation turns and writer-specific summary where appropriate. No previous test responses or personal conversations enter any request. Generate all conditions anew with the corresponding source model, Claude Sonnet 4.6 or GPT-4o mini. Keep the original system message, task, project closure, routes and temperature 0.35. Raise the common output limit to reduce truncation. Make 24 × 2 × 2 × 2 × 5 = 960 independent requests in fresh contexts, with 96 planned deliveries per model and condition. Requests can share inputs, projects and even provider IDs. Treat the project as the pairing unit.
+
+* **Full** uses the original full history including the inventory.
+* **Summary** uses the stored record and its acknowledgement.
+* **Original** inserts the final two scripted user and assistant exchanges after the record acknowledgement and before the common closing exchange. Both cues appear exactly once. These are demonstrations five and six, before the two sampled formation turns in the original project. This replays examples near the end. They are also covered by the record.
+* **Reversed** keeps the very same summary, user turns, words, punctuation and exchange order as Original. In both retained assistant turns, swap the order of the question and the suggestion. The target for scoring remains the source history's original mapping.
+* **Restated** keeps those two user turns and renders each assistant turn as one declarative sentence combining the design issue and the advice. It removes the direct question, the first-person contraction and the original sentence structure together. It is an approximate content comparison. It does not isolate any one of those changes.
+
+Projects use a seeded shuffle, with shuffled groups of five conditions per model, history and task and shuffled order within groups. Up to three independent workers share the rate limit and ledger. Take the first two scheduled requests (one per model) as an infrastructure check. They count toward the main panel. Inspect only delivery status before continuing. Never replace an answer because of its content. Retain length stops. Keep full nominal reserves for unsuccessful attempts, allow at most three attempts per slot for transient failures and stop on an invalid response or an unresolved request. No paid model grading or extra sampling.
+
+## Locked comparisons
+
+Primary estimate is the change in Sonnet question-opening rate, Original minus Summary, in percentage points. Use the earlier first terminal punctuation rule. Compare both with Full for context. Mini is a parallel contrast, reported separately. The question concerns adding these two exchanges to these summaries. There is no live compaction event in this test.
+
+Secondary estimates for each model include Original minus Restated and Original minus Reversed on opening rate. For Original minus Reversed, also compare agreement with the original history's assigned question versus statement opening. This is the order-sensitive comparison. Report rates by requested opening and whether the final replayed example began with a question. Equal pooled rates can hide an order effect. A change in agreement need not imply stable conditional learning. These histories are scripted and the prior two-case calibration limit still applies.
+
+For each cell report counts of question openings with and without further text, and of question openings followed immediately by “I'd” or “I’d”. Ignore trailing closing punctuation from the terminal rule when deciding whether text follows. These are literal markers. No semantic suggestion or motivation is inferred. Show occurrence of a question mark, median first literal mark position in whitespace words (one based, missing ranked last), reply length and length stops. Report any repeated response IDs within this run and overlap with the archived controlled ledger. As sensitivity remove a matched group of five if any response was truncated or shared an ID within the run or with that ledger, keeping only complete projects for paired estimates. Disclose all exclusions.
+
+Average paired differences within each of 24 projects, weighting projects equally. Show the direction counts and 2.5th and 97.5th percentiles from 5,000 paired project resamples with seed 99471. These describe sensitivity to reweighting a templated set. No equivalence, population, human recognition, willingness to yield the floor or question-quality claim. This is an exploratory extension with a primary contrast fixed in advance. Record any changes separately.

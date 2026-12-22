@@ -1,0 +1,12 @@
+{
+  "change": "Use separate module entry point which imports the exact locked functions without shadowing the assistant turn helper. No change to frozen source, prompts, responses, analysis or inclusion.",
+  "completed_before_failure": "turn0",
+  "observed": "CLI argument parsing in teach.py __main__ bound a to argparse.Namespace; history() tried to call a when constructing turn1. No turn1 plan or request existed.",
+  "original_close": "badc154fb66fce9a588e5835a26dea19a2d4ba42536365bcf1893f5e67b4485f",
+  "source": {
+    "followups.sh": "60ff0c4bee9d346ac4ec75ffab24e5a870414e3b892f633e55d69c88bb27672b",
+    "teach.py": "ae80ba87e0e2eed1722ead417fdaf1cceb9e55c8ff86debb9d0e9e65d68e9abc",
+    "teach_cli.py": "430ba50f2f9d3de05513f57b7e6928588b6ec57d0864f76e57b6778e2415fa9f"
+  },
+  "when": "2026-12-19T10:36:30.937+00:00"
+}

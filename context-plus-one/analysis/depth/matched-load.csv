@@ -1,0 +1,13 @@
+entries,arm,correct,n,pct,both,same,reversed
+1,direct,33,64,51.562,2,29,1
+1,persona/free,65,128,50.781,2,61,1
+1,observer/free,64,128,50.0,4,56,4
+160,direct,33,64,51.562,2,29,1
+160,persona/free,64,128,50.0,3,58,3
+160,observer/free,63,128,49.219,2,59,3
+640,direct,32,64,50.0,2,28,2
+640,persona/free,63,128,49.219,1,61,2
+640,observer/free,64,128,50.0,4,56,4
+3200,direct,31,64,48.438,0,31,1
+3200,persona/free,61,128,47.656,0,61,3
+3200,observer/free,63,128,49.219,5,53,6

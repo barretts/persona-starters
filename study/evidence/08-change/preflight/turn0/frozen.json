@@ -1,0 +1,21 @@
+{
+  "code": {
+    "batch.py": "925cb7c4af90e55ae0c1cac0d9b9fe0d5d114626a5d76a1e68c89a9bc9d47a23",
+    "change.py": "c0cbca25d8e567fbca10b6f0b34b730f99d21cce635cb7dfc1ecfd422c4fc403",
+    "client.mjs": "410f4f499b741bc60e5da27d1188c4f579a3c597efa4a13d8024dcd6a040dc9b",
+    "design.py": "d1367ae995764ecd0dda163a5c1ace4006b2c3dee0709e3c1a77f65d58365aa5",
+    "materials.py": "fdc0a697307a2fcbd623217a7c8d7d82280e6d0440b5ee4243ecad19175ec5ea",
+    "protocol/change-reservation.json": "2201e0fb1d26cef62427c89f24efe82f4b266a30e3292f1e76320c679bf97a88",
+    "protocol/change.md": "9bce258915aa1c323e88a566a0534aa254702f9323c5af6afb2059420eed6cd7",
+    "protocol/randomization.json": "c559f4e3fe103727a666c0ea5bd6d57284bdc522db646bc55e0299a2dfdbdbd1",
+    "score.py": "04d5acee0d15f96552aac47d769c27949828a5b979a2dc2dea314324a65de526",
+    "teach.py": "ae80ba87e0e2eed1722ead417fdaf1cceb9e55c8ff86debb9d0e9e65d68e9abc",
+    "tutor_sensitivity.py": "05511ae8fea9f163ba1ca480f4301975c4c701f9d8eda524b793fddb613441fe"
+  },
+  "files": {
+    "plan.jsonl": "24c0662a39d35ba8567b915e2e716ebd0f6e48c6ca9365bc565efc18b3cd7a6d"
+  },
+  "kind": "frozen",
+  "n": 96,
+  "time_utc": "2026-12-19T11:19:14.285+00:00"
+}

@@ -1,0 +1,255 @@
+\begin{thebibliography}{27}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Aroca-Ouellette et~al.(2025)Aroca-Ouellette, Mackraz, Theobald, and
+  Metcalf]{aroca2025prose}
+Stéphane Aroca-Ouellette, Natalie Mackraz, Barry-John Theobald, and Katherine
+  Metcalf.
+\newblock {Aligning LLMs by Predicting Preferences from User Writing Samples}.
+\newblock In \emph{Proceedings of the 42nd International Conference on Machine
+  Learning}, volume 267 of \emph{Proceedings of Machine Learning Research},
+  pages 1690--1721. PMLR, 2025.
+\newblock URL \url{https://proceedings.mlr.press/v267/aroca-ouellette25a.html}.
+
+\bibitem[Brennan and Clark(1996)]{brennan1996pacts}
+Susan~E. Brennan and Herbert~H. Clark.
+\newblock {Conceptual pacts and lexical choice in conversation}.
+\newblock \emph{Journal of Experimental Psychology: Learning, Memory, and
+  Cognition}, 22\penalty0 (6):\penalty0 1482--1493, 1996.
+\newblock \doi{10.1037/0278-7393.22.6.1482}.
+\newblock URL \url{https://doi.org/10.1037/0278-7393.22.6.1482}.
+
+\bibitem[Chen et~al.(2026)Chen, Chen, Chen, Dou, Zhang, Ge, Ni, Gui, Zhang,
+  Huang, and Pan]{chen2026compactbench}
+Jiayi Chen, Lizhe Chen, Yujia Chen, Shihan Dou, Ming Zhang, Chendi Ge, Shiguang
+  Ni, Tao Gui, Qi~Zhang, Xuanjing Huang, and Maxm Pan.
+\newblock {CompAct-Bench: A Benchmark for Working-Context Compaction in
+  Long-Horizon Agent Tasks}.
+\newblock arXiv preprint 2611.25673v1, 2026.
+\newblock URL \url{https://arxiv.org/abs/2611.25673v1}.
+
+\bibitem[Corti and Gillespie(2016)]{corti2016repair}
+Kevin Corti and Alex Gillespie.
+\newblock {Co-constructing intersubjectivity with artificial conversational
+  agents: People are more likely to initiate repairs of misunderstandings with
+  agents represented as human}.
+\newblock \emph{Computers in Human Behavior}, 58:\penalty0 431--442, 2016.
+\newblock \doi{10.1016/j.chb.2015.12.039}.
+\newblock URL \url{https://doi.org/10.1016/j.chb.2015.12.039}.
+
+\bibitem[Fraile~Navarro(2026)]{navarro2026persona}
+David Fraile~Navarro.
+\newblock {The Persona Is Still There, but Who Is Speaking? Latent Identity
+  Reversion in Persistent AI Agents}.
+\newblock arXiv preprint 2610.01490v1, 2026.
+\newblock URL \url{https://arxiv.org/abs/2610.01490v1}.
+
+\bibitem[Guo et~al.(2026)Guo, Fang, Gu, Spanos, Demmel, and
+  Lavaei]{guo2026changes}
+Junyu Guo, Yuchen Fang, Shangding Gu, Costas Spanos, James Demmel, and Javad
+  Lavaei.
+\newblock {When Context Changes: Understanding Update Failures in LLMs}.
+\newblock \href{https://arxiv.org/abs/2609.38866v2}{arXiv:2609.38866v2}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2609.38866v2}.
+
+\bibitem[Hannoon et~al.(2026)Hannoon, Zhao, Narayan, Goyal, and
+  Sheth]{hannoon2026structured}
+Hakeem Hannoon, Andrew Zhao, Mihir Narayan, Sharvin Goyal, and Ivaxi Sheth.
+\newblock {Mitigating Over-Personalization in LLMs via Structured Memory}.
+\newblock \href{https://arxiv.org/abs/2608.08300v1}{arXiv:2608.08300v1}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2608.08300v1}.
+
+\bibitem[He and Kim(2026)]{he2026repair}
+Wanqing~Psyche He and Midam Kim.
+\newblock {Whose Repair? A Multi-Loop Diagnostic of Interactive Alignment in
+  Human{--}{LLM} Conversation}.
+\newblock In \emph{Proceedings of the Second Workshop for {RE}search on Agent
+  Language Models ({REALM} 2026)}, pages 1565--1574. Association for
+  Computational Linguistics, 2026.
+\newblock \doi{10.18653/2026.realm-1.106}.
+\newblock URL \url{https://aclanthology.org/2026.realm-1.106/}.
+
+\bibitem[Hu et~al.(2026)Hu, Long, Guo, Sui, Fu, Zhao, Zhao, and
+  Qin]{hu2026opbench}
+Yulin Hu, Zimo Long, Jiahe Guo, Xingyu Sui, Xing Fu, Weixiang Zhao, Yanyan
+  Zhao, and Bing Qin.
+\newblock {{OP}-Bench: Benchmarking Over-Personalization for Memory-Augmented
+  Personalized Conversational Agents}.
+\newblock In \emph{Proceedings of the 2026 Conference on Empirical Methods in
+  Natural Language Processing}, pages 26770--26827. Association for
+  Computational Linguistics, 2026.
+\newblock \doi{10.18653/2026.emnlp-main.1168}.
+\newblock URL \url{https://aclanthology.org/2026.emnlp-main.1168/}.
+
+\bibitem[Jiang(2026)]{jiang2026caring}
+Ziyuan Jiang.
+\newblock {Caring for the system that cares for me: An autoethnography of
+  designing sustained memory with a stateless conversational AI}.
+\newblock \emph{Design and Artificial Intelligence}, 2\penalty0 (2):\penalty0
+  100087, 2026.
+\newblock \doi{10.1016/j.daai.2026.100087}.
+\newblock URL \url{https://doi.org/10.1016/j.daai.2026.100087}.
+
+\bibitem[KC and Budathoki(2026)]{kc2026handoff}
+Dipesh KC and Anjila Budathoki.
+\newblock {Handoff Debt: The Rediscovery Cost When Coding Agents Take Over
+  Interrupted Tasks}.
+\newblock In \emph{Proceedings of the 2026 Conference on Empirical Methods in
+  Natural Language Processing}, pages 17110--17126. Association for
+  Computational Linguistics, 2026.
+\newblock \doi{10.18653/2026.emnlp-main.738}.
+\newblock URL \url{https://aclanthology.org/2026.emnlp-main.738/}.
+
+\bibitem[Kim et~al.(2025)Kim, Lee, Park, Kim, Kim, and Kim]{kim2025cupid}
+Tae~Soo Kim, Yoonjoo Lee, Yoonah Park, Jiho Kim, Young-Ho Kim, and Juho Kim.
+\newblock {CUPID: Evaluating Personalized and Contextualized Alignment of LLMs
+  from Interactions}.
+\newblock In \emph{Conference on Language Modeling}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2508.01674v2}.
+
+\bibitem[Lee et~al.(2026)Lee, Bo, Zhao, Aoyagui, Varona, Anderson, Kuzminykh,
+  Chevalier, and Nobre]{lee2026lovers}
+Patrick Yung~Kang Lee, Jessica~Y. Bo, Zixin Zhao, Paula~Akemi Aoyagui, Matthew
+  Varona, Ashton Anderson, Anastasia Kuzminykh, Fanny Chevalier, and Carolina
+  Nobre.
+\newblock {Large Language Lovers: Lived Experiences of Negotiating Agency and
+  Platform Control in AI Companionship}.
+\newblock In \emph{Proceedings of the 2026 ACM Conference on Fairness,
+  Accountability, and Transparency}, pages 3558--3589, 2026.
+\newblock \doi{10.1145/3805689.3806746}.
+\newblock URL \url{https://doi.org/10.1145/3805689.3806746}.
+
+\bibitem[Li et~al.(2025)Li, Yang, Zhang, Deng, Wang, and Chua]{li2025hello}
+Hao Li, Chenghao Yang, An~Zhang, Yang Deng, Xiang Wang, and Tat-Seng Chua.
+\newblock {Hello Again! {LLM}-powered Personalized Agent for Long-term
+  Dialogue}.
+\newblock In \emph{Proceedings of the 2025 Conference of the Nations of the
+  {A}mericas Chapter of the {A}ssociation for {C}omputational {L}inguistics:
+  Human Language Technologies (Volume 1: Long Papers)}, pages 5259--5276.
+  Association for Computational Linguistics, 2025.
+\newblock \doi{10.18653/v1/2025.naacl-long.272}.
+\newblock URL \url{https://aclanthology.org/2025.naacl-long.272/}.
+
+\bibitem[Li et~al.(2026{\natexlab{a}})Li, Chen, Luo, and
+  Salam]{li2026mempabench}
+Jialin Li, Zhenhao Chen, Hanjun Luo, and Hanan Salam.
+\newblock {Why Bother Me Again? Benchmarking Personal Agent Memory for
+  Interaction Preferences}.
+\newblock \href{https://arxiv.org/abs/2610.30485v1}{arXiv:2610.30485v1},
+  2026{\natexlab{a}}.
+\newblock URL \url{https://arxiv.org/abs/2610.30485v1}.
+
+\bibitem[Li et~al.(2026{\natexlab{b}})Li, Li, Li, Maeda, Ogawa, and
+  Haseyama]{li2026takeover}
+Wenyuan Li, Guang Li, Dongyuan Li, Keisuke Maeda, Takahiro Ogawa, and Miki
+  Haseyama.
+\newblock {Benchmarking Task Takeover Across Agent Handoffs}.
+\newblock \href{https://arxiv.org/abs/2610.36523v1}{arXiv:2610.36523v1},
+  2026{\natexlab{b}}.
+\newblock URL \url{https://arxiv.org/abs/2610.36523v1}.
+
+\bibitem[Narayanan~Venkit et~al.(2026)Narayanan~Venkit, Prabhakar, Li, Lee, and
+  Wu]{venkit2026anchor}
+Pranav Narayanan~Venkit, Akshara Prabhakar, Yu~Li, Daniel Lee, and Chien-Sheng
+  Wu.
+\newblock {Best Friends, Not Forever: Evaluating Long-Horizon Persona Collapse
+  and Behavioral Drift in AI Companions}.
+\newblock arXiv preprint 2607.28818v1, 2026.
+\newblock URL \url{https://arxiv.org/abs/2607.28818v1}.
+
+\bibitem[Romanova et~al.(2026)Romanova, Kiselev, Platonov, Devbunova,
+  Leleytner, Leleytner, Veltman, and Nikolich]{romanova2026diary}
+Karina Romanova, Igor Kiselev, Vladimir Platonov, Viliana Devbunova, Gregory
+  Leleytner, Adeliya Leleytner, Lina Veltman, and Aleksandr Nikolich.
+\newblock {Not Your Diary, Just Your Topic: Grading the Wrong-User Control}.
+\newblock In \emph{NeurIPS Workshop on Personalized, Aligned, Long-Term Memory
+  for AI Systems (PALM)}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2611.09609v1}.
+
+\bibitem[Prior study(2026)]{prior2026indexing}
+Prior study.
+\newblock {Named reasoning roles and prompt comparisons}.
+\newblock Technical report, 2026. Identifying reference omitted in this archive.
+
+
+\bibitem[Sumida et~al.(2026)Sumida, Inoue, and Kawahara]{sumida2026memuse}
+Ryuichi Sumida, Koji Inoue, and Tatsuya Kawahara.
+\newblock {{M}em{U}se: Moving Memory Evaluation from Direct {QA} to Natural
+  Integration in Long-Term Human-{AI} Conversation}.
+\newblock In \emph{Proceedings of the 2026 Conference on Empirical Methods in
+  Natural Language Processing}, pages 18719--18749. Association for
+  Computational Linguistics, 2026.
+\newblock \doi{10.18653/2026.emnlp-main.804}.
+\newblock URL \url{https://aclanthology.org/2026.emnlp-main.804/}.
+
+\bibitem[Tejwani et~al.(2020)Tejwani, Moreno, Jeong, Park, and
+  Breazeal]{tejwani2020migration}
+Ravi Tejwani, Felipe Moreno, Sooyeon Jeong, Hae~Won Park, and Cynthia Breazeal.
+\newblock {Migratable AI: Effect of identity and information migration on
+  users' perception of conversational AI agents}.
+\newblock In \emph{IEEE International Conference on Robot and Human Interactive
+  Communication (RO-MAN)}, pages 877--884, 2020.
+\newblock \doi{10.1109/RO-MAN47096.2020.9223436}.
+\newblock URL \url{https://arxiv.org/abs/2007.05801v3}.
+
+\bibitem[Voudouris et~al.(2026)Voudouris, Thalmann, Kipnis, Hernández-Orallo,
+  and Schulz]{voudouris2026measuring}
+Konstantinos Voudouris, Mirko Thalmann, Alex Kipnis, José Hernández-Orallo,
+  and Eric Schulz.
+\newblock {Measuring What AI Systems Might Do: Towards A Measurement Science in
+  AI}.
+\newblock \emph{Minds and Machines}, 36\penalty0 (4):\penalty0 50, 2026.
+\newblock \doi{10.1007/s11023-026-09805-9}.
+\newblock URL \url{https://doi.org/10.1007/s11023-026-09805-9}.
+
+\bibitem[Wang et~al.(2026)Wang, Mishra, Özyürek, Rubio-Fernández, and
+  Ghaleb]{wang2026aligned}
+Po-Ya~Angela Wang, Chinmaya Mishra, Asl\i{} Özyürek, Paula Rubio-Fernández,
+  and Esam Ghaleb.
+\newblock {Aligned but Not Partner-Specific: How Multimodal LLM Agents Succeed
+  in Reference Games Without Forming Conceptual Pacts}.
+\newblock \href{https://arxiv.org/abs/2606.08081v2}{arXiv:2606.08081v2}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2606.08081v2}.
+
+\bibitem[Wang et~al.(2025)Wang, Fu, Cao, Wang, Tian, and
+  Ding]{wang2025recursive}
+Qingyue Wang, Yanhe Fu, Yanan Cao, Shuai Wang, Zhiliang Tian, and Liang Ding.
+\newblock {Recursively summarizing enables long-term dialogue memory in large
+  language models}.
+\newblock \emph{Neurocomputing}, 639:\penalty0 130193, 2025.
+\newblock \doi{10.1016/j.neucom.2025.130193}.
+\newblock URL \url{https://doi.org/10.1016/j.neucom.2025.130193}.
+
+\bibitem[Westfall et~al.(2014)Westfall, Kenny, and Judd]{westfall2014power}
+Jacob Westfall, David~A. Kenny, and Charles~M. Judd.
+\newblock Statistical power and optimal design in experiments in which samples
+  of participants respond to samples of stimuli.
+\newblock \emph{Journal of Experimental Psychology: General}, 143\penalty0
+  (5):\penalty0 2020--2045, 2014.
+\newblock \doi{10.1037/xge0000014}.
+\newblock URL \url{https://doi.org/10.1037/xge0000014}.
+
+\bibitem[Xie et~al.(2024)Xie, Majumder, Zhao, Maeda, Yamada, Wakaki, and
+  McAuley]{xie2024diir}
+Zhouhang Xie, Bodhisattwa~Prasad Majumder, Mengjie Zhao, Yoshinori Maeda,
+  Keiichi Yamada, Hiromi Wakaki, and Julian McAuley.
+\newblock {Few-shot Dialogue Strategy Learning for Motivational Interviewing
+  via Inductive Reasoning}.
+\newblock In \emph{Findings of the {A}ssociation for {C}omputational
+  {L}inguistics: {ACL} 2024}, pages 13207--13219. Association for Computational
+  Linguistics, 2024.
+\newblock \doi{10.18653/v1/2024.findings-acl.782}.
+\newblock URL \url{https://aclanthology.org/2024.findings-acl.782/}.
+
+\bibitem[Yang(2026)]{yang2026history}
+Wei Yang.
+\newblock {When History Overrides Intent: Relational Schema Lock-In in
+  Human-LLM Interaction}.
+\newblock \href{https://arxiv.org/abs/2610.41367v1}{arXiv:2610.41367v1}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2610.41367v1}.
+
+\end{thebibliography}

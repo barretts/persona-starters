@@ -1,0 +1,24 @@
+{
+  "attempts": 2212,
+  "failures": {
+    "UND_ERR_CONNECT_TIMEOUT": 2,
+    "transport-error": 2
+  },
+  "files": {
+    "frozen.json": "36d0d9e954e811230fff6531ad6b311beb66e8da83bf469385b679a440ba1579",
+    "plan.jsonl": "4d9ac34458bf753283dcab8bb159bb6733d0baf0e39ca87e648354c2203a0454",
+    "receipts.jsonl": "ae1af1a5b4164c5f508349d92c476c357bb21a518970e20fdb0a6ea72df9f716"
+  },
+  "kind": "closed",
+  "models": {
+    "claude-sonnet-4-6": 1104,
+    "gpt-4o-mini": 1104
+  },
+  "planned": 2208,
+  "ready": 2208,
+  "stops": {
+    "end_turn": 1102,
+    "stop": 1104
+  },
+  "time_utc": "2026-12-19T14:35:51.853+00:00"
+}

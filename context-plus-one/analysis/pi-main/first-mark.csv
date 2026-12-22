@@ -1,0 +1,5 @@
+cell,writer,n,opening,first10,first25,first50,first95,anywhere,median_first_mark,lost_opening,still_anywhere_after_loss
+before/direct,sonnet,96,92,78,96,96,96,96,7.0,92,92
+next/direct,sonnet,96,0,3,46,78,80,96,26.0,92,92
+before/direct,mini,96,11,12,40,76,95,96,31.0,11,11
+next/direct,mini,96,0,0,2,19,24,85,191.5,11,11

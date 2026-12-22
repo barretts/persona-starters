@@ -1,0 +1,3 @@
+> Historical record. The [public archive](../../../README.md) describes the available files and current offline checks. Original verification and release instructions refer to the earlier private copies.
+
+The file here is a fresh three-route calibration of the direct text client. The preceding connectivity checks were unscored, outside the comparison. They tested brief color/number or code echoes. Sonnet and Haiku completed via AEH direct. The depot gpt-4o-mini route returned a matching random code via compatible chat. The gemini-3.5-flash route returned HTTP 403 and was set aside. None was used to estimate treatment effects. The originals of those exploratory console-only checks were not saved as study records.

@@ -1,0 +1,7 @@
+{
+  "original_stop": "[omitted] or duplicate response check failed",
+  "pilot_prefix_bytes": 1744596,
+  "pilot_prefix_sha256": "c257ed3ecfe776ce3e680b639d179914ec8314e04732511c55b4d1eee46f628f",
+  "reason": "One repeated Mini reader ID. [omitted] check passed. No new pilot calls.",
+  "utc": "2026-12-19T22:19:10.415958+00:00"
+}

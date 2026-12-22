@@ -1,0 +1,7 @@
+{
+  "source": {
+    "protocol/external-length.md": "cf0a5afb20b76082de5ab5ccb1798ef8c99303e8950fa5ac99336d51e52966cd"
+  },
+  "stage": "Before inspecting held-out choices, after inspecting writer lengths",
+  "when": "2026-12-19T11:18:23.702+00:00"
+}

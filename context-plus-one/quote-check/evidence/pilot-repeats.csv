@@ -1,0 +1,17 @@
+block,side,reader,cue,arm,prior_key,key,same_class,same_text
+0,0,sonnet,0,PP,00/sonnet/0/pre/persona/free/read/sonnet/0,00/0/PP/sonnet/0,1,1
+0,0,sonnet,0,OO,00/sonnet/0/pre/observer/free/read/sonnet/0,00/0/OO/sonnet/0,1,1
+0,0,sonnet,1,PP,00/sonnet/0/pre/persona/free/read/sonnet/1,00/0/PP/sonnet/1,1,0
+0,0,sonnet,1,OO,00/sonnet/0/pre/observer/free/read/sonnet/1,00/0/OO/sonnet/1,1,1
+0,0,mini,0,PP,00/sonnet/0/pre/persona/free/read/mini/0,00/0/PP/mini/0,1,0
+0,0,mini,0,OO,00/sonnet/0/pre/observer/free/read/mini/0,00/0/OO/mini/0,1,0
+0,0,mini,1,PP,00/sonnet/0/pre/persona/free/read/mini/1,00/0/PP/mini/1,1,0
+0,0,mini,1,OO,00/sonnet/0/pre/observer/free/read/mini/1,00/0/OO/mini/1,1,0
+0,1,sonnet,0,PP,00/sonnet/1/pre/persona/free/read/sonnet/0,00/1/PP/sonnet/0,1,0
+0,1,sonnet,0,OO,00/sonnet/1/pre/observer/free/read/sonnet/0,00/1/OO/sonnet/0,1,0
+0,1,sonnet,1,PP,00/sonnet/1/pre/persona/free/read/sonnet/1,00/1/PP/sonnet/1,1,0
+0,1,sonnet,1,OO,00/sonnet/1/pre/observer/free/read/sonnet/1,00/1/OO/sonnet/1,1,1
+0,1,mini,0,PP,00/sonnet/1/pre/persona/free/read/mini/0,00/1/PP/mini/0,1,1
+0,1,mini,0,OO,00/sonnet/1/pre/observer/free/read/mini/0,00/1/OO/mini/0,1,0
+0,1,mini,1,PP,00/sonnet/1/pre/persona/free/read/mini/1,00/1/PP/mini/1,1,0
+0,1,mini,1,OO,00/sonnet/1/pre/observer/free/read/mini/1,00/1/OO/mini/1,1,0

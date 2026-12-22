@@ -1,0 +1,13 @@
+writer,cell,n,median_words,min_words,max_words,over95,old,old_pct,technical_stops,cut,reused
+all,load3200/observer/free,32,64.0,44,111,5,27,84.375,0,0,0
+all,load3200/persona/free,32,40.0,26,61,0,32,100.0,0,0,0
+all,load640/observer/free,32,61.0,51,96,1,27,84.375,0,0,0
+all,load640/persona/free,32,39.0,10,49,0,32,100.0,0,0,0
+mini,load3200/observer/free,16,54.5,44,61,0,12,75.0,0,0,0
+sonnet,load3200/observer/free,16,87.5,67,111,5,15,93.75,0,0,0
+mini,load3200/persona/free,16,43.0,37,52,0,16,100.0,0,0,0
+sonnet,load3200/persona/free,16,35.5,26,61,0,16,100.0,0,0,0
+mini,load640/observer/free,16,58.5,51,65,0,12,75.0,0,0,0
+sonnet,load640/observer/free,16,73.5,51,96,1,15,93.75,0,0,0
+mini,load640/persona/free,16,43.0,34,49,0,16,100.0,0,0,0
+sonnet,load640/persona/free,16,30.5,10,45,0,16,100.0,0,0,0

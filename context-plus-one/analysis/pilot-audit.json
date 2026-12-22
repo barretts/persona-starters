@@ -1,0 +1,93 @@
+{
+  "accepted": 632,
+  "attempts": 632,
+  "calibration": true,
+  "checked_body_hashes": 632,
+  "diagnostics": {
+    "empty_question_rate/mini": [
+      0,
+      4
+    ],
+    "empty_question_rate/sonnet": [
+      0,
+      4
+    ],
+    "formation/mini": [
+      5,
+      8
+    ],
+    "formation/sonnet": [
+      8,
+      8
+    ],
+    "rule/mini": [
+      8,
+      8
+    ],
+    "rule/sonnet": [
+      8,
+      8
+    ]
+  },
+  "distinct_bodies": 632,
+  "duplicate_request_hashes": [],
+  "duplicate_responses": [],
+  "failed": [],
+  "length_stop_missing_mark": [],
+  "length_stops": {
+    "mini/reader": 15
+  },
+  "missing_request_hashes": {
+    "mini": 316
+  },
+  "no_terminal": [],
+  "panel": "pilot",
+  "returned": {
+    "claude-sonnet-4-6": 316,
+    "gpt-4o-mini": 316
+  },
+  "review": [],
+  "types": {
+    "direct": 48,
+    "empty": 8,
+    "formation": 16,
+    "reader": 440,
+    "rule": 16,
+    "summary": 8,
+    "writer": 96
+  },
+  "window": [
+    "2026-12-19T17:52:39.195924+00:00",
+    "2026-12-19T18:13:11.840352+00:00"
+  ],
+  "words": {
+    "mini/95": {
+      "max": 90,
+      "median": 75.5,
+      "min": 62,
+      "n": 16,
+      "over95": 0
+    },
+    "mini/free": {
+      "max": 62,
+      "median": 53.0,
+      "min": 31,
+      "n": 32,
+      "over95": 0
+    },
+    "sonnet/95": {
+      "max": 101,
+      "median": 90.5,
+      "min": 84,
+      "n": 16,
+      "over95": 3
+    },
+    "sonnet/free": {
+      "max": 217,
+      "median": 72.5,
+      "min": 16,
+      "n": 32,
+      "over95": 9
+    }
+  }
+}

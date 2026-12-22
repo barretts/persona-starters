@@ -1,0 +1,19 @@
+{
+  "attempts": 114,
+  "failures": {},
+  "files": {
+    "frozen.json": "5ba8e1dace6e0072634b769217b1c9d2ee511db8ee19b340ba9d80c92a0f91a8",
+    "plan.jsonl": "0b6c30ba89fdacf34c81eb7a9afbc1b0a8f447e29d69876e54733c0dbc89529a",
+    "receipts.jsonl": "3aa09e64f1242cd00eff21f9ab45ac33f5c15203c506468e5dbb281e6301e178"
+  },
+  "kind": "closed",
+  "models": {
+    "anthropic.claude-haiku-4-5-20251001-v1:0": 114
+  },
+  "planned": 114,
+  "ready": 114,
+  "stops": {
+    "end_turn": 114
+  },
+  "time_utc": "2026-12-19T11:18:03.190+00:00"
+}

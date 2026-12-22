@@ -1,0 +1,9 @@
+{
+  "accepted_utc": "2026-12-20T16:45:45.689876+00:00",
+  "compaction_events": 12,
+  "freeze": "ab7d4c625e3d5f4d4fd7a057c7d694a01ce37b0122c72bf2b36537f871a92b89",
+  "ledger_hash": "8c7be2e01c384a18d15180e1bdb6dfce1a3fa503d6366b6db1b93954117b967b",
+  "ledger_length": 18676696,
+  "mode": "offline SDK replay",
+  "pilot_count": 4322
+}

@@ -1,0 +1,9 @@
+{
+  "inputs": {
+    "analysis/main/form.csv": "e23ad4aa2d11b2d120cc48ad0152299c9ee3a0d5a0d84bc08a574ae7c1a027cb",
+    "evidence/main.json": "fd68f48d338bee29dd90772f4d780b93491acc7a395533515fba275b6683c21c",
+    "quote-check/PLAN.md": "012ac2d9e685506e9665479bf89a2a8e860ffafdda76343a97b2c6ccfec67363"
+  },
+  "previous_results_seen": true,
+  "utc": "2026-12-19T21:42:51.559329+00:00"
+}

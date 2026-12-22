@@ -1,0 +1,19 @@
+{
+  "AEH_direct_js_runtime_hashes": {
+    "chunk-PZ5AY32C.js": "00c634ba4a61c7c1b54381cc746a67994876e6ba517a6ad87c3ca59eb35be4d4",
+    "chunk-VD4RFNH6.js": "149d284212bd65042eccc9935c4d3e21863ff410b379fdb1ce8bfb25bc82bf14",
+    "chunk-ZWPHXUF2.js": "d1306155815957cf126c84113c178ad0a24f8d3c22ddb2604d4a54209c9b9b59",
+    "direct.js": "7232cd7622d3d69e6571e42df93d230b3cff387fdfc683e2112b6fb3d73fe598"
+  },
+  "AEH_repository_revision": "de75b393af6c3f45a068f5ab57d84d2cf079d368",
+  "gateway_caveat": "Metadata and request bodies are client-side observations, not evidence of a particular binary at the gateway.",
+  "node": "v26.13.0",
+  "packages": {
+    "numpy": "2.2.5",
+    "pyarrow": "22.0.0",
+    "pypdf": "6.0.0",
+    "scipy": "1.16.2"
+  },
+  "python": "3.11.12",
+  "recorded": "2026-12-19T08:48:58.973+00:00"
+}

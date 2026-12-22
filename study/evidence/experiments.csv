@@ -1,0 +1,11 @@
+phase,plan,accepted,attempts,unsuccessful,length_stops
+01-development,240,61,68,7,2
+02-format,100,100,100,0,0
+03-main,4800,4800,4809,9,0
+04-teach,1536,1536,1537,1,0
+05-cupid,285,285,285,0,0
+06-sensitivity,2144,2144,2147,3,2
+07-elicitation,2304,2304,2307,3,1
+08-change,2880,2880,2885,5,2
+09-cupid-length,111,111,111,0,0
+10-default,1152,1152,1154,2,1

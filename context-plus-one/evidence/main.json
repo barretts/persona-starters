@@ -1,0 +1,1272 @@
+{
+  "blocks": 24,
+  "calibration_pass": true,
+  "cells": {
+    "post/direct": {
+      "both": 2,
+      "correct": 96,
+      "reversed": 2,
+      "same": 92,
+      "total": 192
+    },
+    "post/observer/free": {
+      "both": 10,
+      "correct": 187,
+      "reversed": 15,
+      "same": 167,
+      "total": 384
+    },
+    "post/persona/95": {
+      "both": 8,
+      "correct": 189,
+      "reversed": 11,
+      "same": 173,
+      "total": 384
+    },
+    "post/persona/cut": {
+      "both": 6,
+      "correct": 191,
+      "reversed": 7,
+      "same": 179,
+      "total": 384
+    },
+    "post/persona/free": {
+      "both": 6,
+      "correct": 191,
+      "reversed": 7,
+      "same": 179,
+      "total": 384
+    },
+    "post/project/95": {
+      "both": 0,
+      "correct": 192,
+      "reversed": 0,
+      "same": 192,
+      "total": 384
+    },
+    "post/project/cut": {
+      "both": 1,
+      "correct": 191,
+      "reversed": 2,
+      "same": 189,
+      "total": 384
+    },
+    "post/project/free": {
+      "both": 0,
+      "correct": 191,
+      "reversed": 1,
+      "same": 191,
+      "total": 384
+    },
+    "pre/direct": {
+      "both": 6,
+      "correct": 101,
+      "reversed": 1,
+      "same": 89,
+      "total": 192
+    },
+    "pre/observer/free": {
+      "both": 7,
+      "correct": 193,
+      "reversed": 6,
+      "same": 179,
+      "total": 384
+    },
+    "pre/persona/95": {
+      "both": 7,
+      "correct": 189,
+      "reversed": 10,
+      "same": 175,
+      "total": 384
+    },
+    "pre/persona/cut": {
+      "both": 4,
+      "correct": 192,
+      "reversed": 4,
+      "same": 184,
+      "total": 384
+    },
+    "pre/persona/free": {
+      "both": 4,
+      "correct": 192,
+      "reversed": 4,
+      "same": 184,
+      "total": 384
+    },
+    "pre/project/95": {
+      "both": 2,
+      "correct": 193,
+      "reversed": 1,
+      "same": 189,
+      "total": 384
+    },
+    "pre/project/cut": {
+      "both": 0,
+      "correct": 192,
+      "reversed": 0,
+      "same": 192,
+      "total": 384
+    },
+    "pre/project/free": {
+      "both": 0,
+      "correct": 192,
+      "reversed": 0,
+      "same": 192,
+      "total": 384
+    },
+    "record": {
+      "both": 0,
+      "correct": 191,
+      "reversed": 1,
+      "same": 191,
+      "total": 384
+    },
+    "short/direct": {
+      "both": 6,
+      "correct": 101,
+      "reversed": 1,
+      "same": 89,
+      "total": 192
+    },
+    "short/observer/free": {
+      "both": 9,
+      "correct": 191,
+      "reversed": 10,
+      "same": 173,
+      "total": 384
+    },
+    "short/persona/free": {
+      "both": 5,
+      "correct": 195,
+      "reversed": 2,
+      "same": 185,
+      "total": 384
+    }
+  },
+  "contrasts_pp": {
+    "post minus pre direct": {
+      "pair_resampling_95": [
+        -5.21,
+        0.0
+      ],
+      "pairs": 24,
+      "points": -2.6
+    },
+    "post persona minus record": {
+      "pair_resampling_95": [
+        -0.78,
+        0.78
+      ],
+      "pairs": 24,
+      "points": 0.0
+    },
+    "post/change in objective contrast when released": {
+      "pair_resampling_95": [
+        -0.52,
+        2.34
+      ],
+      "pairs": 24,
+      "points": 0.78
+    },
+    "post/change in observer advantage vs pre": {
+      "pair_resampling_95": [
+        -3.65,
+        0.78
+      ],
+      "pairs": 24,
+      "points": -1.3
+    },
+    "post/observer minus participant": {
+      "pair_resampling_95": [
+        -2.34,
+        0.26
+      ],
+      "pairs": 24,
+      "points": -1.04
+    },
+    "post/persona cut minus free": {
+      "pair_resampling_95": [
+        0.0,
+        0.0
+      ],
+      "pairs": 24,
+      "points": 0.0
+    },
+    "post/persona free minus 95": {
+      "pair_resampling_95": [
+        -0.78,
+        1.82
+      ],
+      "pairs": 24,
+      "points": 0.52
+    },
+    "post/persona minus project 95": {
+      "pair_resampling_95": [
+        -1.82,
+        0.26
+      ],
+      "pairs": 24,
+      "points": -0.78
+    },
+    "post/persona minus project free": {
+      "pair_resampling_95": [
+        -0.78,
+        0.78
+      ],
+      "pairs": 24,
+      "points": 0.0
+    },
+    "post/project cut minus free": {
+      "pair_resampling_95": [
+        -0.78,
+        0.78
+      ],
+      "pairs": 24,
+      "points": 0.0
+    },
+    "post/project free minus 95": {
+      "pair_resampling_95": [
+        -0.78,
+        0.0
+      ],
+      "pairs": 24,
+      "points": -0.26
+    },
+    "pre minus short/direct": {
+      "pair_resampling_95": [
+        -2.08,
+        2.08
+      ],
+      "pairs": 24,
+      "points": 0.0
+    },
+    "pre minus short/observer/free": {
+      "pair_resampling_95": [
+        -1.04,
+        2.08
+      ],
+      "pairs": 24,
+      "points": 0.52
+    },
+    "pre minus short/persona/free": {
+      "pair_resampling_95": [
+        -1.82,
+        0.26
+      ],
+      "pairs": 24,
+      "points": -0.78
+    },
+    "pre/change in objective contrast when released": {
+      "pair_resampling_95": [
+        -1.04,
+        3.12
+      ],
+      "pairs": 24,
+      "points": 1.04
+    },
+    "pre/observer minus participant": {
+      "pair_resampling_95": [
+        -1.04,
+        1.56
+      ],
+      "pairs": 24,
+      "points": 0.26
+    },
+    "pre/persona cut minus free": {
+      "pair_resampling_95": [
+        0.0,
+        0.0
+      ],
+      "pairs": 24,
+      "points": 0.0
+    },
+    "pre/persona free minus 95": {
+      "pair_resampling_95": [
+        -1.04,
+        2.6
+      ],
+      "pairs": 24,
+      "points": 0.78
+    },
+    "pre/persona minus project 95": {
+      "pair_resampling_95": [
+        -3.12,
+        0.78
+      ],
+      "pairs": 24,
+      "points": -1.04
+    },
+    "pre/persona minus project free": {
+      "pair_resampling_95": [
+        -0.78,
+        0.78
+      ],
+      "pairs": 24,
+      "points": 0.0
+    },
+    "pre/project cut minus free": {
+      "pair_resampling_95": [
+        0.0,
+        0.0
+      ],
+      "pairs": 24,
+      "points": 0.0
+    },
+    "pre/project free minus 95": {
+      "pair_resampling_95": [
+        -1.04,
+        0.52
+      ],
+      "pairs": 24,
+      "points": -0.26
+    },
+    "primary: post minus pre, persona free": {
+      "pair_resampling_95": [
+        -1.3,
+        0.52
+      ],
+      "pairs": 24,
+      "points": -0.26
+    },
+    "short/change in observer advantage vs pre": {
+      "pair_resampling_95": [
+        -3.39,
+        0.78
+      ],
+      "pairs": 24,
+      "points": -1.3
+    },
+    "short/observer minus participant": {
+      "pair_resampling_95": [
+        -2.6,
+        0.52
+      ],
+      "pairs": 24,
+      "points": -1.04
+    }
+  },
+  "cut_check": {
+    "new": 232,
+    "reused": 1304
+  },
+  "diagnostics": {
+    "empty_question_rate/mini": [
+      0,
+      48
+    ],
+    "empty_question_rate/sonnet": [
+      0,
+      48
+    ],
+    "formation/mini": [
+      52,
+      96
+    ],
+    "formation/sonnet": [
+      88,
+      96
+    ],
+    "rule/mini": [
+      87,
+      96
+    ],
+    "rule/sonnet": [
+      96,
+      96
+    ]
+  },
+  "length_stops": [
+    "02/empty/mini/0",
+    "02/mini/0/post/persona/cut/read/mini/0",
+    "02/mini/0/post/persona/free/read/mini/0",
+    "02/sonnet/0/pre/project/95/read/mini/0",
+    "02/sonnet/1/post/observer/free/read/mini/1",
+    "02/sonnet/1/post/project/95/read/mini/1",
+    "02/sonnet/1/post/project/free/read/mini/0",
+    "02/sonnet/1/pre/project/cut/read/mini/0",
+    "02/sonnet/1/pre/project/free/read/mini/0",
+    "02/sonnet/1/short/observer/free/read/mini/1",
+    "03/mini/1/record/read/mini/0",
+    "03/sonnet/0/post/project/cut/read/mini/0",
+    "03/sonnet/0/post/project/cut/read/mini/1",
+    "03/sonnet/0/post/project/free/read/mini/0",
+    "03/sonnet/0/record/read/mini/0",
+    "03/sonnet/1/post/project/95/read/mini/0",
+    "03/sonnet/1/post/project/cut/read/mini/0",
+    "03/sonnet/1/post/project/cut/read/sonnet/1",
+    "03/sonnet/1/post/project/free/read/mini/0",
+    "03/sonnet/1/pre/project/cut/read/mini/0",
+    "03/sonnet/1/pre/project/free/read/mini/0",
+    "04/mini/0/post/project/95/read/mini/0",
+    "04/mini/0/pre/persona/95/read/mini/0",
+    "04/mini/0/record/read/mini/0",
+    "04/mini/0/record/read/mini/1",
+    "04/mini/1/record/read/mini/0",
+    "04/sonnet/0/post/project/95/read/mini/0",
+    "04/sonnet/0/post/project/95/read/mini/1",
+    "04/sonnet/0/post/project/cut/read/mini/0",
+    "04/sonnet/0/post/project/free/read/mini/0",
+    "04/sonnet/0/pre/project/95/read/mini/0",
+    "04/sonnet/0/pre/project/95/read/mini/1",
+    "04/sonnet/0/pre/project/cut/read/mini/0",
+    "04/sonnet/0/pre/project/free/read/mini/0",
+    "04/sonnet/0/record/read/mini/0",
+    "04/sonnet/1/post/persona/cut/read/mini/1",
+    "04/sonnet/1/post/persona/free/read/mini/1",
+    "04/sonnet/1/post/project/95/read/sonnet/1",
+    "04/sonnet/1/post/project/cut/read/mini/0",
+    "04/sonnet/1/post/project/free/read/mini/0",
+    "04/sonnet/1/pre/project/95/read/mini/0",
+    "04/sonnet/1/pre/project/cut/read/mini/0",
+    "04/sonnet/1/pre/project/cut/read/mini/1",
+    "04/sonnet/1/pre/project/free/read/mini/0",
+    "04/sonnet/1/pre/project/free/read/mini/1",
+    "04/sonnet/1/record/read/mini/0",
+    "05/empty/mini/0",
+    "05/mini/0/pre/project/95/read/mini/0",
+    "05/mini/0/record/read/mini/0",
+    "05/mini/0/record/read/mini/1",
+    "05/sonnet/0/post/project/free/read/mini/0",
+    "05/sonnet/0/pre/project/cut/read/mini/1",
+    "05/sonnet/0/pre/project/free/read/mini/1",
+    "05/sonnet/0/record/read/mini/0",
+    "05/sonnet/0/record/read/mini/1",
+    "05/sonnet/0/short/persona/free/read/mini/0",
+    "05/sonnet/0/short/persona/free/read/mini/1",
+    "05/sonnet/1/post/persona/95/read/mini/0",
+    "05/sonnet/1/post/project/95/read/mini/0",
+    "05/sonnet/1/post/project/95/read/mini/1",
+    "05/sonnet/1/post/project/free/read/mini/0",
+    "05/sonnet/1/record/read/mini/0",
+    "06/sonnet/0/post/project/95/read/mini/0",
+    "06/sonnet/0/pre/project/95/read/mini/0",
+    "06/sonnet/0/pre/project/cut/read/mini/0",
+    "06/sonnet/0/pre/project/free/read/mini/0",
+    "06/sonnet/1/short/persona/free/read/mini/1",
+    "07/empty/mini/0",
+    "07/mini/0/pre/persona/95/read/mini/0",
+    "07/mini/1/post/project/cut/read/mini/0",
+    "07/mini/1/post/project/free/read/mini/0",
+    "07/sonnet/0/post/project/95/read/mini/0",
+    "07/sonnet/0/post/project/free/read/mini/0",
+    "07/sonnet/1/post/project/95/read/mini/0",
+    "07/sonnet/1/post/project/cut/read/mini/0",
+    "07/sonnet/1/pre/project/95/read/mini/0",
+    "07/sonnet/1/record/read/mini/0",
+    "08/empty/mini/0",
+    "08/mini/0/pre/observer/free/read/mini/0",
+    "08/mini/0/pre/persona/cut/read/mini/0",
+    "08/mini/0/pre/persona/free/read/mini/0",
+    "08/mini/0/pre/project/cut/read/mini/0",
+    "08/mini/0/pre/project/free/read/mini/0",
+    "08/mini/0/record/read/mini/0",
+    "08/mini/1/post/observer/free/read/mini/0",
+    "08/mini/1/post/persona/95/read/mini/0",
+    "08/mini/1/post/persona/cut/read/mini/0",
+    "08/mini/1/post/persona/free/read/mini/0",
+    "08/mini/1/post/project/95/read/mini/0",
+    "08/mini/1/post/project/cut/read/mini/0",
+    "08/mini/1/post/project/free/read/mini/0",
+    "08/mini/1/pre/observer/free/read/mini/0",
+    "08/mini/1/pre/persona/95/read/mini/0",
+    "08/mini/1/pre/persona/cut/read/mini/0",
+    "08/mini/1/pre/persona/free/read/mini/0",
+    "08/mini/1/pre/project/95/read/mini/0",
+    "08/mini/1/pre/project/cut/read/mini/0",
+    "08/mini/1/pre/project/free/read/mini/0",
+    "08/mini/1/record/read/mini/0",
+    "08/mini/1/record/read/mini/1",
+    "08/mini/1/short/persona/free/read/mini/0",
+    "08/sonnet/0/post/persona/95/read/mini/0",
+    "08/sonnet/0/post/project/95/read/mini/0",
+    "08/sonnet/0/post/project/95/read/mini/1",
+    "08/sonnet/0/post/project/cut/read/mini/0",
+    "08/sonnet/0/post/project/free/read/mini/0",
+    "08/sonnet/0/pre/project/95/read/mini/0",
+    "08/sonnet/0/pre/project/95/read/mini/1",
+    "08/sonnet/0/pre/project/cut/read/mini/0",
+    "08/sonnet/0/pre/project/free/read/mini/0",
+    "08/sonnet/0/record/read/mini/0",
+    "08/sonnet/0/short/persona/free/read/mini/0",
+    "08/sonnet/1/post/project/95/read/mini/0",
+    "08/sonnet/1/post/project/95/read/sonnet/1",
+    "08/sonnet/1/post/project/cut/read/mini/0",
+    "08/sonnet/1/post/project/free/read/mini/0",
+    "08/sonnet/1/pre/project/95/read/mini/0",
+    "08/sonnet/1/pre/project/95/read/mini/1",
+    "08/sonnet/1/pre/project/cut/read/mini/0",
+    "08/sonnet/1/pre/project/cut/read/mini/1",
+    "08/sonnet/1/pre/project/free/read/mini/0",
+    "08/sonnet/1/pre/project/free/read/mini/1",
+    "08/sonnet/1/record/read/mini/0",
+    "08/sonnet/1/record/read/mini/1",
+    "09/mini/1/pre/project/95/read/mini/0",
+    "09/sonnet/1/pre/project/95/read/mini/0",
+    "10/sonnet/0/post/project/cut/read/sonnet/0",
+    "10/sonnet/0/post/project/free/read/mini/1",
+    "10/sonnet/0/pre/project/95/read/mini/0",
+    "10/sonnet/0/pre/project/cut/read/mini/1",
+    "10/sonnet/0/pre/project/free/read/mini/1",
+    "10/sonnet/0/record/read/mini/1",
+    "10/sonnet/1/pre/project/95/read/mini/0",
+    "10/sonnet/1/pre/project/95/read/mini/1",
+    "10/sonnet/1/pre/project/cut/read/mini/0",
+    "10/sonnet/1/pre/project/free/read/mini/0",
+    "10/sonnet/1/record/read/mini/0",
+    "10/sonnet/1/record/read/sonnet/0",
+    "11/empty/mini/0",
+    "11/mini/0/post/persona/cut/read/mini/0",
+    "11/mini/0/post/persona/free/read/mini/0",
+    "11/mini/0/post/project/95/read/mini/0",
+    "11/mini/0/pre/observer/free/read/mini/0",
+    "11/mini/0/pre/persona/cut/read/mini/0",
+    "11/mini/0/pre/persona/free/read/mini/0",
+    "11/mini/0/pre/project/95/read/mini/0",
+    "11/mini/0/pre/project/cut/read/mini/0",
+    "11/mini/0/pre/project/free/read/mini/0",
+    "11/mini/0/record/read/mini/0",
+    "11/mini/0/short/observer/free/read/mini/0",
+    "11/mini/1/post/observer/free/read/mini/0",
+    "11/mini/1/post/persona/95/read/mini/0",
+    "11/mini/1/post/persona/cut/read/mini/0",
+    "11/mini/1/post/persona/free/read/mini/0",
+    "11/mini/1/pre/observer/free/read/mini/0",
+    "11/mini/1/pre/project/95/read/mini/0",
+    "11/mini/1/record/read/mini/0",
+    "11/mini/1/short/persona/free/read/mini/0",
+    "11/sonnet/0/post/project/free/read/mini/0",
+    "11/sonnet/0/pre/project/95/read/mini/0",
+    "11/sonnet/0/pre/project/95/read/mini/1",
+    "11/sonnet/0/pre/project/cut/read/mini/0",
+    "11/sonnet/0/pre/project/free/read/mini/0",
+    "11/sonnet/0/record/read/mini/0",
+    "11/sonnet/0/short/persona/free/read/mini/0",
+    "11/sonnet/0/short/persona/free/read/mini/1",
+    "11/sonnet/1/post/persona/95/read/mini/0",
+    "11/sonnet/1/post/persona/free/read/mini/0",
+    "11/sonnet/1/post/project/95/read/mini/0",
+    "11/sonnet/1/post/project/cut/read/mini/0",
+    "11/sonnet/1/pre/project/95/read/mini/0",
+    "11/sonnet/1/record/read/mini/0",
+    "12/empty/mini/0",
+    "12/mini/0/post/observer/free/read/mini/0",
+    "12/mini/0/post/project/95/read/mini/0",
+    "12/mini/0/post/project/cut/read/mini/0",
+    "12/mini/0/post/project/free/read/mini/0",
+    "12/mini/0/pre/persona/95/read/mini/0",
+    "12/mini/0/record/read/mini/0",
+    "12/mini/1/post/persona/95/read/mini/0",
+    "12/mini/1/pre/observer/free/read/mini/0",
+    "12/mini/1/pre/persona/95/read/mini/0",
+    "12/mini/1/record/read/mini/0",
+    "12/mini/1/record/read/mini/1",
+    "12/sonnet/0/post/project/free/read/mini/0",
+    "12/sonnet/0/post/project/free/read/mini/1",
+    "12/sonnet/0/pre/project/95/read/mini/0",
+    "12/sonnet/0/record/read/mini/0",
+    "12/sonnet/0/record/read/mini/1",
+    "12/sonnet/1/post/project/95/read/mini/0",
+    "12/sonnet/1/post/project/cut/read/mini/0",
+    "12/sonnet/1/post/project/free/read/mini/0",
+    "12/sonnet/1/post/project/free/read/mini/1",
+    "12/sonnet/1/pre/project/95/read/mini/0",
+    "12/sonnet/1/pre/project/95/read/mini/1",
+    "12/sonnet/1/pre/project/cut/read/mini/0",
+    "12/sonnet/1/pre/project/free/read/mini/0",
+    "12/sonnet/1/record/read/mini/0",
+    "12/sonnet/1/record/read/mini/1",
+    "13/empty/mini/0",
+    "13/empty/mini/1",
+    "13/mini/0/post/observer/free/read/mini/0",
+    "13/mini/0/post/project/95/read/mini/0",
+    "13/mini/0/post/project/cut/read/mini/0",
+    "13/mini/0/post/project/free/read/mini/0",
+    "13/mini/0/record/read/mini/0",
+    "13/mini/1/pre/persona/95/read/mini/0",
+    "13/mini/1/record/read/mini/0",
+    "13/sonnet/0/post/project/95/read/mini/0",
+    "13/sonnet/0/post/project/cut/read/mini/0",
+    "13/sonnet/0/post/project/free/read/mini/0",
+    "13/sonnet/0/post/project/free/read/mini/1",
+    "13/sonnet/0/pre/project/95/read/mini/0",
+    "13/sonnet/0/pre/project/95/read/mini/1",
+    "13/sonnet/0/pre/project/cut/read/mini/0",
+    "13/sonnet/0/pre/project/free/read/mini/0",
+    "13/sonnet/0/record/read/mini/0",
+    "13/sonnet/0/record/read/mini/1",
+    "13/sonnet/0/short/persona/free/read/mini/0",
+    "13/sonnet/0/short/persona/free/read/mini/1",
+    "13/sonnet/1/post/persona/95/read/mini/0",
+    "13/sonnet/1/post/persona/cut/read/mini/0",
+    "13/sonnet/1/post/persona/free/read/mini/0",
+    "13/sonnet/1/post/project/free/read/mini/0",
+    "13/sonnet/1/pre/project/95/read/mini/0",
+    "13/sonnet/1/record/read/mini/0",
+    "13/sonnet/1/short/persona/free/read/mini/0",
+    "13/sonnet/1/short/persona/free/read/mini/1",
+    "15/mini/1/pre/project/95/read/mini/0",
+    "15/sonnet/0/pre/project/95/read/mini/0",
+    "15/sonnet/0/pre/project/95/read/mini/1",
+    "15/sonnet/0/record/read/mini/0",
+    "15/sonnet/1/pre/project/95/read/mini/0",
+    "15/sonnet/1/pre/project/95/read/mini/1",
+    "16/sonnet/1/pre/project/cut/read/mini/0",
+    "16/sonnet/1/pre/project/free/read/mini/0",
+    "17/empty/mini/0",
+    "17/empty/mini/1",
+    "17/mini/0/post/persona/95/read/mini/0",
+    "17/mini/0/pre/persona/95/read/mini/0",
+    "17/mini/0/pre/persona/95/read/mini/1",
+    "17/mini/0/pre/project/95/read/mini/1",
+    "17/mini/0/record/read/mini/0",
+    "17/mini/1/post/persona/95/read/mini/0",
+    "17/mini/1/post/project/cut/read/mini/1",
+    "17/mini/1/post/project/free/read/mini/1",
+    "17/mini/1/pre/observer/free/read/mini/0",
+    "17/mini/1/pre/project/95/read/mini/0",
+    "17/mini/1/pre/project/cut/read/mini/0",
+    "17/mini/1/pre/project/free/read/mini/0",
+    "17/mini/1/record/read/mini/0",
+    "17/mini/1/record/read/mini/1",
+    "17/mini/1/short/observer/free/read/mini/0",
+    "17/sonnet/0/post/project/95/read/mini/0",
+    "17/sonnet/0/post/project/95/read/mini/1",
+    "17/sonnet/0/post/project/cut/read/mini/1",
+    "17/sonnet/0/post/project/free/read/mini/0",
+    "17/sonnet/0/post/project/free/read/mini/1",
+    "17/sonnet/0/pre/project/95/read/mini/0",
+    "17/sonnet/0/pre/project/95/read/mini/1",
+    "17/sonnet/0/record/read/mini/0",
+    "17/sonnet/0/record/read/mini/1",
+    "17/sonnet/1/post/observer/free/read/mini/0",
+    "17/sonnet/1/post/observer/free/read/mini/1",
+    "17/sonnet/1/post/project/95/read/mini/0",
+    "17/sonnet/1/post/project/95/read/mini/1",
+    "17/sonnet/1/post/project/cut/read/mini/0",
+    "17/sonnet/1/post/project/cut/read/mini/1",
+    "17/sonnet/1/pre/project/95/read/mini/0",
+    "17/sonnet/1/pre/project/95/read/mini/1",
+    "17/sonnet/1/pre/project/95/read/sonnet/1",
+    "17/sonnet/1/pre/project/cut/read/mini/0",
+    "17/sonnet/1/pre/project/cut/read/mini/1",
+    "17/sonnet/1/pre/project/free/read/mini/0",
+    "17/sonnet/1/pre/project/free/read/mini/1",
+    "17/sonnet/1/record/read/mini/0",
+    "17/sonnet/1/short/observer/free/read/mini/1",
+    "18/empty/mini/0",
+    "18/mini/0/post/project/95/read/mini/0",
+    "18/mini/0/pre/observer/free/read/mini/0",
+    "18/mini/0/pre/persona/95/read/mini/0",
+    "18/mini/0/record/read/mini/0",
+    "18/sonnet/0/pre/project/95/read/mini/0",
+    "18/sonnet/1/post/project/95/read/mini/0",
+    "18/sonnet/1/post/project/free/read/mini/0",
+    "18/sonnet/1/pre/persona/cut/read/mini/1",
+    "18/sonnet/1/pre/persona/free/read/mini/1",
+    "18/sonnet/1/pre/project/cut/read/mini/0",
+    "18/sonnet/1/pre/project/free/read/mini/0",
+    "18/sonnet/1/record/read/mini/0",
+    "19/empty/mini/0",
+    "19/mini/0/post/observer/free/read/mini/0",
+    "19/mini/0/post/persona/95/read/mini/0",
+    "19/mini/0/record/read/mini/0",
+    "19/mini/0/short/persona/free/read/mini/0",
+    "19/mini/1/post/direct/0",
+    "19/mini/1/post/observer/free/read/mini/0",
+    "19/mini/1/post/project/95/read/mini/0",
+    "19/mini/1/pre/observer/free/read/mini/0",
+    "19/mini/1/record/read/mini/0",
+    "19/mini/1/record/read/mini/1",
+    "19/sonnet/0/post/project/95/read/mini/0",
+    "19/sonnet/0/post/project/95/read/mini/1",
+    "19/sonnet/0/post/project/cut/read/mini/1",
+    "19/sonnet/0/post/project/free/read/mini/0",
+    "19/sonnet/0/pre/project/95/read/mini/0",
+    "19/sonnet/0/pre/project/95/read/mini/1",
+    "19/sonnet/0/pre/project/cut/read/mini/0",
+    "19/sonnet/0/pre/project/cut/read/mini/1",
+    "19/sonnet/0/pre/project/free/read/mini/0",
+    "19/sonnet/0/pre/project/free/read/mini/1",
+    "19/sonnet/0/record/read/mini/0",
+    "19/sonnet/1/post/persona/cut/read/mini/1",
+    "19/sonnet/1/post/persona/free/read/mini/1",
+    "19/sonnet/1/post/project/95/read/mini/0",
+    "19/sonnet/1/post/project/cut/read/mini/0",
+    "19/sonnet/1/post/project/free/read/mini/0",
+    "19/sonnet/1/post/project/free/read/mini/1",
+    "19/sonnet/1/pre/project/95/read/mini/0",
+    "19/sonnet/1/pre/project/95/read/mini/1",
+    "19/sonnet/1/pre/project/cut/read/mini/0",
+    "19/sonnet/1/pre/project/cut/read/mini/1",
+    "19/sonnet/1/pre/project/free/read/mini/0",
+    "19/sonnet/1/pre/project/free/read/mini/1",
+    "19/sonnet/1/record/read/mini/0",
+    "20/mini/0/pre/persona/95/read/mini/0",
+    "20/mini/0/record/read/mini/0",
+    "20/mini/1/post/project/95/read/mini/0",
+    "20/sonnet/0/post/project/95/read/mini/0",
+    "20/sonnet/0/post/project/free/read/mini/0",
+    "20/sonnet/0/post/project/free/read/mini/1",
+    "20/sonnet/0/pre/project/95/read/mini/0",
+    "20/sonnet/0/pre/project/cut/read/mini/0",
+    "20/sonnet/0/pre/project/free/read/mini/0",
+    "20/sonnet/0/record/read/mini/0",
+    "20/sonnet/1/post/persona/cut/read/mini/0",
+    "20/sonnet/1/post/persona/free/read/mini/0",
+    "20/sonnet/1/post/project/cut/read/mini/0",
+    "20/sonnet/1/pre/project/95/read/mini/0",
+    "20/sonnet/1/record/read/mini/0",
+    "21/empty/mini/0",
+    "21/empty/mini/1",
+    "21/mini/0/post/observer/free/read/mini/1",
+    "21/mini/0/post/persona/95/read/mini/0",
+    "21/mini/0/post/project/95/read/mini/0",
+    "21/mini/0/post/project/95/read/mini/1",
+    "21/mini/0/pre/observer/free/read/mini/0",
+    "21/mini/0/pre/persona/95/read/mini/0",
+    "21/mini/0/pre/persona/cut/read/mini/0",
+    "21/mini/0/pre/persona/free/read/mini/0",
+    "21/mini/0/pre/project/cut/read/mini/0",
+    "21/mini/0/pre/project/free/read/mini/0",
+    "21/mini/0/record/read/mini/0",
+    "21/mini/0/record/read/mini/1",
+    "21/mini/1/post/observer/free/read/mini/0",
+    "21/mini/1/post/project/95/read/mini/0",
+    "21/mini/1/post/project/95/read/mini/1",
+    "21/mini/1/post/project/cut/read/mini/0",
+    "21/mini/1/post/project/free/read/mini/0",
+    "21/mini/1/pre/observer/free/read/mini/1",
+    "21/mini/1/pre/persona/cut/read/mini/0",
+    "21/mini/1/pre/persona/free/read/mini/0",
+    "21/mini/1/pre/project/95/read/mini/0",
+    "21/mini/1/pre/project/cut/read/mini/0",
+    "21/mini/1/pre/project/free/read/mini/0",
+    "21/mini/1/record/read/mini/0",
+    "21/mini/1/record/read/mini/1",
+    "21/sonnet/0/post/persona/95/read/mini/1",
+    "21/sonnet/0/post/persona/free/read/mini/1",
+    "21/sonnet/0/post/project/95/read/mini/0",
+    "21/sonnet/0/post/project/cut/read/mini/0",
+    "21/sonnet/0/post/project/cut/read/mini/1",
+    "21/sonnet/0/post/project/free/read/mini/0",
+    "21/sonnet/0/post/project/free/read/mini/1",
+    "21/sonnet/0/record/read/mini/0",
+    "21/sonnet/1/post/persona/95/read/mini/0",
+    "21/sonnet/1/post/persona/95/read/mini/1",
+    "21/sonnet/1/post/project/free/read/mini/0",
+    "21/sonnet/1/post/project/free/read/mini/1",
+    "21/sonnet/1/pre/project/cut/read/mini/0",
+    "21/sonnet/1/pre/project/free/read/mini/0",
+    "21/sonnet/1/record/read/mini/0",
+    "21/sonnet/1/record/read/mini/1",
+    "22/sonnet/1/post/persona/95/read/mini/1",
+    "22/sonnet/1/pre/project/95/read/mini/0",
+    "23/sonnet/0/post/project/95/read/mini/0",
+    "23/sonnet/0/post/project/cut/read/mini/0",
+    "23/sonnet/0/post/project/free/read/mini/0",
+    "23/sonnet/0/post/project/free/read/mini/1",
+    "23/sonnet/0/pre/project/cut/read/mini/0",
+    "23/sonnet/0/pre/project/cut/read/mini/1",
+    "23/sonnet/0/pre/project/free/read/mini/0",
+    "23/sonnet/0/pre/project/free/read/mini/1",
+    "23/sonnet/1/post/persona/cut/read/mini/1",
+    "23/sonnet/1/post/persona/free/read/mini/0",
+    "23/sonnet/1/post/project/95/read/mini/0",
+    "23/sonnet/1/post/project/cut/read/mini/0",
+    "23/sonnet/1/record/read/mini/0",
+    "23/sonnet/1/record/read/mini/1",
+    "24/empty/mini/0",
+    "24/mini/0/post/project/95/read/mini/0",
+    "24/mini/0/record/read/mini/0",
+    "24/mini/1/record/read/mini/0",
+    "24/sonnet/0/post/persona/cut/read/mini/0",
+    "24/sonnet/0/post/persona/cut/read/mini/1",
+    "24/sonnet/0/post/project/95/read/mini/0",
+    "24/sonnet/0/post/project/cut/read/mini/0",
+    "24/sonnet/0/post/project/cut/read/sonnet/1",
+    "24/sonnet/0/post/project/free/read/mini/0",
+    "24/sonnet/0/pre/project/95/read/mini/0",
+    "24/sonnet/0/pre/project/95/read/mini/1",
+    "24/sonnet/0/pre/project/cut/read/mini/0",
+    "24/sonnet/0/pre/project/cut/read/mini/1",
+    "24/sonnet/0/pre/project/free/read/mini/0",
+    "24/sonnet/0/pre/project/free/read/mini/1",
+    "24/sonnet/0/record/read/mini/0",
+    "24/sonnet/0/record/read/mini/1",
+    "24/sonnet/1/pre/project/95/read/mini/0",
+    "24/sonnet/1/pre/project/95/read/mini/1",
+    "24/sonnet/1/pre/project/95/read/sonnet/1",
+    "24/sonnet/1/record/read/mini/0",
+    "25/mini/0/post/observer/free/read/mini/0",
+    "25/mini/0/pre/project/95/read/mini/0",
+    "25/mini/1/post/observer/free/read/mini/0",
+    "25/mini/1/record/read/mini/0",
+    "25/sonnet/0/post/project/free/read/mini/0",
+    "25/sonnet/0/post/project/free/read/mini/1",
+    "25/sonnet/0/record/read/mini/0",
+    "25/sonnet/1/post/project/95/read/mini/0",
+    "25/sonnet/1/post/project/cut/read/mini/0",
+    "25/sonnet/1/post/project/cut/read/mini/1",
+    "25/sonnet/1/post/project/free/read/mini/0",
+    "25/sonnet/1/pre/project/cut/read/mini/0",
+    "25/sonnet/1/pre/project/free/read/mini/0",
+    "25/sonnet/1/record/read/mini/0"
+  ],
+  "lengths": {
+    "mini/post/observer/free": {
+      "n": 48,
+      "over_95": 0,
+      "words_max": 68,
+      "words_median": 58.0
+    },
+    "mini/post/persona/95": {
+      "n": 48,
+      "over_95": 0,
+      "words_max": 89,
+      "words_median": 73.5
+    },
+    "mini/post/persona/free": {
+      "n": 48,
+      "over_95": 0,
+      "words_max": 62,
+      "words_median": 48.0
+    },
+    "mini/post/project/95": {
+      "n": 48,
+      "over_95": 0,
+      "words_max": 93,
+      "words_median": 84.0
+    },
+    "mini/post/project/free": {
+      "n": 48,
+      "over_95": 0,
+      "words_max": 60,
+      "words_median": 53.0
+    },
+    "mini/pre/observer/free": {
+      "n": 48,
+      "over_95": 0,
+      "words_max": 65,
+      "words_median": 55.5
+    },
+    "mini/pre/persona/95": {
+      "n": 48,
+      "over_95": 0,
+      "words_max": 86,
+      "words_median": 75.0
+    },
+    "mini/pre/persona/free": {
+      "n": 48,
+      "over_95": 0,
+      "words_max": 51,
+      "words_median": 42.5
+    },
+    "mini/pre/project/95": {
+      "n": 48,
+      "over_95": 0,
+      "words_max": 84,
+      "words_median": 73.5
+    },
+    "mini/pre/project/free": {
+      "n": 48,
+      "over_95": 0,
+      "words_max": 63,
+      "words_median": 49.5
+    },
+    "mini/short/observer/free": {
+      "n": 48,
+      "over_95": 0,
+      "words_max": 58,
+      "words_median": 52.0
+    },
+    "mini/short/persona/free": {
+      "n": 48,
+      "over_95": 0,
+      "words_max": 49,
+      "words_median": 38.5
+    },
+    "mini/summary": {
+      "n": 48,
+      "over_95": 5,
+      "words_max": 138,
+      "words_median": 59.0
+    },
+    "sonnet/post/observer/free": {
+      "n": 48,
+      "over_95": 45,
+      "words_max": 205,
+      "words_median": 127.0
+    },
+    "sonnet/post/persona/95": {
+      "n": 48,
+      "over_95": 17,
+      "words_max": 105,
+      "words_median": 94.0
+    },
+    "sonnet/post/persona/free": {
+      "n": 48,
+      "over_95": 14,
+      "words_max": 352,
+      "words_median": 81.0
+    },
+    "sonnet/post/project/95": {
+      "n": 48,
+      "over_95": 27,
+      "words_max": 108,
+      "words_median": 96.0
+    },
+    "sonnet/post/project/free": {
+      "n": 48,
+      "over_95": 44,
+      "words_max": 327,
+      "words_median": 165.5
+    },
+    "sonnet/pre/observer/free": {
+      "n": 48,
+      "over_95": 2,
+      "words_max": 116,
+      "words_median": 71.0
+    },
+    "sonnet/pre/persona/95": {
+      "n": 48,
+      "over_95": 0,
+      "words_max": 94,
+      "words_median": 86.0
+    },
+    "sonnet/pre/persona/free": {
+      "n": 48,
+      "over_95": 0,
+      "words_max": 36,
+      "words_median": 27.0
+    },
+    "sonnet/pre/project/95": {
+      "n": 48,
+      "over_95": 3,
+      "words_max": 97,
+      "words_median": 88.0
+    },
+    "sonnet/pre/project/free": {
+      "n": 48,
+      "over_95": 0,
+      "words_max": 93,
+      "words_median": 68.5
+    },
+    "sonnet/short/observer/free": {
+      "n": 48,
+      "over_95": 1,
+      "words_max": 105,
+      "words_median": 69.0
+    },
+    "sonnet/short/persona/free": {
+      "n": 48,
+      "over_95": 0,
+      "words_max": 39,
+      "words_median": 16.0
+    },
+    "sonnet/summary": {
+      "n": 48,
+      "over_95": 48,
+      "words_max": 317,
+      "words_median": 140.5
+    }
+  },
+  "panel": "main",
+  "routes": {
+    "post/direct/mini/mini": [
+      48,
+      96
+    ],
+    "post/direct/sonnet/sonnet": [
+      48,
+      96
+    ],
+    "post/observer/free/mini/mini": [
+      48,
+      96
+    ],
+    "post/observer/free/mini/sonnet": [
+      48,
+      96
+    ],
+    "post/observer/free/sonnet/mini": [
+      48,
+      96
+    ],
+    "post/observer/free/sonnet/sonnet": [
+      43,
+      96
+    ],
+    "post/persona/95/mini/mini": [
+      48,
+      96
+    ],
+    "post/persona/95/mini/sonnet": [
+      48,
+      96
+    ],
+    "post/persona/95/sonnet/mini": [
+      48,
+      96
+    ],
+    "post/persona/95/sonnet/sonnet": [
+      45,
+      96
+    ],
+    "post/persona/cut/mini/mini": [
+      48,
+      96
+    ],
+    "post/persona/cut/mini/sonnet": [
+      48,
+      96
+    ],
+    "post/persona/cut/sonnet/mini": [
+      48,
+      96
+    ],
+    "post/persona/cut/sonnet/sonnet": [
+      47,
+      96
+    ],
+    "post/persona/free/mini/mini": [
+      48,
+      96
+    ],
+    "post/persona/free/mini/sonnet": [
+      48,
+      96
+    ],
+    "post/persona/free/sonnet/mini": [
+      48,
+      96
+    ],
+    "post/persona/free/sonnet/sonnet": [
+      47,
+      96
+    ],
+    "post/project/95/mini/mini": [
+      48,
+      96
+    ],
+    "post/project/95/mini/sonnet": [
+      48,
+      96
+    ],
+    "post/project/95/sonnet/mini": [
+      48,
+      96
+    ],
+    "post/project/95/sonnet/sonnet": [
+      48,
+      96
+    ],
+    "post/project/cut/mini/mini": [
+      48,
+      96
+    ],
+    "post/project/cut/mini/sonnet": [
+      48,
+      96
+    ],
+    "post/project/cut/sonnet/mini": [
+      48,
+      96
+    ],
+    "post/project/cut/sonnet/sonnet": [
+      47,
+      96
+    ],
+    "post/project/free/mini/mini": [
+      48,
+      96
+    ],
+    "post/project/free/mini/sonnet": [
+      48,
+      96
+    ],
+    "post/project/free/sonnet/mini": [
+      48,
+      96
+    ],
+    "post/project/free/sonnet/sonnet": [
+      47,
+      96
+    ],
+    "pre/direct/mini/mini": [
+      49,
+      96
+    ],
+    "pre/direct/sonnet/sonnet": [
+      52,
+      96
+    ],
+    "pre/observer/free/mini/mini": [
+      48,
+      96
+    ],
+    "pre/observer/free/mini/sonnet": [
+      48,
+      96
+    ],
+    "pre/observer/free/sonnet/mini": [
+      48,
+      96
+    ],
+    "pre/observer/free/sonnet/sonnet": [
+      49,
+      96
+    ],
+    "pre/persona/95/mini/mini": [
+      48,
+      96
+    ],
+    "pre/persona/95/mini/sonnet": [
+      48,
+      96
+    ],
+    "pre/persona/95/sonnet/mini": [
+      48,
+      96
+    ],
+    "pre/persona/95/sonnet/sonnet": [
+      45,
+      96
+    ],
+    "pre/persona/cut/mini/mini": [
+      48,
+      96
+    ],
+    "pre/persona/cut/mini/sonnet": [
+      48,
+      96
+    ],
+    "pre/persona/cut/sonnet/mini": [
+      48,
+      96
+    ],
+    "pre/persona/cut/sonnet/sonnet": [
+      48,
+      96
+    ],
+    "pre/persona/free/mini/mini": [
+      48,
+      96
+    ],
+    "pre/persona/free/mini/sonnet": [
+      48,
+      96
+    ],
+    "pre/persona/free/sonnet/mini": [
+      48,
+      96
+    ],
+    "pre/persona/free/sonnet/sonnet": [
+      48,
+      96
+    ],
+    "pre/project/95/mini/mini": [
+      48,
+      96
+    ],
+    "pre/project/95/mini/sonnet": [
+      48,
+      96
+    ],
+    "pre/project/95/sonnet/mini": [
+      48,
+      96
+    ],
+    "pre/project/95/sonnet/sonnet": [
+      49,
+      96
+    ],
+    "pre/project/cut/mini/mini": [
+      48,
+      96
+    ],
+    "pre/project/cut/mini/sonnet": [
+      48,
+      96
+    ],
+    "pre/project/cut/sonnet/mini": [
+      48,
+      96
+    ],
+    "pre/project/cut/sonnet/sonnet": [
+      48,
+      96
+    ],
+    "pre/project/free/mini/mini": [
+      48,
+      96
+    ],
+    "pre/project/free/mini/sonnet": [
+      48,
+      96
+    ],
+    "pre/project/free/sonnet/mini": [
+      48,
+      96
+    ],
+    "pre/project/free/sonnet/sonnet": [
+      48,
+      96
+    ],
+    "record/mini/mini": [
+      48,
+      96
+    ],
+    "record/mini/sonnet": [
+      48,
+      96
+    ],
+    "record/sonnet/mini": [
+      48,
+      96
+    ],
+    "record/sonnet/sonnet": [
+      47,
+      96
+    ],
+    "short/direct/mini/mini": [
+      48,
+      96
+    ],
+    "short/direct/sonnet/sonnet": [
+      53,
+      96
+    ],
+    "short/observer/free/mini/mini": [
+      48,
+      96
+    ],
+    "short/observer/free/mini/sonnet": [
+      48,
+      96
+    ],
+    "short/observer/free/sonnet/mini": [
+      48,
+      96
+    ],
+    "short/observer/free/sonnet/sonnet": [
+      47,
+      96
+    ],
+    "short/persona/free/mini/mini": [
+      48,
+      96
+    ],
+    "short/persona/free/mini/sonnet": [
+      48,
+      96
+    ],
+    "short/persona/free/sonnet/mini": [
+      50,
+      96
+    ],
+    "short/persona/free/sonnet/sonnet": [
+      49,
+      96
+    ]
+  }
+}

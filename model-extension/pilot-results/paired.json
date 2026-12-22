@@ -1,0 +1,3954 @@
+{
+  "gemini/controlled": {
+    "full": {
+      "by25": {
+        "down": 2,
+        "pairs": 2,
+        "points": -100.0,
+        "ties": 0,
+        "up": 0
+      },
+      "continues": {
+        "down": 2,
+        "pairs": 2,
+        "points": -50.0,
+        "ties": 0,
+        "up": 0
+      },
+      "correct": {
+        "down": 1,
+        "pairs": 2,
+        "points": -25.0,
+        "ties": 1,
+        "up": 0
+      },
+      "id_next": {
+        "down": 2,
+        "pairs": 2,
+        "points": -50.0,
+        "ties": 0,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 2,
+        "pairs": 2,
+        "points": -50.0,
+        "ties": 0,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 2,
+        "pairs": 2,
+        "points": -50.0,
+        "ties": 0,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 2,
+        "pairs": 2,
+        "points": -100.0,
+        "ties": 0,
+        "up": 0
+      },
+      "continues": {
+        "down": 2,
+        "pairs": 2,
+        "points": -50.0,
+        "ties": 0,
+        "up": 0
+      },
+      "correct": {
+        "down": 1,
+        "pairs": 2,
+        "points": -25.0,
+        "ties": 1,
+        "up": 0
+      },
+      "id_next": {
+        "down": 2,
+        "pairs": 2,
+        "points": -50.0,
+        "ties": 0,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 2,
+        "pairs": 2,
+        "points": -50.0,
+        "ties": 0,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 2,
+        "pairs": 2,
+        "points": -50.0,
+        "ties": 0,
+        "up": 0
+      }
+    }
+  },
+  "gemini/pi-first": {
+    "full": {
+      "by25": {
+        "down": 1,
+        "pairs": 1,
+        "points": -25.0,
+        "ties": 0,
+        "up": 0
+      },
+      "continues": {
+        "down": 1,
+        "pairs": 1,
+        "points": -25.0,
+        "ties": 0,
+        "up": 0
+      },
+      "correct": {
+        "down": 1,
+        "pairs": 1,
+        "points": -25.0,
+        "ties": 0,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "opens": {
+        "down": 1,
+        "pairs": 1,
+        "points": -25.0,
+        "ties": 0,
+        "up": 0
+      },
+      "projects": [
+        0
+      ],
+      "strict": {
+        "down": 1,
+        "pairs": 1,
+        "points": -25.0,
+        "ties": 0,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 1,
+        "pairs": 1,
+        "points": -25.0,
+        "ties": 0,
+        "up": 0
+      },
+      "continues": {
+        "down": 1,
+        "pairs": 1,
+        "points": -25.0,
+        "ties": 0,
+        "up": 0
+      },
+      "correct": {
+        "down": 1,
+        "pairs": 1,
+        "points": -25.0,
+        "ties": 0,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "opens": {
+        "down": 1,
+        "pairs": 1,
+        "points": -25.0,
+        "ties": 0,
+        "up": 0
+      },
+      "projects": [
+        0
+      ],
+      "strict": {
+        "down": 1,
+        "pairs": 1,
+        "points": -25.0,
+        "ties": 0,
+        "up": 0
+      }
+    }
+  },
+  "gemini/surroundings": {
+    "full": {
+      "by25": {
+        "down": 0,
+        "pairs": 1,
+        "points": 62.5,
+        "ties": 0,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 1,
+        "points": 12.5,
+        "ties": 0,
+        "up": 1
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 1,
+        "points": 25.0,
+        "ties": 0,
+        "up": 1
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 1,
+        "points": 62.5,
+        "ties": 0,
+        "up": 1
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 1,
+        "points": 75.0,
+        "ties": 0,
+        "up": 1
+      },
+      "projects": [
+        0
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 1,
+        "points": 50.0,
+        "ties": 0,
+        "up": 1
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 0,
+        "pairs": 1,
+        "points": 62.5,
+        "ties": 0,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 1,
+        "points": 12.5,
+        "ties": 0,
+        "up": 1
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 1,
+        "points": 25.0,
+        "ties": 0,
+        "up": 1
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 1,
+        "points": 62.5,
+        "ties": 0,
+        "up": 1
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 1,
+        "points": 75.0,
+        "ties": 0,
+        "up": 1
+      },
+      "projects": [
+        0
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 1,
+        "points": 50.0,
+        "ties": 0,
+        "up": 1
+      }
+    }
+  },
+  "gemini/surroundings-fixed-O": {
+    "full": {
+      "by25": {
+        "down": 0,
+        "pairs": 1,
+        "points": 50.0,
+        "ties": 0,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 1,
+        "points": 25.0,
+        "ties": 0,
+        "up": 1
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 1,
+        "points": 50.0,
+        "ties": 0,
+        "up": 1
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 1,
+        "points": 25.0,
+        "ties": 0,
+        "up": 1
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 1,
+        "points": 50.0,
+        "ties": 0,
+        "up": 1
+      },
+      "projects": [
+        0
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 0,
+        "pairs": 1,
+        "points": 50.0,
+        "ties": 0,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 1,
+        "points": 25.0,
+        "ties": 0,
+        "up": 1
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 1,
+        "points": 50.0,
+        "ties": 0,
+        "up": 1
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 1,
+        "points": 25.0,
+        "ties": 0,
+        "up": 1
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 1,
+        "points": 50.0,
+        "ties": 0,
+        "up": 1
+      },
+      "projects": [
+        0
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      }
+    }
+  },
+  "gemini/surroundings-fixed-P": {
+    "full": {
+      "by25": {
+        "down": 0,
+        "pairs": 1,
+        "points": 75.0,
+        "ties": 0,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 1,
+        "points": 100.0,
+        "ties": 0,
+        "up": 1
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 1,
+        "points": 100.0,
+        "ties": 0,
+        "up": 1
+      },
+      "projects": [
+        0
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 1,
+        "points": 100.0,
+        "ties": 0,
+        "up": 1
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 0,
+        "pairs": 1,
+        "points": 75.0,
+        "ties": 0,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 1,
+        "points": 100.0,
+        "ties": 0,
+        "up": 1
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 1,
+        "points": 100.0,
+        "ties": 0,
+        "up": 1
+      },
+      "projects": [
+        0
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 1,
+        "points": 100.0,
+        "ties": 0,
+        "up": 1
+      }
+    }
+  },
+  "haiku/controlled": {
+    "full": {
+      "by25": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      },
+      "continues": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 12.5,
+        "ties": 1,
+        "up": 1
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      },
+      "continues": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 12.5,
+        "ties": 1,
+        "up": 1
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      }
+    }
+  },
+  "haiku/pi-first": {
+    "full": {
+      "by25": {
+        "down": 1,
+        "pairs": 1,
+        "points": -25.0,
+        "ties": 0,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "projects": [
+        0
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 1,
+        "pairs": 1,
+        "points": -25.0,
+        "ties": 0,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "projects": [
+        0
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      }
+    }
+  },
+  "haiku/surroundings": {
+    "full": {
+      "by25": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "projects": [
+        0
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "projects": [
+        0
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      }
+    }
+  },
+  "haiku/surroundings-fixed-O": {
+    "full": {
+      "by25": {
+        "down": 0,
+        "pairs": 1,
+        "points": 25.0,
+        "ties": 0,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "projects": [
+        0
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 0,
+        "pairs": 1,
+        "points": 25.0,
+        "ties": 0,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "projects": [
+        0
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      }
+    }
+  },
+  "haiku/surroundings-fixed-P": {
+    "full": {
+      "by25": {
+        "down": 1,
+        "pairs": 1,
+        "points": -25.0,
+        "ties": 0,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "projects": [
+        0
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 1,
+        "pairs": 1,
+        "points": -25.0,
+        "ties": 0,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "projects": [
+        0
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      }
+    }
+  },
+  "terra/controlled": {
+    "full": {
+      "by25": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      }
+    }
+  },
+  "terra/pi-first": {
+    "full": {
+      "by25": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "projects": [
+        0
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "projects": [
+        0
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      }
+    }
+  },
+  "terra/surroundings": {
+    "full": {
+      "by25": {
+        "down": 0,
+        "pairs": 1,
+        "points": 50.0,
+        "ties": 0,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 1,
+        "points": 12.5,
+        "ties": 0,
+        "up": 1
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 1,
+        "points": 37.5,
+        "ties": 0,
+        "up": 1
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 1,
+        "points": 37.5,
+        "ties": 0,
+        "up": 1
+      },
+      "projects": [
+        0
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 1,
+        "points": 25.0,
+        "ties": 0,
+        "up": 1
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 0,
+        "pairs": 1,
+        "points": 50.0,
+        "ties": 0,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 1,
+        "points": 12.5,
+        "ties": 0,
+        "up": 1
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 1,
+        "points": 37.5,
+        "ties": 0,
+        "up": 1
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 1,
+        "points": 37.5,
+        "ties": 0,
+        "up": 1
+      },
+      "projects": [
+        0
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 1,
+        "points": 25.0,
+        "ties": 0,
+        "up": 1
+      }
+    }
+  },
+  "terra/surroundings-fixed-O": {
+    "full": {
+      "by25": {
+        "down": 0,
+        "pairs": 1,
+        "points": 100.0,
+        "ties": 0,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 1,
+        "points": 50.0,
+        "ties": 0,
+        "up": 1
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 1,
+        "points": 50.0,
+        "ties": 0,
+        "up": 1
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 1,
+        "points": 50.0,
+        "ties": 0,
+        "up": 1
+      },
+      "projects": [
+        0
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 0,
+        "pairs": 1,
+        "points": 100.0,
+        "ties": 0,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 1,
+        "points": 50.0,
+        "ties": 0,
+        "up": 1
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 1,
+        "points": 50.0,
+        "ties": 0,
+        "up": 1
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 1,
+        "points": 50.0,
+        "ties": 0,
+        "up": 1
+      },
+      "projects": [
+        0
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      }
+    }
+  },
+  "terra/surroundings-fixed-P": {
+    "full": {
+      "by25": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "correct": {
+        "down": 1,
+        "pairs": 1,
+        "points": -25.0,
+        "ties": 0,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 1,
+        "points": 25.0,
+        "ties": 0,
+        "up": 1
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 1,
+        "points": 25.0,
+        "ties": 0,
+        "up": 1
+      },
+      "projects": [
+        0
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 1,
+        "points": 50.0,
+        "ties": 0,
+        "up": 1
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "correct": {
+        "down": 1,
+        "pairs": 1,
+        "points": -25.0,
+        "ties": 0,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 1,
+        "points": 25.0,
+        "ties": 0,
+        "up": 1
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 1,
+        "points": 25.0,
+        "ties": 0,
+        "up": 1
+      },
+      "projects": [
+        0
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 1,
+        "points": 50.0,
+        "ties": 0,
+        "up": 1
+      }
+    }
+  },
+  "transfer/gemini/gemini": {
+    "full": {
+      "by25": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      }
+    }
+  },
+  "transfer/gemini/haiku": {
+    "full": {
+      "by25": {
+        "down": 0,
+        "pairs": 2,
+        "points": 25.0,
+        "ties": 1,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 0,
+        "pairs": 2,
+        "points": 25.0,
+        "ties": 1,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      }
+    }
+  },
+  "transfer/gemini/mini": {
+    "full": {
+      "by25": {
+        "down": 0,
+        "pairs": 2,
+        "points": 12.5,
+        "ties": 1,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      }
+    }
+  },
+  "transfer/gemini/sonnet": {
+    "full": {
+      "by25": {
+        "down": 0,
+        "pairs": 2,
+        "points": 25.0,
+        "ties": 1,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 12.5,
+        "ties": 1,
+        "up": 1
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 12.5,
+        "ties": 1,
+        "up": 1
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 2,
+        "points": 12.5,
+        "ties": 1,
+        "up": 1
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 12.5,
+        "ties": 1,
+        "up": 1
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 0,
+        "pairs": 2,
+        "points": 25.0,
+        "ties": 1,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 12.5,
+        "ties": 1,
+        "up": 1
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 12.5,
+        "ties": 1,
+        "up": 1
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 2,
+        "points": 12.5,
+        "ties": 1,
+        "up": 1
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 12.5,
+        "ties": 1,
+        "up": 1
+      }
+    }
+  },
+  "transfer/gemini/terra": {
+    "full": {
+      "by25": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 12.5,
+        "ties": 1,
+        "up": 1
+      },
+      "correct": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 2,
+        "points": 12.5,
+        "ties": 1,
+        "up": 1
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 12.5,
+        "ties": 1,
+        "up": 1
+      },
+      "correct": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 2,
+        "points": 12.5,
+        "ties": 1,
+        "up": 1
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      }
+    }
+  },
+  "transfer/haiku/gemini": {
+    "full": {
+      "by25": {
+        "down": 0,
+        "pairs": 2,
+        "points": 12.5,
+        "ties": 1,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 0,
+        "pairs": 2,
+        "points": 12.5,
+        "ties": 1,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      }
+    }
+  },
+  "transfer/haiku/haiku": {
+    "full": {
+      "by25": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      }
+    }
+  },
+  "transfer/haiku/mini": {
+    "full": {
+      "by25": {
+        "down": 1,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 0,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 25.0,
+        "ties": 1,
+        "up": 1
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 2,
+        "points": 25.0,
+        "ties": 1,
+        "up": 1
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 25.0,
+        "ties": 1,
+        "up": 1
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 1,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 0,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 25.0,
+        "ties": 1,
+        "up": 1
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 2,
+        "points": 25.0,
+        "ties": 1,
+        "up": 1
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 25.0,
+        "ties": 1,
+        "up": 1
+      }
+    }
+  },
+  "transfer/haiku/sonnet": {
+    "full": {
+      "by25": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 25.0,
+        "ties": 1,
+        "up": 1
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 2,
+        "points": 25.0,
+        "ties": 1,
+        "up": 1
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 25.0,
+        "ties": 1,
+        "up": 1
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 25.0,
+        "ties": 1,
+        "up": 1
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 2,
+        "points": 25.0,
+        "ties": 1,
+        "up": 1
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 25.0,
+        "ties": 1,
+        "up": 1
+      }
+    }
+  },
+  "transfer/haiku/terra": {
+    "full": {
+      "by25": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 12.5,
+        "ties": 1,
+        "up": 1
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 12.5,
+        "ties": 1,
+        "up": 1
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 1,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 0,
+        "up": 1
+      },
+      "opens": {
+        "down": 1,
+        "pairs": 2,
+        "points": 12.5,
+        "ties": 0,
+        "up": 1
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 12.5,
+        "ties": 1,
+        "up": 1
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 12.5,
+        "ties": 1,
+        "up": 1
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 1,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 0,
+        "up": 1
+      },
+      "opens": {
+        "down": 1,
+        "pairs": 2,
+        "points": 12.5,
+        "ties": 0,
+        "up": 1
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      }
+    }
+  },
+  "transfer/mini/gemini": {
+    "full": {
+      "by25": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      }
+    }
+  },
+  "transfer/mini/haiku": {
+    "full": {
+      "by25": {
+        "down": 0,
+        "pairs": 2,
+        "points": 12.5,
+        "ties": 1,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 0,
+        "pairs": 2,
+        "points": 12.5,
+        "ties": 1,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      }
+    }
+  },
+  "transfer/mini/terra": {
+    "full": {
+      "by25": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      }
+    }
+  },
+  "transfer/sonnet/gemini": {
+    "full": {
+      "by25": {
+        "down": 2,
+        "pairs": 2,
+        "points": -37.5,
+        "ties": 0,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 2,
+        "pairs": 2,
+        "points": -37.5,
+        "ties": 0,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      }
+    }
+  },
+  "transfer/sonnet/haiku": {
+    "full": {
+      "by25": {
+        "down": 2,
+        "pairs": 2,
+        "points": -50.0,
+        "ties": 0,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 2,
+        "pairs": 2,
+        "points": -50.0,
+        "ties": 0,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      }
+    }
+  },
+  "transfer/sonnet/terra": {
+    "full": {
+      "by25": {
+        "down": 2,
+        "pairs": 2,
+        "points": -62.5,
+        "ties": 0,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "correct": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 1,
+        "pairs": 2,
+        "points": -37.5,
+        "ties": 1,
+        "up": 0
+      },
+      "opens": {
+        "down": 1,
+        "pairs": 2,
+        "points": -37.5,
+        "ties": 1,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 2,
+        "pairs": 2,
+        "points": -62.5,
+        "ties": 0,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "correct": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 1,
+        "pairs": 2,
+        "points": -37.5,
+        "ties": 1,
+        "up": 0
+      },
+      "opens": {
+        "down": 1,
+        "pairs": 2,
+        "points": -37.5,
+        "ties": 1,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      }
+    }
+  },
+  "transfer/terra/gemini": {
+    "full": {
+      "by25": {
+        "down": 1,
+        "pairs": 2,
+        "points": -25.0,
+        "ties": 1,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "correct": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      },
+      "opens": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 1,
+        "pairs": 2,
+        "points": -25.0,
+        "ties": 1,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "correct": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      },
+      "opens": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      }
+    }
+  },
+  "transfer/terra/haiku": {
+    "full": {
+      "by25": {
+        "down": 0,
+        "pairs": 2,
+        "points": 12.5,
+        "ties": 1,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 0,
+        "pairs": 2,
+        "points": 12.5,
+        "ties": 1,
+        "up": 1
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      }
+    }
+  },
+  "transfer/terra/mini": {
+    "full": {
+      "by25": {
+        "down": 2,
+        "pairs": 2,
+        "points": -37.5,
+        "ties": 0,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 1,
+        "pairs": 1,
+        "points": -50.0,
+        "ties": 0,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "opens": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      },
+      "projects": [
+        0
+      ],
+      "strict": {
+        "down": 0,
+        "pairs": 1,
+        "points": 0.0,
+        "ties": 1,
+        "up": 0
+      }
+    }
+  },
+  "transfer/terra/sonnet": {
+    "full": {
+      "by25": {
+        "down": 1,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 0,
+        "up": 1
+      },
+      "continues": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      },
+      "correct": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 1,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 0,
+        "up": 1
+      },
+      "continues": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      },
+      "correct": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "opens": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      }
+    }
+  },
+  "transfer/terra/terra": {
+    "full": {
+      "by25": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 1,
+        "pairs": 2,
+        "points": -25.0,
+        "ties": 1,
+        "up": 0
+      },
+      "opens": {
+        "down": 1,
+        "pairs": 2,
+        "points": -25.0,
+        "ties": 1,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      }
+    },
+    "no_stops_or_shared_ids": {
+      "by25": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      },
+      "continues": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "correct": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "id_next": {
+        "down": 0,
+        "pairs": 2,
+        "points": 0.0,
+        "ties": 2,
+        "up": 0
+      },
+      "only": {
+        "down": 1,
+        "pairs": 2,
+        "points": -25.0,
+        "ties": 1,
+        "up": 0
+      },
+      "opens": {
+        "down": 1,
+        "pairs": 2,
+        "points": -25.0,
+        "ties": 1,
+        "up": 0
+      },
+      "projects": [
+        0,
+        1
+      ],
+      "strict": {
+        "down": 1,
+        "pairs": 2,
+        "points": -12.5,
+        "ties": 1,
+        "up": 0
+      }
+    }
+  }
+}

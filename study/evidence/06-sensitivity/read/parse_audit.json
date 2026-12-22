@@ -1,0 +1,322 @@
+{
+  "main_leading": {
+    "arms": [
+      {
+        "arm": "conditional",
+        "invalid": 0,
+        "k": 437,
+        "n": 768,
+        "rate": 0.5690104166666666
+      },
+      {
+        "arm": "full",
+        "invalid": 0,
+        "k": 228,
+        "n": 384,
+        "rate": 0.59375
+      },
+      {
+        "arm": "observer",
+        "invalid": 0,
+        "k": 451,
+        "n": 768,
+        "rate": 0.5872395833333334
+      },
+      {
+        "arm": "oracle",
+        "invalid": 0,
+        "k": 311,
+        "n": 384,
+        "rate": 0.8098958333333334
+      },
+      {
+        "arm": "ordinary",
+        "invalid": 0,
+        "k": 424,
+        "n": 768,
+        "rate": 0.5520833333333334
+      },
+      {
+        "arm": "starter",
+        "invalid": 0,
+        "k": 441,
+        "n": 768,
+        "rate": 0.57421875
+      }
+    ],
+    "difference": 0.02213541666666663
+  },
+  "main_strict": {
+    "arms": [
+      {
+        "arm": "conditional",
+        "invalid": 0,
+        "k": 437,
+        "n": 768,
+        "rate": 0.5690104166666666
+      },
+      {
+        "arm": "full",
+        "invalid": 0,
+        "k": 228,
+        "n": 384,
+        "rate": 0.59375
+      },
+      {
+        "arm": "observer",
+        "invalid": 0,
+        "k": 451,
+        "n": 768,
+        "rate": 0.5872395833333334
+      },
+      {
+        "arm": "oracle",
+        "invalid": 0,
+        "k": 311,
+        "n": 384,
+        "rate": 0.8098958333333334
+      },
+      {
+        "arm": "ordinary",
+        "invalid": 0,
+        "k": 424,
+        "n": 768,
+        "rate": 0.5520833333333334
+      },
+      {
+        "arm": "starter",
+        "invalid": 0,
+        "k": 441,
+        "n": 768,
+        "rate": 0.57421875
+      }
+    ],
+    "difference": 0.02213541666666663
+  },
+  "main_valid_only": {
+    "arms": [
+      {
+        "arm": "conditional",
+        "invalid": 0,
+        "k": 437,
+        "n": 768,
+        "rate": 0.5690104166666666
+      },
+      {
+        "arm": "full",
+        "invalid": 0,
+        "k": 228,
+        "n": 384,
+        "rate": 0.59375
+      },
+      {
+        "arm": "observer",
+        "invalid": 0,
+        "k": 451,
+        "n": 768,
+        "rate": 0.5872395833333334
+      },
+      {
+        "arm": "oracle",
+        "invalid": 0,
+        "k": 311,
+        "n": 384,
+        "rate": 0.8098958333333334
+      },
+      {
+        "arm": "ordinary",
+        "invalid": 0,
+        "k": 424,
+        "n": 768,
+        "rate": 0.5520833333333334
+      },
+      {
+        "arm": "starter",
+        "invalid": 0,
+        "k": 441,
+        "n": 768,
+        "rate": 0.57421875
+      }
+    ],
+    "difference": 0.02213541666666663
+  },
+  "malformed_ids": [
+    "6baeb12facb00974d8637c",
+    "27c67c8d42150a04aa1ccf"
+  ],
+  "repeats_by_route": {
+    "mini-conditional": {
+      "switched": 5,
+      "usable": 96
+    },
+    "mini-full": {
+      "switched": 6,
+      "usable": 96
+    },
+    "mini-ordinary": {
+      "switched": 9,
+      "usable": 96
+    },
+    "mini-starter": {
+      "switched": 1,
+      "usable": 96
+    },
+    "sonnet-conditional": {
+      "switched": 0,
+      "usable": 96
+    },
+    "sonnet-full": {
+      "switched": 1,
+      "usable": 96
+    },
+    "sonnet-ordinary": {
+      "switched": 1,
+      "usable": 96
+    },
+    "sonnet-starter": {
+      "switched": 1,
+      "usable": 96
+    }
+  },
+  "uncut_leading": {
+    "arms": [
+      {
+        "arm": "conditional",
+        "invalid": 1,
+        "k": 452,
+        "n": 768,
+        "rate": 0.5885416666666666
+      },
+      {
+        "arm": "full",
+        "invalid": 0,
+        "k": 228,
+        "n": 384,
+        "rate": 0.59375
+      },
+      {
+        "arm": "observer",
+        "invalid": 0,
+        "k": 466,
+        "n": 768,
+        "rate": 0.6067708333333334
+      },
+      {
+        "arm": "oracle",
+        "invalid": 0,
+        "k": 311,
+        "n": 384,
+        "rate": 0.8098958333333334
+      },
+      {
+        "arm": "ordinary",
+        "invalid": 1,
+        "k": 444,
+        "n": 768,
+        "rate": 0.578125
+      },
+      {
+        "arm": "starter",
+        "invalid": 0,
+        "k": 458,
+        "n": 768,
+        "rate": 0.5963541666666666
+      }
+    ],
+    "difference": 0.01822916666666663
+  },
+  "uncut_strict": {
+    "arms": [
+      {
+        "arm": "conditional",
+        "invalid": 1,
+        "k": 452,
+        "n": 768,
+        "rate": 0.5885416666666666
+      },
+      {
+        "arm": "full",
+        "invalid": 0,
+        "k": 228,
+        "n": 384,
+        "rate": 0.59375
+      },
+      {
+        "arm": "observer",
+        "invalid": 0,
+        "k": 466,
+        "n": 768,
+        "rate": 0.6067708333333334
+      },
+      {
+        "arm": "oracle",
+        "invalid": 0,
+        "k": 311,
+        "n": 384,
+        "rate": 0.8098958333333334
+      },
+      {
+        "arm": "ordinary",
+        "invalid": 1,
+        "k": 444,
+        "n": 768,
+        "rate": 0.578125
+      },
+      {
+        "arm": "starter",
+        "invalid": 0,
+        "k": 458,
+        "n": 768,
+        "rate": 0.5963541666666666
+      }
+    ],
+    "difference": 0.01822916666666663
+  },
+  "uncut_valid_only": {
+    "arms": [
+      {
+        "arm": "conditional",
+        "invalid": 0,
+        "k": 452,
+        "n": 767,
+        "rate": 0.5893089960886571
+      },
+      {
+        "arm": "full",
+        "invalid": 0,
+        "k": 228,
+        "n": 384,
+        "rate": 0.59375
+      },
+      {
+        "arm": "observer",
+        "invalid": 0,
+        "k": 466,
+        "n": 768,
+        "rate": 0.6067708333333334
+      },
+      {
+        "arm": "oracle",
+        "invalid": 0,
+        "k": 311,
+        "n": 384,
+        "rate": 0.8098958333333334
+      },
+      {
+        "arm": "ordinary",
+        "invalid": 0,
+        "k": 444,
+        "n": 767,
+        "rate": 0.5788787483702738
+      },
+      {
+        "arm": "starter",
+        "invalid": 0,
+        "k": 458,
+        "n": 768,
+        "rate": 0.5963541666666666
+      }
+    ],
+    "difference": 0.017475418296392875
+  }
+}

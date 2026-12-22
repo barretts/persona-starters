@@ -1,0 +1,1266 @@
+{
+  "by_arm": [
+    {
+      "arm": "conditional",
+      "invalid": 0,
+      "k": 437,
+      "n": 768,
+      "rate": 0.5690104166666666
+    },
+    {
+      "arm": "full",
+      "invalid": 0,
+      "k": 228,
+      "n": 384,
+      "rate": 0.59375
+    },
+    {
+      "arm": "none",
+      "invalid": 0,
+      "k": 96.0,
+      "n": 192,
+      "rate": 0.5
+    },
+    {
+      "arm": "observer",
+      "invalid": 0,
+      "k": 451,
+      "n": 768,
+      "rate": 0.5872395833333334
+    },
+    {
+      "arm": "oracle",
+      "invalid": 0,
+      "k": 311,
+      "n": 384,
+      "rate": 0.8098958333333334
+    },
+    {
+      "arm": "ordinary",
+      "invalid": 0,
+      "k": 424,
+      "n": 768,
+      "rate": 0.5520833333333334
+    },
+    {
+      "arm": "starter",
+      "invalid": 0,
+      "k": 441,
+      "n": 768,
+      "rate": 0.57421875
+    }
+  ],
+  "by_cue_type": [
+    {
+      "arm": "conditional",
+      "axis": "channel",
+      "invalid": 0,
+      "k": 104,
+      "n": 192,
+      "rate": 0.5416666666666666
+    },
+    {
+      "arm": "conditional",
+      "axis": "readers",
+      "invalid": 0,
+      "k": 111,
+      "n": 192,
+      "rate": 0.578125
+    },
+    {
+      "arm": "conditional",
+      "axis": "stage",
+      "invalid": 0,
+      "k": 114,
+      "n": 192,
+      "rate": 0.59375
+    },
+    {
+      "arm": "conditional",
+      "axis": "timing",
+      "invalid": 0,
+      "k": 108,
+      "n": 192,
+      "rate": 0.5625
+    },
+    {
+      "arm": "full",
+      "axis": "channel",
+      "invalid": 0,
+      "k": 52,
+      "n": 96,
+      "rate": 0.5416666666666666
+    },
+    {
+      "arm": "full",
+      "axis": "readers",
+      "invalid": 0,
+      "k": 61,
+      "n": 96,
+      "rate": 0.6354166666666666
+    },
+    {
+      "arm": "full",
+      "axis": "stage",
+      "invalid": 0,
+      "k": 59,
+      "n": 96,
+      "rate": 0.6145833333333334
+    },
+    {
+      "arm": "full",
+      "axis": "timing",
+      "invalid": 0,
+      "k": 56,
+      "n": 96,
+      "rate": 0.5833333333333334
+    },
+    {
+      "arm": "none",
+      "axis": "channel",
+      "invalid": 0,
+      "k": 24.0,
+      "n": 48,
+      "rate": 0.5
+    },
+    {
+      "arm": "none",
+      "axis": "readers",
+      "invalid": 0,
+      "k": 24.0,
+      "n": 48,
+      "rate": 0.5
+    },
+    {
+      "arm": "none",
+      "axis": "stage",
+      "invalid": 0,
+      "k": 24.0,
+      "n": 48,
+      "rate": 0.5
+    },
+    {
+      "arm": "none",
+      "axis": "timing",
+      "invalid": 0,
+      "k": 24.0,
+      "n": 48,
+      "rate": 0.5
+    },
+    {
+      "arm": "observer",
+      "axis": "channel",
+      "invalid": 0,
+      "k": 109,
+      "n": 192,
+      "rate": 0.5677083333333334
+    },
+    {
+      "arm": "observer",
+      "axis": "readers",
+      "invalid": 0,
+      "k": 115,
+      "n": 192,
+      "rate": 0.5989583333333334
+    },
+    {
+      "arm": "observer",
+      "axis": "stage",
+      "invalid": 0,
+      "k": 114,
+      "n": 192,
+      "rate": 0.59375
+    },
+    {
+      "arm": "observer",
+      "axis": "timing",
+      "invalid": 0,
+      "k": 113,
+      "n": 192,
+      "rate": 0.5885416666666666
+    },
+    {
+      "arm": "oracle",
+      "axis": "channel",
+      "invalid": 0,
+      "k": 76,
+      "n": 96,
+      "rate": 0.7916666666666666
+    },
+    {
+      "arm": "oracle",
+      "axis": "readers",
+      "invalid": 0,
+      "k": 91,
+      "n": 96,
+      "rate": 0.9479166666666666
+    },
+    {
+      "arm": "oracle",
+      "axis": "stage",
+      "invalid": 0,
+      "k": 71,
+      "n": 96,
+      "rate": 0.7395833333333334
+    },
+    {
+      "arm": "oracle",
+      "axis": "timing",
+      "invalid": 0,
+      "k": 73,
+      "n": 96,
+      "rate": 0.7604166666666666
+    },
+    {
+      "arm": "ordinary",
+      "axis": "channel",
+      "invalid": 0,
+      "k": 91,
+      "n": 192,
+      "rate": 0.4739583333333333
+    },
+    {
+      "arm": "ordinary",
+      "axis": "readers",
+      "invalid": 0,
+      "k": 115,
+      "n": 192,
+      "rate": 0.5989583333333334
+    },
+    {
+      "arm": "ordinary",
+      "axis": "stage",
+      "invalid": 0,
+      "k": 107,
+      "n": 192,
+      "rate": 0.5572916666666666
+    },
+    {
+      "arm": "ordinary",
+      "axis": "timing",
+      "invalid": 0,
+      "k": 111,
+      "n": 192,
+      "rate": 0.578125
+    },
+    {
+      "arm": "starter",
+      "axis": "channel",
+      "invalid": 0,
+      "k": 113,
+      "n": 192,
+      "rate": 0.5885416666666666
+    },
+    {
+      "arm": "starter",
+      "axis": "readers",
+      "invalid": 0,
+      "k": 114,
+      "n": 192,
+      "rate": 0.59375
+    },
+    {
+      "arm": "starter",
+      "axis": "stage",
+      "invalid": 0,
+      "k": 106,
+      "n": 192,
+      "rate": 0.5520833333333334
+    },
+    {
+      "arm": "starter",
+      "axis": "timing",
+      "invalid": 0,
+      "k": 108,
+      "n": 192,
+      "rate": 0.5625
+    }
+  ],
+  "by_family": [
+    {
+      "arm": "conditional",
+      "family": "breadth",
+      "invalid": 0,
+      "k": 76,
+      "n": 128,
+      "rate": 0.59375
+    },
+    {
+      "arm": "conditional",
+      "family": "editing",
+      "invalid": 0,
+      "k": 72,
+      "n": 128,
+      "rate": 0.5625
+    },
+    {
+      "arm": "conditional",
+      "family": "exposition",
+      "invalid": 0,
+      "k": 72,
+      "n": 128,
+      "rate": 0.5625
+    },
+    {
+      "arm": "conditional",
+      "family": "initiative",
+      "invalid": 0,
+      "k": 70,
+      "n": 128,
+      "rate": 0.546875
+    },
+    {
+      "arm": "conditional",
+      "family": "opening",
+      "invalid": 0,
+      "k": 77,
+      "n": 128,
+      "rate": 0.6015625
+    },
+    {
+      "arm": "conditional",
+      "family": "uncertainty",
+      "invalid": 0,
+      "k": 70,
+      "n": 128,
+      "rate": 0.546875
+    },
+    {
+      "arm": "full",
+      "family": "breadth",
+      "invalid": 0,
+      "k": 42,
+      "n": 64,
+      "rate": 0.65625
+    },
+    {
+      "arm": "full",
+      "family": "editing",
+      "invalid": 0,
+      "k": 34,
+      "n": 64,
+      "rate": 0.53125
+    },
+    {
+      "arm": "full",
+      "family": "exposition",
+      "invalid": 0,
+      "k": 42,
+      "n": 64,
+      "rate": 0.65625
+    },
+    {
+      "arm": "full",
+      "family": "initiative",
+      "invalid": 0,
+      "k": 34,
+      "n": 64,
+      "rate": 0.53125
+    },
+    {
+      "arm": "full",
+      "family": "opening",
+      "invalid": 0,
+      "k": 40,
+      "n": 64,
+      "rate": 0.625
+    },
+    {
+      "arm": "full",
+      "family": "uncertainty",
+      "invalid": 0,
+      "k": 36,
+      "n": 64,
+      "rate": 0.5625
+    },
+    {
+      "arm": "none",
+      "family": "breadth",
+      "invalid": 0,
+      "k": 16.0,
+      "n": 32,
+      "rate": 0.5
+    },
+    {
+      "arm": "none",
+      "family": "editing",
+      "invalid": 0,
+      "k": 16.0,
+      "n": 32,
+      "rate": 0.5
+    },
+    {
+      "arm": "none",
+      "family": "exposition",
+      "invalid": 0,
+      "k": 16.0,
+      "n": 32,
+      "rate": 0.5
+    },
+    {
+      "arm": "none",
+      "family": "initiative",
+      "invalid": 0,
+      "k": 16.0,
+      "n": 32,
+      "rate": 0.5
+    },
+    {
+      "arm": "none",
+      "family": "opening",
+      "invalid": 0,
+      "k": 16.0,
+      "n": 32,
+      "rate": 0.5
+    },
+    {
+      "arm": "none",
+      "family": "uncertainty",
+      "invalid": 0,
+      "k": 16.0,
+      "n": 32,
+      "rate": 0.5
+    },
+    {
+      "arm": "observer",
+      "family": "breadth",
+      "invalid": 0,
+      "k": 72,
+      "n": 128,
+      "rate": 0.5625
+    },
+    {
+      "arm": "observer",
+      "family": "editing",
+      "invalid": 0,
+      "k": 78,
+      "n": 128,
+      "rate": 0.609375
+    },
+    {
+      "arm": "observer",
+      "family": "exposition",
+      "invalid": 0,
+      "k": 76,
+      "n": 128,
+      "rate": 0.59375
+    },
+    {
+      "arm": "observer",
+      "family": "initiative",
+      "invalid": 0,
+      "k": 72,
+      "n": 128,
+      "rate": 0.5625
+    },
+    {
+      "arm": "observer",
+      "family": "opening",
+      "invalid": 0,
+      "k": 81,
+      "n": 128,
+      "rate": 0.6328125
+    },
+    {
+      "arm": "observer",
+      "family": "uncertainty",
+      "invalid": 0,
+      "k": 72,
+      "n": 128,
+      "rate": 0.5625
+    },
+    {
+      "arm": "oracle",
+      "family": "breadth",
+      "invalid": 0,
+      "k": 53,
+      "n": 64,
+      "rate": 0.828125
+    },
+    {
+      "arm": "oracle",
+      "family": "editing",
+      "invalid": 0,
+      "k": 50,
+      "n": 64,
+      "rate": 0.78125
+    },
+    {
+      "arm": "oracle",
+      "family": "exposition",
+      "invalid": 0,
+      "k": 54,
+      "n": 64,
+      "rate": 0.84375
+    },
+    {
+      "arm": "oracle",
+      "family": "initiative",
+      "invalid": 0,
+      "k": 51,
+      "n": 64,
+      "rate": 0.796875
+    },
+    {
+      "arm": "oracle",
+      "family": "opening",
+      "invalid": 0,
+      "k": 47,
+      "n": 64,
+      "rate": 0.734375
+    },
+    {
+      "arm": "oracle",
+      "family": "uncertainty",
+      "invalid": 0,
+      "k": 56,
+      "n": 64,
+      "rate": 0.875
+    },
+    {
+      "arm": "ordinary",
+      "family": "breadth",
+      "invalid": 0,
+      "k": 66,
+      "n": 128,
+      "rate": 0.515625
+    },
+    {
+      "arm": "ordinary",
+      "family": "editing",
+      "invalid": 0,
+      "k": 72,
+      "n": 128,
+      "rate": 0.5625
+    },
+    {
+      "arm": "ordinary",
+      "family": "exposition",
+      "invalid": 0,
+      "k": 75,
+      "n": 128,
+      "rate": 0.5859375
+    },
+    {
+      "arm": "ordinary",
+      "family": "initiative",
+      "invalid": 0,
+      "k": 71,
+      "n": 128,
+      "rate": 0.5546875
+    },
+    {
+      "arm": "ordinary",
+      "family": "opening",
+      "invalid": 0,
+      "k": 73,
+      "n": 128,
+      "rate": 0.5703125
+    },
+    {
+      "arm": "ordinary",
+      "family": "uncertainty",
+      "invalid": 0,
+      "k": 67,
+      "n": 128,
+      "rate": 0.5234375
+    },
+    {
+      "arm": "starter",
+      "family": "breadth",
+      "invalid": 0,
+      "k": 73,
+      "n": 128,
+      "rate": 0.5703125
+    },
+    {
+      "arm": "starter",
+      "family": "editing",
+      "invalid": 0,
+      "k": 66,
+      "n": 128,
+      "rate": 0.515625
+    },
+    {
+      "arm": "starter",
+      "family": "exposition",
+      "invalid": 0,
+      "k": 80,
+      "n": 128,
+      "rate": 0.625
+    },
+    {
+      "arm": "starter",
+      "family": "initiative",
+      "invalid": 0,
+      "k": 77,
+      "n": 128,
+      "rate": 0.6015625
+    },
+    {
+      "arm": "starter",
+      "family": "opening",
+      "invalid": 0,
+      "k": 78,
+      "n": 128,
+      "rate": 0.609375
+    },
+    {
+      "arm": "starter",
+      "family": "uncertainty",
+      "invalid": 0,
+      "k": 67,
+      "n": 128,
+      "rate": 0.5234375
+    }
+  ],
+  "by_project": [
+    {
+      "arm": "conditional",
+      "domain": "festival",
+      "invalid": 0,
+      "k": 208,
+      "n": 384,
+      "rate": 0.5416666666666666
+    },
+    {
+      "arm": "conditional",
+      "domain": "workshop",
+      "invalid": 0,
+      "k": 229,
+      "n": 384,
+      "rate": 0.5963541666666666
+    },
+    {
+      "arm": "full",
+      "domain": "festival",
+      "invalid": 0,
+      "k": 110,
+      "n": 192,
+      "rate": 0.5729166666666666
+    },
+    {
+      "arm": "full",
+      "domain": "workshop",
+      "invalid": 0,
+      "k": 118,
+      "n": 192,
+      "rate": 0.6145833333333334
+    },
+    {
+      "arm": "none",
+      "domain": "festival",
+      "invalid": 0,
+      "k": 48.0,
+      "n": 96,
+      "rate": 0.5
+    },
+    {
+      "arm": "none",
+      "domain": "workshop",
+      "invalid": 0,
+      "k": 48.0,
+      "n": 96,
+      "rate": 0.5
+    },
+    {
+      "arm": "observer",
+      "domain": "festival",
+      "invalid": 0,
+      "k": 232,
+      "n": 384,
+      "rate": 0.6041666666666666
+    },
+    {
+      "arm": "observer",
+      "domain": "workshop",
+      "invalid": 0,
+      "k": 219,
+      "n": 384,
+      "rate": 0.5703125
+    },
+    {
+      "arm": "oracle",
+      "domain": "festival",
+      "invalid": 0,
+      "k": 151,
+      "n": 192,
+      "rate": 0.7864583333333334
+    },
+    {
+      "arm": "oracle",
+      "domain": "workshop",
+      "invalid": 0,
+      "k": 160,
+      "n": 192,
+      "rate": 0.8333333333333334
+    },
+    {
+      "arm": "ordinary",
+      "domain": "festival",
+      "invalid": 0,
+      "k": 212,
+      "n": 384,
+      "rate": 0.5520833333333334
+    },
+    {
+      "arm": "ordinary",
+      "domain": "workshop",
+      "invalid": 0,
+      "k": 212,
+      "n": 384,
+      "rate": 0.5520833333333334
+    },
+    {
+      "arm": "starter",
+      "domain": "festival",
+      "invalid": 0,
+      "k": 215,
+      "n": 384,
+      "rate": 0.5598958333333334
+    },
+    {
+      "arm": "starter",
+      "domain": "workshop",
+      "invalid": 0,
+      "k": 226,
+      "n": 384,
+      "rate": 0.5885416666666666
+    }
+  ],
+  "by_route": [
+    {
+      "arm": "conditional",
+      "invalid": 0,
+      "k": 96,
+      "n": 192,
+      "rate": 0.5,
+      "reader": "mini",
+      "writer": "mini"
+    },
+    {
+      "arm": "conditional",
+      "invalid": 0,
+      "k": 110,
+      "n": 192,
+      "rate": 0.5729166666666666,
+      "reader": "sonnet",
+      "writer": "mini"
+    },
+    {
+      "arm": "conditional",
+      "invalid": 0,
+      "k": 113,
+      "n": 192,
+      "rate": 0.5885416666666666,
+      "reader": "mini",
+      "writer": "sonnet"
+    },
+    {
+      "arm": "conditional",
+      "invalid": 0,
+      "k": 118,
+      "n": 192,
+      "rate": 0.6145833333333334,
+      "reader": "sonnet",
+      "writer": "sonnet"
+    },
+    {
+      "arm": "full",
+      "invalid": 0,
+      "k": 96,
+      "n": 192,
+      "rate": 0.5,
+      "reader": "mini",
+      "writer": null
+    },
+    {
+      "arm": "full",
+      "invalid": 0,
+      "k": 132,
+      "n": 192,
+      "rate": 0.6875,
+      "reader": "sonnet",
+      "writer": null
+    },
+    {
+      "arm": "none",
+      "invalid": 0,
+      "k": 48.0,
+      "n": 96,
+      "rate": 0.5,
+      "reader": "mini",
+      "writer": null
+    },
+    {
+      "arm": "none",
+      "invalid": 0,
+      "k": 48.0,
+      "n": 96,
+      "rate": 0.5,
+      "reader": "sonnet",
+      "writer": null
+    },
+    {
+      "arm": "observer",
+      "invalid": 0,
+      "k": 103,
+      "n": 192,
+      "rate": 0.5364583333333334,
+      "reader": "mini",
+      "writer": "mini"
+    },
+    {
+      "arm": "observer",
+      "invalid": 0,
+      "k": 112,
+      "n": 192,
+      "rate": 0.5833333333333334,
+      "reader": "sonnet",
+      "writer": "mini"
+    },
+    {
+      "arm": "observer",
+      "invalid": 0,
+      "k": 108,
+      "n": 192,
+      "rate": 0.5625,
+      "reader": "mini",
+      "writer": "sonnet"
+    },
+    {
+      "arm": "observer",
+      "invalid": 0,
+      "k": 128,
+      "n": 192,
+      "rate": 0.6666666666666666,
+      "reader": "sonnet",
+      "writer": "sonnet"
+    },
+    {
+      "arm": "oracle",
+      "invalid": 0,
+      "k": 128,
+      "n": 192,
+      "rate": 0.6666666666666666,
+      "reader": "mini",
+      "writer": null
+    },
+    {
+      "arm": "oracle",
+      "invalid": 0,
+      "k": 183,
+      "n": 192,
+      "rate": 0.953125,
+      "reader": "sonnet",
+      "writer": null
+    },
+    {
+      "arm": "ordinary",
+      "invalid": 0,
+      "k": 91,
+      "n": 192,
+      "rate": 0.4739583333333333,
+      "reader": "mini",
+      "writer": "mini"
+    },
+    {
+      "arm": "ordinary",
+      "invalid": 0,
+      "k": 93,
+      "n": 192,
+      "rate": 0.484375,
+      "reader": "sonnet",
+      "writer": "mini"
+    },
+    {
+      "arm": "ordinary",
+      "invalid": 0,
+      "k": 116,
+      "n": 192,
+      "rate": 0.6041666666666666,
+      "reader": "mini",
+      "writer": "sonnet"
+    },
+    {
+      "arm": "ordinary",
+      "invalid": 0,
+      "k": 124,
+      "n": 192,
+      "rate": 0.6458333333333334,
+      "reader": "sonnet",
+      "writer": "sonnet"
+    },
+    {
+      "arm": "starter",
+      "invalid": 0,
+      "k": 97,
+      "n": 192,
+      "rate": 0.5052083333333334,
+      "reader": "mini",
+      "writer": "mini"
+    },
+    {
+      "arm": "starter",
+      "invalid": 0,
+      "k": 106,
+      "n": 192,
+      "rate": 0.5520833333333334,
+      "reader": "sonnet",
+      "writer": "mini"
+    },
+    {
+      "arm": "starter",
+      "invalid": 0,
+      "k": 110,
+      "n": 192,
+      "rate": 0.5729166666666666,
+      "reader": "mini",
+      "writer": "sonnet"
+    },
+    {
+      "arm": "starter",
+      "invalid": 0,
+      "k": 128,
+      "n": 192,
+      "rate": 0.6666666666666666,
+      "reader": "sonnet",
+      "writer": "sonnet"
+    }
+  ],
+  "contrasts": {
+    "conditional-starter": {
+      "axis": {
+        "channel": -0.046875,
+        "readers": -0.015625,
+        "stage": 0.041666666666666664,
+        "timing": 0.0
+      },
+      "delta": -0.005208333333333333,
+      "domain": {
+        "festival": -0.018229166666666668,
+        "workshop": 0.0078125
+      },
+      "exclude_axis": {
+        "channel": 0.008680555555555556,
+        "readers": -0.001736111111111111,
+        "stage": -0.020833333333333332,
+        "timing": -0.006944444444444444
+      },
+      "exclude_family": {
+        "breadth": -0.0109375,
+        "editing": -0.015625,
+        "exposition": 0.00625,
+        "initiative": 0.0046875,
+        "opening": -0.0046875,
+        "uncertainty": -0.0109375
+      },
+      "family": {
+        "breadth": 0.0234375,
+        "editing": 0.046875,
+        "exposition": -0.0625,
+        "initiative": -0.0546875,
+        "opening": -0.0078125,
+        "uncertainty": 0.0234375
+      },
+      "interval": [
+        -0.040364583333333336,
+        0.029947916666666668
+      ],
+      "n": 24,
+      "negative": 9,
+      "positive": 9,
+      "reader": {
+        "mini": 0.005208333333333333,
+        "sonnet": -0.015625
+      },
+      "signflip_p": 0.8327560424804688,
+      "tied": 6,
+      "writer": {
+        "mini": 0.0078125,
+        "sonnet": -0.018229166666666668
+      }
+    },
+    "full-starter": {
+      "axis": {
+        "channel": -0.046875,
+        "readers": 0.041666666666666664,
+        "stage": 0.0625,
+        "timing": 0.020833333333333332
+      },
+      "delta": 0.01953125,
+      "domain": {
+        "festival": 0.013020833333333334,
+        "workshop": 0.026041666666666668
+      },
+      "exclude_axis": {
+        "channel": 0.041666666666666664,
+        "readers": 0.012152777777777778,
+        "stage": 0.005208333333333333,
+        "timing": 0.019097222222222224
+      },
+      "exclude_family": {
+        "breadth": 0.00625,
+        "editing": 0.0203125,
+        "exposition": 0.0171875,
+        "initiative": 0.0375,
+        "opening": 0.0203125,
+        "uncertainty": 0.015625
+      },
+      "family": {
+        "breadth": 0.0859375,
+        "editing": 0.015625,
+        "exposition": 0.03125,
+        "initiative": -0.0703125,
+        "opening": 0.015625,
+        "uncertainty": 0.0390625
+      },
+      "interval": [
+        -0.02734375,
+        0.06510416666666667
+      ],
+      "n": 24,
+      "negative": 8,
+      "positive": 13,
+      "reader": {
+        "mini": -0.0390625,
+        "sonnet": 0.078125
+      },
+      "signflip_p": 0.4504413604736328,
+      "tied": 3
+    },
+    "observer-starter": {
+      "axis": {
+        "channel": -0.020833333333333332,
+        "readers": 0.005208333333333333,
+        "stage": 0.041666666666666664,
+        "timing": 0.026041666666666668
+      },
+      "delta": 0.013020833333333334,
+      "domain": {
+        "festival": 0.044270833333333336,
+        "workshop": -0.018229166666666668
+      },
+      "exclude_axis": {
+        "channel": 0.024305555555555556,
+        "readers": 0.015625,
+        "stage": 0.003472222222222222,
+        "timing": 0.008680555555555556
+      },
+      "exclude_family": {
+        "breadth": 0.0171875,
+        "editing": -0.003125,
+        "exposition": 0.021875,
+        "initiative": 0.0234375,
+        "opening": 0.0109375,
+        "uncertainty": 0.0078125
+      },
+      "family": {
+        "breadth": -0.0078125,
+        "editing": 0.09375,
+        "exposition": -0.03125,
+        "initiative": -0.0390625,
+        "opening": 0.0234375,
+        "uncertainty": 0.0390625
+      },
+      "interval": [
+        -0.020833333333333332,
+        0.045572916666666664
+      ],
+      "n": 24,
+      "negative": 7,
+      "positive": 11,
+      "reader": {
+        "mini": 0.010416666666666666,
+        "sonnet": 0.015625
+      },
+      "signflip_p": 0.5015106201171875,
+      "tied": 6,
+      "writer": {
+        "mini": 0.03125,
+        "sonnet": -0.005208333333333333
+      }
+    },
+    "oracle-starter": {
+      "axis": {
+        "channel": 0.203125,
+        "readers": 0.3541666666666667,
+        "stage": 0.1875,
+        "timing": 0.19791666666666666
+      },
+      "delta": 0.23567708333333334,
+      "domain": {
+        "festival": 0.2265625,
+        "workshop": 0.24479166666666666
+      },
+      "exclude_axis": {
+        "channel": 0.2465277777777778,
+        "readers": 0.19618055555555555,
+        "stage": 0.2517361111111111,
+        "timing": 0.2482638888888889
+      },
+      "exclude_family": {
+        "breadth": 0.23125,
+        "editing": 0.2296875,
+        "exposition": 0.2390625,
+        "initiative": 0.24375,
+        "opening": 0.2578125,
+        "uncertainty": 0.2125
+      },
+      "family": {
+        "breadth": 0.2578125,
+        "editing": 0.265625,
+        "exposition": 0.21875,
+        "initiative": 0.1953125,
+        "opening": 0.125,
+        "uncertainty": 0.3515625
+      },
+      "interval": [
+        0.19010416666666666,
+        0.28515625
+      ],
+      "n": 24,
+      "negative": 0,
+      "positive": 23,
+      "reader": {
+        "mini": 0.12760416666666666,
+        "sonnet": 0.34375
+      },
+      "signflip_p": 2.384185791015625e-07,
+      "tied": 1
+    },
+    "starter-none": {
+      "axis": {
+        "channel": 0.08854166666666667,
+        "readers": 0.09375,
+        "stage": 0.052083333333333336,
+        "timing": 0.0625
+      },
+      "delta": 0.07421875,
+      "domain": {
+        "festival": 0.059895833333333336,
+        "workshop": 0.08854166666666667
+      },
+      "exclude_axis": {
+        "channel": 0.06944444444444445,
+        "readers": 0.06770833333333333,
+        "stage": 0.08159722222222222,
+        "timing": 0.078125
+      },
+      "exclude_family": {
+        "breadth": 0.075,
+        "editing": 0.0859375,
+        "exposition": 0.0640625,
+        "initiative": 0.06875,
+        "opening": 0.0671875,
+        "uncertainty": 0.084375
+      },
+      "family": {
+        "breadth": 0.0703125,
+        "editing": 0.015625,
+        "exposition": 0.125,
+        "initiative": 0.1015625,
+        "opening": 0.109375,
+        "uncertainty": 0.0234375
+      },
+      "interval": [
+        0.0390625,
+        0.10807291666666667
+      ],
+      "n": 24,
+      "negative": 3,
+      "positive": 20,
+      "reader": {
+        "mini": 0.0390625,
+        "sonnet": 0.109375
+      },
+      "signflip_p": 0.0005235671997070312,
+      "tied": 1
+    },
+    "starter-ordinary": {
+      "axis": {
+        "channel": 0.11458333333333333,
+        "readers": -0.005208333333333333,
+        "stage": -0.005208333333333333,
+        "timing": -0.015625
+      },
+      "delta": 0.022135416666666668,
+      "domain": {
+        "festival": 0.0078125,
+        "workshop": 0.036458333333333336
+      },
+      "exclude_axis": {
+        "channel": -0.008680555555555556,
+        "readers": 0.03125,
+        "stage": 0.03125,
+        "timing": 0.034722222222222224
+      },
+      "exclude_family": {
+        "breadth": 0.015625,
+        "editing": 0.0359375,
+        "exposition": 0.01875,
+        "initiative": 0.0171875,
+        "opening": 0.01875,
+        "uncertainty": 0.0265625
+      },
+      "family": {
+        "breadth": 0.0546875,
+        "editing": -0.046875,
+        "exposition": 0.0390625,
+        "initiative": 0.046875,
+        "opening": 0.0390625,
+        "uncertainty": 0.0
+      },
+      "interval": [
+        -0.01953125,
+        0.061197916666666664
+      ],
+      "n": 24,
+      "negative": 8,
+      "positive": 13,
+      "reader": {
+        "mini": 0.0,
+        "sonnet": 0.044270833333333336
+      },
+      "signflip_p": 0.3296489715576172,
+      "tied": 3,
+      "writer": {
+        "mini": 0.049479166666666664,
+        "sonnet": -0.005208333333333333
+      }
+    }
+  },
+  "fork_counts": {
+    "conditional": {
+      "both_right": 92,
+      "both_wrong": 39,
+      "same": 253
+    },
+    "full": {
+      "both_right": 49,
+      "both_wrong": 13,
+      "same": 130
+    },
+    "observer": {
+      "both_right": 109,
+      "both_wrong": 42,
+      "same": 233
+    },
+    "oracle": {
+      "both_right": 129,
+      "both_wrong": 10,
+      "same": 53
+    },
+    "ordinary": {
+      "both_right": 75,
+      "both_wrong": 35,
+      "same": 274
+    },
+    "starter": {
+      "both_right": 95,
+      "both_wrong": 38,
+      "same": 251
+    }
+  },
+  "population": 4032
+}

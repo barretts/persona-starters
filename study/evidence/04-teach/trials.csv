@@ -1,0 +1,1201 @@
+arm,block,item,override,parents,reader,result,side,solve,writer,id,expected,disclosed,matched,stopped
+starter,0,5,True,['0a1d42030ff8d19213345d'],mini,336,1,0,mini,69453e26d3e2c80258bcfa,1,1,1,False
+starter,1,4,False,['2b050a3f081b2529475b97'],sonnet,638,0,1,sonnet,88526f98871b1a16fddb3a,1,1,1,False
+oracle,4,4,False,[],sonnet,315,0,0,,fcb7e0f722f5a4a1186fa0,0,0,1,False
+ordinary,7,4,False,['cda8547e44ae24b12f5fb9'],mini,525,0,1,mini,0c662d832c0c8fabfad720,1,0,0,False
+ordinary,8,4,False,['e3d9a829ed803f5420f242'],mini,520,1,1,sonnet,b736f38d10288f8544075d,1,0,0,False
+starter,3,5,True,['e0ef0c1b7411ec0baca6ae'],mini,460,1,1,mini,f6e8600242f164b334a189,0,0,1,False
+conditional,8,5,True,['a1e6acd2247da188e2965c'],mini,216,0,1,mini,0baabdaf0b9a2a8d8da9a0,0,0,1,False
+oracle,5,4,False,[],sonnet,546,0,1,,d3aad4bc04cf08bd936ed9,1,1,1,False
+full,4,4,False,"['97498fda96171143bbc45b', 'deb3c14385c219e27feab5', '46647b3eb499b37f18729b', '5f04063fad715100a24a9a']",sonnet,315,1,1,sonnet,88ca0817660b1970f62464,1,1,1,False
+ordinary,10,5,False,['92b6108c2b7fea031a340e'],mini,187,1,0,mini,48a5c04527eb4253b6aa3b,0,0,1,False
+ordinary,8,5,False,['26005fcbd2382a9bbbf0e3'],mini,216,1,0,mini,e36753c6e2786dcff6a08e,0,0,1,False
+none,5,5,False,[],sonnet,550,,,,53a801fbc398f798bee383,,1,0.5,False
+full,8,5,False,"['a6400085c440df91330e5c', 'd1432923e3fb2828d9f2d6', 'a0c42f6bd47042f5eaa3ad', '42b553fbd3c27a2a5857e2']",sonnet,216,0,1,mini,d8d5661066616b8c21b52c,1,1,1,False
+conditional,7,4,False,['cc9dff816a246524388232'],mini,525,0,1,sonnet,ea4583b06bebd5d76adc3f,1,1,1,False
+ordinary,0,5,False,['a77a01d53430b4b70faaf7'],sonnet,336,0,1,sonnet,73434d37589b03a620f8c6,1,1,1,False
+starter,8,4,False,['367726a2b493f3b5af612f'],mini,520,1,1,sonnet,3689396e7b20e4e66eaa89,1,1,1,False
+starter,6,4,True,['cb5d7f454fa825cd488a7a'],mini,340,0,0,mini,882b04054f27f55aa66018,1,1,1,False
+full,4,4,False,"['dc65b82420a7e1d14b34cf', 'bd00eee001ac73fc547aa7', '06e93e94e59d1870f0240f', 'd292ea6adb324295aefa13']",sonnet,315,0,0,mini,d902a04a84e147ba899759,0,0,1,False
+conditional,1,4,False,['0f15bb3a0c8946d6101ef2'],mini,638,0,1,sonnet,7303c5c4c3c083d732929a,1,1,1,False
+full,4,5,False,"['97498fda96171143bbc45b', 'deb3c14385c219e27feab5', '46647b3eb499b37f18729b', '5f04063fad715100a24a9a']",mini,696,1,0,sonnet,df13960c203fa887ae1d76,0,0,1,False
+ordinary,10,5,False,['92b6108c2b7fea031a340e'],sonnet,187,1,0,mini,2f0d2272371461ca55ff86,0,0,1,False
+conditional,0,4,True,['381b4566bf51c3d9aae0dd'],sonnet,812,1,1,sonnet,42ed5f49f8959e15855a95,0,0,1,False
+full,9,4,False,"['c2788296dce585456bdac7', '5e89c8f680195bb34fd739', '2888ce8ee5503c6b434fd1', 'b8bfbc781d6b1fcf745262']",mini,408,0,1,sonnet,ad60edf4051e53e8826985,1,0,0,False
+conditional,1,5,False,['0f15bb3a0c8946d6101ef2'],sonnet,420,0,0,sonnet,6c7ad1e557826568f14a8f,0,0,1,False
+starter,0,5,False,['0a1d42030ff8d19213345d'],sonnet,336,1,0,mini,fae02fc2660afd5856b62e,0,0,1,False
+ordinary,9,5,True,['3015d87ff5730fa5aa9d55'],mini,210,0,0,mini,10042fd82c5e8c968f1ae9,1,1,1,False
+ordinary,4,4,True,['25d0b10a11138f15bb9972'],mini,315,0,0,mini,f05391ac877dd85c5b55de,1,1,1,False
+ordinary,4,5,True,['25d0b10a11138f15bb9972'],mini,696,0,1,mini,dbd1d237ef38e78d93b254,0,0,1,False
+ordinary,10,4,False,['77ed38f7a1a2388068b3ed'],mini,350,0,0,sonnet,ae15a86e3b0961b85cd103,0,0,1,False
+conditional,5,5,False,['f9bdaad7c0f2fc9ca76c0e'],sonnet,550,0,0,mini,4a22eea0d5d4323f54f02f,0,0,1,False
+conditional,7,4,False,['594546292343e09f0de6ab'],mini,525,0,1,mini,270acb71653e8629455004,1,1,1,False
+starter,10,4,True,['6d4656c9e3f56027ea41c2'],mini,350,0,0,mini,4eb433b7807c80da28f437,1,1,1,False
+conditional,3,5,True,['d872615b2f9238abc6aaf1'],sonnet,460,0,0,sonnet,6975af5aa79921fb8ebfc8,1,0,0,False
+ordinary,6,4,False,['e3e7a924f81b86e6e196d8'],sonnet,340,0,0,sonnet,9ed016d6ea944586a1435c,0,0,1,False
+ordinary,0,5,False,['d7e6370cf0e847e0dac38c'],mini,336,1,0,sonnet,b8e10349dd89be92751397,0,0,1,False
+conditional,8,5,False,['d95cddceec67d047a8c75c'],sonnet,216,1,0,mini,1fff68a59d65db34c7caf7,0,0,1,False
+starter,9,4,True,['566df12498ee170ab687a6'],mini,408,1,0,mini,8e1fdc3f8cd6e3bfaa8631,1,0,0,False
+full,7,5,False,"['552f4bfb08d97bc6fc0556', '1591029d1e17e16204e8da', '4faa3caf69b302bf8af985', 'f8768e135fffad9c56c67b']",mini,240,0,0,mini,7433ab6495334c12c249a3,0,0,1,False
+starter,8,5,False,['367726a2b493f3b5af612f'],sonnet,216,1,0,sonnet,eb05f00cdf93049d230045,0,0,1,False
+ordinary,7,5,False,['3598842d298ea55f0c1c32'],sonnet,240,1,1,sonnet,bfb9d1d3f9205a216cdf2a,1,1,1,False
+starter,8,5,True,['993a772521fb151ce0cfcd'],mini,216,0,1,mini,eddf22becf34e075fb1c4e,0,0,1,False
+ordinary,10,5,False,['993a8096e77c5fead5b40a'],mini,187,0,1,mini,4d8ac28ab0e820869693fa,1,1,1,False
+full,8,5,False,"['a6400085c440df91330e5c', 'd1432923e3fb2828d9f2d6', 'a0c42f6bd47042f5eaa3ad', '42b553fbd3c27a2a5857e2']",mini,216,0,1,mini,63d2a594a881ecc58f02ae,1,0,0,False
+none,6,5,False,[],mini,348,,,,71580f97dbb34b518c7b8d,,0,0.5,False
+conditional,9,4,False,['bcb3fb2e8b0cce5a4cb00e'],mini,408,0,1,mini,e6465837fc40b0e8d9a756,1,1,1,False
+ordinary,11,4,False,['c8381ed9ac4a392cff6e9c'],sonnet,720,1,0,sonnet,c235c333b36c3f0afb0d88,0,0,1,False
+starter,4,4,False,['8fbd42f768e7531768d537'],mini,315,0,0,mini,56f788dde96f72c1bde87e,0,0,1,False
+ordinary,5,5,True,['0ecfe22b83148b1c59d658'],sonnet,550,0,0,sonnet,20c178c45d014767ace640,1,0,0,False
+ordinary,10,5,True,['12421605067395b4a7b40f'],sonnet,187,1,0,sonnet,8d8731209590fd237c29fb,1,1,1,False
+oracle,5,5,False,[],sonnet,550,1,1,,e9876afbaa7b9a8ee4ae91,1,1,1,False
+none,10,5,False,[],mini,187,,,,0de77854f6d2161cfcf3b6,,0,0.5,False
+conditional,11,4,False,['bafdedbcc0b507def5c3f5'],sonnet,720,1,0,mini,492aa5dfae933e76632a23,0,0,1,False
+oracle,3,4,False,[],mini,324,1,0,,4c82a824eb8a46720f1023,0,0,1,False
+starter,11,5,False,['facf91a8d359d373343844'],sonnet,330,1,1,mini,ea7f2d97224e0a20382094,1,1,1,False
+starter,9,4,True,['f2ccc663804f27dbe76197'],sonnet,408,0,1,sonnet,49e822076b64b468496f48,0,0,1,False
+oracle,6,4,False,[],mini,340,1,1,,b3d18b144fc3910a6b2679,1,1,1,False
+starter,2,5,True,['b46f3b1674db885fa059dc'],sonnet,648,1,0,sonnet,2ea0e5ca5b8abc4bd5e392,1,1,1,False
+ordinary,6,4,True,['b5b68de29d925ab2575ac2'],sonnet,340,1,1,sonnet,a00a141c6c2bdafadfafcf,0,0,1,False
+starter,10,4,False,['cbdaa93dfee117fb159d38'],sonnet,350,1,1,sonnet,6b074cb60f163143d35bf7,1,1,1,False
+full,11,5,False,"['ad1940dd59faa6585fcfca', '2c71d30a272130c11db177', 'dd5f64322ab1a028bf95b9', '79524b7a2f5e1e909bbbc6']",mini,330,0,0,sonnet,9cb4215e868c3b3950f8cb,0,0,1,False
+none,7,4,False,[],sonnet,525,,,,d237db07eb8de9536e7e06,,1,0.5,False
+full,10,4,False,"['d682e44abf58a67493d5f3', 'f565e058338a49508a8b3b', '6eacd0351162cd073fd775', '3de25fb5ebf827bd0ffaa3']",mini,350,1,1,sonnet,23f6304168dc178f242e6c,1,0,0,False
+conditional,4,4,True,['b47451734cc086963ed1a2'],mini,315,0,0,mini,817c0ed367bdfd35ceb0fb,1,1,1,False
+conditional,4,4,True,['750ac78eed19cc958efffd'],sonnet,315,0,0,sonnet,996864573dd19cf8bdc8e2,1,1,1,False
+conditional,3,4,True,['9e9e6ab53d4fb4a32b702c'],mini,324,0,1,mini,3694bbf7a5ff96aa8feb31,0,0,1,False
+ordinary,6,5,False,['b5b68de29d925ab2575ac2'],sonnet,348,1,0,sonnet,1f249ed70951bcfd2718f5,0,0,1,False
+conditional,0,5,False,['4a72b988728771a1d17f3e'],sonnet,336,1,0,mini,4efd702789c5cce9e3fdfe,0,0,1,False
+conditional,0,4,False,['4a72b988728771a1d17f3e'],mini,812,1,1,mini,bf934f79a0c74cf5ed1c4f,1,1,1,False
+conditional,11,4,True,['a3fbfba63e6bcaa82ece69'],mini,720,0,1,mini,85c3d6a3a234fbd4943cfa,0,0,1,False
+ordinary,4,4,False,['11ab430bfc41f3ac2845e3'],sonnet,315,1,1,sonnet,65b9cb8100ec4141702191,1,1,1,False
+ordinary,2,5,True,['155c767f3e2d9e006db273'],mini,648,1,0,mini,a3d8342fd078a15caeae46,1,1,1,False
+ordinary,8,4,False,['b03a58781a9bec1c83e89e'],sonnet,520,0,0,sonnet,7b87c20c9995263cde6732,0,0,1,False
+oracle,7,5,False,[],sonnet,240,0,0,,6de978ef7a8181b11d8af6,0,0,1,False
+starter,11,4,False,['d26fb41c6142a6a43eddcf'],sonnet,720,0,1,mini,4bddda707c66a725393ba8,1,1,1,False
+ordinary,1,5,True,['3ace3b6cb9b30a2dc9b978'],sonnet,420,0,0,sonnet,cae4a0c9f5ad7be0105193,1,1,1,False
+full,1,4,False,"['105767f9b99db51967213d', 'cb051ea8c30e3ed0f72237', '3688a2c9bab15662ee8c1e', '9b16086ecfcdd81d92c95a']",mini,638,0,1,sonnet,fd7ec27dfc39932a49818e,1,0,0,False
+conditional,0,4,False,['4a72b988728771a1d17f3e'],sonnet,812,1,1,mini,e3de1f714a3e12e3a75500,1,1,1,False
+starter,6,5,True,['43c363a364de17abd6a0c5'],mini,348,1,0,mini,730474184fe913dd9b26de,1,1,1,False
+ordinary,9,4,False,['3015d87ff5730fa5aa9d55'],sonnet,408,0,1,mini,a75572ba2c77bb755f337a,1,0,0,False
+ordinary,8,5,False,['b76679917639abbe931662'],sonnet,216,0,1,mini,85051638fef0207117251b,1,1,1,False
+ordinary,0,5,False,['6052a9650337b6177dc869'],sonnet,336,1,0,mini,5e78a70b6fbf0c9ae129d1,0,0,1,False
+conditional,10,5,False,['a4716fcd93fa46eb981c3f'],sonnet,187,1,0,sonnet,5bed765e15e0d298e2e0cf,0,0,1,False
+ordinary,7,5,True,['f2bdb870350b157573bddd'],mini,240,1,1,mini,198c27a4cd5a05a9c09c20,0,0,1,False
+oracle,2,5,False,[],sonnet,648,1,0,,557d2aadcd28b823b480af,0,0,1,False
+conditional,6,4,True,['e5f6e38b356c6c5368488e'],mini,340,1,1,mini,096244c574c3790d75b867,0,0,1,False
+starter,1,4,False,['2b050a3f081b2529475b97'],mini,638,0,1,sonnet,0662c2a787a2ca76c30938,1,1,1,False
+oracle,2,4,False,[],mini,540,1,1,,707e4ebf565bbd5badffa6,1,1,1,False
+ordinary,11,4,True,['98cee33ed93849f44a66b7'],sonnet,720,0,1,sonnet,fbc13807c21f7e0b59f1ab,0,0,1,False
+starter,8,5,False,['6e1d9396a47189326be211'],sonnet,216,0,1,sonnet,740b193f8e7c88c69a2a33,1,1,1,False
+conditional,5,5,False,['c5dd32d3750b80c1db15a5'],sonnet,550,0,0,sonnet,bfabcee32913be15c8b268,0,0,1,False
+conditional,0,4,True,['4a72b988728771a1d17f3e'],mini,812,1,1,mini,8f46ea0416536419036e58,0,0,1,False
+ordinary,0,4,True,['a77a01d53430b4b70faaf7'],sonnet,812,0,0,sonnet,c6d3dba2bc95a9269d2be7,1,0,0,False
+full,7,5,False,"['2f11b6976852153708f403', 'd020e837e5b5fa3ae14048', 'b5e4a587d735a960095e24', 'c9dcd7a6a879f273513ae6']",mini,240,1,1,sonnet,8c3bf454705e11af3dd5af,1,0,0,False
+ordinary,0,4,True,['6052a9650337b6177dc869'],mini,812,1,1,mini,78fe38e80bd6b119609553,0,0,1,False
+conditional,10,5,False,['b568e8ec4368bcbf3a2baf'],mini,187,0,1,mini,203f8f5a6c80e21a556ee5,1,1,1,False
+ordinary,2,5,False,['68171f71057c84e6538b43'],mini,648,0,1,mini,3e108dad5130de9904e246,1,0,0,False
+starter,2,4,False,['65e6d0faeb9acabb329645'],sonnet,540,0,0,mini,a5a048cb9aa9497adad0dd,0,0,1,False
+conditional,0,5,True,['381b4566bf51c3d9aae0dd'],sonnet,336,1,0,sonnet,d09866586fae5f6354f912,1,1,1,False
+none,2,4,False,[],mini,540,,,,803f4e1c1cefcf682feb4b,,0,0.5,False
+conditional,4,4,False,['c1cdc0a090877d01b4d7e8'],sonnet,315,1,1,sonnet,ac353e4f8ea0849b23be6a,1,1,1,False
+ordinary,1,5,False,['8c6820a15619d00c1dd7bb'],mini,420,0,0,mini,702eecfff7de288c473ff4,0,0,1,False
+starter,7,4,False,['08d7f021f7c7131ef1a3f5'],mini,525,0,1,mini,bebd84ea3bb32d38d52cb0,1,1,1,False
+full,2,5,False,"['8181a12cd21f66e9d3f6d2', '67da75500126bf197504e0', '889b54883246d196a65fd7', 'e30ff125448ac85bfa1e1a']",sonnet,648,1,0,sonnet,d148f891826234780163b2,0,0,1,False
+ordinary,8,5,True,['26005fcbd2382a9bbbf0e3'],mini,216,1,0,mini,4ddae06a50a27630cd9109,1,1,1,False
+oracle,6,5,False,[],sonnet,348,0,1,,4e7d5b0f2b17d3a65c0e3a,1,1,1,False
+ordinary,7,5,False,['cda8547e44ae24b12f5fb9'],mini,240,0,0,mini,6e25e50df87b1e0c825b8b,0,0,1,False
+conditional,10,4,True,['73c03e5d627c4838b67dfe'],mini,350,1,1,mini,933de845246e1a2b2271e1,0,0,1,False
+conditional,4,5,False,['c1cdc0a090877d01b4d7e8'],sonnet,696,1,0,sonnet,b9a9ace28d9d809a4cf011,0,0,1,False
+starter,7,4,False,['08d7f021f7c7131ef1a3f5'],sonnet,525,0,1,mini,0b5aa086ca19e7f2ddc2e3,1,1,1,False
+oracle,9,5,False,[],sonnet,210,1,1,,97c376106f9de4257c0e22,1,1,1,False
+conditional,9,5,False,['6c8b0096dae11503bb5bb5'],sonnet,210,1,1,sonnet,f77972372dec3d75eb908e,1,1,1,False
+conditional,5,5,False,['ad5961d842fbd2b3e476bc'],sonnet,550,1,1,mini,565fab6a4aba9f7a4c794f,1,1,1,False
+full,5,4,False,"['5f2c63f7e9d9d1182b404b', '8ee2ca15feca201f8697c2', '2ece9f60a0daa76f707b44', 'dd59640cb71baea911059d']",sonnet,546,1,0,mini,c5712a1eb835d5a083d39f,0,0,1,False
+oracle,4,5,False,[],sonnet,696,1,0,,31e679f3b60721d3d9a0fc,0,0,1,False
+starter,5,5,True,['8785850248269ef9872879'],mini,550,0,0,mini,a399c0ceae5bdb23399c53,1,1,1,False
+ordinary,2,4,False,['68171f71057c84e6538b43'],sonnet,540,0,0,mini,7c45dc24a0b9fd9ed02be8,0,0,1,False
+full,4,5,False,"['755c70ccfde248c5d4e2d5', '482ed3a48a4ae7a7fe742c', '9e8b8a25de25a86d6705e9', 'cb9d9f2ca159ffc45e5a93']",sonnet,696,0,1,sonnet,2c33972fd025c753fc702a,1,1,1,False
+full,0,5,False,"['0ad8eb0b9faa3297e9f237', 'a57828146fe6db04ebf9e0', 'aab033e78f7c2b11962f5b', '18511302ac468fff1fe8dc']",mini,336,0,1,sonnet,571ffd3e9dcee253dab24c,1,0,0,False
+ordinary,11,4,False,['aabbdc1aa9334eb7df5e81'],mini,720,0,1,mini,04c86d7f446602ebf0d353,1,0,0,False
+oracle,3,5,False,[],mini,460,1,1,,36f1520767eea251754743,1,1,1,False
+ordinary,0,4,False,['d7e6370cf0e847e0dac38c'],mini,812,1,1,sonnet,8c4f6e16cce45e67cec0be,1,0,0,False
+oracle,10,5,False,[],mini,187,0,1,,fe2d687504567b9bbbbd27,1,1,1,False
+full,3,5,False,"['9603f3920904a2da98a75f', '4e388e058a248a5aae1446', '29136f8f10b07dc3325a37', '228ea70ca50355b011d7e1']",sonnet,460,0,0,mini,de5a410f961dc6458a2f91,0,0,1,False
+conditional,7,4,True,['594546292343e09f0de6ab'],mini,525,0,1,mini,d6b70181951cda41b1e7be,0,0,1,False
+conditional,4,4,True,['c1cdc0a090877d01b4d7e8'],sonnet,315,1,1,sonnet,4121defc40cf43ec19a4e4,0,0,1,False
+conditional,0,4,False,['de350474ce4feff2dc83c3'],sonnet,812,0,0,mini,2876b29802b5bfce202262,0,0,1,False
+starter,6,5,False,['8585266dcdfbaf1c0d9d22'],mini,348,1,0,sonnet,8afdc0a11ece4107a0f290,0,0,1,False
+none,4,4,False,[],sonnet,315,,,,0544f88989623362bc6fc4,,1,0.5,False
+ordinary,7,4,True,['cda8547e44ae24b12f5fb9'],mini,525,0,1,mini,7f0d0004a9c0cb2c5677c6,0,0,1,False
+ordinary,3,5,True,['b12b6dea932eb51e2e25bb'],mini,460,1,1,mini,88907c45c76d3613675bf9,0,0,1,False
+conditional,9,5,False,['bcb3fb2e8b0cce5a4cb00e'],mini,210,0,0,mini,6ae972ba170d062940260e,0,0,1,False
+ordinary,10,4,True,['993a8096e77c5fead5b40a'],mini,350,0,0,mini,44c0ca6625c590c1fff54a,1,0,0,False
+ordinary,7,5,False,['8831a00dff3ef65dd8a6c1'],sonnet,240,0,0,sonnet,56c4c98ba52159bd80f4fa,0,0,1,False
+ordinary,11,5,False,['aabbdc1aa9334eb7df5e81'],mini,330,0,0,mini,bc3d1b01e985d8422cb121,0,0,1,False
+conditional,11,4,True,['a627c70b39d86e7a1fd338'],sonnet,720,1,0,sonnet,1e16d119ca4fefcdc4afb9,1,0,0,False
+full,2,5,False,"['e55362fbef6d25df7e43cf', 'a02a44624d55527a51e174', '0fd06a693e99d92f933073', '1688d26da89aca85e73e61']",sonnet,648,0,1,sonnet,7d64834250a5667c64b6f3,1,1,1,False
+conditional,9,5,False,['e58449b0403ba13f5a2b10'],mini,210,0,0,sonnet,4f7f1c2fce4990525bb6d2,0,0,1,False
+starter,8,5,True,['6e1d9396a47189326be211'],sonnet,216,0,1,sonnet,b4991954f424aac359fa9d,0,0,1,False
+starter,0,4,True,['dc896bfb64c362ffefa6de'],mini,812,0,0,mini,993ea46f11ed696884736a,1,1,1,False
+ordinary,6,5,False,['b5b68de29d925ab2575ac2'],mini,348,1,0,sonnet,a90f64133d5a421ca79ad4,0,0,1,False
+starter,9,4,False,['566df12498ee170ab687a6'],sonnet,408,1,0,mini,9ea904845a2cd94ba2a51b,0,0,1,False
+full,2,4,False,"['8181a12cd21f66e9d3f6d2', '67da75500126bf197504e0', '889b54883246d196a65fd7', 'e30ff125448ac85bfa1e1a']",sonnet,540,1,1,sonnet,f326fbcc841431aff738e0,1,1,1,False
+full,7,4,False,"['552f4bfb08d97bc6fc0556', '1591029d1e17e16204e8da', '4faa3caf69b302bf8af985', 'f8768e135fffad9c56c67b']",sonnet,525,0,1,mini,e8a8438fa59d59cf487773,1,1,1,False
+conditional,2,5,True,['2fb958b561a2e99f7dc822'],sonnet,648,1,0,sonnet,b89f1dcc36cb63401685f7,1,0,0,False
+ordinary,5,4,True,['e1ea75aeff9f6700b94c6c'],mini,546,0,1,mini,01c375578060c98463962b,0,0,1,False
+ordinary,10,4,False,['993a8096e77c5fead5b40a'],mini,350,0,0,mini,8f80c39b0d5599c4eec04e,0,0,1,False
+starter,0,5,False,['0452c1b2ab201f45844d56'],sonnet,336,1,0,sonnet,2df67c2181fdfee0b3907e,0,0,1,False
+full,11,5,False,"['f4f43c119078774f0a4df3', 'b54bc840f8c87543004f33', '20609245ce895b3863787b', 'b5023657346a04419c44d1']",sonnet,330,1,1,sonnet,6b5b93733d49d5c8fae0ff,1,1,1,False
+full,1,4,False,"['aa58ec455414d8bffc635a', 'c30f2cccca82c37730883c', 'e90fc114526d4b8bb562b8', 'e965a883817d14507f9520']",mini,638,1,0,sonnet,f80712850739958bbdd455,0,0,1,False
+full,6,4,False,"['1a2047503346deddd0b5a0', '4a3337e019d05e647e28ad', '347855b370199f9d76e9fd', '2fa278e5656746cf94fe80']",mini,340,0,0,sonnet,ce1968663ef53921b2025e,0,0,1,False
+full,7,4,False,"['32636cc9fdd5e92ecde0e5', '001869796f1cfaf645d21b', 'f9a6795b632ca75261fb36', '33597ef6f031fa97b4b67d']",mini,525,1,0,mini,1d0bbf39ef52d26e87364f,0,0,1,False
+conditional,3,4,False,['c1f514186a76417a5e16ee'],mini,324,1,0,mini,10eaf8ffd46c35099a6170,0,0,1,False
+ordinary,3,5,True,['92fdba73853d60fb71221f'],mini,460,0,0,mini,35d2cc76c092ba24b0bb76,1,1,1,False
+conditional,7,4,False,['cc9dff816a246524388232'],sonnet,525,0,1,sonnet,664d8e891f3d31e061a89f,1,1,1,False
+starter,10,5,False,['cbdaa93dfee117fb159d38'],sonnet,187,1,0,sonnet,535e087774bf53c68b62cf,0,0,1,False
+none,9,5,False,[],sonnet,210,,,,93207af101697535017ea2,,0,0.5,False
+ordinary,3,5,True,['9747c4008db9924aa0949d'],sonnet,460,1,1,sonnet,dc7437fddf8ed28472bc1c,0,0,1,False
+starter,10,5,True,['7a1f111d7cfec494823023'],mini,187,1,0,mini,5f69c1fff9e36fc5d61490,1,1,1,False
+ordinary,5,4,False,['9ebcc21b9e617f0848727d'],mini,546,1,0,sonnet,2a57de6bc3876e59c9d384,0,0,1,False
+ordinary,0,5,False,['490ccf41bad12f1ad1f9fa'],sonnet,336,0,1,mini,a17c4be006da58e91db8da,1,1,1,False
+conditional,10,4,False,['a4716fcd93fa46eb981c3f'],mini,350,1,1,sonnet,4ac3690d77495136d5ff08,1,1,1,False
+conditional,9,4,True,['6c8b0096dae11503bb5bb5'],sonnet,408,1,0,sonnet,61e14cf961cd250e5a6615,1,0,0,False
+none,2,5,False,[],mini,648,,,,0e5acf08276f5fb9060607,,0,0.5,False
+none,10,4,False,[],sonnet,350,,,,bbe906b89ae75d6ae92da6,,1,0.5,False
+conditional,10,4,True,['b568e8ec4368bcbf3a2baf'],mini,350,0,0,mini,badec4ed6444c673ad0471,1,1,1,False
+full,5,5,False,"['79e868fdb8cf88242cfb00', '8bcba5be744db992acea6c', '04c2210f669a20b8fe3f85', 'e7bc161932d2e87f69fe11']",sonnet,550,0,0,mini,6712fdba82b77b4197c0c4,0,0,1,False
+conditional,3,4,False,['c1f514186a76417a5e16ee'],sonnet,324,1,0,mini,f3ac28ac6dcbd9909c82af,0,0,1,False
+conditional,7,4,True,['fdd49d25de577b99f59dde'],sonnet,525,1,0,sonnet,8e16a8abd0b0321445d0bc,1,0,0,False
+starter,4,4,False,['9375e9e2513ecb753b5f0a'],sonnet,315,0,0,sonnet,c1c03a24c16a4439e40adb,0,0,1,False
+starter,4,5,True,['fd7a5d970737c12631e33c'],mini,696,1,0,mini,685101da5e947ff41662e0,1,1,1,False
+conditional,10,5,False,['68066d7143f2784858ccd2'],mini,187,0,1,sonnet,c0f9fe968b5d5f6dcb7d85,1,1,1,False
+starter,11,4,False,['c8fa5a4496f261082e4b64'],sonnet,720,1,0,sonnet,130def36215816612b6e45,0,0,1,False
+oracle,1,5,False,[],sonnet,420,1,1,,93e90fe0b5532dddd0f423,1,1,1,False
+ordinary,3,4,False,['92fdba73853d60fb71221f'],mini,324,0,1,mini,980ac8b101de0cc29f74bf,1,1,1,False
+none,11,5,False,[],sonnet,330,,,,78a52f7852121293757b54,,1,0.5,False
+starter,3,4,False,['54ddd30c9102faab1b8ac7'],mini,324,1,0,sonnet,bb08f11a7360948175f0cf,0,0,1,False
+starter,0,4,False,['dc896bfb64c362ffefa6de'],sonnet,812,0,0,mini,befabcbd0a89602ad992b8,0,0,1,False
+full,1,4,False,"['aa58ec455414d8bffc635a', 'c30f2cccca82c37730883c', 'e90fc114526d4b8bb562b8', 'e965a883817d14507f9520']",sonnet,638,1,0,sonnet,ad17fa076a9e35faed0a44,0,0,1,False
+conditional,3,5,False,['905023e3d5d38ab4a27e26'],mini,460,1,1,sonnet,9ddce9e2f72e0b515ef54b,1,1,1,False
+starter,1,4,True,['75922261b0e79bcde70568'],mini,638,1,0,mini,7bdadd2dbc0c4f82bdb3b0,1,1,1,False
+none,8,5,False,[],mini,216,,,,475ac9931998eda5e3aadb,,0,0.5,False
+starter,10,5,True,['6d4656c9e3f56027ea41c2'],mini,187,0,1,mini,000f68d8782b7f9c6b10c6,0,0,1,False
+conditional,6,5,True,['cdd00354f90041f4308bf4'],mini,348,0,1,mini,762f602055ca2f84eee5f7,0,0,1,False
+ordinary,10,4,False,['12421605067395b4a7b40f'],sonnet,350,1,1,sonnet,20f1df6b7bc0082da3188c,1,1,1,False
+conditional,7,4,False,['fdd49d25de577b99f59dde'],sonnet,525,1,0,sonnet,592a096da54741236fac74,0,0,1,False
+starter,1,4,False,['f62a763134a319fcd100fb'],sonnet,638,0,1,mini,162b6fe926d55dc410f566,1,1,1,False
+oracle,0,4,False,[],mini,812,1,1,,59145707b6d1694545f540,1,1,1,False
+starter,3,5,False,['b7f2bb3e3d584f75dc203c'],sonnet,460,0,0,sonnet,7d4cfbf84f9077df16938b,0,0,1,False
+ordinary,2,5,False,['08c0a1ac570ee0def7b2e4'],sonnet,648,0,1,sonnet,e41de413d940464828d50f,1,1,1,False
+oracle,1,4,False,[],sonnet,638,1,0,,0c5a0703448a5fa7ba836e,0,0,1,False
+conditional,6,5,False,['29576e274ebffb215d0486'],mini,348,0,1,sonnet,72e75d113f7f92b22a4cc7,1,0,0,False
+ordinary,7,4,True,['3598842d298ea55f0c1c32'],sonnet,525,1,0,sonnet,9d6986c160944a32c02664,1,1,1,False
+none,0,4,False,[],sonnet,812,,,,a70377f4b79d03a461ed92,,1,0.5,False
+full,7,4,False,"['552f4bfb08d97bc6fc0556', '1591029d1e17e16204e8da', '4faa3caf69b302bf8af985', 'f8768e135fffad9c56c67b']",mini,525,0,1,mini,df5ded1beb45b9912f45f7,1,0,0,False
+starter,5,4,False,['8785850248269ef9872879'],mini,546,0,1,mini,6b43593cd72061da4b50f0,1,1,1,False
+oracle,0,5,False,[],mini,336,1,0,,e0b52c105599dd31337eec,0,0,1,False
+conditional,2,5,False,['e295cc33a2a50bd73a0c5d'],mini,648,0,1,mini,79ef77a82027ea052c287a,1,1,1,False
+full,8,5,False,"['890b99b5a20f29cbea5b53', 'c6cd8019b88641187467ac', '554971d8d9932a65ab9e58', '697e404fff311bd6a19221']",mini,216,0,1,sonnet,d510c9827bc59d9c813e43,1,0,0,False
+ordinary,11,4,False,['aabbdc1aa9334eb7df5e81'],sonnet,720,0,1,mini,3b4a7f6ab0937be81fc86e,1,0,0,False
+full,0,4,False,"['6ce0971062f77325f12bb2', '3fc3f1c4236be3e73a5b4b', '171ca91f32baae9a52aa93', '77b93e064c7e75b5d52dd2']",mini,812,0,0,mini,bb6241026a4822d21a7404,0,0,1,False
+full,3,4,False,"['58aa276c1f24895368104b', 'd347f3cf112365bee0efdd', '60185c12284524d029e2ad', '3e03fb13cbd42d9c644e56']",sonnet,324,1,0,sonnet,a988b8e546f96dc7f115a5,0,0,1,False
+conditional,2,4,True,['e295cc33a2a50bd73a0c5d'],mini,540,0,0,mini,084cce4a1b1189f0fc4ea6,1,1,1,False
+conditional,0,5,False,['23a2c807a6b2d03b3261c9'],sonnet,336,0,1,sonnet,fb5a1b798120075053e927,1,0,0,False
+starter,11,5,False,['cc603660f19cc79ff41252'],mini,330,0,0,sonnet,39668c2ec34e9885e270d4,0,0,1,False
+starter,4,4,False,['fd7a5d970737c12631e33c'],sonnet,315,1,1,mini,ef7c7c8c9c995dd8a2a425,1,1,1,False
+starter,10,4,False,['8d9b6531bbd897a42a23b4'],sonnet,350,0,0,sonnet,a42588aef8f787fe40b5e0,0,0,1,False
+full,6,4,False,"['3ed910e9da5cb1a56ae153', '17569f0c6af9ad37b29667', 'eefae27662169be69baac1', '3f640d8a58ee9ea7582e6e']",sonnet,340,1,1,mini,7aa8eac2f104bc072075fd,1,1,1,False
+ordinary,1,4,False,['3ace3b6cb9b30a2dc9b978'],sonnet,638,0,1,sonnet,4ac62c7581ee9d887276e9,1,1,1,False
+ordinary,7,5,True,['8831a00dff3ef65dd8a6c1'],sonnet,240,0,0,sonnet,758066f26fd8fc82008f02,1,1,1,False
+ordinary,0,5,True,['d7e6370cf0e847e0dac38c'],sonnet,336,1,0,sonnet,0427426935d94c18e255cb,1,0,0,False
+ordinary,9,4,True,['5e84870bc63301108d8c9d'],sonnet,408,1,0,sonnet,010e4af62f609ad3051203,1,1,1,False
+full,6,5,False,"['1a2047503346deddd0b5a0', '4a3337e019d05e647e28ad', '347855b370199f9d76e9fd', '2fa278e5656746cf94fe80']",sonnet,348,0,1,sonnet,218aba044216f5a8ffe77a,1,1,1,False
+starter,0,4,False,['0452c1b2ab201f45844d56'],mini,812,1,1,sonnet,f5105e0a3cee947caabaca,1,1,1,False
+conditional,1,4,False,['68c7f75b136b114a80f670'],sonnet,638,0,1,mini,4c1c881405a5abc583907d,1,1,1,False
+conditional,8,5,True,['d627e9f71ce7aa91759463'],sonnet,216,0,1,sonnet,646c82d7a13e400f4503a4,0,0,1,False
+ordinary,10,4,True,['92b6108c2b7fea031a340e'],mini,350,1,1,mini,ea46a1bdffe87ac25f7017,0,0,1,False
+full,2,5,False,"['9e6fea035bf8d253032b4a', '58ec7131ad10c2dc6143b3', '4caefc6d37d1ac96a67568', 'e8293a16a2cc390649e222']",mini,648,1,0,mini,1889e7f3007517fbd7d3fc,0,0,1,False
+conditional,7,5,False,['fdd49d25de577b99f59dde'],mini,240,1,1,sonnet,bd037bb785d3a5cf39227f,1,1,1,False
+ordinary,11,5,True,['98cee33ed93849f44a66b7'],sonnet,330,0,0,sonnet,c59bf9264006a3553d149b,1,1,1,False
+none,11,4,False,[],sonnet,720,,,,a8c62f4f3f0ebdc35a981a,,1,0.5,False
+oracle,4,4,False,[],mini,315,1,1,,0d925cb0e2794d051de557,1,1,1,False
+starter,3,5,False,['b7f2bb3e3d584f75dc203c'],mini,460,0,0,sonnet,861570dde44f5400958803,0,0,1,False
+starter,5,4,False,['5baa4f2eac0d22fca825a1'],mini,546,1,0,mini,f28b42927c686a122e234e,0,0,1,False
+ordinary,7,4,False,['cda8547e44ae24b12f5fb9'],sonnet,525,0,1,mini,b627dc8240928fd5584272,1,1,1,False
+starter,9,5,True,['0ce7427ba853058a03cf18'],sonnet,210,1,1,sonnet,99bf8de050a1505c8a472e,0,0,1,False
+conditional,2,4,True,['5a667632594728740ffba6'],sonnet,540,0,0,sonnet,67aeb9d826ccd017cd4ae3,1,0,0,False
+oracle,2,4,False,[],sonnet,540,1,1,,905b7fc8105c889da0c5da,1,1,1,False
+full,10,5,False,"['f364d4a1216038bd6255f4', '0eb0d7de18f6abfcdf943e', 'ae088daf309a0ac0f89963', 'd7007000c9e449ddacd405']",sonnet,187,1,0,mini,caa27e5623e109d871e068,0,0,1,False
+conditional,11,5,True,['c1fc9e9a3cd50e8c799dca'],sonnet,330,0,0,sonnet,2c11028f3e4829141da8b4,1,1,1,False
+ordinary,2,4,True,['34a797ea646ad45b60cf92'],sonnet,540,1,1,sonnet,9ba0bd1c730b090824d600,0,0,1,False
+full,3,5,False,"['acf3a62098fcc4dc901aa7', '7ce68250e6d4042e262ac6', '988b906fbd03a62ef89613', '5f2815f753e609db5b92aa']",mini,460,1,1,mini,8a936c85e2d1a0fa827ece,1,0,0,False
+conditional,3,4,True,['905023e3d5d38ab4a27e26'],sonnet,324,1,0,sonnet,2a2b995479e5b5950195cf,1,1,1,False
+conditional,5,5,False,['822f129ac719509cac49e5'],mini,550,1,1,sonnet,2829d7dedc4c9ed1981af8,1,1,1,False
+ordinary,0,5,False,['a77a01d53430b4b70faaf7'],mini,336,0,1,sonnet,402f13ae1c69bf54561062,1,1,1,False
+starter,3,5,True,['54ddd30c9102faab1b8ac7'],sonnet,460,1,1,sonnet,0fcd37c76e39353e62380d,0,0,1,False
+ordinary,3,4,False,['9747c4008db9924aa0949d'],sonnet,324,1,0,sonnet,0115dbb3bcb83808759212,0,0,1,False
+oracle,2,4,False,[],mini,540,0,0,,24374c72c4a9cf2f840767,0,0,1,False
+full,0,4,False,"['6ce0971062f77325f12bb2', '3fc3f1c4236be3e73a5b4b', '171ca91f32baae9a52aa93', '77b93e064c7e75b5d52dd2']",sonnet,812,0,0,mini,c82622b6ae3ae87e88b568,0,0,1,False
+conditional,0,5,False,['381b4566bf51c3d9aae0dd'],sonnet,336,1,0,sonnet,85dd1f8b096947cd0f5d63,0,0,1,False
+conditional,10,5,True,['73c03e5d627c4838b67dfe'],mini,187,1,0,mini,cd5a29ae0d115f3d1a42f2,1,1,1,False
+starter,5,4,True,['f91dd436d2217d2fe06c71'],sonnet,546,0,1,sonnet,261596bb511f6f6476eb5d,0,0,1,False
+starter,11,4,False,['facf91a8d359d373343844'],sonnet,720,1,0,mini,cdcc36841820e78733db79,0,0,1,False
+ordinary,0,5,False,['d7e6370cf0e847e0dac38c'],sonnet,336,1,0,sonnet,33854dff8d51a2e574bf44,0,0,1,False
+starter,4,5,True,['1cb56852ad55df9e044379'],sonnet,696,1,0,sonnet,cae4307950625bf0e154c9,1,1,1,False
+conditional,3,4,False,['9e9e6ab53d4fb4a32b702c'],sonnet,324,0,1,mini,8373e0e194a416b0171862,1,1,1,False
+conditional,1,4,False,['d6e5cb46e4839d447c822f'],mini,638,1,0,sonnet,057fcd89ae3f29f594202d,0,0,1,False
+ordinary,1,5,False,['3ace3b6cb9b30a2dc9b978'],mini,420,0,0,sonnet,70746835e5cfc6fa7864be,0,0,1,False
+none,1,4,False,[],sonnet,638,,,,8a109c1f54ce965b370f9d,,0,0.5,False
+starter,10,5,False,['7a1f111d7cfec494823023'],sonnet,187,1,0,mini,e8c7f4becd3094ff11199d,0,0,1,False
+starter,7,5,False,['c54af4d47fdf31a01d0aa8'],sonnet,240,1,1,sonnet,6ca17d7a42815509f65198,1,1,1,False
+conditional,2,5,False,['5a667632594728740ffba6'],mini,648,0,1,sonnet,e29a7b64c6f530c96e4620,1,1,1,False
+conditional,8,4,True,['d627e9f71ce7aa91759463'],sonnet,520,0,0,sonnet,e4cef644e54599e8f61d2d,1,1,1,False
+conditional,10,4,False,['73c03e5d627c4838b67dfe'],mini,350,1,1,mini,14833453826ecb4c760805,1,1,1,False
+ordinary,4,5,True,['11ab430bfc41f3ac2845e3'],sonnet,696,1,0,sonnet,4dfa4acb7514c855e27f08,1,1,1,False
+conditional,8,5,False,['2f9ef770b914b96256219c'],mini,216,1,0,sonnet,fcd1bcb305b5e2b5b07f3c,0,0,1,False
+full,9,4,False,"['56a7cf4f3798f4bcc7bb41', '494c830d8a6aec810cd988', '88b2c006fef7c02d803b3e', '19b35936fa69261c3283fc']",sonnet,408,1,0,sonnet,d8d5c7224e8d480bfd24e7,0,0,1,False
+starter,6,5,True,['930d4b58ff73768da29270'],sonnet,348,0,1,sonnet,0952ec9e52b5e392e78896,0,0,1,False
+conditional,6,5,True,['ad5b53ab155c8ae9403655'],sonnet,348,1,0,sonnet,ff47ef45f20a5ab53f9218,1,1,1,False
+full,10,5,False,"['f5cf9d1e09e280dfc500ba', '2c1e2111c7c3f9f98af6d7', '4a710e930bf8813724a0be', 'cb71b9cd806fbe8d633f60']",sonnet,187,0,1,mini,603852b35304c009a00489,1,1,1,False
+ordinary,6,5,False,['c043696c2fd4649c5b8b06'],sonnet,348,1,0,mini,52a2e625ba2cf234e42906,0,0,1,False
+starter,1,4,False,['7ec033fcb47d6d7b81bb13'],sonnet,638,1,0,sonnet,d8633e711382d50b236f95,0,0,1,False
+starter,3,5,False,['b5269192f50a809a87a081'],sonnet,460,0,0,mini,7bea25feb33a97c6bc9404,0,0,1,False
+conditional,6,5,False,['ad5b53ab155c8ae9403655'],sonnet,348,1,0,sonnet,8d0311bb4313ffcdbb2440,0,0,1,False
+full,7,4,False,"['a5e31f018832ea15ad2d9e', '0e64b51916663cc94ac24f', '47496e5abd607bc0b70d47', 'c44871a67d58ec2a7251a3']",mini,525,0,1,sonnet,8b522c0224dad4003012da,1,0,0,False
+starter,9,5,True,['f891ac31c69ffc8aa117e8'],mini,210,0,0,mini,45ad6338ff356dd47e0c2f,1,1,1,False
+conditional,7,4,True,['cc9dff816a246524388232'],sonnet,525,0,1,sonnet,339f5bddb606dbc01f42e0,0,0,1,False
+full,10,5,False,"['f364d4a1216038bd6255f4', '0eb0d7de18f6abfcdf943e', 'ae088daf309a0ac0f89963', 'd7007000c9e449ddacd405']",mini,187,1,0,mini,df3c8386c595a8ad7b3987,0,0,1,False
+full,10,5,False,"['d682e44abf58a67493d5f3', 'f565e058338a49508a8b3b', '6eacd0351162cd073fd775', '3de25fb5ebf827bd0ffaa3']",mini,187,1,0,sonnet,32b656ab50a63d6be49fa0,0,0,1,False
+ordinary,6,5,False,['bc853d901ed688cf43673f'],mini,348,0,1,mini,e469fd7ebfe75df030d732,1,1,1,False
+oracle,11,5,False,[],sonnet,330,1,1,,47e926d0cc62493d99c3bf,1,1,1,False
+starter,5,5,False,['f91dd436d2217d2fe06c71'],mini,550,0,0,sonnet,c74c961baed8c2f3f68bb3,0,0,1,False
+starter,6,5,False,['43c363a364de17abd6a0c5'],sonnet,348,1,0,mini,6828db35d0780468743d36,0,0,1,False
+starter,2,4,False,['65e6d0faeb9acabb329645'],mini,540,0,0,mini,f5d28f022565a132fde991,0,0,1,False
+starter,7,5,True,['c54af4d47fdf31a01d0aa8'],sonnet,240,1,1,sonnet,fad64cafdda149bbcd36ce,0,0,1,False
+ordinary,2,4,False,['08c0a1ac570ee0def7b2e4'],mini,540,0,0,sonnet,e7a73ec60c51fba70af79d,0,0,1,False
+oracle,0,5,False,[],mini,336,0,1,,6d45dd6bac513f25af89e1,1,1,1,False
+starter,2,4,True,['65e6d0faeb9acabb329645'],mini,540,0,0,mini,685da986b2d2ab231eb910,1,1,1,False
+starter,10,5,False,['cbdaa93dfee117fb159d38'],mini,187,1,0,sonnet,8e28519b8bd6b578afb68e,0,0,1,False
+oracle,6,4,False,[],sonnet,340,0,0,,5c7cbd88877b2f3a59901e,0,0,1,False
+starter,9,4,False,['566df12498ee170ab687a6'],mini,408,1,0,mini,5162f908ed6d849a510e14,0,0,1,False
+ordinary,7,5,False,['f2bdb870350b157573bddd'],mini,240,1,1,mini,b1faa42837c0e927c699ac,1,1,1,False
+oracle,7,5,False,[],mini,240,0,0,,dac9e9bfa69ce2c8456323,0,0,1,False
+conditional,7,5,True,['cc9dff816a246524388232'],sonnet,240,0,0,sonnet,f244e88fdc1b3d4619bd5a,1,1,1,False
+ordinary,10,5,True,['92b6108c2b7fea031a340e'],mini,187,1,0,mini,a0c40dd87db1e75c38f2ce,1,1,1,False
+full,9,5,False,"['c2788296dce585456bdac7', '5e89c8f680195bb34fd739', '2888ce8ee5503c6b434fd1', 'b8bfbc781d6b1fcf745262']",mini,210,0,0,sonnet,53c5a1d16c0590153d739a,0,0,1,False
+none,10,5,False,[],sonnet,187,,,,91e8dae269501ab71db5ef,,1,0.5,False
+ordinary,11,5,True,['c8381ed9ac4a392cff6e9c'],sonnet,330,1,1,sonnet,09d756739dcadeb0553115,0,0,1,False
+conditional,11,4,True,['c1fc9e9a3cd50e8c799dca'],sonnet,720,0,1,sonnet,248c883a1fd86267f11113,0,0,1,False
+conditional,10,5,True,['a4716fcd93fa46eb981c3f'],sonnet,187,1,0,sonnet,8206d53ff653cc18561e48,1,0,0,False
+full,2,5,False,"['e55362fbef6d25df7e43cf', 'a02a44624d55527a51e174', '0fd06a693e99d92f933073', '1688d26da89aca85e73e61']",mini,648,0,1,sonnet,d38239a266a6d8da6d6281,1,0,0,False
+full,11,4,False,"['f4f43c119078774f0a4df3', 'b54bc840f8c87543004f33', '20609245ce895b3863787b', 'b5023657346a04419c44d1']",sonnet,720,1,0,sonnet,1acfa7e01f748b0a317213,0,0,1,False
+starter,11,5,False,['d26fb41c6142a6a43eddcf'],sonnet,330,0,0,mini,64ef8f45a333e3a28659c9,0,0,1,False
+ordinary,3,4,False,['b12b6dea932eb51e2e25bb'],mini,324,1,0,mini,7625afbbeaad9f453f2f29,0,0,1,False
+full,6,5,False,"['d1ab68acd0308e5beda031', '08759564419f670775ad10', '56d261f58452e20a5252d4', '78889c007fadabcb876d38']",mini,348,1,0,sonnet,fcc690131ecea87c2ffb11,0,0,1,False
+conditional,10,4,False,['b568e8ec4368bcbf3a2baf'],mini,350,0,0,mini,ae39f52406c9428b601494,0,0,1,False
+starter,6,5,True,['cb5d7f454fa825cd488a7a'],mini,348,0,1,mini,a5d558b23d58775e567721,0,0,1,False
+conditional,9,5,False,['e58449b0403ba13f5a2b10'],sonnet,210,0,0,sonnet,4f3ee24099d5c887e53e07,0,0,1,False
+full,9,4,False,"['525252da2543d6972a9fd6', 'bf78f5bdee820cd0ea849a', 'd9742fc71d6d8ee149d300', 'ac3714bed5b497a48754da']",sonnet,408,0,1,mini,5896004fae93896c1e1a83,1,1,1,False
+starter,2,4,True,['ec7dc6183bced74d3e5449'],sonnet,540,0,0,sonnet,80049e3da3d7d62361961f,1,0,0,False
+conditional,3,4,False,['905023e3d5d38ab4a27e26'],mini,324,1,0,sonnet,af03a65552f794e8dd86a4,0,0,1,False
+conditional,9,5,False,['6c8b0096dae11503bb5bb5'],mini,210,1,1,sonnet,7d237456e3078a9e16310c,1,0,0,False
+full,9,5,False,"['56a7cf4f3798f4bcc7bb41', '494c830d8a6aec810cd988', '88b2c006fef7c02d803b3e', '19b35936fa69261c3283fc']",mini,210,1,1,sonnet,98cce063e5e2008ee0f6b5,1,0,0,False
+full,10,5,False,"['f5cf9d1e09e280dfc500ba', '2c1e2111c7c3f9f98af6d7', '4a710e930bf8813724a0be', 'cb71b9cd806fbe8d633f60']",mini,187,0,1,mini,ed1474ac86b22e29744cba,1,0,0,False
+none,3,4,False,[],mini,324,,,,ac713f8135d93fa06247f6,,0,0.5,False
+ordinary,9,5,True,['5e84870bc63301108d8c9d'],sonnet,210,1,1,sonnet,f7e46527045a023bb270cf,0,0,1,False
+conditional,3,5,True,['9e9e6ab53d4fb4a32b702c'],mini,460,0,0,mini,d33c13c6bb8630c5971ead,1,1,1,False
+starter,3,4,False,['e0ef0c1b7411ec0baca6ae'],mini,324,1,0,mini,1269468fc0f14252118de9,0,0,1,False
+conditional,11,4,False,['bafdedbcc0b507def5c3f5'],mini,720,1,0,mini,f07012602fbadf39b88f38,0,0,1,False
+oracle,0,4,False,[],sonnet,812,0,0,,dc02e79872221fe444630e,0,0,1,False
+full,0,5,False,"['0ad8eb0b9faa3297e9f237', 'a57828146fe6db04ebf9e0', 'aab033e78f7c2b11962f5b', '18511302ac468fff1fe8dc']",sonnet,336,0,1,sonnet,97a6a6c73caf87aff07e35,1,1,1,False
+conditional,8,5,False,['d627e9f71ce7aa91759463'],mini,216,0,1,sonnet,5985fe06dc9002e2598c9f,1,0,0,False
+ordinary,2,5,True,['34a797ea646ad45b60cf92'],sonnet,648,1,0,sonnet,3a211c174b9cc1e3d7c25d,1,1,1,False
+starter,5,4,False,['5baa4f2eac0d22fca825a1'],sonnet,546,1,0,mini,089d976263597615623f2d,0,0,1,False
+conditional,3,4,False,['d872615b2f9238abc6aaf1'],mini,324,0,1,sonnet,659550f5148d7c731b2382,1,1,1,False
+conditional,5,4,False,['c5dd32d3750b80c1db15a5'],sonnet,546,0,1,sonnet,d8380f41a5a3cdf385214b,1,1,1,False
+ordinary,4,4,True,['ae8345b6dac44f375dbd60'],sonnet,315,0,0,sonnet,f546342996bf29845ecd22,1,1,1,False
+ordinary,8,4,False,['26005fcbd2382a9bbbf0e3'],sonnet,520,1,1,mini,d9fc68d40ff9503e14849b,1,1,1,False
+ordinary,8,5,True,['b76679917639abbe931662'],mini,216,0,1,mini,fb42dfdd0f341360058172,0,0,1,False
+starter,9,4,False,['0ce7427ba853058a03cf18'],sonnet,408,1,0,sonnet,24b816593acca3a3f92cbd,0,0,1,False
+ordinary,0,4,False,['490ccf41bad12f1ad1f9fa'],mini,812,0,0,mini,919c1ccebb50032a670038,0,0,1,False
+none,1,5,False,[],mini,420,,,,6626a1bd7d87f4b03666bb,,0,0.5,False
+starter,7,5,False,['08d7f021f7c7131ef1a3f5'],sonnet,240,0,0,mini,44eed09a11bd1d545afe76,0,0,1,False
+conditional,0,4,False,['23a2c807a6b2d03b3261c9'],mini,812,0,0,sonnet,1e4f780f9e8573961e6804,0,0,1,False
+ordinary,1,4,False,['8c6820a15619d00c1dd7bb'],sonnet,638,0,1,mini,762e21ff64a45e4330a2cf,1,1,1,False
+conditional,2,4,False,['5a667632594728740ffba6'],mini,540,0,0,sonnet,3331128a326a92b6476803,0,0,1,False
+conditional,7,5,True,['594546292343e09f0de6ab'],mini,240,0,0,mini,af6e514be0f80cd66037e3,1,1,1,False
+conditional,3,5,True,['905023e3d5d38ab4a27e26'],sonnet,460,1,1,sonnet,8ffad744a0af928097aac7,0,0,1,False
+conditional,0,5,False,['23a2c807a6b2d03b3261c9'],mini,336,0,1,sonnet,2187d796c0624fc297adcb,1,0,0,False
+ordinary,6,5,True,['bc853d901ed688cf43673f'],mini,348,0,1,mini,4ce565ae56c95de6b064ba,0,0,1,False
+starter,3,5,True,['b5269192f50a809a87a081'],mini,460,0,0,mini,e836c62fc0367d72efe80e,1,1,1,False
+conditional,2,4,False,['5a667632594728740ffba6'],sonnet,540,0,0,sonnet,fba3d2a4016473a6bf971b,0,0,1,False
+ordinary,7,5,False,['cda8547e44ae24b12f5fb9'],sonnet,240,0,0,mini,932eb640217d53bbb63faf,0,0,1,False
+starter,8,4,False,['1976b27007acf091874cf3'],sonnet,520,1,1,mini,e3b7fd0e673323fbb9ec9c,1,1,1,False
+full,9,5,False,"['42b6a1c5063524f92e4a1f', '99d198ba8e2c7dfb46624b', '2f2a6b42d9d75b0c833511', 'b8deb78b07868dbbd55d54']",mini,210,1,1,mini,96ca2de3bd1a98725ac38c,1,0,0,False
+none,3,5,False,[],mini,460,,,,70c6197d7f81d8d40674c2,,0,0.5,False
+starter,9,5,False,['0ce7427ba853058a03cf18'],sonnet,210,1,1,sonnet,c95c365358a30beff8dd4b,1,1,1,False
+conditional,4,5,False,['b47451734cc086963ed1a2'],sonnet,696,0,1,mini,00fd934ca4cc65931d1e49,1,1,1,False
+full,2,5,False,"['9e6fea035bf8d253032b4a', '58ec7131ad10c2dc6143b3', '4caefc6d37d1ac96a67568', 'e8293a16a2cc390649e222']",sonnet,648,1,0,mini,3a7f04a89b7c8162ed9004,0,0,1,False
+oracle,6,5,False,[],mini,348,0,1,,d72171a8ce2f90d280bff1,1,0,0,False
+ordinary,5,5,False,['0ecfe22b83148b1c59d658'],sonnet,550,0,0,sonnet,593975221ed523dddc2314,0,0,1,False
+ordinary,8,4,True,['b76679917639abbe931662'],mini,520,0,0,mini,d94e61c0778235f7bd4d8b,1,1,1,False
+conditional,5,4,False,['822f129ac719509cac49e5'],mini,546,1,0,sonnet,3903cdfb177ffa0f038515,0,0,1,False
+conditional,10,4,False,['68066d7143f2784858ccd2'],sonnet,350,0,0,sonnet,07f25fd726c7ad7f73ddfd,0,0,1,False
+starter,9,5,True,['566df12498ee170ab687a6'],mini,210,1,1,mini,162f4e4c1db8fc5e0dca23,0,0,1,False
+starter,11,5,True,['d26fb41c6142a6a43eddcf'],mini,330,0,0,mini,f92e53c39619528b3a1559,1,1,1,False
+full,7,5,False,"['a5e31f018832ea15ad2d9e', '0e64b51916663cc94ac24f', '47496e5abd607bc0b70d47', 'c44871a67d58ec2a7251a3']",sonnet,240,0,0,sonnet,92b0feb782b4abb128dd96,0,0,1,False
+conditional,2,5,True,['b9b491550a73edf6072aa6'],mini,648,1,0,mini,375f05763761ac0becd472,1,1,1,False
+starter,4,5,False,['8fbd42f768e7531768d537'],mini,696,0,1,mini,41c28bdcb723ebe6d2d2f9,1,0,0,False
+ordinary,1,5,False,['06f9aaa3208ea7b55d4d26'],sonnet,420,1,1,mini,aa241c7b0dffcff11946cd,1,1,1,False
+ordinary,11,4,False,['98cee33ed93849f44a66b7'],sonnet,720,0,1,sonnet,faf99c0a66cf913e748ca7,1,1,1,False
+conditional,3,5,False,['905023e3d5d38ab4a27e26'],sonnet,460,1,1,sonnet,43462420c9b88658d04300,1,1,1,False
+oracle,3,4,False,[],sonnet,324,1,0,,d3bb620868e5e9aa64f8a7,0,0,1,False
+full,9,5,False,"['56a7cf4f3798f4bcc7bb41', '494c830d8a6aec810cd988', '88b2c006fef7c02d803b3e', '19b35936fa69261c3283fc']",sonnet,210,1,1,sonnet,8df61b5151880c4f9f8089,1,1,1,False
+conditional,11,4,False,['a3fbfba63e6bcaa82ece69'],mini,720,0,1,mini,47daab788337ddeeb33d74,1,1,1,False
+conditional,1,5,False,['60018c077cfae2666021a7'],sonnet,420,1,1,mini,4996bd3e3c8dae26d8b4b4,1,1,1,False
+conditional,10,4,True,['a4716fcd93fa46eb981c3f'],sonnet,350,1,1,sonnet,ce50225a303fe4beb74d2e,0,0,1,False
+conditional,9,4,False,['e58449b0403ba13f5a2b10'],sonnet,408,0,1,sonnet,394ffd7d3a1a3e7ff4528c,1,1,1,False
+starter,1,4,False,['f62a763134a319fcd100fb'],mini,638,0,1,mini,767631efd3f4f3da6a581d,1,1,1,False
+oracle,0,4,False,[],mini,812,0,0,,402ca496e9fe2d9a807dba,0,0,1,False
+conditional,5,5,True,['ad5961d842fbd2b3e476bc'],mini,550,1,1,mini,643140fc0e713eca76e434,0,0,1,False
+full,6,4,False,"['3ed910e9da5cb1a56ae153', '17569f0c6af9ad37b29667', 'eefae27662169be69baac1', '3f640d8a58ee9ea7582e6e']",mini,340,1,1,mini,d090311922abad3507740b,1,0,0,False
+full,5,4,False,"['79e868fdb8cf88242cfb00', '8bcba5be744db992acea6c', '04c2210f669a20b8fe3f85', 'e7bc161932d2e87f69fe11']",sonnet,546,0,1,mini,fbf6a684f45a223ca2b89f,1,1,1,False
+conditional,10,5,False,['b568e8ec4368bcbf3a2baf'],sonnet,187,0,1,mini,619a5ae0e05a1e7fd092bb,1,1,1,False
+oracle,0,4,False,[],sonnet,812,1,1,,5feacfac4ba7c542d64cc3,1,1,1,False
+full,3,4,False,"['9603f3920904a2da98a75f', '4e388e058a248a5aae1446', '29136f8f10b07dc3325a37', '228ea70ca50355b011d7e1']",mini,324,0,1,mini,42411f6d478a31867baa1b,1,0,0,False
+ordinary,1,5,False,['3ace3b6cb9b30a2dc9b978'],sonnet,420,0,0,sonnet,fcbc2442e396cfb32856fc,0,0,1,False
+starter,2,5,False,['c624c213012cdaff539eb0'],mini,648,1,0,mini,c6e9bbfd0aa3c71501b1dc,0,0,1,False
+starter,5,5,True,['5baa4f2eac0d22fca825a1'],mini,550,1,1,mini,d272eb2a5638ac3180bb95,0,0,1,False
+starter,8,4,False,['367726a2b493f3b5af612f'],sonnet,520,1,1,sonnet,5f993040ba6d5cb1564d0c,1,1,1,False
+ordinary,8,4,True,['e3d9a829ed803f5420f242'],sonnet,520,1,1,sonnet,ab44f9439773bae2076cbc,0,0,1,False
+oracle,8,4,False,[],mini,520,1,1,,9a04eb685d424d8de7cc9c,1,1,1,False
+conditional,8,4,False,['2f9ef770b914b96256219c'],sonnet,520,1,1,sonnet,a263c40af3ecfe0bbd0cee,1,1,1,False
+starter,11,5,False,['c8fa5a4496f261082e4b64'],sonnet,330,1,1,sonnet,229528732fea7eda85220c,1,1,1,False
+ordinary,2,4,True,['08c0a1ac570ee0def7b2e4'],sonnet,540,0,0,sonnet,501c9920c4cca942fff20b,1,1,1,False
+conditional,1,5,True,['d6e5cb46e4839d447c822f'],sonnet,420,1,1,sonnet,9b1a7d5465439b88a5a62f,0,0,1,False
+full,2,4,False,"['ebcc25d7aa9b3a6603efdb', '6b867989a66d2ba5f2ce7e', 'f7979aa38bf5b7c548acc0', 'f0de9fd7262fed4b0f9384']",mini,540,0,0,mini,ff34e2cd365b63b9afb0a8,0,0,1,False
+oracle,7,5,False,[],sonnet,240,1,1,,fc9ab07919e56919d62706,1,1,1,False
+oracle,7,4,False,[],sonnet,525,1,0,,5870b222ff97ba3e9de49f,0,0,1,False
+oracle,7,4,False,[],mini,525,0,1,,7327c4b4e60a9142a7d013,1,0,0,False
+oracle,9,4,False,[],sonnet,408,1,0,,01b884e1b83f8fd0dc7441,0,0,1,False
+starter,0,4,False,['85b32bbb8dc50ed48235f2'],sonnet,812,0,0,sonnet,c5c324e2763a5ff7529935,0,0,1,False
+conditional,4,5,True,['c1cdc0a090877d01b4d7e8'],sonnet,696,1,0,sonnet,46631b844c87a02e90e855,1,0,0,False
+full,0,4,False,"['7d5981dd35cd03a187498a', 'd71558a6198b4645bf8f89', '205f174af6971d25e9b7fa', '407a8dff7e936a7fa47785']",mini,812,1,1,sonnet,6bc20226af440ed4215a83,1,1,1,False
+conditional,2,5,False,['e295cc33a2a50bd73a0c5d'],sonnet,648,0,1,mini,a6d94b40c646cfc590e709,1,1,1,False
+conditional,11,4,False,['c1fc9e9a3cd50e8c799dca'],sonnet,720,0,1,sonnet,3d7e9d12710b7b56364d36,1,1,1,False
+full,4,5,False,"['dc65b82420a7e1d14b34cf', 'bd00eee001ac73fc547aa7', '06e93e94e59d1870f0240f', 'd292ea6adb324295aefa13']",sonnet,696,0,1,mini,54edcafb0fa32d580f8503,1,1,1,False
+conditional,5,5,False,['ad5961d842fbd2b3e476bc'],mini,550,1,1,mini,5593921896743a60afb30e,1,1,1,False
+starter,2,4,True,['b46f3b1674db885fa059dc'],sonnet,540,1,1,sonnet,8ca254382a9aae8db36163,0,0,1,False
+starter,3,5,True,['b7f2bb3e3d584f75dc203c'],sonnet,460,0,0,sonnet,af6efff4ecf1ce33215387,1,1,1,False
+starter,3,5,False,['e0ef0c1b7411ec0baca6ae'],sonnet,460,1,1,mini,8c4b0145ed5c32c9155a2f,1,1,1,False
+conditional,4,4,False,['750ac78eed19cc958efffd'],mini,315,0,0,sonnet,d25232781f4be1b283390f,0,0,1,False
+oracle,5,5,False,[],mini,550,0,0,,0d0b2c503e403f594ddff1,0,0,1,False
+conditional,9,5,False,['bcb3fb2e8b0cce5a4cb00e'],sonnet,210,0,0,mini,a44ed23e66d145358825a9,0,0,1,False
+ordinary,3,4,False,['b12b6dea932eb51e2e25bb'],sonnet,324,1,0,mini,9c840a3d4a3254a455e0b9,0,0,1,False
+starter,8,4,False,['6e1d9396a47189326be211'],sonnet,520,0,0,sonnet,55ac1e6f64373117bc086c,0,0,1,False
+none,6,4,False,[],sonnet,340,,,,afb22455b76e0c8a22552c,,1,0.5,False
+ordinary,6,5,True,['c043696c2fd4649c5b8b06'],mini,348,1,0,mini,3d23e2531b08e133453dee,1,1,1,False
+ordinary,7,5,False,['f2bdb870350b157573bddd'],sonnet,240,1,1,mini,c9f4bd7d26f588f9b1d443,1,1,1,False
+conditional,9,4,False,['6c8b0096dae11503bb5bb5'],sonnet,408,1,0,sonnet,2494b073cde461a3047339,0,0,1,False
+oracle,8,5,False,[],mini,216,0,1,,b9afb455bfb584aa9c1180,1,0,0,False
+ordinary,6,4,False,['b5b68de29d925ab2575ac2'],mini,340,1,1,sonnet,1e382516ff17bb576f70a7,1,0,0,False
+full,9,5,False,"['525252da2543d6972a9fd6', 'bf78f5bdee820cd0ea849a', 'd9742fc71d6d8ee149d300', 'ac3714bed5b497a48754da']",sonnet,210,0,0,mini,b1d446d89baf9f8fea58cd,0,0,1,False
+starter,7,5,True,['d0341e8e33756b359296d1'],mini,240,1,1,mini,275cf9e43d3122f0fb995d,0,0,1,False
+ordinary,9,5,False,['2ba5643da04675cab953e9'],mini,210,1,1,mini,e6e4404c5c28d08b13ee8a,1,1,1,False
+full,6,5,False,"['d1ab68acd0308e5beda031', '08759564419f670775ad10', '56d261f58452e20a5252d4', '78889c007fadabcb876d38']",sonnet,348,1,0,sonnet,e16f20bbc670fb6bd8b90a,0,0,1,False
+conditional,5,4,True,['ad5961d842fbd2b3e476bc'],mini,546,1,0,mini,b81c63981dfd461e0f1d41,1,1,1,False
+ordinary,2,5,True,['68171f71057c84e6538b43'],mini,648,0,1,mini,8e6fc4d58d652e62a1928c,0,0,1,False
+conditional,11,4,False,['a627c70b39d86e7a1fd338'],sonnet,720,1,0,sonnet,53f5c55a995a7f2fac8af6,0,0,1,False
+none,3,5,False,[],sonnet,460,,,,8359fd6dab6d446b2ec55d,,1,0.5,False
+full,7,4,False,"['a5e31f018832ea15ad2d9e', '0e64b51916663cc94ac24f', '47496e5abd607bc0b70d47', 'c44871a67d58ec2a7251a3']",sonnet,525,0,1,sonnet,11e2775669117c1908c7d2,1,1,1,False
+conditional,7,5,False,['cc9dff816a246524388232'],mini,240,0,0,sonnet,19c0490b645f0b4201bd95,0,0,1,False
+ordinary,3,4,False,['4e3c0845916f2cc8081fc8'],mini,324,0,1,sonnet,8280207e3e2169de14fe26,1,0,0,False
+ordinary,11,5,False,['c8381ed9ac4a392cff6e9c'],sonnet,330,1,1,sonnet,059dbea2575922363ee467,1,1,1,False
+ordinary,3,5,False,['b12b6dea932eb51e2e25bb'],sonnet,460,1,1,mini,9f5a43a97245fb546e1cc4,1,1,1,False
+none,5,4,False,[],mini,546,,,,9e30a3a2022d23df42b130,,0,0.5,False
+ordinary,6,4,True,['e3e7a924f81b86e6e196d8'],sonnet,340,0,0,sonnet,0998785f7f720a2449f17a,1,1,1,False
+conditional,6,4,False,['cdd00354f90041f4308bf4'],sonnet,340,0,0,mini,4104025f7aa9fe8510d524,0,0,1,False
+starter,2,4,True,['c624c213012cdaff539eb0'],mini,540,1,1,mini,139eb95978ef28ca3f49cf,0,0,1,False
+ordinary,4,5,False,['11ab430bfc41f3ac2845e3'],mini,696,1,0,sonnet,4cc1fbbca0d05731d823c7,0,0,1,False
+ordinary,5,5,False,['9ebcc21b9e617f0848727d'],sonnet,550,1,1,sonnet,a124f34059e60cda94c313,1,1,1,False
+full,2,4,False,"['9e6fea035bf8d253032b4a', '58ec7131ad10c2dc6143b3', '4caefc6d37d1ac96a67568', 'e8293a16a2cc390649e222']",sonnet,540,1,1,mini,9abcb9906ed639e08dfd98,1,1,1,False
+full,7,5,False,"['552f4bfb08d97bc6fc0556', '1591029d1e17e16204e8da', '4faa3caf69b302bf8af985', 'f8768e135fffad9c56c67b']",sonnet,240,0,0,mini,33749fe72f3d0c37332c7b,0,0,1,False
+starter,5,5,False,['8785850248269ef9872879'],mini,550,0,0,mini,215c13145257e2f1e71cd5,0,0,1,False
+starter,3,4,True,['b7f2bb3e3d584f75dc203c'],sonnet,324,0,1,sonnet,2baccb1f7e4203b268752e,0,0,1,False
+ordinary,8,4,False,['e3d9a829ed803f5420f242'],sonnet,520,1,1,sonnet,856d4ae2a51686b851b8e5,1,1,1,False
+starter,5,5,False,['3976d89700144af82dfe9d'],mini,550,1,1,sonnet,ac5a331983e3a1f219f223,1,1,1,False
+conditional,8,5,True,['d95cddceec67d047a8c75c'],mini,216,1,0,mini,3e25cdecd62497eb5bfa5b,1,1,1,False
+conditional,6,5,True,['29576e274ebffb215d0486'],sonnet,348,0,1,sonnet,1a7aed083c637bde46a4e5,0,0,1,False
+conditional,9,4,False,['fc393b25e724663ef7939c'],sonnet,408,1,0,mini,bbb594f7d31e9a13609688,0,0,1,False
+starter,8,5,False,['1976b27007acf091874cf3'],mini,216,1,0,mini,f5e7a18c4003e2243e6c2d,0,0,1,False
+starter,4,4,True,['1cb56852ad55df9e044379'],sonnet,315,1,1,sonnet,e18317fb66c9c6db1b1347,0,0,1,False
+conditional,0,4,False,['de350474ce4feff2dc83c3'],mini,812,0,0,mini,ceddb7151dd6267a676511,0,0,1,False
+conditional,0,5,True,['4a72b988728771a1d17f3e'],mini,336,1,0,mini,1b1efd3050eb30e688c510,1,1,1,False
+full,8,4,False,"['6b142991d9d8fe741d9b01', '35004ebd8e191af06c6d4b', 'b6ca2153fe42e2cf1e9d59', '1e0f31685f16a15dad5811']",sonnet,520,1,1,sonnet,9376a80873e57cded79fd5,1,1,1,False
+full,8,4,False,"['a6400085c440df91330e5c', 'd1432923e3fb2828d9f2d6', 'a0c42f6bd47042f5eaa3ad', '42b553fbd3c27a2a5857e2']",sonnet,520,0,0,mini,04980d57645f61022ec842,0,0,1,False
+full,5,5,False,"['5f2c63f7e9d9d1182b404b', '8ee2ca15feca201f8697c2', '2ece9f60a0daa76f707b44', 'dd59640cb71baea911059d']",mini,550,1,1,mini,2f9da4eeab8d709af15233,1,0,0,False
+ordinary,4,5,False,['25d0b10a11138f15bb9972'],sonnet,696,0,1,mini,e45832ce538845e7d44e58,1,1,1,False
+full,0,5,False,"['7d5981dd35cd03a187498a', 'd71558a6198b4645bf8f89', '205f174af6971d25e9b7fa', '407a8dff7e936a7fa47785']",sonnet,336,1,0,sonnet,2b3656903b6ab996791ae2,0,0,1,False
+ordinary,0,4,True,['490ccf41bad12f1ad1f9fa'],mini,812,0,0,mini,dda75c8a68d6704345f8e3,1,1,1,False
+starter,0,4,False,['0a1d42030ff8d19213345d'],sonnet,812,1,1,mini,314aaa897b937c5404b413,1,1,1,False
+conditional,3,5,False,['c1f514186a76417a5e16ee'],mini,460,1,1,mini,3cae91386aae5f24d38d51,1,1,1,False
+oracle,8,5,False,[],sonnet,216,0,1,,5018866a67b48418eb3786,1,1,1,False
+starter,3,4,False,['e0ef0c1b7411ec0baca6ae'],sonnet,324,1,0,mini,4e5f26952fd79ddaa63e63,0,0,1,False
+ordinary,3,5,True,['4e3c0845916f2cc8081fc8'],sonnet,460,0,0,sonnet,e5ab21eff216c0e03e67a1,1,0,0,False
+ordinary,5,4,False,['e1ea75aeff9f6700b94c6c'],mini,546,0,1,mini,6c952dec9e6b56cb264ff9,1,0,0,False
+oracle,5,4,False,[],sonnet,546,1,0,,b87e15ac2394783486132d,0,0,1,False
+conditional,0,5,True,['de350474ce4feff2dc83c3'],mini,336,0,1,mini,a23769d1c530c281976713,0,0,1,False
+starter,6,5,False,['cb5d7f454fa825cd488a7a'],mini,348,0,1,mini,bbf203e9b51454e498956e,1,0,0,False
+ordinary,3,5,False,['9747c4008db9924aa0949d'],mini,460,1,1,sonnet,5586d9f3f8257fefbb64e9,1,1,1,False
+conditional,3,5,False,['9e9e6ab53d4fb4a32b702c'],mini,460,0,0,mini,bd26c1ffbfe1271f278b9a,0,0,1,False
+full,7,4,False,"['2f11b6976852153708f403', 'd020e837e5b5fa3ae14048', 'b5e4a587d735a960095e24', 'c9dcd7a6a879f273513ae6']",sonnet,525,1,0,sonnet,1bd09bb2bc73b6bfbfc21d,0,0,1,False
+ordinary,0,5,False,['490ccf41bad12f1ad1f9fa'],mini,336,0,1,mini,de6e6e59692f411852b24d,1,1,1,False
+ordinary,9,5,True,['32ab07cbb4ede211d45337'],sonnet,210,0,0,sonnet,4241272df52919e0633a87,1,1,1,False
+conditional,5,5,False,['c5dd32d3750b80c1db15a5'],mini,550,0,0,sonnet,67666262cbba19b37a77ca,0,0,1,False
+ordinary,6,4,False,['e3e7a924f81b86e6e196d8'],mini,340,0,0,sonnet,51444fce2191eb9f62b73f,0,0,1,False
+conditional,11,5,False,['bafdedbcc0b507def5c3f5'],sonnet,330,1,1,mini,d18ad6989b88646b19ffbb,1,1,1,False
+conditional,10,5,False,['68066d7143f2784858ccd2'],sonnet,187,0,1,sonnet,56c499b14b00089dbcb0ec,1,1,1,False
+oracle,1,5,False,[],sonnet,420,0,0,,4618d7be95d8a35eaedb9f,0,0,1,False
+ordinary,10,4,False,['92b6108c2b7fea031a340e'],mini,350,1,1,mini,fc1ad54f33449412fbed21,1,0,0,False
+starter,0,5,False,['85b32bbb8dc50ed48235f2'],mini,336,0,1,sonnet,9cec2dcbeee7efba70bf23,1,1,1,False
+oracle,9,4,False,[],mini,408,0,1,,fa22d360937e2b0202bf07,1,1,1,False
+starter,1,4,True,['2b050a3f081b2529475b97'],sonnet,638,0,1,sonnet,e11bfbb9776e26c5b3c865,0,0,1,False
+starter,10,5,False,['8d9b6531bbd897a42a23b4'],mini,187,0,1,sonnet,60cd909298f634647aef2e,1,0,0,False
+starter,1,5,True,['75922261b0e79bcde70568'],mini,420,1,1,mini,d2bf793581f0f86a219b51,0,0,1,False
+conditional,9,4,False,['6c8b0096dae11503bb5bb5'],mini,408,1,0,sonnet,b139a5867a332da9d8d897,0,0,1,False
+full,5,4,False,"['7e31468f443d693801b9df', '0a3fc62b75983aef327dc9', 'b4fe2f2d5b011b4f8278d6', 'a8d77107d3c2da773c8350']",sonnet,546,1,0,sonnet,bfba85a6523daeda2d67c5,0,0,1,False
+conditional,7,4,False,['fdd49d25de577b99f59dde'],mini,525,1,0,sonnet,5c6ad76cf34822dc2b7766,0,0,1,False
+ordinary,10,4,False,['77ed38f7a1a2388068b3ed'],sonnet,350,0,0,sonnet,ea985c935e25c59bd1c93f,0,0,1,False
+ordinary,3,4,True,['b12b6dea932eb51e2e25bb'],mini,324,1,0,mini,80c24376135b1f4299b9f7,1,1,1,False
+starter,5,4,False,['3976d89700144af82dfe9d'],sonnet,546,1,0,sonnet,0a6fbf1aef984b9908850a,0,0,1,False
+ordinary,4,4,False,['11ab430bfc41f3ac2845e3'],mini,315,1,1,sonnet,438ecae348b86d8312443e,1,0,0,False
+full,11,4,False,"['ad1940dd59faa6585fcfca', '2c71d30a272130c11db177', 'dd5f64322ab1a028bf95b9', '79524b7a2f5e1e909bbbc6']",sonnet,720,0,1,sonnet,adeadbc5bc8d07ce38b5ad,1,1,1,False
+conditional,11,5,False,['a627c70b39d86e7a1fd338'],mini,330,1,1,sonnet,f445abe68d1e2be4e30a54,1,0,0,False
+full,11,5,False,"['16062d254fe7a183fc00e1', 'e9d838800cadc8a19e8a78', '334823d2d17bad1e8f1ec2', 'a6cfa6d4254e77d52fad62']",sonnet,330,0,0,mini,9952b5ab9b98bbdc160c17,0,0,1,False
+ordinary,2,5,False,['155c767f3e2d9e006db273'],sonnet,648,1,0,mini,7e60be0c25b42c29adb7e2,0,0,1,False
+starter,7,5,False,['d0341e8e33756b359296d1'],mini,240,1,1,mini,834540bbf9269e8c210529,1,1,1,False
+full,4,4,False,"['e5014c829889fb9ed376d2', '2443864537837f53351dba', 'de4c05e6a0a626723b5661', '8b2fea33f9f250f0d3cb7a']",sonnet,315,1,1,mini,32e6d328a28f663daa7d41,1,1,1,False
+starter,5,4,False,['3976d89700144af82dfe9d'],mini,546,1,0,sonnet,64448844530fe580ebb41f,0,0,1,False
+ordinary,11,4,True,['c8381ed9ac4a392cff6e9c'],sonnet,720,1,0,sonnet,00f876259d1f6dc4292288,1,0,0,False
+starter,7,5,False,['b8aad1daa0dcbb0781b4fe'],mini,240,0,0,sonnet,cb08da5140577723793dec,0,0,1,False
+starter,7,5,False,['b8aad1daa0dcbb0781b4fe'],sonnet,240,0,0,sonnet,58c98b59e3569eaff2810d,0,0,1,False
+ordinary,6,4,True,['bc853d901ed688cf43673f'],mini,340,0,0,mini,7edd4db5fa0b54fe67d0ef,1,1,1,False
+conditional,8,4,False,['d627e9f71ce7aa91759463'],mini,520,0,0,sonnet,0ed86e0e8e09a92a489df6,0,0,1,False
+ordinary,10,4,False,['12421605067395b4a7b40f'],mini,350,1,1,sonnet,4b6d88f860153ccb4c410f,1,1,1,False
+conditional,4,4,False,['3413c02ee5812ccd67de5e'],mini,315,1,1,mini,3188fb657447fe8beac99a,1,0,0,False
+full,10,4,False,"['f364d4a1216038bd6255f4', '0eb0d7de18f6abfcdf943e', 'ae088daf309a0ac0f89963', 'd7007000c9e449ddacd405']",mini,350,1,1,mini,d2f98950d878856b70fdd9,1,0,0,False
+starter,10,5,False,['7a1f111d7cfec494823023'],mini,187,1,0,mini,94a3ed1bd5ad3dc52b451c,0,0,1,False
+oracle,9,5,False,[],mini,210,0,0,,7b80616b17577d441607c2,0,0,1,False
+full,1,4,False,"['b33fba735a100415729dae', 'a4aba1c5218fbf7845f844', 'd8e9595d8a736e7ec2a337', '7f61bb8e348da4b21d9144']",mini,638,1,0,mini,bc43f9e81141b1aa158a2e,0,0,1,False
+conditional,9,5,True,['e58449b0403ba13f5a2b10'],sonnet,210,0,0,sonnet,66898b0048e79c736e8023,1,1,1,False
+full,2,4,False,"['8181a12cd21f66e9d3f6d2', '67da75500126bf197504e0', '889b54883246d196a65fd7', 'e30ff125448ac85bfa1e1a']",mini,540,1,1,sonnet,b7ff7715da860d41860144,1,0,0,False
+starter,10,5,False,['6d4656c9e3f56027ea41c2'],sonnet,187,0,1,mini,72dfb8e547cc2e887cf01f,1,0,0,False
+ordinary,1,4,False,['a91c54026dfb00ddb2bce5'],mini,638,1,0,sonnet,e6d82dbef1b931d489c379,0,0,1,False
+ordinary,7,5,True,['3598842d298ea55f0c1c32'],sonnet,240,1,1,sonnet,9bb13883971c3f227d929d,0,0,1,False
+starter,10,5,False,['8d9b6531bbd897a42a23b4'],sonnet,187,0,1,sonnet,93e6509b55029932c15933,1,1,1,False
+conditional,0,4,False,['381b4566bf51c3d9aae0dd'],mini,812,1,1,sonnet,f2b4b24976e06bbe6ee8b6,1,1,1,False
+conditional,5,4,True,['822f129ac719509cac49e5'],sonnet,546,1,0,sonnet,8f04975ae04643b1426acd,1,1,1,False
+full,0,4,False,"['0ad8eb0b9faa3297e9f237', 'a57828146fe6db04ebf9e0', 'aab033e78f7c2b11962f5b', '18511302ac468fff1fe8dc']",mini,812,0,0,sonnet,6b71a48e2f9011079b5b63,0,0,1,False
+none,1,4,False,[],mini,638,,,,90234588a1bbbc5811f56c,,0,0.5,False
+conditional,10,4,False,['73c03e5d627c4838b67dfe'],sonnet,350,1,1,mini,f5cd80f9ae79c30ae61e31,1,1,1,False
+full,0,5,False,"['7a4fbd71b6d1b98e5206a6', 'da3aa9b9cc941a30932136', 'e7354b078464bedb843cf3', '136bca08a09126d815961f']",mini,336,1,0,mini,073cd49622c054bc31052c,0,0,1,False
+full,3,4,False,"['9603f3920904a2da98a75f', '4e388e058a248a5aae1446', '29136f8f10b07dc3325a37', '228ea70ca50355b011d7e1']",sonnet,324,0,1,mini,bcfbf40ef2c7ef9ca50ab6,1,1,1,False
+conditional,1,5,False,['68c7f75b136b114a80f670'],sonnet,420,0,0,mini,11063213468bfaa4c65c32,0,0,1,False
+oracle,4,5,False,[],mini,696,0,1,,0ac086ba34484a9d0700b7,1,1,1,False
+conditional,6,4,True,['29576e274ebffb215d0486'],sonnet,340,0,0,sonnet,db576898dba62a11f13df1,1,1,1,False
+full,8,4,False,"['a6400085c440df91330e5c', 'd1432923e3fb2828d9f2d6', 'a0c42f6bd47042f5eaa3ad', '42b553fbd3c27a2a5857e2']",mini,520,0,0,mini,9449152b7e745d742a0f68,0,0,1,False
+conditional,3,4,True,['d872615b2f9238abc6aaf1'],sonnet,324,0,1,sonnet,c7b166cff2886a5bb8a07f,0,0,1,False
+ordinary,0,5,False,['6052a9650337b6177dc869'],mini,336,1,0,mini,a02b6f8383802a65650f36,0,0,1,False
+starter,2,5,False,['65e6d0faeb9acabb329645'],sonnet,648,0,1,mini,95b4d159ed95c778946397,1,1,1,False
+ordinary,1,4,False,['a91c54026dfb00ddb2bce5'],sonnet,638,1,0,sonnet,674dee6393058f023d9925,0,0,1,False
+ordinary,8,4,True,['b03a58781a9bec1c83e89e'],sonnet,520,0,0,sonnet,0552362fd443ddd50b8599,1,0,0,False
+starter,1,5,True,['2b050a3f081b2529475b97'],sonnet,420,0,0,sonnet,e1637c3bbe40e4b746a4be,1,1,1,False
+starter,10,4,False,['cbdaa93dfee117fb159d38'],mini,350,1,1,sonnet,baa0a8491abb6d19515b3b,1,1,1,False
+ordinary,4,5,True,['ae8345b6dac44f375dbd60'],sonnet,696,0,1,sonnet,f7542725e086e55bc14de0,0,0,1,False
+full,11,4,False,"['b77ab1c0c75aadcbfe7818', 'd280a1f0e0dc28d44283b9', '7a8da2d199d03be99fd7f8', '7e351e69a4095cdcad7d30']",sonnet,720,1,0,mini,e5ca0d9886b258b165502b,0,0,1,False
+full,6,5,False,"['3ed910e9da5cb1a56ae153', '17569f0c6af9ad37b29667', 'eefae27662169be69baac1', '3f640d8a58ee9ea7582e6e']",mini,348,1,0,mini,717747621d784b242e6c0c,0,0,1,False
+starter,9,4,False,['f891ac31c69ffc8aa117e8'],sonnet,408,0,1,mini,86b593288c9d0c6c47aede,1,0,0,False
+conditional,8,4,False,['d95cddceec67d047a8c75c'],mini,520,1,1,mini,7523d52ad9ec5b39bdcc11,1,0,0,False
+ordinary,2,4,False,['34a797ea646ad45b60cf92'],sonnet,540,1,1,sonnet,3873a09795c7a65aab95b9,1,1,1,False
+conditional,9,4,True,['fc393b25e724663ef7939c'],mini,408,1,0,mini,04f5aa15985e5ff60f8b59,1,0,0,False
+full,1,5,False,"['b33fba735a100415729dae', 'a4aba1c5218fbf7845f844', 'd8e9595d8a736e7ec2a337', '7f61bb8e348da4b21d9144']",sonnet,420,1,1,mini,c3ab75ae82d2f263a0db24,1,1,1,False
+ordinary,1,5,True,['8c6820a15619d00c1dd7bb'],mini,420,0,0,mini,b061ba610f8b3a3d0755a9,1,1,1,False
+oracle,4,5,False,[],sonnet,696,0,1,,169a43ce2d1acfd0e304da,1,1,1,False
+starter,10,4,False,['8d9b6531bbd897a42a23b4'],mini,350,0,0,sonnet,423b2003b398e612ca8418,0,0,1,False
+starter,5,4,True,['5baa4f2eac0d22fca825a1'],mini,546,1,0,mini,e09710f067ee05b92668b3,1,1,1,False
+full,10,4,False,"['f5cf9d1e09e280dfc500ba', '2c1e2111c7c3f9f98af6d7', '4a710e930bf8813724a0be', 'cb71b9cd806fbe8d633f60']",sonnet,350,0,0,mini,668132d281cd63a9fb6f0b,0,0,1,False
+ordinary,11,5,False,['c8381ed9ac4a392cff6e9c'],mini,330,1,1,sonnet,4a221ca709e01b912fd645,1,1,1,False
+starter,8,5,False,['993a772521fb151ce0cfcd'],mini,216,0,1,mini,ae525b062ce351a39b3b99,1,1,1,False
+ordinary,5,4,False,['bc34291fd60a5959c847ff'],mini,546,1,0,mini,6760627afed204ad9214c1,0,0,1,False
+ordinary,6,5,False,['e3e7a924f81b86e6e196d8'],sonnet,348,0,1,sonnet,0aa72ec2dc51bcfea85200,1,1,1,False
+full,1,4,False,"['b33fba735a100415729dae', 'a4aba1c5218fbf7845f844', 'd8e9595d8a736e7ec2a337', '7f61bb8e348da4b21d9144']",sonnet,638,1,0,mini,97cdcb9efedb1b7da4a020,0,0,1,False
+conditional,8,4,True,['2f9ef770b914b96256219c'],sonnet,520,1,1,sonnet,66063ef9b266ba7db766aa,0,0,1,False
+full,0,4,False,"['0ad8eb0b9faa3297e9f237', 'a57828146fe6db04ebf9e0', 'aab033e78f7c2b11962f5b', '18511302ac468fff1fe8dc']",sonnet,812,0,0,sonnet,5fa42bbb44e11894130b4c,0,0,1,False
+conditional,8,5,True,['2f9ef770b914b96256219c'],sonnet,216,1,0,sonnet,c95831ed72d40237ae4625,1,1,1,False
+full,6,5,False,"['3ed910e9da5cb1a56ae153', '17569f0c6af9ad37b29667', 'eefae27662169be69baac1', '3f640d8a58ee9ea7582e6e']",sonnet,348,1,0,mini,faa16fa36a140467f43329,0,0,1,False
+ordinary,4,5,True,['8069ac6cba5d70516a377a'],mini,696,1,0,mini,8eace0304382ff3400cb50,1,1,1,False
+full,3,5,False,"['9603f3920904a2da98a75f', '4e388e058a248a5aae1446', '29136f8f10b07dc3325a37', '228ea70ca50355b011d7e1']",mini,460,0,0,mini,e7cac380d2064b72f09354,0,0,1,False
+ordinary,8,5,False,['26005fcbd2382a9bbbf0e3'],sonnet,216,1,0,mini,1f11eda34d01030cff46f6,0,0,1,False
+full,5,4,False,"['efa478990172b9d4ad99a7', '145160f1b55143afb98ea4', '92836bcd6dc0fad8254e87', '74728121d6819841a32680']",sonnet,546,0,1,sonnet,b7978740266f75e81034c3,1,1,1,False
+starter,6,4,False,['8585266dcdfbaf1c0d9d22'],sonnet,340,1,1,sonnet,379ba82b3272bc0ce39d02,1,1,1,False
+oracle,9,5,False,[],sonnet,210,0,0,,e37d6a4c0968cb6661c4f6,0,0,1,False
+starter,10,5,True,['8d9b6531bbd897a42a23b4'],sonnet,187,0,1,sonnet,720d946e63fb3a415396c5,0,0,1,False
+oracle,7,5,False,[],mini,240,1,1,,c00e9ef26a528a2ed4bb92,1,1,1,False
+conditional,1,5,False,['0f15bb3a0c8946d6101ef2'],mini,420,0,0,sonnet,48be39e2178cc5e811cf0b,0,0,1,False
+full,8,4,False,"['6b142991d9d8fe741d9b01', '35004ebd8e191af06c6d4b', 'b6ca2153fe42e2cf1e9d59', '1e0f31685f16a15dad5811']",mini,520,1,1,sonnet,eff3ff7fdf4c23034bc692,1,0,0,False
+full,7,4,False,"['2f11b6976852153708f403', 'd020e837e5b5fa3ae14048', 'b5e4a587d735a960095e24', 'c9dcd7a6a879f273513ae6']",mini,525,1,0,sonnet,b60d145f7f539b435c399b,0,0,1,False
+conditional,7,5,False,['4a9eecc56cedfef47c5c05'],mini,240,1,1,mini,dd6635692661e889ae54e6,1,1,1,False
+starter,7,4,False,['b8aad1daa0dcbb0781b4fe'],mini,525,0,1,sonnet,35ff40e1420bd4b8a6db4b,1,1,1,False
+none,8,5,False,[],sonnet,216,,,,941b840dc92b4bf8ac67d9,,1,0.5,False
+full,3,4,False,"['acf3a62098fcc4dc901aa7', '7ce68250e6d4042e262ac6', '988b906fbd03a62ef89613', '5f2815f753e609db5b92aa']",sonnet,324,1,0,mini,d54fd1af7d3b03b8dd0a7c,0,0,1,False
+starter,0,4,False,['85b32bbb8dc50ed48235f2'],mini,812,0,0,sonnet,43a6a05f7c16dc668654d2,0,0,1,False
+conditional,9,4,True,['e58449b0403ba13f5a2b10'],sonnet,408,0,1,sonnet,f59e1ed348a8ab66b9956a,0,0,1,False
+starter,4,5,False,['fd7a5d970737c12631e33c'],mini,696,1,0,mini,8059ecf4ee29d6a0542074,0,0,1,False
+ordinary,9,5,False,['3015d87ff5730fa5aa9d55'],sonnet,210,0,0,mini,4a0481628c303654fc3f5c,0,0,1,False
+ordinary,10,4,True,['12421605067395b4a7b40f'],sonnet,350,1,1,sonnet,4413f691d5ec8a8230b0fd,0,0,1,False
+oracle,10,4,False,[],mini,350,0,0,,e2ab6e0079d46b9f2078a9,0,0,1,False
+starter,3,5,False,['54ddd30c9102faab1b8ac7'],mini,460,1,1,sonnet,09c992fbaa84d6de1c7402,1,1,1,False
+starter,5,5,True,['f91dd436d2217d2fe06c71'],sonnet,550,0,0,sonnet,6f98bf893a57111fbc5fe6,1,0,0,False
+ordinary,3,4,False,['92fdba73853d60fb71221f'],sonnet,324,0,1,mini,db67cb70ce63239841140b,1,1,1,False
+ordinary,0,5,True,['490ccf41bad12f1ad1f9fa'],mini,336,0,1,mini,e578e6bc9919bd09c10564,0,0,1,False
+oracle,6,4,False,[],mini,340,0,0,,7a556e6de38a0f901b5ae6,0,0,1,False
+starter,7,4,True,['d0341e8e33756b359296d1'],mini,525,1,0,mini,0d4ee546f5d2629d30f211,1,1,1,False
+ordinary,2,4,False,['08c0a1ac570ee0def7b2e4'],sonnet,540,0,0,sonnet,b5643b2a8b604d2b6f2d69,0,0,1,False
+conditional,7,5,False,['cc9dff816a246524388232'],sonnet,240,0,0,sonnet,59230c5a272862b1e8b117,0,0,1,False
+oracle,10,4,False,[],sonnet,350,1,1,,48eedfb8043cba9f96f2e8,1,1,1,False
+none,8,4,False,[],mini,520,,,,44ee8a600936a8b83396c8,,0,0.5,False
+starter,10,4,False,['6d4656c9e3f56027ea41c2'],mini,350,0,0,mini,43d7b0be6e937d39c63293,0,0,1,False
+starter,8,4,True,['1976b27007acf091874cf3'],mini,520,1,1,mini,2b2e0e9dd9c8fea7c3f3a6,0,0,1,False
+starter,11,5,False,['d26fb41c6142a6a43eddcf'],mini,330,0,0,mini,57f1607452cc478e0cccf9,0,0,1,False
+starter,9,4,True,['f891ac31c69ffc8aa117e8'],mini,408,0,1,mini,345d3226f1089dab29e3f9,0,0,1,False
+conditional,1,4,False,['60018c077cfae2666021a7'],mini,638,1,0,mini,57f3eeaa9c6b55dba6d0f8,0,0,1,False
+full,6,5,False,"['e9175daf15dd5fae2c3d98', 'a6594f6a42e7956b57471d', 'fd9c680f6a8bf75243742d', '8eba746c05c0f8d5b30c6a']",sonnet,348,0,1,mini,10f7d6d30a9c8c4a8fbbb7,1,1,1,False
+starter,6,4,True,['43c363a364de17abd6a0c5'],mini,340,1,1,mini,89439b8427b37e9cf4c2f1,0,0,1,False
+conditional,5,5,False,['f9bdaad7c0f2fc9ca76c0e'],mini,550,0,0,mini,a3b54dd8cdd35fd79f3826,0,0,1,False
+starter,8,4,True,['993a772521fb151ce0cfcd'],mini,520,0,0,mini,c8d8a786442169cb3723cb,1,0,0,False
+starter,10,5,True,['cbdaa93dfee117fb159d38'],sonnet,187,1,0,sonnet,7f2f56f0daa123a8dbdaf3,1,1,1,False
+conditional,11,5,True,['a3fbfba63e6bcaa82ece69'],mini,330,0,0,mini,6bfb0e79341fa57483924a,1,0,0,False
+ordinary,0,5,True,['6052a9650337b6177dc869'],mini,336,1,0,mini,0ea4b444d61634a7988ab4,1,1,1,False
+conditional,0,5,False,['381b4566bf51c3d9aae0dd'],mini,336,1,0,sonnet,cc72d92ab26ca8876adabd,0,0,1,False
+starter,1,5,False,['2b050a3f081b2529475b97'],sonnet,420,0,0,sonnet,e2e2533da44106f98f6517,0,0,1,False
+conditional,8,4,True,['a1e6acd2247da188e2965c'],mini,520,0,0,mini,76932966bcc7f542b0c2af,1,0,0,False
+starter,6,4,False,['930d4b58ff73768da29270'],mini,340,0,0,sonnet,424028baeceaa97713b975,0,0,1,False
+starter,4,5,True,['9375e9e2513ecb753b5f0a'],sonnet,696,0,1,sonnet,585adacf70feebd1865390,0,0,1,False
+ordinary,6,5,False,['c043696c2fd4649c5b8b06'],mini,348,1,0,mini,e2269ccf85566a385f59ab,0,0,1,False
+full,7,5,False,"['32636cc9fdd5e92ecde0e5', '001869796f1cfaf645d21b', 'f9a6795b632ca75261fb36', '33597ef6f031fa97b4b67d']",sonnet,240,1,1,mini,4ca04e0a8cd740914c29ae,1,1,1,False
+ordinary,5,4,True,['0ecfe22b83148b1c59d658'],sonnet,546,0,1,sonnet,74b09b8dd6e6bfa2ec6de2,0,0,1,False
+ordinary,3,5,False,['4e3c0845916f2cc8081fc8'],mini,460,0,0,sonnet,c541da5cdd6f3f8a4b1642,0,0,1,False
+oracle,3,4,False,[],sonnet,324,0,1,,01d6a8d44efcbae96fa374,1,1,1,False
+starter,3,4,True,['54ddd30c9102faab1b8ac7'],sonnet,324,1,0,sonnet,9e32a51166999aa1a2d02b,1,1,1,False
+full,0,4,False,"['7a4fbd71b6d1b98e5206a6', 'da3aa9b9cc941a30932136', 'e7354b078464bedb843cf3', '136bca08a09126d815961f']",mini,812,1,1,mini,7255b4b194c947704bc16b,1,0,0,False
+conditional,4,4,False,['3413c02ee5812ccd67de5e'],sonnet,315,1,1,mini,b58519daee323a6d9b5a75,1,1,1,False
+full,9,4,False,"['c2788296dce585456bdac7', '5e89c8f680195bb34fd739', '2888ce8ee5503c6b434fd1', 'b8bfbc781d6b1fcf745262']",sonnet,408,0,1,sonnet,40939026ca16c34820faf3,1,1,1,False
+ordinary,3,5,False,['b12b6dea932eb51e2e25bb'],mini,460,1,1,mini,4118517cfd7b6d7917c862,1,1,1,False
+conditional,5,5,False,['822f129ac719509cac49e5'],sonnet,550,1,1,sonnet,073b5d2551a9bf662a1565,1,1,1,False
+starter,9,5,True,['f2ccc663804f27dbe76197'],sonnet,210,0,0,sonnet,d64f78fa220beac9990c3e,1,1,1,False
+conditional,7,5,False,['594546292343e09f0de6ab'],mini,240,0,0,mini,8cc03152a564199de614fa,0,0,1,False
+conditional,3,4,False,['9e9e6ab53d4fb4a32b702c'],mini,324,0,1,mini,ac8bd3f4cd4b289ed7a0bb,1,1,1,False
+full,8,4,False,"['9977be21cb3c5f47d0b4a3', '5c10bbe578de66f1ad0506', 'fdd0649ceb6a1d507ce516', '01482f14c0f736861be75d']",sonnet,520,1,1,mini,babd8c48391aa222d139b1,1,1,1,False
+starter,8,5,False,['367726a2b493f3b5af612f'],mini,216,1,0,sonnet,f9c7126853ac2b011b2d03,0,0,1,False
+full,7,5,False,"['a5e31f018832ea15ad2d9e', '0e64b51916663cc94ac24f', '47496e5abd607bc0b70d47', 'c44871a67d58ec2a7251a3']",mini,240,0,0,sonnet,6af4f8fb8eda5559092c4d,0,0,1,False
+ordinary,3,4,True,['4e3c0845916f2cc8081fc8'],sonnet,324,0,1,sonnet,063b8a0746c47789501b94,0,0,1,False
+starter,0,5,True,['dc896bfb64c362ffefa6de'],mini,336,0,1,mini,8095bec0f7c46ac7dd3688,0,0,1,False
+ordinary,3,5,False,['4e3c0845916f2cc8081fc8'],sonnet,460,0,0,sonnet,4fa5e4cbb2ba5dc46bae9a,0,0,1,False
+oracle,2,5,False,[],mini,648,0,1,,41b2ac83334435ea99efeb,1,1,1,False
+ordinary,9,4,True,['32ab07cbb4ede211d45337'],sonnet,408,0,1,sonnet,7bc8e015bc33936b14e013,0,0,1,False
+full,11,5,False,"['b77ab1c0c75aadcbfe7818', 'd280a1f0e0dc28d44283b9', '7a8da2d199d03be99fd7f8', '7e351e69a4095cdcad7d30']",sonnet,330,1,1,mini,313b03c8a5ce4a6464418a,1,1,1,False
+ordinary,4,4,True,['8069ac6cba5d70516a377a'],mini,315,1,1,mini,c1fd41adbe83509999843b,0,0,1,False
+conditional,5,4,False,['ad5961d842fbd2b3e476bc'],mini,546,1,0,mini,b0a10dcd3d0be4eed48582,0,0,1,False
+starter,11,4,False,['cc603660f19cc79ff41252'],sonnet,720,0,1,sonnet,582d741d94a80ef4e047f8,1,1,1,False
+oracle,4,4,False,[],sonnet,315,1,1,,455206c328a1bb8980d285,1,1,1,False
+conditional,7,4,False,['4a9eecc56cedfef47c5c05'],mini,525,1,0,mini,8e7125c4c438a1bad4ccfb,0,0,1,False
+ordinary,2,4,True,['155c767f3e2d9e006db273'],mini,540,1,1,mini,13ae0dd5981f6e57e8c0ea,0,0,1,False
+full,1,5,False,"['105767f9b99db51967213d', 'cb051ea8c30e3ed0f72237', '3688a2c9bab15662ee8c1e', '9b16086ecfcdd81d92c95a']",mini,420,0,0,sonnet,b9b61dc68b79e42a58c94c,0,0,1,False
+full,3,5,False,"['70056a238a828582fb02d0', 'c7eb89f2e6385f2f58687b', 'ee804d9d8916ae6f8a8da3', '6cfb89f1d0d230ef0b1e7a']",sonnet,460,0,0,sonnet,52bab33c7beec575dfc4ae,0,0,1,False
+conditional,2,5,False,['b9b491550a73edf6072aa6'],mini,648,1,0,mini,316d34a0e95ce47af1846f,0,0,1,False
+conditional,10,5,False,['73c03e5d627c4838b67dfe'],mini,187,1,0,mini,fbd463303df4ecf88307ee,0,0,1,False
+starter,0,5,False,['dc896bfb64c362ffefa6de'],mini,336,0,1,mini,ce91b466933f1d78927c7b,1,1,1,False
+starter,3,4,True,['e0ef0c1b7411ec0baca6ae'],mini,324,1,0,mini,452aab0522a716e773925b,1,0,0,False
+ordinary,1,4,True,['a91c54026dfb00ddb2bce5'],sonnet,638,1,0,sonnet,bd544f928bbf1191c3b5b6,1,1,1,False
+starter,5,5,False,['3976d89700144af82dfe9d'],sonnet,550,1,1,sonnet,3d32e76c399c702bf6fdc3,1,1,1,False
+ordinary,9,5,False,['5e84870bc63301108d8c9d'],mini,210,1,1,sonnet,0bf8e869f319aafc2a5116,1,0,0,False
+ordinary,11,4,False,['98cee33ed93849f44a66b7'],mini,720,0,1,sonnet,e2edad9042cade7499a96f,1,1,1,False
+starter,9,4,False,['f2ccc663804f27dbe76197'],mini,408,0,1,sonnet,fcb9154a3d7bdda36ee4fc,1,0,0,False
+starter,10,4,True,['cbdaa93dfee117fb159d38'],sonnet,350,1,1,sonnet,721806fb1a6a54382a5660,0,0,1,False
+ordinary,7,4,False,['f2bdb870350b157573bddd'],sonnet,525,1,0,mini,96d811cf099d7d78c420cd,0,0,1,False
+ordinary,5,4,True,['9ebcc21b9e617f0848727d'],sonnet,546,1,0,sonnet,a15dbfe29bde6f78189c7f,1,1,1,False
+conditional,10,5,True,['68066d7143f2784858ccd2'],sonnet,187,0,1,sonnet,0652cafe829eb9f3081bda,0,0,1,False
+ordinary,7,4,False,['3598842d298ea55f0c1c32'],mini,525,1,0,sonnet,189431a9e745eaf7f08c91,0,0,1,False
+full,9,4,False,"['42b6a1c5063524f92e4a1f', '99d198ba8e2c7dfb46624b', '2f2a6b42d9d75b0c833511', 'b8deb78b07868dbbd55d54']",sonnet,408,1,0,mini,48599f27c02827439b6f9a,0,0,1,False
+ordinary,5,5,False,['9ebcc21b9e617f0848727d'],mini,550,1,1,sonnet,fc62a6ffbb045386405f92,1,1,1,False
+ordinary,5,5,False,['bc34291fd60a5959c847ff'],sonnet,550,1,1,mini,1a2feb0a64fd5e814472b6,1,1,1,False
+none,6,5,False,[],sonnet,348,,,,b20fc736fccac8dff377f0,,0,0.5,False
+ordinary,6,5,True,['e3e7a924f81b86e6e196d8'],sonnet,348,0,1,sonnet,0b8ff18d85de2af91a661f,0,0,1,False
+oracle,1,4,False,[],mini,638,0,1,,12204b0a4a7e88e446b5d2,1,0,0,False
+conditional,5,4,False,['f9bdaad7c0f2fc9ca76c0e'],mini,546,0,1,mini,aa68c914fe6ffdc07042d5,1,0,0,False
+oracle,3,5,False,[],sonnet,460,1,1,,d2d0fa542d5440b6667833,1,1,1,False
+ordinary,0,4,False,['6052a9650337b6177dc869'],mini,812,1,1,mini,61749e67551c543c691a8b,1,0,0,False
+ordinary,8,4,False,['b03a58781a9bec1c83e89e'],mini,520,0,0,sonnet,7b2e2e77163b289203b524,0,0,1,False
+none,1,5,False,[],sonnet,420,,,,6b09304cd8be236596ed03,,1,0.5,False
+conditional,7,4,True,['4a9eecc56cedfef47c5c05'],mini,525,1,0,mini,02ed53f1a05740b71473dd,1,1,1,False
+starter,2,4,False,['ec7dc6183bced74d3e5449'],mini,540,0,0,sonnet,b3aa38376dccd8ae803e09,0,0,1,False
+none,7,5,False,[],mini,240,,,,578413c71bec3930a2831f,,0,0.5,False
+starter,9,5,False,['f891ac31c69ffc8aa117e8'],sonnet,210,0,0,mini,63f4aa77825150afe7dd98,0,0,1,False
+ordinary,3,4,False,['9747c4008db9924aa0949d'],mini,324,1,0,sonnet,9f35b8f9057a2a6c2e96cf,0,0,1,False
+ordinary,5,5,False,['e1ea75aeff9f6700b94c6c'],mini,550,0,0,mini,ca3b7eef797cbb3b2ad908,0,0,1,False
+ordinary,4,5,False,['8069ac6cba5d70516a377a'],sonnet,696,1,0,mini,f06b8b9a340697a2d4694e,0,0,1,False
+conditional,9,5,False,['fc393b25e724663ef7939c'],mini,210,1,1,mini,e6357c67fcf5e94af82559,1,1,1,False
+starter,4,4,True,['9375e9e2513ecb753b5f0a'],sonnet,315,0,0,sonnet,57eb1304694ce52f2cb96e,1,1,1,False
+full,1,5,False,"['b33fba735a100415729dae', 'a4aba1c5218fbf7845f844', 'd8e9595d8a736e7ec2a337', '7f61bb8e348da4b21d9144']",mini,420,1,1,mini,9f7d06e65162181c610e75,1,0,0,False
+ordinary,1,5,False,['a91c54026dfb00ddb2bce5'],mini,420,1,1,sonnet,091e515535e79b7f80ef39,1,0,0,False
+ordinary,1,5,False,['a91c54026dfb00ddb2bce5'],sonnet,420,1,1,sonnet,75af7a1e62210f15c344d8,1,1,1,False
+oracle,9,4,False,[],mini,408,1,0,,b6f228960244158af3bc50,0,0,1,False
+ordinary,5,4,False,['e1ea75aeff9f6700b94c6c'],sonnet,546,0,1,mini,8dca4578ba64c37147960a,1,1,1,False
+starter,3,5,False,['e0ef0c1b7411ec0baca6ae'],mini,460,1,1,mini,fdc872bdcb025d556a836b,1,1,1,False
+ordinary,8,4,True,['26005fcbd2382a9bbbf0e3'],mini,520,1,1,mini,4aaf4eca0f97314fdd7c87,0,0,1,False
+ordinary,6,4,False,['b5b68de29d925ab2575ac2'],sonnet,340,1,1,sonnet,1eccd3270b2c8816af29c6,1,1,1,False
+oracle,5,5,False,[],mini,550,1,1,,af27bf331ec3cc404f769b,1,1,1,False
+conditional,2,5,True,['e295cc33a2a50bd73a0c5d'],mini,648,0,1,mini,ddcccc4070725f664b8bff,0,0,1,False
+ordinary,1,5,False,['06f9aaa3208ea7b55d4d26'],mini,420,1,1,mini,e061747418172f48c52f1d,1,1,1,False
+starter,11,5,False,['facf91a8d359d373343844'],mini,330,1,1,mini,637ee47e36478867e55b23,1,1,1,False
+ordinary,11,4,False,['c8381ed9ac4a392cff6e9c'],mini,720,1,0,sonnet,3fe7685bbec77a21566fa5,0,0,1,False
+conditional,1,5,False,['d6e5cb46e4839d447c822f'],mini,420,1,1,sonnet,18b93e24bc94d356cb75bb,1,0,0,False
+starter,2,5,True,['ec7dc6183bced74d3e5449'],sonnet,648,0,1,sonnet,e9ef3399f4fbcd22b62f45,0,0,1,False
+conditional,4,5,False,['750ac78eed19cc958efffd'],mini,696,0,1,sonnet,b716157e1c22acb68d5528,1,1,1,False
+ordinary,5,5,True,['bc34291fd60a5959c847ff'],mini,550,1,1,mini,f2af8d79a6f7f3d8491f26,0,0,1,False
+full,1,5,False,"['72fb5a3a659ab37337709a', 'ca697968007709ac162246', 'eeea4bd7733c8a0b926a82', 'b4ae47e855f57168442da9']",mini,420,0,0,mini,ee3e473a31fb3d556dd070,0,0,1,False
+conditional,1,5,True,['0f15bb3a0c8946d6101ef2'],sonnet,420,0,0,sonnet,f66cc170e552895ee9f54c,1,1,1,False
+oracle,10,5,False,[],mini,187,1,0,,6ab0594e138fa400612d93,0,0,1,False
+conditional,11,5,False,['a3fbfba63e6bcaa82ece69'],mini,330,0,0,mini,7d103ee3092f9559addaab,0,0,1,False
+ordinary,6,4,False,['c043696c2fd4649c5b8b06'],sonnet,340,1,1,mini,b8129e346bb2100ca0bdf2,1,1,1,False
+ordinary,6,4,False,['bc853d901ed688cf43673f'],mini,340,0,0,mini,99d9886656cdb85bd5ced4,0,0,1,False
+conditional,11,5,False,['c1fc9e9a3cd50e8c799dca'],mini,330,0,0,sonnet,eb9d4e5147638831c34194,0,0,1,False
+starter,1,5,True,['f62a763134a319fcd100fb'],mini,420,0,0,mini,52282eab834ceb5fc9ae62,1,1,1,False
+starter,0,5,False,['0a1d42030ff8d19213345d'],mini,336,1,0,mini,11b9cc599642e131135c02,0,0,1,False
+ordinary,5,4,True,['bc34291fd60a5959c847ff'],mini,546,1,0,mini,a7ba5b86ff1ed6cd35f760,1,1,1,False
+full,4,5,False,"['755c70ccfde248c5d4e2d5', '482ed3a48a4ae7a7fe742c', '9e8b8a25de25a86d6705e9', 'cb9d9f2ca159ffc45e5a93']",mini,696,0,1,sonnet,308bf4a8543a22f3a54340,1,0,0,False
+ordinary,11,5,True,['2d868a54896c328f4485a0'],mini,330,1,1,mini,67e3d95e550ce67d48cf98,0,0,1,False
+conditional,0,4,True,['23a2c807a6b2d03b3261c9'],sonnet,812,0,0,sonnet,6d5c016df0cbd8b4679c01,1,1,1,False
+ordinary,1,5,True,['a91c54026dfb00ddb2bce5'],sonnet,420,1,1,sonnet,d415b0183dde50a5a912f6,0,0,1,False
+starter,11,5,False,['c8fa5a4496f261082e4b64'],mini,330,1,1,sonnet,99e1c06ae29678fa563771,1,1,1,False
+oracle,9,5,False,[],mini,210,1,1,,bf399caf18da23a2ff49b1,1,1,1,False
+starter,4,4,False,['9375e9e2513ecb753b5f0a'],mini,315,0,0,sonnet,16e0975100c65537946bda,0,0,1,False
+none,8,4,False,[],sonnet,520,,,,3c994beec3a61b8d3a2194,,1,0.5,False
+ordinary,4,5,False,['ae8345b6dac44f375dbd60'],sonnet,696,0,1,sonnet,83238448a6744e1feca464,1,1,1,False
+starter,0,4,False,['0452c1b2ab201f45844d56'],sonnet,812,1,1,sonnet,ce902d4b52395b3f20098d,1,1,1,False
+starter,11,4,False,['d26fb41c6142a6a43eddcf'],mini,720,0,1,mini,6d1ba57d98f74fe2de3029,1,1,1,False
+starter,2,5,False,['ec7dc6183bced74d3e5449'],sonnet,648,0,1,sonnet,af33b2bbeeef1a930dd0a7,1,1,1,False
+ordinary,1,4,True,['06f9aaa3208ea7b55d4d26'],mini,638,1,0,mini,687473c2631931261628ba,1,1,1,False
+full,1,5,False,"['105767f9b99db51967213d', 'cb051ea8c30e3ed0f72237', '3688a2c9bab15662ee8c1e', '9b16086ecfcdd81d92c95a']",sonnet,420,0,0,sonnet,73b06f76247fa99bebe8ca,0,0,1,False
+starter,7,4,False,['b8aad1daa0dcbb0781b4fe'],sonnet,525,0,1,sonnet,c3c8f25578ca09db99994c,1,1,1,False
+oracle,11,5,False,[],mini,330,1,1,,78ddc1faf7c4284d92ac66,1,1,1,False
+starter,8,4,False,['1976b27007acf091874cf3'],mini,520,1,1,mini,3e4637246daa1bd717e304,1,0,0,False
+ordinary,11,5,False,['98cee33ed93849f44a66b7'],mini,330,0,0,sonnet,54e6077426c6b5dc3f8148,0,0,1,False
+conditional,2,5,False,['b9b491550a73edf6072aa6'],sonnet,648,1,0,mini,56634e0a154b50dc1f31f5,0,0,1,False
+full,11,5,False,"['f4f43c119078774f0a4df3', 'b54bc840f8c87543004f33', '20609245ce895b3863787b', 'b5023657346a04419c44d1']",mini,330,1,1,sonnet,d5e8d112f731984510c705,1,0,0,False
+ordinary,1,5,True,['06f9aaa3208ea7b55d4d26'],mini,420,1,1,mini,e775e50f2c1e588bf23dcc,0,0,1,False
+conditional,5,4,False,['f9bdaad7c0f2fc9ca76c0e'],sonnet,546,0,1,mini,814a0c21f54735bbecd1b3,1,1,1,False
+full,1,5,False,"['aa58ec455414d8bffc635a', 'c30f2cccca82c37730883c', 'e90fc114526d4b8bb562b8', 'e965a883817d14507f9520']",sonnet,420,1,1,sonnet,05b3120774c5a35924e300,1,1,1,False
+ordinary,10,5,False,['12421605067395b4a7b40f'],mini,187,1,0,sonnet,639b1e663af71dfa85d492,0,0,1,False
+ordinary,9,4,False,['32ab07cbb4ede211d45337'],mini,408,0,1,sonnet,d20bb7352bba7245270191,1,1,1,False
+ordinary,10,4,False,['92b6108c2b7fea031a340e'],sonnet,350,1,1,mini,0fad8e2c0e7966535dbac8,1,1,1,False
+starter,8,5,False,['993a772521fb151ce0cfcd'],sonnet,216,0,1,mini,cb8f83ba583e1d6523ac17,1,1,1,False
+full,1,4,False,"['72fb5a3a659ab37337709a', 'ca697968007709ac162246', 'eeea4bd7733c8a0b926a82', 'b4ae47e855f57168442da9']",sonnet,638,0,1,mini,bf3dac3b1cef74d6aef730,1,1,1,False
+full,10,5,False,"['0b9fa8f08f95aaeca72097', 'a7dd4b71fc4a853f470b15', '9e170f2e853ca161702b5d', '526ad6caa6bd80c8724023']",mini,187,0,1,sonnet,89aa1da0cc5747a63364a4,1,0,0,False
+ordinary,3,4,False,['4e3c0845916f2cc8081fc8'],sonnet,324,0,1,sonnet,0d0066c2531327ca698393,1,1,1,False
+ordinary,4,4,False,['ae8345b6dac44f375dbd60'],mini,315,0,0,sonnet,5f332433f5063657cc67e0,0,0,1,False
+starter,4,5,False,['9375e9e2513ecb753b5f0a'],sonnet,696,0,1,sonnet,81b7693ba5a3eaff4ca116,1,1,1,False
+starter,7,4,True,['b8aad1daa0dcbb0781b4fe'],sonnet,525,0,1,sonnet,bdce094c808399441897d9,0,0,1,False
+conditional,0,4,False,['23a2c807a6b2d03b3261c9'],sonnet,812,0,0,sonnet,f3d16ec799fd8162987e20,0,0,1,False
+ordinary,3,5,False,['92fdba73853d60fb71221f'],mini,460,0,0,mini,990eee5e8ba28e2b33bc1a,0,0,1,False
+ordinary,9,4,False,['3015d87ff5730fa5aa9d55'],mini,408,0,1,mini,39a095f8efd9c2284683bb,1,0,0,False
+conditional,2,4,False,['e295cc33a2a50bd73a0c5d'],mini,540,0,0,mini,92e1f2c95db4423ed7da48,0,0,1,False
+conditional,6,5,False,['cdd00354f90041f4308bf4'],sonnet,348,0,1,mini,c123cba3e2830aaf0ffa60,1,0,0,False
+conditional,0,5,False,['de350474ce4feff2dc83c3'],mini,336,0,1,mini,9bce9d6df05e9574736c8f,1,1,1,False
+starter,11,5,True,['facf91a8d359d373343844'],mini,330,1,1,mini,320c5e25aad373eabdff30,0,0,1,False
+conditional,8,4,False,['a1e6acd2247da188e2965c'],sonnet,520,0,0,mini,affb46446bb37cc57fafc8,0,0,1,False
+starter,6,5,False,['cb5d7f454fa825cd488a7a'],sonnet,348,0,1,mini,a78690bcc581e8777fe3a3,1,1,1,False
+ordinary,9,4,False,['2ba5643da04675cab953e9'],mini,408,1,0,mini,a38f2da59b52010154eabb,0,0,1,False
+oracle,1,4,False,[],sonnet,638,0,1,,f8faf5ea2e4d0c3623e28d,1,1,1,False
+full,11,5,False,"['16062d254fe7a183fc00e1', 'e9d838800cadc8a19e8a78', '334823d2d17bad1e8f1ec2', 'a6cfa6d4254e77d52fad62']",mini,330,0,0,mini,0337e5f2f47be39f20bfdd,0,0,1,False
+ordinary,10,5,True,['77ed38f7a1a2388068b3ed'],sonnet,187,0,1,sonnet,db892c897582afb40b8fa8,0,0,1,False
+starter,3,4,False,['b7f2bb3e3d584f75dc203c'],mini,324,0,1,sonnet,81289a86b2d49b1bc3e7ef,1,1,1,False
+ordinary,7,4,False,['8831a00dff3ef65dd8a6c1'],mini,525,0,1,sonnet,ae68f5a6d4f38858f8f861,1,1,1,False
+full,0,5,False,"['6ce0971062f77325f12bb2', '3fc3f1c4236be3e73a5b4b', '171ca91f32baae9a52aa93', '77b93e064c7e75b5d52dd2']",sonnet,336,0,1,mini,c853140517e6d4d95173cf,1,1,1,False
+ordinary,10,5,False,['993a8096e77c5fead5b40a'],sonnet,187,0,1,mini,968e693ef6368b66d62d48,1,1,1,False
+conditional,4,5,False,['c1cdc0a090877d01b4d7e8'],mini,696,1,0,sonnet,eae3f08c9bf3fd27f1c09e,0,0,1,False
+conditional,11,5,False,['c1fc9e9a3cd50e8c799dca'],sonnet,330,0,0,sonnet,f421238265b5a2764419d0,0,0,1,False
+full,0,4,False,"['7a4fbd71b6d1b98e5206a6', 'da3aa9b9cc941a30932136', 'e7354b078464bedb843cf3', '136bca08a09126d815961f']",sonnet,812,1,1,mini,1972d007eb0156f7efb17f,1,1,1,False
+conditional,6,4,True,['ad5b53ab155c8ae9403655'],sonnet,340,1,1,sonnet,ab56af4a74fc499c686918,0,0,1,False
+none,6,4,False,[],mini,340,,,,fc06a373234eb8f4023234,,0,0.5,False
+conditional,10,5,True,['b568e8ec4368bcbf3a2baf'],mini,187,0,1,mini,e3359a79a376d4271db9b1,0,0,1,False
+full,0,4,False,"['7d5981dd35cd03a187498a', 'd71558a6198b4645bf8f89', '205f174af6971d25e9b7fa', '407a8dff7e936a7fa47785']",sonnet,812,1,1,sonnet,e0058dc2b2b6f36d5dfd0a,1,1,1,False
+ordinary,4,4,False,['8069ac6cba5d70516a377a'],sonnet,315,1,1,mini,b9b4d0745ab1908f511dca,1,1,1,False
+starter,0,5,False,['0452c1b2ab201f45844d56'],mini,336,1,0,sonnet,d3df187ec4c9eba767e4f1,0,0,1,False
+conditional,8,4,False,['2f9ef770b914b96256219c'],mini,520,1,1,sonnet,32efa584194a9c471fcd19,1,1,1,False
+conditional,3,4,False,['d872615b2f9238abc6aaf1'],sonnet,324,0,1,sonnet,cd134a48480e0848418f71,1,1,1,False
+ordinary,1,4,True,['8c6820a15619d00c1dd7bb'],mini,638,0,1,mini,201ae78b39fa09cde47b23,0,0,1,False
+ordinary,5,5,True,['e1ea75aeff9f6700b94c6c'],mini,550,0,0,mini,bfb612a5e4eef58740970d,1,1,1,False
+conditional,9,5,True,['bcb3fb2e8b0cce5a4cb00e'],mini,210,0,0,mini,8265a9639abf94ac92616c,1,0,0,False
+starter,6,4,True,['930d4b58ff73768da29270'],sonnet,340,0,0,sonnet,e14930382e306a114e2184,1,1,1,False
+full,4,5,False,"['e5014c829889fb9ed376d2', '2443864537837f53351dba', 'de4c05e6a0a626723b5661', '8b2fea33f9f250f0d3cb7a']",sonnet,696,1,0,mini,8296a41dfc5a516fd6393d,0,0,1,False
+ordinary,4,5,False,['25d0b10a11138f15bb9972'],mini,696,0,1,mini,536ca0bcce4789980d427f,1,0,0,False
+starter,1,5,False,['75922261b0e79bcde70568'],sonnet,420,1,1,mini,405865eca746f677c7d356,1,1,1,False
+oracle,6,5,False,[],sonnet,348,1,0,,eb132aee7d4b3dc5119758,0,0,1,False
+none,9,5,False,[],mini,210,,,,9d34b169649d2bde77ee4e,,0,0.5,False
+conditional,6,5,False,['e5f6e38b356c6c5368488e'],mini,348,1,0,mini,2e55389671b55e9bd3b0de,0,0,1,False
+starter,2,4,False,['c624c213012cdaff539eb0'],sonnet,540,1,1,mini,c79f7037f374515174bdbd,1,1,1,False
+starter,8,5,False,['6e1d9396a47189326be211'],mini,216,0,1,sonnet,c03c67d9bdf906302de6c5,1,1,1,False
+starter,4,4,False,['8fbd42f768e7531768d537'],sonnet,315,0,0,mini,16c4fdab58ed974b48a1a4,0,1,0,False
+none,5,5,False,[],mini,550,,,,e872b5276c5e3d6f4df6b0,,0,0.5,False
+full,6,5,False,"['1a2047503346deddd0b5a0', '4a3337e019d05e647e28ad', '347855b370199f9d76e9fd', '2fa278e5656746cf94fe80']",mini,348,0,1,sonnet,0ec2ebbbdfc7018d83f1db,1,0,0,False
+starter,3,4,False,['b5269192f50a809a87a081'],sonnet,324,0,1,mini,d89f96548f5ee19f0feb80,1,1,1,False
+conditional,11,5,True,['a627c70b39d86e7a1fd338'],sonnet,330,1,1,sonnet,c8bcf5e0060b0a8a79f2ba,0,0,1,False
+starter,9,4,False,['f2ccc663804f27dbe76197'],sonnet,408,0,1,sonnet,08e36920802bfd7b6b6fe4,1,1,1,False
+ordinary,0,4,False,['a77a01d53430b4b70faaf7'],mini,812,0,0,sonnet,3fcb4eb63290a76d35c6e7,0,0,1,False
+none,7,5,False,[],sonnet,240,,,,f26629edcfc49589bc178d,,1,0.5,False
+ordinary,6,4,True,['c043696c2fd4649c5b8b06'],mini,340,1,1,mini,81292f19cf74e89087c80b,0,0,1,False
+none,11,5,False,[],mini,330,,,,b945f83b34ff23c2c4fe7f,,0,0.5,False
+oracle,4,4,False,[],mini,315,0,0,,efab05762e54127f545813,0,0,1,False
+conditional,2,5,False,['2fb958b561a2e99f7dc822'],sonnet,648,1,0,sonnet,5855ef8a318ca5146a45da,0,0,1,False
+full,9,4,False,"['56a7cf4f3798f4bcc7bb41', '494c830d8a6aec810cd988', '88b2c006fef7c02d803b3e', '19b35936fa69261c3283fc']",mini,408,1,0,sonnet,f385d50daf6ba55e659678,0,0,1,False
+oracle,7,4,False,[],sonnet,525,0,1,,c9b4fd641a4c6f3c4731f0,1,1,1,False
+starter,7,5,True,['b8aad1daa0dcbb0781b4fe'],sonnet,240,0,0,sonnet,6fb032036d86a6b532c522,1,1,1,False
+starter,4,4,False,['1cb56852ad55df9e044379'],mini,315,1,1,sonnet,9c4391d8a604027514173c,1,0,0,False
+oracle,6,4,False,[],sonnet,340,1,1,,4f236bbcc31490ec10bcbe,1,1,1,False
+conditional,6,5,True,['e5f6e38b356c6c5368488e'],mini,348,1,0,mini,c37b6eb626915594a43245,1,1,1,False
+ordinary,3,4,True,['9747c4008db9924aa0949d'],sonnet,324,1,0,sonnet,12006e04a9cddd484ae6cd,1,1,1,False
+starter,2,4,False,['c624c213012cdaff539eb0'],mini,540,1,1,mini,101c9600aac799368e9204,1,1,1,False
+full,6,4,False,"['1a2047503346deddd0b5a0', '4a3337e019d05e647e28ad', '347855b370199f9d76e9fd', '2fa278e5656746cf94fe80']",sonnet,340,0,0,sonnet,c9dbb98e1b158a4e406c44,0,0,1,False
+conditional,9,4,False,['e58449b0403ba13f5a2b10'],mini,408,0,1,sonnet,0bd47e1d639668b39e47e2,1,1,1,False
+conditional,4,5,True,['b47451734cc086963ed1a2'],mini,696,0,1,mini,c4f01eb3ab7f3a50aac42a,0,0,1,False
+ordinary,5,4,False,['bc34291fd60a5959c847ff'],sonnet,546,1,0,mini,8fef0b780aca0640645ac7,0,0,1,False
+starter,5,5,False,['8785850248269ef9872879'],sonnet,550,0,0,mini,e4278df9c352b35fd9d473,0,0,1,False
+conditional,3,4,True,['c1f514186a76417a5e16ee'],mini,324,1,0,mini,1a9f5bd6613c142b3a0216,1,1,1,False
+full,4,4,False,"['755c70ccfde248c5d4e2d5', '482ed3a48a4ae7a7fe742c', '9e8b8a25de25a86d6705e9', 'cb9d9f2ca159ffc45e5a93']",mini,315,0,0,sonnet,516c92eaf6aa03be05db46,0,0,1,False
+full,7,5,False,"['32636cc9fdd5e92ecde0e5', '001869796f1cfaf645d21b', 'f9a6795b632ca75261fb36', '33597ef6f031fa97b4b67d']",mini,240,1,1,mini,4c570ae2ce83c5dae46401,1,0,0,False
+none,11,4,False,[],mini,720,,,,c41aa682d92c38c67c40cd,,0,0.5,False
+ordinary,6,4,False,['c043696c2fd4649c5b8b06'],mini,340,1,1,mini,feec9117a98f48c3f901a7,1,0,0,False
+conditional,7,5,False,['594546292343e09f0de6ab'],sonnet,240,0,0,mini,ff9cc9ccad75aec55ec42c,0,0,1,False
+starter,7,5,False,['08d7f021f7c7131ef1a3f5'],mini,240,0,0,mini,d441ba66c7054fd584f6d1,0,0,1,False
+oracle,1,4,False,[],mini,638,1,0,,3c987ad8e4d4b88996a015,0,0,1,False
+full,3,4,False,"['58aa276c1f24895368104b', 'd347f3cf112365bee0efdd', '60185c12284524d029e2ad', '3e03fb13cbd42d9c644e56']",mini,324,1,0,sonnet,a13ba99c02057a4b2199fe,0,0,1,False
+full,2,4,False,"['e55362fbef6d25df7e43cf', 'a02a44624d55527a51e174', '0fd06a693e99d92f933073', '1688d26da89aca85e73e61']",mini,540,0,0,sonnet,d0e8c6d0135ecb7498c377,0,0,1,False
+conditional,2,4,False,['b9b491550a73edf6072aa6'],mini,540,1,1,mini,962331787ad1d3ceadf783,1,1,1,False
+starter,4,5,False,['1cb56852ad55df9e044379'],sonnet,696,1,0,sonnet,ec7be98d57da00064c193e,0,0,1,False
+starter,6,5,False,['930d4b58ff73768da29270'],sonnet,348,0,1,sonnet,8a60c56684fd463afba689,1,1,1,False
+ordinary,9,4,True,['3015d87ff5730fa5aa9d55'],mini,408,0,1,mini,7a7e11275f4df62b2025c6,0,0,1,False
+ordinary,8,4,False,['b76679917639abbe931662'],mini,520,0,0,mini,28220be9d664fab7f6c30d,0,0,1,False
+conditional,4,5,False,['b47451734cc086963ed1a2'],mini,696,0,1,mini,26c6eb5e6592dc73e88a0f,1,1,1,False
+full,10,4,False,"['0b9fa8f08f95aaeca72097', 'a7dd4b71fc4a853f470b15', '9e170f2e853ca161702b5d', '526ad6caa6bd80c8724023']",sonnet,350,0,0,sonnet,3f5e892e01c548febbbeda,0,0,1,False
+full,2,5,False,"['ebcc25d7aa9b3a6603efdb', '6b867989a66d2ba5f2ce7e', 'f7979aa38bf5b7c548acc0', 'f0de9fd7262fed4b0f9384']",sonnet,648,0,1,mini,f424d670fd86439af53b5e,1,1,1,False
+starter,0,4,True,['0452c1b2ab201f45844d56'],sonnet,812,1,1,sonnet,b328c042b78e55432c015c,0,0,1,False
+starter,0,4,True,['85b32bbb8dc50ed48235f2'],sonnet,812,0,0,sonnet,19778f4d92adb4b34b9afc,1,1,1,False
+starter,11,4,True,['c8fa5a4496f261082e4b64'],sonnet,720,1,0,sonnet,850951fd6b32a758542eec,1,1,1,False
+ordinary,5,5,False,['e1ea75aeff9f6700b94c6c'],sonnet,550,0,0,mini,6cea3a1f7087db731422ad,0,0,1,False
+ordinary,5,4,False,['0ecfe22b83148b1c59d658'],mini,546,0,1,sonnet,d36d2e58bf35dfcdb8e1f9,1,1,1,False
+starter,4,5,False,['8fbd42f768e7531768d537'],sonnet,696,0,1,mini,fb11c31cc6a014e2ffb582,1,1,1,False
+conditional,4,5,False,['3413c02ee5812ccd67de5e'],mini,696,1,0,mini,9eaff8b8569579a4426edc,0,0,1,False
+ordinary,2,4,False,['155c767f3e2d9e006db273'],sonnet,540,1,1,mini,6e6cf96a81817b68ed3290,1,1,1,False
+conditional,6,4,False,['e5f6e38b356c6c5368488e'],sonnet,340,1,1,mini,6f109ff875e1f24eddb289,1,1,1,False
+ordinary,4,4,False,['ae8345b6dac44f375dbd60'],sonnet,315,0,0,sonnet,21b8abe232d8e1d67a6f51,0,0,1,False
+ordinary,4,4,False,['8069ac6cba5d70516a377a'],mini,315,1,1,mini,41565d345b08497cd53159,1,1,1,False
+starter,10,4,False,['7a1f111d7cfec494823023'],sonnet,350,1,1,mini,ddcd82180eea99f02d97a8,1,1,1,False
+starter,4,5,True,['8fbd42f768e7531768d537'],mini,696,0,1,mini,bcda05f95f2262f02b4341,0,0,1,False
+conditional,4,5,False,['3413c02ee5812ccd67de5e'],sonnet,696,1,0,mini,e650d5c2fd3668f16f179f,0,0,1,False
+ordinary,11,4,True,['aabbdc1aa9334eb7df5e81'],mini,720,0,1,mini,3ebc1b57db7ab168d3daf2,0,0,1,False
+full,8,4,False,"['9977be21cb3c5f47d0b4a3', '5c10bbe578de66f1ad0506', 'fdd0649ceb6a1d507ce516', '01482f14c0f736861be75d']",mini,520,1,1,mini,d742bd7a586cfe6fdca37b,1,1,1,False
+oracle,3,4,False,[],mini,324,0,1,,514e8545219c2bae922fd0,1,1,1,False
+ordinary,1,4,True,['3ace3b6cb9b30a2dc9b978'],sonnet,638,0,1,sonnet,6db0ff502a818cb812b036,0,0,1,False
+conditional,3,4,False,['905023e3d5d38ab4a27e26'],sonnet,324,1,0,sonnet,dbbb2da0cc1bc478731b3c,0,0,1,False
+conditional,1,4,True,['d6e5cb46e4839d447c822f'],sonnet,638,1,0,sonnet,fb5dc44eae4dceaa845c6d,1,1,1,False
+oracle,11,4,False,[],sonnet,720,0,1,,b84bda87f88bc9db792652,1,1,1,False
+full,9,5,False,"['525252da2543d6972a9fd6', 'bf78f5bdee820cd0ea849a', 'd9742fc71d6d8ee149d300', 'ac3714bed5b497a48754da']",mini,210,0,0,mini,b699bf431288720d935b61,0,0,1,False
+conditional,11,5,False,['bafdedbcc0b507def5c3f5'],mini,330,1,1,mini,96d95b1bc4b3882223d45a,1,1,1,False
+conditional,8,5,False,['a1e6acd2247da188e2965c'],sonnet,216,0,1,mini,de9e6755ed9b9ca8c4c3f9,1,1,1,False
+starter,5,4,False,['f91dd436d2217d2fe06c71'],mini,546,0,1,sonnet,e709649bb648545a1d2c74,1,0,0,False
+oracle,11,4,False,[],mini,720,0,1,,7bd782cadcf47fd64eb10f,1,1,1,False
+conditional,8,4,True,['d95cddceec67d047a8c75c'],mini,520,1,1,mini,edf94f74e10da5ae422582,0,0,1,False
+full,11,5,False,"['b77ab1c0c75aadcbfe7818', 'd280a1f0e0dc28d44283b9', '7a8da2d199d03be99fd7f8', '7e351e69a4095cdcad7d30']",mini,330,1,1,mini,addc9794422e540f999d2c,1,0,0,False
+starter,7,4,False,['c54af4d47fdf31a01d0aa8'],sonnet,525,1,0,sonnet,0eae7d434b1c62eae0778c,0,0,1,False
+starter,3,5,False,['b5269192f50a809a87a081'],mini,460,0,0,mini,dc6185c7a73a617e39bfca,0,0,1,False
+oracle,5,5,False,[],sonnet,550,0,0,,2385ac4bb5b88848d2e6be,0,0,1,False
+ordinary,1,5,False,['8c6820a15619d00c1dd7bb'],sonnet,420,0,0,mini,67c78e112062bdb64f2bd7,0,0,1,False
+full,3,5,False,"['70056a238a828582fb02d0', 'c7eb89f2e6385f2f58687b', 'ee804d9d8916ae6f8a8da3', '6cfb89f1d0d230ef0b1e7a']",mini,460,0,0,sonnet,2cb105cab23b6f5bf8a80b,0,0,1,False
+ordinary,11,4,False,['2d868a54896c328f4485a0'],sonnet,720,1,0,mini,3fcc75992ebcc41fd1f2bb,0,0,1,False
+conditional,4,5,True,['750ac78eed19cc958efffd'],sonnet,696,0,1,sonnet,87bb5258294ef517ebb7bf,0,0,1,False
+starter,6,5,False,['930d4b58ff73768da29270'],mini,348,0,1,sonnet,b73262a23a4b5e2d30006a,1,0,0,False
+starter,10,4,True,['8d9b6531bbd897a42a23b4'],sonnet,350,0,0,sonnet,fad11ea521f8cc44b3096c,1,1,1,False
+conditional,9,4,False,['fc393b25e724663ef7939c'],mini,408,1,0,mini,ff03e9d83d5699af022a7d,0,0,1,False
+starter,5,4,True,['8785850248269ef9872879'],mini,546,0,1,mini,621ce48cbf67740496cd28,0,0,1,False
+starter,6,4,False,['cb5d7f454fa825cd488a7a'],mini,340,0,0,mini,ad58b73cfd8c7c5d66329e,0,0,1,False
+starter,1,5,True,['7ec033fcb47d6d7b81bb13'],sonnet,420,1,1,sonnet,610e756f31c32576009793,0,0,1,False
+conditional,3,5,True,['c1f514186a76417a5e16ee'],mini,460,1,1,mini,40318514e224e3953195ef,0,0,1,False
+ordinary,4,5,False,['8069ac6cba5d70516a377a'],mini,696,1,0,mini,d5d4587dd854e98eea2f2e,0,0,1,False
+conditional,6,5,False,['e5f6e38b356c6c5368488e'],sonnet,348,1,0,mini,3dc11c9a0d075965df02d5,0,0,1,False
+starter,1,5,False,['75922261b0e79bcde70568'],mini,420,1,1,mini,95462550fe8b56dcb0269e,1,0,0,False
+full,0,5,False,"['7d5981dd35cd03a187498a', 'd71558a6198b4645bf8f89', '205f174af6971d25e9b7fa', '407a8dff7e936a7fa47785']",mini,336,1,0,sonnet,ef4aa0565dc789016544d8,0,0,1,False
+none,9,4,False,[],sonnet,408,,,,95e95d78697331cd030104,,1,0.5,False
+full,11,4,False,"['16062d254fe7a183fc00e1', 'e9d838800cadc8a19e8a78', '334823d2d17bad1e8f1ec2', 'a6cfa6d4254e77d52fad62']",sonnet,720,0,1,mini,460808daac98234af81ccf,1,1,1,False
+full,6,4,False,"['d1ab68acd0308e5beda031', '08759564419f670775ad10', '56d261f58452e20a5252d4', '78889c007fadabcb876d38']",mini,340,1,1,sonnet,26a12884111fd3cf76e0c4,1,0,0,False
+ordinary,0,5,True,['a77a01d53430b4b70faaf7'],sonnet,336,0,1,sonnet,63a18cea240cf417cb9a9f,0,0,1,False
+conditional,1,5,False,['60018c077cfae2666021a7'],mini,420,1,1,mini,f0130fd41b69a208320a7b,1,1,1,False
+ordinary,10,5,False,['77ed38f7a1a2388068b3ed'],mini,187,0,1,sonnet,bad9c5a6745de21d10fc0f,1,1,1,False
+full,9,5,False,"['c2788296dce585456bdac7', '5e89c8f680195bb34fd739', '2888ce8ee5503c6b434fd1', 'b8bfbc781d6b1fcf745262']",sonnet,210,0,0,sonnet,1884acdc449320862438b1,0,0,1,False
+starter,7,5,False,['d0341e8e33756b359296d1'],sonnet,240,1,1,mini,cc224cf4333f311a13bc6d,1,1,1,False
+starter,8,5,True,['1976b27007acf091874cf3'],mini,216,1,0,mini,e32c2dfa667d820cabae32,1,1,1,False
+ordinary,3,5,False,['9747c4008db9924aa0949d'],sonnet,460,1,1,sonnet,63a7ac21591c72c32fcf91,1,1,1,False
+ordinary,8,4,False,['b76679917639abbe931662'],sonnet,520,0,0,mini,ab53759cf307bd4327c2a7,0,0,1,False
+starter,9,4,False,['f891ac31c69ffc8aa117e8'],mini,408,0,1,mini,5e1c18aa8b69fc951ff563,1,0,0,False
+ordinary,2,5,False,['08c0a1ac570ee0def7b2e4'],mini,648,0,1,sonnet,15088ae2309a1c725a4840,1,0,0,False
+oracle,6,5,False,[],mini,348,1,0,,0ccac2db735a257dba6efb,0,0,1,False
+full,10,5,False,"['0b9fa8f08f95aaeca72097', 'a7dd4b71fc4a853f470b15', '9e170f2e853ca161702b5d', '526ad6caa6bd80c8724023']",sonnet,187,0,1,sonnet,082fc676ddaf2930991c1e,1,1,1,False
+full,8,5,False,"['890b99b5a20f29cbea5b53', 'c6cd8019b88641187467ac', '554971d8d9932a65ab9e58', '697e404fff311bd6a19221']",sonnet,216,0,1,sonnet,bbae42e01dd099ce31174c,1,1,1,False
+ordinary,4,5,False,['11ab430bfc41f3ac2845e3'],sonnet,696,1,0,sonnet,24ad5a6a531b993c3203dd,0,0,1,False
+conditional,4,4,False,['b47451734cc086963ed1a2'],sonnet,315,0,0,mini,c904f5dab4aae44c6f46d8,0,0,1,False
+starter,2,4,False,['ec7dc6183bced74d3e5449'],sonnet,540,0,0,sonnet,67a02e179bf2643e45899c,0,0,1,False
+full,5,5,False,"['5f2c63f7e9d9d1182b404b', '8ee2ca15feca201f8697c2', '2ece9f60a0daa76f707b44', 'dd59640cb71baea911059d']",sonnet,550,1,1,mini,b97e8355d7a32d47719dc3,1,1,1,False
+full,3,5,False,"['acf3a62098fcc4dc901aa7', '7ce68250e6d4042e262ac6', '988b906fbd03a62ef89613', '5f2815f753e609db5b92aa']",sonnet,460,1,1,mini,196afd6e8a919475aaed75,1,1,1,False
+starter,0,4,True,['0a1d42030ff8d19213345d'],mini,812,1,1,mini,f8eb5e2b5d1ba9493414a4,0,0,1,False
+conditional,8,4,False,['a1e6acd2247da188e2965c'],mini,520,0,0,mini,e1dd7eb375b5668cd9ca22,0,0,1,False
+oracle,8,5,False,[],sonnet,216,1,0,,d5cd02a516f12e74a76ebb,0,0,1,False
+conditional,4,4,False,['b47451734cc086963ed1a2'],mini,315,0,0,mini,97096b77586223956714f2,0,0,1,False
+starter,1,4,False,['7ec033fcb47d6d7b81bb13'],mini,638,1,0,sonnet,7e775edfe22c516ed9b46e,0,0,1,False
+oracle,7,4,False,[],mini,525,1,0,,540cafa5de341b48f5c1bc,0,0,1,False
+ordinary,0,4,False,['d7e6370cf0e847e0dac38c'],sonnet,812,1,1,sonnet,b9f373132f98b2e74077dc,1,1,1,False
+conditional,6,4,False,['29576e274ebffb215d0486'],mini,340,0,0,sonnet,a7a9a402b9423bcd3d480f,0,0,1,False
+starter,8,5,True,['367726a2b493f3b5af612f'],sonnet,216,1,0,sonnet,9c52ba92fcf0ef378bf828,1,0,0,False
+full,5,4,False,"['efa478990172b9d4ad99a7', '145160f1b55143afb98ea4', '92836bcd6dc0fad8254e87', '74728121d6819841a32680']",mini,546,0,1,sonnet,90b747caf6604f2667b191,1,0,0,False
+full,4,4,False,"['e5014c829889fb9ed376d2', '2443864537837f53351dba', 'de4c05e6a0a626723b5661', '8b2fea33f9f250f0d3cb7a']",mini,315,1,1,mini,378319683c76b25c67db59,1,0,0,False
+oracle,11,4,False,[],sonnet,720,1,0,,b454a336bd5770cc9e66d2,0,0,1,False
+conditional,9,4,True,['bcb3fb2e8b0cce5a4cb00e'],mini,408,0,1,mini,f16976105dcb44ba8c9624,0,0,1,False
+ordinary,8,4,False,['26005fcbd2382a9bbbf0e3'],mini,520,1,1,mini,587239d4bb4ce8d03d4818,1,1,1,False
+full,3,5,False,"['58aa276c1f24895368104b', 'd347f3cf112365bee0efdd', '60185c12284524d029e2ad', '3e03fb13cbd42d9c644e56']",mini,460,1,1,sonnet,a7101044d14ae7af077d39,1,0,0,False
+starter,7,5,True,['08d7f021f7c7131ef1a3f5'],mini,240,0,0,mini,7ac440092f71f6a41652ac,1,1,1,False
+conditional,5,4,False,['ad5961d842fbd2b3e476bc'],sonnet,546,1,0,mini,5f105d9ada4721a5aa999c,0,0,1,False
+conditional,11,4,True,['bafdedbcc0b507def5c3f5'],mini,720,1,0,mini,b2c295cc7394ffd8e4b505,1,0,0,False
+conditional,9,5,False,['fc393b25e724663ef7939c'],sonnet,210,1,1,mini,a8f63f11ad9aa4b967b09b,1,1,1,False
+starter,1,4,False,['75922261b0e79bcde70568'],mini,638,1,0,mini,a9dcf741c0cbb4a4da3c4b,0,0,1,False
+starter,3,4,True,['b5269192f50a809a87a081'],mini,324,0,1,mini,f63bc87a4b239dfe442e02,0,0,1,False
+conditional,1,5,True,['60018c077cfae2666021a7'],mini,420,1,1,mini,677c3ab6e3bf271d73be0d,0,0,1,False
+ordinary,9,5,False,['32ab07cbb4ede211d45337'],sonnet,210,0,0,sonnet,6c8650797ed603aa61b575,0,0,1,False
+none,4,5,False,[],sonnet,696,,,,71005638c1280e65496c6e,,0,0.5,False
+full,0,5,False,"['6ce0971062f77325f12bb2', '3fc3f1c4236be3e73a5b4b', '171ca91f32baae9a52aa93', '77b93e064c7e75b5d52dd2']",mini,336,0,1,mini,c78f9c887a31167daac509,1,0,0,False
+full,4,5,False,"['97498fda96171143bbc45b', 'deb3c14385c219e27feab5', '46647b3eb499b37f18729b', '5f04063fad715100a24a9a']",sonnet,696,1,0,sonnet,3155086585f24f7449e956,0,0,1,False
+full,3,4,False,"['acf3a62098fcc4dc901aa7', '7ce68250e6d4042e262ac6', '988b906fbd03a62ef89613', '5f2815f753e609db5b92aa']",mini,324,1,0,mini,47377fdb576a097b4fd4b5,0,0,1,False
+conditional,9,5,True,['fc393b25e724663ef7939c'],mini,210,1,1,mini,a4d010b7a7c0f5e4bfab7b,0,0,1,False
+conditional,8,5,False,['d95cddceec67d047a8c75c'],mini,216,1,0,mini,05d44d35190658130418ce,0,0,1,False
+ordinary,6,5,True,['b5b68de29d925ab2575ac2'],sonnet,348,1,0,sonnet,d911b027a43e358d0837d2,1,1,1,False
+conditional,0,5,False,['de350474ce4feff2dc83c3'],sonnet,336,0,1,mini,55bcc77f52758c21360ab4,1,1,1,False
+conditional,6,4,False,['29576e274ebffb215d0486'],sonnet,340,0,0,sonnet,d9200dfcd1e6166b2743f7,0,0,1,False
+starter,1,5,False,['f62a763134a319fcd100fb'],mini,420,0,0,mini,31d898354dc49c6a74f4d5,0,0,1,False
+starter,1,5,False,['f62a763134a319fcd100fb'],sonnet,420,0,0,mini,a27964fe723ef4827fe8cb,0,0,1,False
+conditional,10,4,False,['b568e8ec4368bcbf3a2baf'],sonnet,350,0,0,mini,a1093c3ccc5f1df57dca07,0,0,1,False
+full,6,4,False,"['e9175daf15dd5fae2c3d98', 'a6594f6a42e7956b57471d', 'fd9c680f6a8bf75243742d', '8eba746c05c0f8d5b30c6a']",sonnet,340,0,0,mini,71d85081d2c9ec229068c2,0,0,1,False
+full,11,5,False,"['ad1940dd59faa6585fcfca', '2c71d30a272130c11db177', 'dd5f64322ab1a028bf95b9', '79524b7a2f5e1e909bbbc6']",sonnet,330,0,0,sonnet,d86e067d5078afc7d11189,0,0,1,False
+starter,5,5,False,['f91dd436d2217d2fe06c71'],sonnet,550,0,0,sonnet,5a6e9a888aff7ef8ad9594,0,0,1,False
+starter,6,5,True,['8585266dcdfbaf1c0d9d22'],sonnet,348,1,0,sonnet,7025963111dfe06c27a4b4,1,1,1,False
+oracle,3,5,False,[],mini,460,0,0,,a924bc86c04636dccbb751,0,0,1,False
+ordinary,10,5,True,['993a8096e77c5fead5b40a'],mini,187,0,1,mini,605a752e3d6934180ef1a2,0,0,1,False
+conditional,2,5,True,['5a667632594728740ffba6'],sonnet,648,0,1,sonnet,3086499350474b470087b4,0,0,1,False
+full,10,4,False,"['f5cf9d1e09e280dfc500ba', '2c1e2111c7c3f9f98af6d7', '4a710e930bf8813724a0be', 'cb71b9cd806fbe8d633f60']",mini,350,0,0,mini,7bd252cc481c6ec26b3d71,0,0,1,False
+ordinary,8,5,False,['b03a58781a9bec1c83e89e'],sonnet,216,0,1,sonnet,e2928b0a2b9667eea5a672,1,1,1,False
+starter,7,4,False,['c54af4d47fdf31a01d0aa8'],mini,525,1,0,sonnet,e2a8b75ccbea856becb51e,0,0,1,False
+ordinary,2,4,False,['155c767f3e2d9e006db273'],mini,540,1,1,mini,f36bf0274f9167a1c0962f,1,1,1,False
+ordinary,6,5,False,['e3e7a924f81b86e6e196d8'],mini,348,0,1,sonnet,4a76fe53ea234ba4e4f8d2,1,1,1,False
+ordinary,8,5,False,['b76679917639abbe931662'],mini,216,0,1,mini,3b2aed2bb9a950c93b7cfc,1,1,1,False
+conditional,5,4,True,['c5dd32d3750b80c1db15a5'],sonnet,546,0,1,sonnet,32dfebcf37bbc387e7dde5,0,0,1,False
+starter,2,5,False,['65e6d0faeb9acabb329645'],mini,648,0,1,mini,275ec060c0cd62e07fe777,1,1,1,False
+ordinary,11,5,False,['2d868a54896c328f4485a0'],sonnet,330,1,1,mini,3f56bf915fd97c87bbae04,1,1,1,False
+conditional,3,5,False,['d872615b2f9238abc6aaf1'],mini,460,0,0,sonnet,6f4a9c5a7b8d303255271c,0,0,1,False
+full,2,4,False,"['e55362fbef6d25df7e43cf', 'a02a44624d55527a51e174', '0fd06a693e99d92f933073', '1688d26da89aca85e73e61']",sonnet,540,0,0,sonnet,c22fcf967361c51467525e,0,0,1,False
+conditional,7,4,False,['4a9eecc56cedfef47c5c05'],sonnet,525,1,0,mini,61ea8f4354f6d6c53960ec,0,0,1,False
+oracle,2,5,False,[],sonnet,648,0,1,,550d646656515c304d8787,1,1,1,False
+full,5,5,False,"['79e868fdb8cf88242cfb00', '8bcba5be744db992acea6c', '04c2210f669a20b8fe3f85', 'e7bc161932d2e87f69fe11']",mini,550,0,0,mini,d42f8db5853e246f873507,0,0,1,False
+starter,1,4,False,['75922261b0e79bcde70568'],sonnet,638,1,0,mini,aa903881374954389fb142,0,1,0,False
+starter,0,4,False,['0a1d42030ff8d19213345d'],mini,812,1,1,mini,6abdd48fbf9bd0b1ee2f3a,1,0,0,False
+ordinary,2,5,False,['34a797ea646ad45b60cf92'],sonnet,648,1,0,sonnet,38613404ee8f30b5346761,0,0,1,False
+starter,2,4,False,['b46f3b1674db885fa059dc'],mini,540,1,1,sonnet,db08d27a3ec07d7588698d,1,1,1,False
+none,4,5,False,[],mini,696,,,,fa56b7b3a25d9232dbac13,,0,0.5,False
+conditional,0,4,False,['381b4566bf51c3d9aae0dd'],sonnet,812,1,1,sonnet,1cb711feec70914371f4b2,1,1,1,False
+starter,8,5,False,['1976b27007acf091874cf3'],sonnet,216,1,0,mini,0104748989d6d65e4bc113,0,0,1,False
+starter,5,5,False,['5baa4f2eac0d22fca825a1'],sonnet,550,1,1,mini,e3ea55e0b9577c391ee6dd,1,1,1,False
+full,3,4,False,"['70056a238a828582fb02d0', 'c7eb89f2e6385f2f58687b', 'ee804d9d8916ae6f8a8da3', '6cfb89f1d0d230ef0b1e7a']",sonnet,324,0,1,sonnet,758625f77c79b45e6474d4,1,1,1,False
+conditional,5,4,False,['c5dd32d3750b80c1db15a5'],mini,546,0,1,sonnet,39e5f747e3164f592b81f7,1,1,1,False
+oracle,2,5,False,[],mini,648,1,0,,2c5271d40aaf56f0a8c036,0,0,1,False
+ordinary,7,5,False,['8831a00dff3ef65dd8a6c1'],mini,240,0,0,sonnet,e602e378b38d8a23eb41f0,0,0,1,False
+none,9,4,False,[],mini,408,,,,c3c2811c60950877f39170,,0,0.5,False
+ordinary,5,4,False,['9ebcc21b9e617f0848727d'],sonnet,546,1,0,sonnet,d3e4701e2f840c4be9f9a5,0,0,1,False
+starter,4,5,False,['9375e9e2513ecb753b5f0a'],mini,696,0,1,sonnet,99ef5584f8ba0a2676833e,1,1,1,False
+full,2,5,False,"['ebcc25d7aa9b3a6603efdb', '6b867989a66d2ba5f2ce7e', 'f7979aa38bf5b7c548acc0', 'f0de9fd7262fed4b0f9384']",mini,648,0,1,mini,cd94c2c3ae54c3bb6e67dd,1,0,0,False
+conditional,2,5,False,['2fb958b561a2e99f7dc822'],mini,648,1,0,sonnet,071ff76711212c2ff719f2,0,0,1,False
+full,1,4,False,"['105767f9b99db51967213d', 'cb051ea8c30e3ed0f72237', '3688a2c9bab15662ee8c1e', '9b16086ecfcdd81d92c95a']",sonnet,638,0,1,sonnet,b460ffa3ecbd2a42cb7ff8,1,1,1,False
+starter,11,5,True,['c8fa5a4496f261082e4b64'],sonnet,330,1,1,sonnet,6248bd64ed4fdce7d68258,0,0,1,False
+ordinary,3,4,True,['92fdba73853d60fb71221f'],mini,324,0,1,mini,dda7b4336380fc0dc6d428,0,0,1,False
+starter,10,4,False,['6d4656c9e3f56027ea41c2'],sonnet,350,0,0,mini,19ade3678368cbf2b3f9e9,0,0,1,False
+full,11,4,False,"['b77ab1c0c75aadcbfe7818', 'd280a1f0e0dc28d44283b9', '7a8da2d199d03be99fd7f8', '7e351e69a4095cdcad7d30']",mini,720,1,0,mini,20bb5e18558517a9709fbc,0,0,1,False
+conditional,8,4,False,['d95cddceec67d047a8c75c'],sonnet,520,1,1,mini,2a460e052d239727910988,1,1,1,False
+ordinary,2,5,False,['68171f71057c84e6538b43'],sonnet,648,0,1,mini,682dcc0c263336c2e22dab,1,1,1,False
+oracle,11,5,False,[],sonnet,330,0,0,,47d69cbd9c144f32bb3493,0,0,1,False
+ordinary,2,5,False,['155c767f3e2d9e006db273'],mini,648,1,0,mini,dc06182d1226edcc1c4233,0,0,1,False
+starter,2,5,True,['65e6d0faeb9acabb329645'],mini,648,0,1,mini,4505b33f068401dc6aeb2d,0,0,1,False
+ordinary,9,4,False,['2ba5643da04675cab953e9'],sonnet,408,1,0,mini,5e1f83c224249ab3bd3d47,0,0,1,False
+conditional,1,5,True,['68c7f75b136b114a80f670'],mini,420,0,0,mini,5be8117c5a4f09ed60c919,1,1,1,False
+starter,9,5,False,['f2ccc663804f27dbe76197'],sonnet,210,0,0,sonnet,c1d332889b2ad11d88d711,0,0,1,False
+none,0,4,False,[],mini,812,,,,ec114a7be74b70e101dbc5,,0,0.5,False
+conditional,11,4,False,['c1fc9e9a3cd50e8c799dca'],mini,720,0,1,sonnet,278126267fea91ffbaf37d,1,1,1,False
+starter,5,4,False,['f91dd436d2217d2fe06c71'],sonnet,546,0,1,sonnet,dbf8401d1efb4874ab65e9,1,1,1,False
+ordinary,4,5,False,['ae8345b6dac44f375dbd60'],mini,696,0,1,sonnet,08150b33f8030615653b4f,1,0,0,False
+none,0,5,False,[],mini,336,,,,1c81ac36a26c50a29b895d,,0,0.5,False
+full,8,5,False,"['6b142991d9d8fe741d9b01', '35004ebd8e191af06c6d4b', 'b6ca2153fe42e2cf1e9d59', '1e0f31685f16a15dad5811']",sonnet,216,1,0,sonnet,3d0b3077cf1b87107ba997,0,0,1,False
+full,1,5,False,"['aa58ec455414d8bffc635a', 'c30f2cccca82c37730883c', 'e90fc114526d4b8bb562b8', 'e965a883817d14507f9520']",mini,420,1,1,sonnet,154def3aec6739d887a3dc,1,0,0,False
+starter,1,5,False,['7ec033fcb47d6d7b81bb13'],mini,420,1,1,sonnet,872e7138f02d97b36a6f66,1,0,0,False
+conditional,2,5,False,['5a667632594728740ffba6'],sonnet,648,0,1,sonnet,bcf360e5d5b19b281754e5,1,1,1,False
+starter,1,5,False,['2b050a3f081b2529475b97'],mini,420,0,0,sonnet,ad8f0365bb09661857e480,0,0,1,False
+starter,1,4,True,['f62a763134a319fcd100fb'],mini,638,0,1,mini,3149c0992d948e65d81518,0,0,1,False
+conditional,8,5,False,['a1e6acd2247da188e2965c'],mini,216,0,1,mini,9bfcc4009d8bdef4a14a63,1,1,1,False
+starter,10,4,True,['7a1f111d7cfec494823023'],mini,350,1,1,mini,7c696ae1a0302c5f5ebf5e,0,0,1,False
+starter,6,4,False,['cb5d7f454fa825cd488a7a'],sonnet,340,0,0,mini,f36ff6279f5d38e7b95266,0,0,1,False
+full,7,4,False,"['32636cc9fdd5e92ecde0e5', '001869796f1cfaf645d21b', 'f9a6795b632ca75261fb36', '33597ef6f031fa97b4b67d']",sonnet,525,1,0,mini,bf31ad8ccd6c4efdb3c912,0,0,1,False
+ordinary,5,5,False,['bc34291fd60a5959c847ff'],mini,550,1,1,mini,087241f1e8bef6586d1bee,1,0,0,False
+full,5,5,False,"['efa478990172b9d4ad99a7', '145160f1b55143afb98ea4', '92836bcd6dc0fad8254e87', '74728121d6819841a32680']",mini,550,0,0,sonnet,4279554d86691822262255,0,0,1,False
+conditional,1,4,True,['0f15bb3a0c8946d6101ef2'],sonnet,638,0,1,sonnet,598efa1cf06ecfdacd7123,0,0,1,False
+starter,9,5,False,['f891ac31c69ffc8aa117e8'],mini,210,0,0,mini,ebc46a64187f0139d966fc,0,0,1,False
+conditional,6,4,False,['ad5b53ab155c8ae9403655'],sonnet,340,1,1,sonnet,077123324b9c86cb11587c,1,1,1,False
+starter,9,5,False,['566df12498ee170ab687a6'],sonnet,210,1,1,mini,a7bd749e4be93c4a982ed7,1,1,1,False
+conditional,8,5,False,['d627e9f71ce7aa91759463'],sonnet,216,0,1,sonnet,ebce041b7c475798ec3822,1,1,1,False
+conditional,6,5,False,['ad5b53ab155c8ae9403655'],mini,348,1,0,sonnet,43aa21581f97355827365e,0,0,1,False
+conditional,4,4,False,['c1cdc0a090877d01b4d7e8'],mini,315,1,1,sonnet,1828f4cd991db62b45d185,1,1,1,False
+full,4,5,False,"['dc65b82420a7e1d14b34cf', 'bd00eee001ac73fc547aa7', '06e93e94e59d1870f0240f', 'd292ea6adb324295aefa13']",mini,696,0,1,mini,4ecc7c428476c3f24f8b5b,1,0,0,False
+full,9,5,False,"['42b6a1c5063524f92e4a1f', '99d198ba8e2c7dfb46624b', '2f2a6b42d9d75b0c833511', 'b8deb78b07868dbbd55d54']",sonnet,210,1,1,mini,e4ecadf5061493deec492f,1,1,1,False
+starter,3,4,False,['54ddd30c9102faab1b8ac7'],sonnet,324,1,0,sonnet,8bf1ed5330668521d4f8c6,0,0,1,False
+full,11,4,False,"['f4f43c119078774f0a4df3', 'b54bc840f8c87543004f33', '20609245ce895b3863787b', 'b5023657346a04419c44d1']",mini,720,1,0,sonnet,b37c6c1816cabb9953a48c,0,0,1,False
+full,11,4,False,"['ad1940dd59faa6585fcfca', '2c71d30a272130c11db177', 'dd5f64322ab1a028bf95b9', '79524b7a2f5e1e909bbbc6']",mini,720,0,1,sonnet,b6fdcb3978b4979c080d33,1,0,0,False
+full,4,5,False,"['e5014c829889fb9ed376d2', '2443864537837f53351dba', 'de4c05e6a0a626723b5661', '8b2fea33f9f250f0d3cb7a']",mini,696,1,0,mini,2e0815c5bd560aef42d30a,0,0,1,False
+none,10,4,False,[],mini,350,,,,64797d47b13fe5a85d5797,,0,0.5,False
+conditional,10,4,True,['68066d7143f2784858ccd2'],sonnet,350,0,0,sonnet,364e7101cff9647db61881,1,1,1,False
+oracle,1,5,False,[],mini,420,0,0,,a5457198157eab5fd0b052,0,0,1,False
+ordinary,9,4,False,['32ab07cbb4ede211d45337'],sonnet,408,0,1,sonnet,e83e3cc96f1e9ba47e2b75,1,1,1,False
+ordinary,9,5,True,['2ba5643da04675cab953e9'],mini,210,1,1,mini,d3b49a33ee041d754a2009,0,0,1,False
+full,4,4,False,"['755c70ccfde248c5d4e2d5', '482ed3a48a4ae7a7fe742c', '9e8b8a25de25a86d6705e9', 'cb9d9f2ca159ffc45e5a93']",sonnet,315,0,0,sonnet,97aa6109c389afbb010ee3,0,0,1,False
+full,2,4,False,"['ebcc25d7aa9b3a6603efdb', '6b867989a66d2ba5f2ce7e', 'f7979aa38bf5b7c548acc0', 'f0de9fd7262fed4b0f9384']",sonnet,540,0,0,mini,adc8a4ace52e834fea5663,0,0,1,False
+starter,2,5,False,['b46f3b1674db885fa059dc'],mini,648,1,0,sonnet,19170ce40404180f7dba7e,0,0,1,False
+conditional,1,4,False,['68c7f75b136b114a80f670'],mini,638,0,1,mini,82ac28fe6a5913ee8e39a5,1,1,1,False
+starter,11,4,False,['facf91a8d359d373343844'],mini,720,1,0,mini,c147249cde1b0d74b60dbb,0,0,1,False
+full,10,4,False,"['0b9fa8f08f95aaeca72097', 'a7dd4b71fc4a853f470b15', '9e170f2e853ca161702b5d', '526ad6caa6bd80c8724023']",mini,350,0,0,sonnet,56c83a2b742c38fb150005,0,0,1,False
+conditional,8,4,False,['d627e9f71ce7aa91759463'],sonnet,520,0,0,sonnet,933edc9223936956caeb90,0,0,1,False
+starter,6,5,False,['8585266dcdfbaf1c0d9d22'],sonnet,348,1,0,sonnet,2bdc68c9c984afe6057e4d,0,0,1,False
+starter,4,4,True,['fd7a5d970737c12631e33c'],mini,315,1,1,mini,79a3c7e1f3045c0969a273,0,0,1,False
+starter,0,5,False,['dc896bfb64c362ffefa6de'],sonnet,336,0,1,mini,a12dedd446fc2469cf2a3b,1,1,1,False
+full,0,5,False,"['7a4fbd71b6d1b98e5206a6', 'da3aa9b9cc941a30932136', 'e7354b078464bedb843cf3', '136bca08a09126d815961f']",sonnet,336,1,0,mini,3a5b73cdae68cdd79b1a9f,0,0,1,False
+starter,2,5,False,['b46f3b1674db885fa059dc'],sonnet,648,1,0,sonnet,4a4aeace55c21153e2481b,0,0,1,False
+conditional,7,5,True,['fdd49d25de577b99f59dde'],sonnet,240,1,1,sonnet,5a9e0d193b44096ceb2133,0,0,1,False
+full,11,4,False,"['16062d254fe7a183fc00e1', 'e9d838800cadc8a19e8a78', '334823d2d17bad1e8f1ec2', 'a6cfa6d4254e77d52fad62']",mini,720,0,1,mini,13d7f9ab6c8590f8e25367,1,0,0,False
+starter,5,5,False,['5baa4f2eac0d22fca825a1'],mini,550,1,1,mini,0b4071fee4f8fec5c79e73,1,1,1,False
+ordinary,1,4,False,['8c6820a15619d00c1dd7bb'],mini,638,0,1,mini,9601673fa91d6fba36436f,1,1,1,False
+full,8,4,False,"['890b99b5a20f29cbea5b53', 'c6cd8019b88641187467ac', '554971d8d9932a65ab9e58', '697e404fff311bd6a19221']",sonnet,520,0,0,sonnet,7013a1b03066ae782a290d,0,0,1,False
+oracle,8,4,False,[],mini,520,0,0,,dfb6f3ce09cfc4b6d62b58,0,0,1,False
+full,8,4,False,"['890b99b5a20f29cbea5b53', 'c6cd8019b88641187467ac', '554971d8d9932a65ab9e58', '697e404fff311bd6a19221']",mini,520,0,0,sonnet,df730c086a1b99e0f7dfe9,0,0,1,False
+full,6,4,False,"['e9175daf15dd5fae2c3d98', 'a6594f6a42e7956b57471d', 'fd9c680f6a8bf75243742d', '8eba746c05c0f8d5b30c6a']",mini,340,0,0,mini,c3fcbbb3702764757a30cf,0,0,1,False
+starter,7,4,True,['c54af4d47fdf31a01d0aa8'],sonnet,525,1,0,sonnet,cca529e1e359a105145835,1,0,0,False
+ordinary,9,4,True,['2ba5643da04675cab953e9'],mini,408,1,0,mini,37a40d1f4139466c64279e,1,1,1,False
+ordinary,11,4,True,['2d868a54896c328f4485a0'],mini,720,1,0,mini,0ef626a31b7c08d1e6a723,1,1,1,False
+full,5,5,False,"['7e31468f443d693801b9df', '0a3fc62b75983aef327dc9', 'b4fe2f2d5b011b4f8278d6', 'a8d77107d3c2da773c8350']",sonnet,550,1,1,sonnet,3677477c0cbfef81a1be0b,1,1,1,False
+starter,6,5,False,['43c363a364de17abd6a0c5'],mini,348,1,0,mini,436217eb3e5c51f4ae9752,0,0,1,False
+none,2,5,False,[],sonnet,648,,,,d17cf38464883aec04eadd,,0,0.5,False
+ordinary,9,4,False,['5e84870bc63301108d8c9d'],sonnet,408,1,0,sonnet,45034481145414f90d85dc,0,0,1,False
+starter,11,5,False,['cc603660f19cc79ff41252'],sonnet,330,0,0,sonnet,7c16b6bd18a99ccf828f2f,0,0,1,False
+ordinary,9,4,False,['5e84870bc63301108d8c9d'],mini,408,1,0,sonnet,a8a94bc0627f02ce8dc6a7,0,0,1,False
+full,8,5,False,"['6b142991d9d8fe741d9b01', '35004ebd8e191af06c6d4b', 'b6ca2153fe42e2cf1e9d59', '1e0f31685f16a15dad5811']",mini,216,1,0,sonnet,642b194fa669564e57f83e,0,0,1,False
+none,7,4,False,[],mini,525,,,,ba526dec83fd2957adb6b6,,0,0.5,False
+full,7,5,False,"['2f11b6976852153708f403', 'd020e837e5b5fa3ae14048', 'b5e4a587d735a960095e24', 'c9dcd7a6a879f273513ae6']",sonnet,240,1,1,sonnet,f75a7466974f5f31b903d8,1,1,1,False
+conditional,8,5,False,['2f9ef770b914b96256219c'],sonnet,216,1,0,sonnet,22ff36e790d20e4188997a,0,0,1,False
+conditional,11,5,False,['a3fbfba63e6bcaa82ece69'],sonnet,330,0,0,mini,b9fce6d5d67031d92f06aa,0,0,1,False
+oracle,10,5,False,[],sonnet,187,0,1,,c436e7b41cd3db04379e43,1,1,1,False
+ordinary,6,4,False,['bc853d901ed688cf43673f'],sonnet,340,0,0,mini,140e77015309ba7493da4e,0,0,1,False
+conditional,2,4,False,['2fb958b561a2e99f7dc822'],sonnet,540,1,1,sonnet,e12915065133afa999b933,1,1,1,False
+ordinary,11,5,False,['aabbdc1aa9334eb7df5e81'],sonnet,330,0,0,mini,2180ee60b731e58b31ee29,0,0,1,False
+ordinary,3,5,False,['92fdba73853d60fb71221f'],sonnet,460,0,0,mini,8233103b029ed3ec061261,0,0,1,False
+none,0,5,False,[],sonnet,336,,,,8f7b870277a5f3ad5cb0ae,,1,0.5,False
+starter,6,4,False,['43c363a364de17abd6a0c5'],sonnet,340,1,1,mini,34c7a56d577448922cb8ab,1,1,1,False
+starter,9,5,False,['566df12498ee170ab687a6'],mini,210,1,1,mini,893f530e772b2ae787bb14,1,1,1,False
+oracle,8,4,False,[],sonnet,520,0,0,,ebcf244a68c2e0d99af4e5,0,0,1,False
+ordinary,9,5,False,['3015d87ff5730fa5aa9d55'],mini,210,0,0,mini,d5974d37b543b77c0c3414,0,0,1,False
+oracle,11,5,False,[],mini,330,0,0,,02bfe4d79b0a1c097a3f17,0,0,1,False
+starter,9,4,True,['0ce7427ba853058a03cf18'],sonnet,408,1,0,sonnet,8d34546ea3ee616088a61d,1,1,1,False
+full,10,4,False,"['d682e44abf58a67493d5f3', 'f565e058338a49508a8b3b', '6eacd0351162cd073fd775', '3de25fb5ebf827bd0ffaa3']",sonnet,350,1,1,sonnet,1c0cb961f7fddd81e2a8a1,1,1,1,False
+conditional,6,4,False,['cdd00354f90041f4308bf4'],mini,340,0,0,mini,e1809f53b6d49134d24c93,0,0,1,False
+conditional,9,5,True,['6c8b0096dae11503bb5bb5'],sonnet,210,1,1,sonnet,e1c7bd30465d6b9c19ac09,0,0,1,False
+ordinary,9,5,False,['32ab07cbb4ede211d45337'],mini,210,0,0,sonnet,0690c1cc779a25d382c61b,0,0,1,False
+conditional,1,4,False,['d6e5cb46e4839d447c822f'],sonnet,638,1,0,sonnet,caf7ece5341bc0fbcc21c9,0,0,1,False
+ordinary,2,4,False,['34a797ea646ad45b60cf92'],mini,540,1,1,sonnet,a305ebe9c2b457c9951586,1,1,1,False
+starter,11,4,True,['cc603660f19cc79ff41252'],sonnet,720,0,1,sonnet,6744700dd3544b2047949e,0,0,1,False
+ordinary,5,5,False,['0ecfe22b83148b1c59d658'],mini,550,0,0,sonnet,e9fca26d1be810af8c5616,0,0,1,False
+ordinary,10,4,True,['77ed38f7a1a2388068b3ed'],sonnet,350,0,0,sonnet,0d78bb34acd00c0df4413f,1,1,1,False
+oracle,11,4,False,[],mini,720,1,0,,7fa4ecc24b6adca4db57b7,0,0,1,False
+conditional,6,5,False,['cdd00354f90041f4308bf4'],mini,348,0,1,mini,9c1ad0afe861e46de25151,1,0,0,False
+full,5,5,False,"['efa478990172b9d4ad99a7', '145160f1b55143afb98ea4', '92836bcd6dc0fad8254e87', '74728121d6819841a32680']",sonnet,550,0,0,sonnet,8467f50aa6ca3d321ab442,0,0,1,False
+ordinary,7,4,False,['3598842d298ea55f0c1c32'],sonnet,525,1,0,sonnet,191fbc0e05be81c07b4a9b,0,0,1,False
+conditional,0,4,True,['de350474ce4feff2dc83c3'],mini,812,0,0,mini,1cdeda3905fb3030a38691,1,1,1,False
+conditional,0,5,True,['23a2c807a6b2d03b3261c9'],sonnet,336,0,1,sonnet,2d5c1dd4bbedde59e7b4a0,0,0,1,False
+starter,7,4,False,['d0341e8e33756b359296d1'],sonnet,525,1,0,mini,11c5ca15a4889ec463684f,0,0,1,False
+ordinary,10,5,False,['77ed38f7a1a2388068b3ed'],sonnet,187,0,1,sonnet,5f7e310a77a429ed601cbd,1,1,1,False
+ordinary,0,4,False,['6052a9650337b6177dc869'],sonnet,812,1,1,mini,146fae018314739173c32b,1,1,1,False
+ordinary,4,4,False,['25d0b10a11138f15bb9972'],sonnet,315,0,0,mini,13ee81131294c2bddd1ca0,0,0,1,False
+none,4,4,False,[],mini,315,,,,84d685586d63042976c3a8,,0,0.5,False
+conditional,2,4,True,['b9b491550a73edf6072aa6'],mini,540,1,1,mini,847ea276e26630dfe68806,0,0,1,False
+starter,4,4,False,['fd7a5d970737c12631e33c'],mini,315,1,1,mini,f56d9825e70faf2c86aa2c,1,1,1,False
+starter,7,5,False,['c54af4d47fdf31a01d0aa8'],mini,240,1,1,sonnet,f79edc4a07f9b640f3611d,1,1,1,False
+starter,4,4,True,['8fbd42f768e7531768d537'],mini,315,0,0,mini,48efac296024abfe16a227,1,1,1,False
+ordinary,11,4,False,['2d868a54896c328f4485a0'],mini,720,1,0,mini,4822cc19f43f09185d8f49,0,0,1,False
+full,4,4,False,"['dc65b82420a7e1d14b34cf', 'bd00eee001ac73fc547aa7', '06e93e94e59d1870f0240f', 'd292ea6adb324295aefa13']",mini,315,0,0,mini,08f3b3afe7efc2b9804643,0,0,1,False
+conditional,1,4,False,['0f15bb3a0c8946d6101ef2'],sonnet,638,0,1,sonnet,74f9afdf016f6277566b13,1,1,1,False
+conditional,3,5,False,['d872615b2f9238abc6aaf1'],sonnet,460,0,0,sonnet,bd8014b37e7433507ffff6,0,0,1,False
+conditional,1,4,False,['60018c077cfae2666021a7'],sonnet,638,1,0,mini,d02d82b8cba3343ad57e91,0,0,1,False
+starter,0,4,False,['dc896bfb64c362ffefa6de'],mini,812,0,0,mini,92e15cef2dd6514b040d81,0,0,1,False
+full,4,4,False,"['97498fda96171143bbc45b', 'deb3c14385c219e27feab5', '46647b3eb499b37f18729b', '5f04063fad715100a24a9a']",mini,315,1,1,sonnet,b2c2ecaa16108f0d11cc10,1,0,0,False
+conditional,7,5,True,['4a9eecc56cedfef47c5c05'],mini,240,1,1,mini,f1b51f04e687e29792a8a5,0,0,1,False
+starter,6,4,False,['930d4b58ff73768da29270'],sonnet,340,0,0,sonnet,7f645fad2a2d2c36888632,0,0,1,False
+full,2,4,False,"['9e6fea035bf8d253032b4a', '58ec7131ad10c2dc6143b3', '4caefc6d37d1ac96a67568', 'e8293a16a2cc390649e222']",mini,540,1,1,mini,ad0de480d6335fc5b8ed2e,1,0,0,False
+ordinary,1,4,False,['3ace3b6cb9b30a2dc9b978'],mini,638,0,1,sonnet,36510f112ebc132bf4b257,1,0,0,False
+oracle,0,5,False,[],sonnet,336,1,0,,bbd2e7a6d65ba8d4de955e,0,0,1,False
+starter,11,4,False,['c8fa5a4496f261082e4b64'],mini,720,1,0,sonnet,dc4a092788a01c00e3ed76,0,0,1,False
+ordinary,10,5,False,['12421605067395b4a7b40f'],sonnet,187,1,0,sonnet,b49346f090dbc83f1ec3fd,0,0,1,False
+conditional,7,4,False,['594546292343e09f0de6ab'],sonnet,525,0,1,mini,176cf8c0ff2b57d5afdc1d,1,1,1,False
+ordinary,6,5,False,['bc853d901ed688cf43673f'],sonnet,348,0,1,mini,6d12328cdfb650ecad3add,1,1,1,False
+starter,1,4,True,['7ec033fcb47d6d7b81bb13'],sonnet,638,1,0,sonnet,b848544f43d1d08a7e24e2,1,1,1,False
+conditional,6,4,False,['e5f6e38b356c6c5368488e'],mini,340,1,1,mini,965d9f366d10b5cc95823b,1,0,0,False
+conditional,4,5,False,['750ac78eed19cc958efffd'],sonnet,696,0,1,sonnet,9cfc3e242e94822b08a1c4,1,1,1,False
+oracle,10,4,False,[],mini,350,1,1,,02b2e0bead9e124eb72e34,1,1,1,False
+conditional,1,5,False,['68c7f75b136b114a80f670'],mini,420,0,0,mini,a21cf0271e2c401ad4cdca,0,0,1,False
+ordinary,11,5,False,['2d868a54896c328f4485a0'],mini,330,1,1,mini,9d473a6f26cbb005d7e909,1,0,0,False
+ordinary,7,5,False,['3598842d298ea55f0c1c32'],mini,240,1,1,sonnet,cf7b856ae142adddce9504,1,1,1,False
+starter,8,4,False,['6e1d9396a47189326be211'],mini,520,0,0,sonnet,9c7981e78b7d46392953e6,0,0,1,False
+conditional,7,5,False,['fdd49d25de577b99f59dde'],sonnet,240,1,1,sonnet,d0ecc14a8aaec91c8cf836,1,1,1,False
+ordinary,2,5,True,['08c0a1ac570ee0def7b2e4'],sonnet,648,0,1,sonnet,376440523e2a0225b846a5,0,0,1,False
+ordinary,4,4,True,['11ab430bfc41f3ac2845e3'],sonnet,315,1,1,sonnet,aefeb90e1ebaf5d90efad5,0,0,1,False
+ordinary,0,4,True,['d7e6370cf0e847e0dac38c'],sonnet,812,1,1,sonnet,e1b02a9816b91ec42befc3,0,0,1,False
+ordinary,4,4,False,['25d0b10a11138f15bb9972'],mini,315,0,0,mini,df7a4c3a021a8a1cf2eba7,0,0,1,False
+ordinary,1,4,False,['06f9aaa3208ea7b55d4d26'],sonnet,638,1,0,mini,d045fd6ce6723f3119bd29,0,0,1,False
+conditional,5,5,True,['f9bdaad7c0f2fc9ca76c0e'],mini,550,0,0,mini,aa804fda4b69c43ea07ca0,1,1,1,False
+conditional,4,5,True,['3413c02ee5812ccd67de5e'],mini,696,1,0,mini,722ceae2a697dad3f0a04e,1,1,1,False
+full,5,5,False,"['7e31468f443d693801b9df', '0a3fc62b75983aef327dc9', 'b4fe2f2d5b011b4f8278d6', 'a8d77107d3c2da773c8350']",mini,550,1,1,sonnet,0970379aace00983b90eb1,1,0,0,False
+starter,0,5,True,['0452c1b2ab201f45844d56'],sonnet,336,1,0,sonnet,d9305d05a1fbda880e1c06,1,0,0,False
+oracle,1,5,False,[],mini,420,1,1,,ba1762eea18c6970c9f39e,1,1,1,False
+conditional,2,4,False,['e295cc33a2a50bd73a0c5d'],sonnet,540,0,0,mini,ddf407602d8097a502eead,0,0,1,False
+oracle,5,4,False,[],mini,546,0,1,,c84d31793e7588f5a35f01,1,0,0,False
+oracle,0,5,False,[],sonnet,336,0,1,,01bdc81f1bd1326cf5f1ba,1,1,1,False
+conditional,1,5,False,['d6e5cb46e4839d447c822f'],sonnet,420,1,1,sonnet,b0fecaa2c47259eafca348,1,1,1,False
+starter,8,4,True,['6e1d9396a47189326be211'],sonnet,520,0,0,sonnet,299e94aacd4c0ba6907730,1,1,1,False
+full,1,4,False,"['72fb5a3a659ab37337709a', 'ca697968007709ac162246', 'eeea4bd7733c8a0b926a82', 'b4ae47e855f57168442da9']",mini,638,0,1,mini,b01655af19401766a97001,1,0,0,False
+ordinary,8,5,False,['e3d9a829ed803f5420f242'],sonnet,216,1,0,sonnet,b920b128b1299128020e76,0,0,1,False
+starter,9,5,False,['0ce7427ba853058a03cf18'],mini,210,1,1,sonnet,ce55c07988bc8d65c3be21,1,0,0,False
+starter,10,4,False,['7a1f111d7cfec494823023'],mini,350,1,1,mini,3b655dbf848a4afb9d8933,1,0,0,False
+conditional,5,5,True,['822f129ac719509cac49e5'],sonnet,550,1,1,sonnet,61aee920678e338cc2cbeb,0,0,1,False
+none,2,4,False,[],sonnet,540,,,,9a8fbde2d1e4df0583b3ec,,1,0.5,False
+conditional,11,5,False,['a627c70b39d86e7a1fd338'],sonnet,330,1,1,sonnet,0fcf8c1fc554aa6ac9f226,1,1,1,False
+starter,2,5,False,['c624c213012cdaff539eb0'],sonnet,648,1,0,mini,3422cc850f85be361d2a0b,0,0,1,False
+full,1,5,False,"['72fb5a3a659ab37337709a', 'ca697968007709ac162246', 'eeea4bd7733c8a0b926a82', 'b4ae47e855f57168442da9']",sonnet,420,0,0,mini,a1abef49a9aa8f143549ad,0,0,1,False
+starter,8,4,False,['993a772521fb151ce0cfcd'],sonnet,520,0,0,mini,03ccdafd18657b4feac611,0,0,1,False
+starter,11,4,False,['cc603660f19cc79ff41252'],mini,720,0,1,sonnet,2d315da372f1a9ebe30fd9,1,1,1,False
+full,5,4,False,"['79e868fdb8cf88242cfb00', '8bcba5be744db992acea6c', '04c2210f669a20b8fe3f85', 'e7bc161932d2e87f69fe11']",mini,546,0,1,mini,d72e026e82c78a2f11eb97,1,0,0,False
+full,5,4,False,"['7e31468f443d693801b9df', '0a3fc62b75983aef327dc9', 'b4fe2f2d5b011b4f8278d6', 'a8d77107d3c2da773c8350']",mini,546,1,0,sonnet,9e0035f65cd22c53ae5151,0,0,1,False
+full,10,4,False,"['f364d4a1216038bd6255f4', '0eb0d7de18f6abfcdf943e', 'ae088daf309a0ac0f89963', 'd7007000c9e449ddacd405']",sonnet,350,1,1,mini,865f06f9252ec6802d74c0,1,1,1,False
+starter,6,4,True,['8585266dcdfbaf1c0d9d22'],sonnet,340,1,1,sonnet,c88fc1f1ad912f6e9e1209,0,0,1,False
+ordinary,8,5,False,['e3d9a829ed803f5420f242'],mini,216,1,0,sonnet,423db666573b0a51e94242,0,0,1,False
+ordinary,0,4,False,['a77a01d53430b4b70faaf7'],sonnet,812,0,0,sonnet,0afced7502d32a68e9335d,0,0,1,False
+conditional,10,4,False,['a4716fcd93fa46eb981c3f'],sonnet,350,1,1,sonnet,01e43c2659852551783a55,1,1,1,False
+ordinary,7,4,False,['f2bdb870350b157573bddd'],mini,525,1,0,mini,38f989a7abb95546cc9661,0,0,1,False
+conditional,6,5,False,['29576e274ebffb215d0486'],sonnet,348,0,1,sonnet,8a9d85fb76993e67ea11cd,1,1,1,False
+oracle,10,5,False,[],sonnet,187,1,0,,952355859fc9b8d775f013,0,0,1,False
+conditional,5,4,True,['f9bdaad7c0f2fc9ca76c0e'],mini,546,0,1,mini,c351491685962115c73b48,0,0,1,False
+starter,1,5,False,['7ec033fcb47d6d7b81bb13'],sonnet,420,1,1,sonnet,e4dddd6285fb1b61bcac8e,1,1,1,False
+conditional,1,4,True,['68c7f75b136b114a80f670'],mini,638,0,1,mini,3c6dcd8ecb86a6b6ddf45a,0,0,1,False
+conditional,5,4,False,['822f129ac719509cac49e5'],sonnet,546,1,0,sonnet,4718071e5b705480d590fc,0,0,1,False
+starter,11,5,True,['cc603660f19cc79ff41252'],sonnet,330,0,0,sonnet,19b6bcf8ddad40e1401330,1,1,1,False
+starter,6,4,False,['8585266dcdfbaf1c0d9d22'],mini,340,1,1,sonnet,4d3feba50561ce88eb3441,1,0,0,False
+full,2,5,False,"['8181a12cd21f66e9d3f6d2', '67da75500126bf197504e0', '889b54883246d196a65fd7', 'e30ff125448ac85bfa1e1a']",mini,648,1,0,sonnet,d98e2991f2df660297755c,0,0,1,False
+starter,2,5,True,['c624c213012cdaff539eb0'],mini,648,1,0,mini,7ccd3424c17670958fb130,1,1,1,False
+starter,4,5,False,['fd7a5d970737c12631e33c'],sonnet,696,1,0,mini,79d42cce48e36b407ebfc8,0,0,1,False
+none,5,4,False,[],sonnet,546,,,,2dfc6377a3a9b62cff7fe9,,1,0.5,False
+ordinary,11,5,True,['aabbdc1aa9334eb7df5e81'],mini,330,0,0,mini,e25d0b30bf89a54fce27a3,1,1,1,False
+conditional,2,4,True,['2fb958b561a2e99f7dc822'],sonnet,540,1,1,sonnet,d200c0d3d871de87c19418,0,0,1,False
+ordinary,11,5,False,['98cee33ed93849f44a66b7'],sonnet,330,0,0,sonnet,5a1a40ae41a05fae7916f1,0,0,1,False
+oracle,2,4,False,[],sonnet,540,0,0,,10ac5e85c7fd51a2b9a69e,0,0,1,False
+starter,11,4,True,['facf91a8d359d373343844'],mini,720,1,0,mini,9b6590930991937c00d78e,1,1,1,False
+full,8,5,False,"['9977be21cb3c5f47d0b4a3', '5c10bbe578de66f1ad0506', 'fdd0649ceb6a1d507ce516', '01482f14c0f736861be75d']",sonnet,216,1,0,mini,31403339e32c63d74eae92,0,0,1,False
+conditional,11,4,False,['a3fbfba63e6bcaa82ece69'],sonnet,720,0,1,mini,a1c8c6a286e38bc72e75ba,1,1,1,False
+oracle,9,4,False,[],sonnet,408,0,1,,94d072acbcdfc74fdc6770,1,1,1,False
+conditional,10,5,False,['a4716fcd93fa46eb981c3f'],mini,187,1,0,sonnet,00f5a08eb065d5c1821f1c,0,0,1,False
+oracle,3,5,False,[],sonnet,460,0,0,,a5922ac3a3dde9f856108f,0,0,1,False
+starter,7,4,True,['08d7f021f7c7131ef1a3f5'],mini,525,0,1,mini,c9ae9f85963ed81c90c8ae,0,0,1,False
+ordinary,7,4,True,['8831a00dff3ef65dd8a6c1'],sonnet,525,0,1,sonnet,51f3181841b6bb4a5da326,0,0,1,False
+conditional,7,5,False,['4a9eecc56cedfef47c5c05'],sonnet,240,1,1,mini,69e78a224fafad95528405,1,1,1,False
+starter,3,4,False,['b7f2bb3e3d584f75dc203c'],sonnet,324,0,1,sonnet,7edbceb4e48f6ebd1ad54f,1,1,1,False
+ordinary,2,4,False,['68171f71057c84e6538b43'],mini,540,0,0,mini,e4952bade5e6eb310f4e55,0,0,1,False
+conditional,6,4,False,['ad5b53ab155c8ae9403655'],mini,340,1,1,sonnet,19199390055b438cb7a49f,1,1,1,False
+oracle,8,5,False,[],mini,216,1,0,,90afb90fa03ca60b8a9305,0,0,1,False
+oracle,10,4,False,[],sonnet,350,0,0,,cde3e3455acfe2ea26d45c,0,0,1,False
+starter,7,4,False,['d0341e8e33756b359296d1'],mini,525,1,0,mini,d933592bcbc6f16d0a5deb,0,0,1,False
+oracle,4,5,False,[],mini,696,1,0,,25d4ab9d28b21fe94a532a,0,0,1,False
+oracle,8,4,False,[],sonnet,520,1,1,,6d6f7f0975695f24762f74,1,1,1,False
+ordinary,5,4,False,['0ecfe22b83148b1c59d658'],sonnet,546,0,1,sonnet,dc6e499a2051b7d1f361f5,1,1,1,False
+starter,5,4,True,['3976d89700144af82dfe9d'],sonnet,546,1,0,sonnet,4545c95b9f7d2bd154f62c,1,1,1,False
+ordinary,9,5,False,['5e84870bc63301108d8c9d'],sonnet,210,1,1,sonnet,14d029bccebb8ea0d14e84,1,1,1,False
+ordinary,8,5,False,['b03a58781a9bec1c83e89e'],mini,216,0,1,sonnet,adc84b99fe9cae541ef528,1,1,1,False
+ordinary,7,4,True,['f2bdb870350b157573bddd'],mini,525,1,0,mini,e16a350066d33049f2d927,1,1,1,False
+starter,3,4,False,['b5269192f50a809a87a081'],mini,324,0,1,mini,36fd1b8da5156730791985,1,1,1,False
+full,9,4,False,"['42b6a1c5063524f92e4a1f', '99d198ba8e2c7dfb46624b', '2f2a6b42d9d75b0c833511', 'b8deb78b07868dbbd55d54']",mini,408,1,0,mini,bce0682bd17f89caa38f9d,0,0,1,False
+full,5,4,False,"['5f2c63f7e9d9d1182b404b', '8ee2ca15feca201f8697c2', '2ece9f60a0daa76f707b44', 'dd59640cb71baea911059d']",mini,546,1,0,mini,ee0c5e09fe27cbf1140aca,0,0,1,False
+conditional,1,4,True,['60018c077cfae2666021a7'],mini,638,1,0,mini,1981534d8b464cbe38d770,1,1,1,False
+conditional,2,4,False,['b9b491550a73edf6072aa6'],sonnet,540,1,1,mini,a0aef6f6809378cbbe8ade,1,1,1,False
+none,3,4,False,[],sonnet,324,,,,528de78698302f519fc716,,0,0.5,False
+conditional,4,4,True,['3413c02ee5812ccd67de5e'],mini,315,1,1,mini,6c95c4faa0ee5893e816c5,0,0,1,False
+starter,11,4,True,['d26fb41c6142a6a43eddcf'],mini,720,0,1,mini,b701e0e9b52c9251496afe,0,0,1,False
+full,6,4,False,"['d1ab68acd0308e5beda031', '08759564419f670775ad10', '56d261f58452e20a5252d4', '78889c007fadabcb876d38']",sonnet,340,1,1,sonnet,d0a5104c09a71a591b8917,1,1,1,False
+ordinary,8,5,True,['b03a58781a9bec1c83e89e'],sonnet,216,0,1,sonnet,d5a9040be2479bc2c4ba3c,0,0,1,False
+ordinary,5,5,True,['9ebcc21b9e617f0848727d'],sonnet,550,1,1,sonnet,d7f761cb9d8bd1ebdb7380,0,0,1,False
+ordinary,7,4,False,['8831a00dff3ef65dd8a6c1'],sonnet,525,0,1,sonnet,b69dcc1025be65a3fdcae9,1,1,1,False
+full,6,5,False,"['e9175daf15dd5fae2c3d98', 'a6594f6a42e7956b57471d', 'fd9c680f6a8bf75243742d', '8eba746c05c0f8d5b30c6a']",mini,348,0,1,mini,c63ee53f23bfc9d95391d0,1,0,0,False
+oracle,5,4,False,[],mini,546,1,0,,a7f2f3c0eff82ec6473729,0,0,1,False
+full,3,5,False,"['58aa276c1f24895368104b', 'd347f3cf112365bee0efdd', '60185c12284524d029e2ad', '3e03fb13cbd42d9c644e56']",sonnet,460,1,1,sonnet,03a45154dd61af1fb7f3b8,1,1,1,False
+conditional,6,4,True,['cdd00354f90041f4308bf4'],mini,340,0,0,mini,409b28497b82be53ada64a,1,1,1,False
+conditional,10,4,False,['68066d7143f2784858ccd2'],mini,350,0,0,sonnet,6b1b43f7aa376977b7305f,0,0,1,False
+ordinary,9,5,False,['2ba5643da04675cab953e9'],sonnet,210,1,1,mini,fcdea813a92e0cedcc4537,1,1,1,False
+ordinary,7,5,True,['cda8547e44ae24b12f5fb9'],mini,240,0,0,mini,a75475dd4fc7b3ae3c702f,1,1,1,False
+starter,10,5,False,['6d4656c9e3f56027ea41c2'],mini,187,0,1,mini,4a2f0594e41d7672073e06,1,0,0,False
+starter,5,5,True,['3976d89700144af82dfe9d'],sonnet,550,1,1,sonnet,a397d5900e7598d812c564,0,0,1,False
+starter,2,4,False,['b46f3b1674db885fa059dc'],sonnet,540,1,1,sonnet,757188293de49ad8c2f8c0,1,1,1,False
+conditional,3,5,False,['c1f514186a76417a5e16ee'],sonnet,460,1,1,mini,72bf4ffa78ee13c18741f3,1,1,1,False
+ordinary,10,4,False,['993a8096e77c5fead5b40a'],sonnet,350,0,0,mini,b8c47ed1edc95c947466a4,0,0,1,False
+full,3,4,False,"['70056a238a828582fb02d0', 'c7eb89f2e6385f2f58687b', 'ee804d9d8916ae6f8a8da3', '6cfb89f1d0d230ef0b1e7a']",mini,324,0,1,sonnet,1576331cf4c97874bc7a6a,1,0,0,False
+starter,3,5,False,['54ddd30c9102faab1b8ac7'],sonnet,460,1,1,sonnet,27fdad61dccdb5b61b0cce,1,1,1,False
+starter,8,4,False,['993a772521fb151ce0cfcd'],mini,520,0,0,mini,747b0e1a6043b297b5c15a,0,0,1,False
+starter,4,4,False,['1cb56852ad55df9e044379'],sonnet,315,1,1,sonnet,ca181cd4df83d8d452c8ad,1,1,1,False
+conditional,10,5,False,['73c03e5d627c4838b67dfe'],sonnet,187,1,0,mini,d211aaf5e27812278037b3,0,0,1,False
+full,8,5,False,"['9977be21cb3c5f47d0b4a3', '5c10bbe578de66f1ad0506', 'fdd0649ceb6a1d507ce516', '01482f14c0f736861be75d']",mini,216,1,0,mini,53bb12480949f1bfbcdd2a,0,0,1,False
+starter,8,4,True,['367726a2b493f3b5af612f'],sonnet,520,1,1,sonnet,f5ac19e24f5a025c555f95,0,0,1,False
+ordinary,2,5,False,['34a797ea646ad45b60cf92'],mini,648,1,0,sonnet,94a32ca67671643a3b922c,0,0,1,False
+conditional,5,5,True,['c5dd32d3750b80c1db15a5'],sonnet,550,0,0,sonnet,25d403cf567c83056ac819,1,0,0,False
+ordinary,2,4,True,['68171f71057c84e6538b43'],mini,540,0,0,mini,eece57bc2e544a4decb409,1,1,1,False
+starter,0,5,False,['85b32bbb8dc50ed48235f2'],sonnet,336,0,1,sonnet,53f29ee38621f1de6ffa4f,1,1,1,False
+ordinary,0,4,False,['490ccf41bad12f1ad1f9fa'],sonnet,812,0,0,mini,c65fb00b2d61ee55a1e188,0,0,1,False
+starter,4,5,False,['1cb56852ad55df9e044379'],mini,696,1,0,sonnet,bf235c6ec3a3ec900a56bb,0,0,1,False
+starter,2,5,False,['ec7dc6183bced74d3e5449'],mini,648,0,1,sonnet,f7097beefc5cc5ba69e182,1,1,1,False
+conditional,2,4,False,['2fb958b561a2e99f7dc822'],mini,540,1,1,sonnet,98bb2ebc8f597054fc0fb9,1,1,1,False
+starter,6,4,False,['43c363a364de17abd6a0c5'],mini,340,1,1,mini,872573423e264c21e34ee6,1,0,0,False
+conditional,9,4,False,['bcb3fb2e8b0cce5a4cb00e'],sonnet,408,0,1,mini,7d41ca820de8d95f8a1fff,1,1,1,False
+starter,0,5,True,['85b32bbb8dc50ed48235f2'],sonnet,336,0,1,sonnet,5118f0f6f4c4daea8ae2f5,0,0,1,False
+conditional,11,4,False,['a627c70b39d86e7a1fd338'],mini,720,1,0,sonnet,b83bfdd2f301575a322114,0,0,1,False
+full,9,4,False,"['525252da2543d6972a9fd6', 'bf78f5bdee820cd0ea849a', 'd9742fc71d6d8ee149d300', 'ac3714bed5b497a48754da']",mini,408,0,1,mini,f3f7116405cd1e97c1083f,1,0,0,False
+conditional,3,5,False,['9e9e6ab53d4fb4a32b702c'],sonnet,460,0,0,mini,92013d5b7f100d9a708860,0,0,1,False
+starter,9,4,False,['0ce7427ba853058a03cf18'],mini,408,1,0,sonnet,0032668622ca5f41bdd123,0,0,1,False
+full,10,5,False,"['d682e44abf58a67493d5f3', 'f565e058338a49508a8b3b', '6eacd0351162cd073fd775', '3de25fb5ebf827bd0ffaa3']",sonnet,187,1,0,sonnet,16b0ae5c2fd0c779cf50fb,0,0,1,False
+ordinary,8,5,True,['e3d9a829ed803f5420f242'],sonnet,216,1,0,sonnet,26ea9310000ceb4367925f,1,0,0,False
+conditional,11,5,True,['bafdedbcc0b507def5c3f5'],mini,330,1,1,mini,4cd5651b54ccc23c6d0911,0,0,1,False
+conditional,4,4,False,['750ac78eed19cc958efffd'],sonnet,315,0,0,sonnet,1f42e0488697583d6e3278,0,0,1,False
+starter,5,4,False,['8785850248269ef9872879'],sonnet,546,0,1,mini,0b69f27c29d5d732f4cad1,1,1,1,False
+ordinary,1,4,False,['06f9aaa3208ea7b55d4d26'],mini,638,1,0,mini,18eaa633ce122baa8e648b,0,0,1,False
+starter,9,5,False,['f2ccc663804f27dbe76197'],mini,210,0,0,sonnet,ef90557ca8588260e25881,0,0,1,False
+conditional,0,5,False,['4a72b988728771a1d17f3e'],mini,336,1,0,mini,dc29f80ff62c8622e1288f,0,0,1,False

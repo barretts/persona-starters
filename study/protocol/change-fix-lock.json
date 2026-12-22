@@ -1,0 +1,9 @@
+{
+  "plan": "24c0662a39d35ba8567b915e2e716ebd0f6e48c6ca9365bc565efc18b3cd7a6d",
+  "scope": "Preflight correction before any change-study API call. Two missing .items() calls in statistical grouping fixed. No criterion or plan change. Original code and unused plan are kept under evidence/08-change/preflight.",
+  "source": {
+    "change.py": "b311ce1ed5c9c19a1db27f295651361c9ccc391b0c8230fc21b029f4415da2fd",
+    "check_change.py": "b0d6dcd37dcc117319e5c0a75c37d55c11f89d4ec20128fb8d9c92f0d0b6489c"
+  },
+  "when": "2026-12-19T11:21:15.770+00:00"
+}

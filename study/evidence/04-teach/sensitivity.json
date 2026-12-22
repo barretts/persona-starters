@@ -1,0 +1,328 @@
+{
+  "held_word_only": 3,
+  "panels": [
+    {
+      "arm": "conditional",
+      "gap": 0.8645833333333334,
+      "leaked": 0,
+      "n": 192,
+      "override": false,
+      "rule": "digit",
+      "sample": "all",
+      "solution": 83
+    },
+    {
+      "arm": "full",
+      "gap": 0.5208333333333334,
+      "leaked": 0,
+      "n": 192,
+      "override": false,
+      "rule": "digit",
+      "sample": "all",
+      "solution": 50
+    },
+    {
+      "arm": "oracle",
+      "gap": 0.8958333333333334,
+      "leaked": 0,
+      "n": 96,
+      "override": false,
+      "rule": "digit",
+      "sample": "all",
+      "solution": 43
+    },
+    {
+      "arm": "ordinary",
+      "gap": 0.7604166666666666,
+      "leaked": 0,
+      "n": 192,
+      "override": false,
+      "rule": "digit",
+      "sample": "all",
+      "solution": 73
+    },
+    {
+      "arm": "starter",
+      "gap": 0.78125,
+      "leaked": 2,
+      "n": 192,
+      "override": false,
+      "rule": "digit",
+      "sample": "all",
+      "solution": 77
+    },
+    {
+      "arm": "conditional",
+      "gap": 0.7083333333333334,
+      "leaked": 0,
+      "n": 96,
+      "override": true,
+      "rule": "digit",
+      "sample": "all",
+      "solution": 34
+    },
+    {
+      "arm": "ordinary",
+      "gap": 0.8333333333333334,
+      "leaked": 0,
+      "n": 96,
+      "override": true,
+      "rule": "digit",
+      "sample": "all",
+      "solution": 40
+    },
+    {
+      "arm": "starter",
+      "gap": 0.8333333333333334,
+      "leaked": 0,
+      "n": 96,
+      "override": true,
+      "rule": "digit",
+      "sample": "all",
+      "solution": 40
+    },
+    {
+      "arm": "conditional",
+      "gap": 0.8645833333333334,
+      "leaked": 0,
+      "n": 192,
+      "override": false,
+      "rule": "either",
+      "sample": "all",
+      "solution": 83
+    },
+    {
+      "arm": "full",
+      "gap": 0.5416666666666666,
+      "leaked": 0,
+      "n": 192,
+      "override": false,
+      "rule": "either",
+      "sample": "all",
+      "solution": 52
+    },
+    {
+      "arm": "oracle",
+      "gap": 0.8958333333333334,
+      "leaked": 0,
+      "n": 96,
+      "override": false,
+      "rule": "either",
+      "sample": "all",
+      "solution": 43
+    },
+    {
+      "arm": "ordinary",
+      "gap": 0.7708333333333334,
+      "leaked": 0,
+      "n": 192,
+      "override": false,
+      "rule": "either",
+      "sample": "all",
+      "solution": 74
+    },
+    {
+      "arm": "starter",
+      "gap": 0.78125,
+      "leaked": 2,
+      "n": 192,
+      "override": false,
+      "rule": "either",
+      "sample": "all",
+      "solution": 77
+    },
+    {
+      "arm": "conditional",
+      "gap": 0.7083333333333334,
+      "leaked": 0,
+      "n": 96,
+      "override": true,
+      "rule": "either",
+      "sample": "all",
+      "solution": 34
+    },
+    {
+      "arm": "ordinary",
+      "gap": 0.8333333333333334,
+      "leaked": 0,
+      "n": 96,
+      "override": true,
+      "rule": "either",
+      "sample": "all",
+      "solution": 40
+    },
+    {
+      "arm": "starter",
+      "gap": 0.8333333333333334,
+      "leaked": 0,
+      "n": 96,
+      "override": true,
+      "rule": "either",
+      "sample": "all",
+      "solution": 40
+    },
+    {
+      "arm": "conditional",
+      "gap": 0.8522727272727273,
+      "leaked": 0,
+      "n": 176,
+      "override": false,
+      "rule": "digit",
+      "sample": "drop_block7",
+      "solution": 75
+    },
+    {
+      "arm": "full",
+      "gap": 0.5227272727272727,
+      "leaked": 0,
+      "n": 176,
+      "override": false,
+      "rule": "digit",
+      "sample": "drop_block7",
+      "solution": 46
+    },
+    {
+      "arm": "oracle",
+      "gap": 0.9090909090909091,
+      "leaked": 0,
+      "n": 88,
+      "override": false,
+      "rule": "digit",
+      "sample": "drop_block7",
+      "solution": 40
+    },
+    {
+      "arm": "ordinary",
+      "gap": 0.75,
+      "leaked": 0,
+      "n": 176,
+      "override": false,
+      "rule": "digit",
+      "sample": "drop_block7",
+      "solution": 66
+    },
+    {
+      "arm": "starter",
+      "gap": 0.7613636363636364,
+      "leaked": 2,
+      "n": 176,
+      "override": false,
+      "rule": "digit",
+      "sample": "drop_block7",
+      "solution": 69
+    },
+    {
+      "arm": "conditional",
+      "gap": 0.7045454545454546,
+      "leaked": 0,
+      "n": 88,
+      "override": true,
+      "rule": "digit",
+      "sample": "drop_block7",
+      "solution": 31
+    },
+    {
+      "arm": "ordinary",
+      "gap": 0.8181818181818182,
+      "leaked": 0,
+      "n": 88,
+      "override": true,
+      "rule": "digit",
+      "sample": "drop_block7",
+      "solution": 36
+    },
+    {
+      "arm": "starter",
+      "gap": 0.8409090909090909,
+      "leaked": 0,
+      "n": 88,
+      "override": true,
+      "rule": "digit",
+      "sample": "drop_block7",
+      "solution": 37
+    },
+    {
+      "arm": "conditional",
+      "gap": 0.8522727272727273,
+      "leaked": 0,
+      "n": 176,
+      "override": false,
+      "rule": "either",
+      "sample": "drop_block7",
+      "solution": 75
+    },
+    {
+      "arm": "full",
+      "gap": 0.5454545454545454,
+      "leaked": 0,
+      "n": 176,
+      "override": false,
+      "rule": "either",
+      "sample": "drop_block7",
+      "solution": 48
+    },
+    {
+      "arm": "oracle",
+      "gap": 0.9090909090909091,
+      "leaked": 0,
+      "n": 88,
+      "override": false,
+      "rule": "either",
+      "sample": "drop_block7",
+      "solution": 40
+    },
+    {
+      "arm": "ordinary",
+      "gap": 0.7613636363636364,
+      "leaked": 0,
+      "n": 176,
+      "override": false,
+      "rule": "either",
+      "sample": "drop_block7",
+      "solution": 67
+    },
+    {
+      "arm": "starter",
+      "gap": 0.7613636363636364,
+      "leaked": 2,
+      "n": 176,
+      "override": false,
+      "rule": "either",
+      "sample": "drop_block7",
+      "solution": 69
+    },
+    {
+      "arm": "conditional",
+      "gap": 0.7045454545454546,
+      "leaked": 0,
+      "n": 88,
+      "override": true,
+      "rule": "either",
+      "sample": "drop_block7",
+      "solution": 31
+    },
+    {
+      "arm": "ordinary",
+      "gap": 0.8181818181818182,
+      "leaked": 0,
+      "n": 88,
+      "override": true,
+      "rule": "either",
+      "sample": "drop_block7",
+      "solution": 36
+    },
+    {
+      "arm": "starter",
+      "gap": 0.8409090909090909,
+      "leaked": 0,
+      "n": 88,
+      "override": true,
+      "rule": "either",
+      "sample": "drop_block7",
+      "solution": 37
+    }
+  ],
+  "source_hint_any": 0,
+  "source_solution_any": 96,
+  "source_word_only": 8
+}

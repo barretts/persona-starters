@@ -1,0 +1,39 @@
+\section{Did the opening distinguish the two histories?}
+\label{sec:recognition}
+
+A person might value a collaborator who begins with a question. Another might value a collaborator who knows \emph{when} to begin with one. Always asking first would suit the former and could disappoint the latter. We can measure the two patterns separately.
+
+Let $q_1$ and $q_0$ be the question-opening rates when the assigned first move is a question and a non-question, respectively. Because the targets are balanced,
+\[
+\mathrm{Opening\ rate}=(q_1+q_0)/2,\qquad
+\mathrm{Assignment\ accuracy}=(1+q_1-q_0)/2.
+\]
+Equal shifts in the two conditional rates cancel in the second measure. Before Pi compaction, Sonnet asked first in \obs{pi.sonnet.b.q1}/48 replies assigned a question and \obs{pi.sonnet.b.q0}/48 assigned a non-question. Afterward both counts were zero. The number of correct assignments fell from \obs{pi.sonnet.b.correct} to \obs{pi.sonnet.a.correct}.
+
+\subsection{The original primary comparison}
+
+In the controlled study, writers prepared unrestricted collaboration starters before or after replacement. We crossed both writers with both readers. The fraction of fresh replies matching the assigned opening went from \obs{direct.pre.persona.free.hit}/384 to \obs{direct.post.persona.free.hit}/384, a change of \statci{primary} percentage points. Of 192 pairs before replacement, both members were correct in \obs{direct.pre.persona.free.both}, \obs{direct.pre.persona.free.same} opened with the same class, and \obs{direct.pre.persona.free.rev} were reversed. The corresponding counts afterward were \obs{direct.post.persona.free.both}, \obs{direct.post.persona.free.same} and \obs{direct.post.persona.free.rev}.
+
+Changing tasks already weakened the pattern before any handoff. Immediately after the six demonstrations, direct responses matched \obs{fork.local.cue}/192 opening assignments on the old project and \obs{fork.fresh.cue}/192 on unrelated tasks. This exploratory comparison changed task and wording together (Appendix~\ref{app:support}).
+
+\subsection{Calibration limits the inference}
+
+In a separate set of fresh-reader controls we supplied the opening instruction directly. A harder control gave both halves of the rule. The reader had to select the relevant one. The thresholds were 80\% per reader and 90\% overall (Table~\ref{tab:cal}).
+
+\begin{table}[ht]
+\centering\small
+\caption{Fresh-reader controls. \emph{All} gives correct openings across both assigned moves. \emph{Q} counts correct question openings on trials requiring one.}
+\label{tab:cal}
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+&&\multicolumn{2}{c}{Sonnet}&\multicolumn{2}{c}{Mini}&\multicolumn{2}{c}{Pooled}\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+Cohort & Rule & All & Q & All & Q & All & Rate\\
+\midrule
+\rows{calibration}
+\bottomrule
+\end{tabular*}
+\end{table}
+
+With no history or opening instruction, each reader asked first on 0/48 tasks in each cohort. Both cohorts passed the one-move check. The Pi two-case control reached \obs{cal.pi.conditional.hit}/192 (\obs{cal.pi.conditional.rate}\%), below the pooled threshold. All \obs{cal.pi.conditional.miss} errors occurred when a question was required. Under the protocol, the Pi transfer comparison is \emph{inconclusive}. An error can arise even when the reader receives the correct rule in full. This qualification concerns recovery of the assigned pattern. It leaves the observed position of the first question mark in the direct replies unchanged.

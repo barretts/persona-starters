@@ -1,0 +1,7 @@
+# Concurrency change during the pilot
+
+The new scheduling layer is parallel.py. It applies only to timing. The client, job generator, order of the task list, material, scoring and shared scheduling rules are unchanged. Actual dispatch order depends on which model is ready. All 707 prior completed deliveries and the five non-delivery reserves were verified at the checkpoint in speed-boundary.json. Zero calls were pending. The six Pi source tapes had already finished. The new process replays completed requests and skips fresh dispatch for their keys. The original pilot and waiting continuation exited before the new processes took over.
+
+Every eligible model can begin a request in the same group of starts. A single time window covers every provider. It includes recent starts from before a process change and all failed attempts. One model can start once per group. Groups are spaced according to their size. The limit begins at 44 starts in 60.15 seconds. After 90 new requests it rises to 48. A rate-limit response causes a shared pause of at least 65 seconds or a longer gateway cooldown, followed by 38 starts per minute in single-request groups. The former 1.55-second schedule remains available for the historical protocol.
+
+The current live logs are pilot-parallel.log and continuation-parallel.log. The operator must preserve the checkpoint and completed calls. Never run another collector concurrently. Status files are Progress.md, status.json and pace.json. The latter updates on collector checkpoints and describes the rate ceiling in the active process.

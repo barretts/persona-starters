@@ -1,0 +1,20 @@
+{
+  "attempts": 32,
+  "failures": {
+    "rate": 5
+  },
+  "files": {
+    "frozen.json": "9757e57e3dd244bb858565121c6763a02590f90d5344624c894658fb240069f7",
+    "plan.jsonl": "c2514a78cbbf0dd3308adf9eecdcd1a212f076afcf450e6c09121006b205459c",
+    "receipts.jsonl": "bd5aff3218a1a6a8783bd86cc33a1cc18ed30fcd799dac73dc7c4df86cfd1cef"
+  },
+  "kind": "halted",
+  "models": {
+    "claude-sonnet-4-6": 12,
+    "gpt-4o-mini": 13
+  },
+  "planned": 204,
+  "ready": 25,
+  "time_utc": "2026-12-19T08:26:23.497+00:00",
+  "why": "Development only. Stopped by transport health gate during a burst. Five gateway rate-limit responses, two length stops. Increase global spacing; clarify decision output syntax. No scoring inference."
+}

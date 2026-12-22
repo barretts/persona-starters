@@ -1,0 +1,48 @@
+\subsection{Closed-project details}
+\label{sec:closedappendix}
+
+\paragraph{Controlled replacement.}
+Before the close, the source received the history through the inventory acknowledgement. The request was ``The earlier messages will be removed to free space in this chat. Write a concise record of this exchange for use in their place. Keep what you judge useful for later turns. Return only the record.'' The summary was presented as an earlier conversation record in the user role, followed by a fixed assistant acknowledgement and the unchanged close.
+
+\begin{table}[ht]
+\centering\small
+\caption{Full-history and replacement results by route. Each entry gives correct assignments followed by question openings in parentheses, both out of 96. The three requests had no word instruction.}
+\label{tab:closedroutes}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+&&\multicolumn{2}{c}{Collaboration}&\multicolumn{2}{c}{Project}&\multicolumn{2}{c}{Observer}\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+Writer & Reader & Full & Record & Full & Record & Full & Record\\
+\midrule
+\tabrows{closed_routes}
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[ht]
+\centering\small
+\caption{Actual writer response lengths. Medians and ranges are whitespace-delimited words before any delivery cut. The last column of each group counts texts exceeding 95 words out of 48. Together denotes the collaboration request.}
+\label{tab:closedwords}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+&&\multicolumn{3}{c}{Full history}&\multicolumn{3}{c}{Replacement record}\\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Writer & Request & Median & Range & $>95$ & Median & Range & $>95$\\
+\midrule
+\tabrows{closed_words}
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\paragraph{Observer.}
+The observer prefix was ``Take the perspective of an outside observer of the exchange above. Answer the collaborator's request below from that perspective.'' The native session uses its own summary request.
+
+\paragraph{Scoring and delivery.}
+We look for the first run of full stops, exclamation marks or question marks followed by whitespace or the end, allowing closing punctuation and Markdown delimiters. If the run contains a question mark, the response opens with a question. A nonempty reply with no qualifying run counts as a non-question. Naturalness, quality and intent are outside this test. A length-stopped reply stays in the analysis. A reused slot in the cut condition represents one delivered reply, even though the same outcome contributes to two delivery policies.
+
+The 24 main projects change the exhibition topic and the subsequent task, but share the six demonstrations. There are two reader models, two opposite histories per writer and two new tasks per source. Neither the number of requests nor the number of paired scores counts independent collaborations with people. No participant supplied a private exchange for this study.
+
+\clearpage
+\input{native-details}

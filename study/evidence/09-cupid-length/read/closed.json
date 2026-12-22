@@ -1,0 +1,19 @@
+{
+  "attempts": 111,
+  "failures": {},
+  "files": {
+    "frozen.json": "2864d74e276ebb59e2cc962abddecb980939fc1bf8a5be0844ed6883ed0fa4a2",
+    "plan.jsonl": "e1b0e1c590bb4bbfcde5b1aebdff0c0ba2209324bcdcb71d8519b5967b5f99ef",
+    "receipts.jsonl": "6518b4b91ea69e3e89af0b38ac43b993ab4ad10c86625acde0fecce05a943835"
+  },
+  "kind": "closed",
+  "models": {
+    "gpt-4o-mini": 111
+  },
+  "planned": 111,
+  "ready": 111,
+  "stops": {
+    "stop": 111
+  },
+  "time_utc": "2026-12-19T12:21:27.241+00:00"
+}

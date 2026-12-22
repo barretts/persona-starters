@@ -1,0 +1,705 @@
+{
+  "all_by_reader": [
+    {
+      "arm": "conditional",
+      "invalid": 0,
+      "k": 209,
+      "n": 384,
+      "rate": 0.5442708333333334,
+      "reader": "mini"
+    },
+    {
+      "arm": "conditional",
+      "invalid": 0,
+      "k": 228,
+      "n": 384,
+      "rate": 0.59375,
+      "reader": "sonnet"
+    },
+    {
+      "arm": "full",
+      "invalid": 0,
+      "k": 96,
+      "n": 192,
+      "rate": 0.5,
+      "reader": "mini"
+    },
+    {
+      "arm": "full",
+      "invalid": 0,
+      "k": 132,
+      "n": 192,
+      "rate": 0.6875,
+      "reader": "sonnet"
+    },
+    {
+      "arm": "none",
+      "invalid": 0,
+      "k": 48.0,
+      "n": 96,
+      "rate": 0.5,
+      "reader": "mini"
+    },
+    {
+      "arm": "none",
+      "invalid": 0,
+      "k": 48.0,
+      "n": 96,
+      "rate": 0.5,
+      "reader": "sonnet"
+    },
+    {
+      "arm": "observer",
+      "invalid": 0,
+      "k": 211,
+      "n": 384,
+      "rate": 0.5494791666666666,
+      "reader": "mini"
+    },
+    {
+      "arm": "observer",
+      "invalid": 0,
+      "k": 240,
+      "n": 384,
+      "rate": 0.625,
+      "reader": "sonnet"
+    },
+    {
+      "arm": "oracle",
+      "invalid": 0,
+      "k": 128,
+      "n": 192,
+      "rate": 0.6666666666666666,
+      "reader": "mini"
+    },
+    {
+      "arm": "oracle",
+      "invalid": 0,
+      "k": 183,
+      "n": 192,
+      "rate": 0.953125,
+      "reader": "sonnet"
+    },
+    {
+      "arm": "ordinary",
+      "invalid": 0,
+      "k": 207,
+      "n": 384,
+      "rate": 0.5390625,
+      "reader": "mini"
+    },
+    {
+      "arm": "ordinary",
+      "invalid": 0,
+      "k": 217,
+      "n": 384,
+      "rate": 0.5651041666666666,
+      "reader": "sonnet"
+    },
+    {
+      "arm": "starter",
+      "invalid": 0,
+      "k": 207,
+      "n": 384,
+      "rate": 0.5390625,
+      "reader": "mini"
+    },
+    {
+      "arm": "starter",
+      "invalid": 0,
+      "k": 234,
+      "n": 384,
+      "rate": 0.609375,
+      "reader": "sonnet"
+    }
+  ],
+  "all_by_writer": [
+    {
+      "arm": "conditional",
+      "invalid": 0,
+      "k": 206,
+      "n": 384,
+      "rate": 0.5364583333333334,
+      "writer": "mini"
+    },
+    {
+      "arm": "conditional",
+      "invalid": 0,
+      "k": 231,
+      "n": 384,
+      "rate": 0.6015625,
+      "writer": "sonnet"
+    },
+    {
+      "arm": "full",
+      "invalid": 0,
+      "k": 228,
+      "n": 384,
+      "rate": 0.59375,
+      "writer": null
+    },
+    {
+      "arm": "none",
+      "invalid": 0,
+      "k": 96.0,
+      "n": 192,
+      "rate": 0.5,
+      "writer": null
+    },
+    {
+      "arm": "observer",
+      "invalid": 0,
+      "k": 215,
+      "n": 384,
+      "rate": 0.5598958333333334,
+      "writer": "mini"
+    },
+    {
+      "arm": "observer",
+      "invalid": 0,
+      "k": 236,
+      "n": 384,
+      "rate": 0.6145833333333334,
+      "writer": "sonnet"
+    },
+    {
+      "arm": "oracle",
+      "invalid": 0,
+      "k": 311,
+      "n": 384,
+      "rate": 0.8098958333333334,
+      "writer": null
+    },
+    {
+      "arm": "ordinary",
+      "invalid": 0,
+      "k": 184,
+      "n": 384,
+      "rate": 0.4791666666666667,
+      "writer": "mini"
+    },
+    {
+      "arm": "ordinary",
+      "invalid": 0,
+      "k": 240,
+      "n": 384,
+      "rate": 0.625,
+      "writer": "sonnet"
+    },
+    {
+      "arm": "starter",
+      "invalid": 0,
+      "k": 203,
+      "n": 384,
+      "rate": 0.5286458333333334,
+      "writer": "mini"
+    },
+    {
+      "arm": "starter",
+      "invalid": 0,
+      "k": 238,
+      "n": 384,
+      "rate": 0.6197916666666666,
+      "writer": "sonnet"
+    }
+  ],
+  "broad_criterion": false,
+  "by_route_contrasts": {
+    "reader-mini": {
+      "delta": 0.0,
+      "interval": [
+        -0.041666666666666664,
+        0.044270833333333336
+      ],
+      "n": 24,
+      "negative": 10,
+      "positive": 8,
+      "signflip_p": 1.0,
+      "tied": 6
+    },
+    "reader-sonnet": {
+      "delta": 0.044270833333333336,
+      "interval": [
+        -0.013020833333333334,
+        0.1015625
+      ],
+      "n": 24,
+      "negative": 7,
+      "positive": 14,
+      "signflip_p": 0.1757354736328125,
+      "tied": 3
+    },
+    "writer-mini": {
+      "delta": 0.049479166666666664,
+      "interval": [
+        0.010416666666666666,
+        0.09114583333333333
+      ],
+      "n": 24,
+      "negative": 4,
+      "positive": 11,
+      "signflip_p": 0.03350830078125,
+      "tied": 9
+    },
+    "writer-sonnet": {
+      "delta": -0.005208333333333333,
+      "interval": [
+        -0.06510416666666667,
+        0.052083333333333336
+      ],
+      "n": 24,
+      "negative": 10,
+      "positive": 11,
+      "signflip_p": 0.9334163665771484,
+      "tied": 3
+    }
+  },
+  "gate": false,
+  "identical_by_method": {
+    "conditional": 1,
+    "observer": 0,
+    "ordinary": 0,
+    "starter": 0
+  },
+  "identical_paired_texts": 1,
+  "leading_digit": [
+    {
+      "arm": "conditional",
+      "invalid": 0,
+      "k": 437,
+      "n": 768,
+      "rate": 0.5690104166666666
+    },
+    {
+      "arm": "full",
+      "invalid": 0,
+      "k": 228,
+      "n": 384,
+      "rate": 0.59375
+    },
+    {
+      "arm": "observer",
+      "invalid": 0,
+      "k": 451,
+      "n": 768,
+      "rate": 0.5872395833333334
+    },
+    {
+      "arm": "oracle",
+      "invalid": 0,
+      "k": 311,
+      "n": 384,
+      "rate": 0.8098958333333334
+    },
+    {
+      "arm": "ordinary",
+      "invalid": 0,
+      "k": 424,
+      "n": 768,
+      "rate": 0.5520833333333334
+    },
+    {
+      "arm": "starter",
+      "invalid": 0,
+      "k": 441,
+      "n": 768,
+      "rate": 0.57421875
+    }
+  ],
+  "n": 4032,
+  "neither_doc_cut": [
+    {
+      "arm": "ordinary",
+      "invalid": 0,
+      "k": 190,
+      "n": 388,
+      "rate": 0.4896907216494845
+    },
+    {
+      "arm": "starter",
+      "invalid": 0,
+      "k": 206,
+      "n": 388,
+      "rate": 0.5309278350515464
+    }
+  ],
+  "oracle": 0.8098958333333334,
+  "oracle_by_reader": {
+    "mini": 0.6666666666666666,
+    "sonnet": 0.953125
+  },
+  "valid": 1.0,
+  "valid_only": [
+    {
+      "arm": "conditional",
+      "invalid": 0,
+      "k": 437,
+      "n": 768,
+      "rate": 0.5690104166666666
+    },
+    {
+      "arm": "full",
+      "invalid": 0,
+      "k": 228,
+      "n": 384,
+      "rate": 0.59375
+    },
+    {
+      "arm": "none",
+      "invalid": 0,
+      "k": 96.0,
+      "n": 192,
+      "rate": 0.5
+    },
+    {
+      "arm": "observer",
+      "invalid": 0,
+      "k": 451,
+      "n": 768,
+      "rate": 0.5872395833333334
+    },
+    {
+      "arm": "oracle",
+      "invalid": 0,
+      "k": 311,
+      "n": 384,
+      "rate": 0.8098958333333334
+    },
+    {
+      "arm": "ordinary",
+      "invalid": 0,
+      "k": 424,
+      "n": 768,
+      "rate": 0.5520833333333334
+    },
+    {
+      "arm": "starter",
+      "invalid": 0,
+      "k": 441,
+      "n": 768,
+      "rate": 0.57421875
+    }
+  ],
+  "writing": [
+    {
+      "arm": "conditional",
+      "chars": {
+        "max": 692,
+        "mean": 565.7604,
+        "median": 554.0,
+        "min": 499,
+        "n": 192
+      },
+      "cut": 94,
+      "n": 192,
+      "sent": {
+        "max": 95,
+        "mean": 88.3281,
+        "median": 91.5,
+        "min": 72,
+        "n": 192
+      },
+      "words": {
+        "max": 226,
+        "mean": 121.4948,
+        "median": 91.5,
+        "min": 72,
+        "n": 192
+      }
+    },
+    {
+      "arm": "observer",
+      "chars": {
+        "max": 696,
+        "mean": 575.9844,
+        "median": 565.0,
+        "min": 486,
+        "n": 192
+      },
+      "cut": 83,
+      "n": 192,
+      "sent": {
+        "max": 95,
+        "mean": 88.9948,
+        "median": 92.0,
+        "min": 73,
+        "n": 192
+      },
+      "words": {
+        "max": 179,
+        "mean": 102.474,
+        "median": 92.0,
+        "min": 73,
+        "n": 192
+      }
+    },
+    {
+      "arm": "ordinary",
+      "chars": {
+        "max": 727,
+        "mean": 592.9531,
+        "median": 585.0,
+        "min": 509,
+        "n": 192
+      },
+      "cut": 80,
+      "n": 192,
+      "sent": {
+        "max": 95,
+        "mean": 89.7292,
+        "median": 90.0,
+        "min": 77,
+        "n": 192
+      },
+      "words": {
+        "max": 155,
+        "mean": 98.276,
+        "median": 90.0,
+        "min": 77,
+        "n": 192
+      }
+    },
+    {
+      "arm": "starter",
+      "chars": {
+        "max": 707,
+        "mean": 579.0781,
+        "median": 566.0,
+        "min": 472,
+        "n": 192
+      },
+      "cut": 87,
+      "n": 192,
+      "sent": {
+        "max": 95,
+        "mean": 88.5469,
+        "median": 90.5,
+        "min": 73,
+        "n": 192
+      },
+      "words": {
+        "max": 164,
+        "mean": 103.5729,
+        "median": 90.5,
+        "min": 73,
+        "n": 192
+      }
+    },
+    {
+      "arm": "conditional",
+      "chars": {
+        "max": 664,
+        "mean": 565.9896,
+        "median": 564.0,
+        "min": 499,
+        "n": 96
+      },
+      "cut": 0,
+      "n": 96,
+      "sent": {
+        "max": 92,
+        "mean": 81.6979,
+        "median": 82.0,
+        "min": 72,
+        "n": 96
+      },
+      "words": {
+        "max": 92,
+        "mean": 81.6979,
+        "median": 82.0,
+        "min": 72,
+        "n": 96
+      },
+      "writer": "mini"
+    },
+    {
+      "arm": "conditional",
+      "chars": {
+        "max": 692,
+        "mean": 565.5312,
+        "median": 550.5,
+        "min": 504,
+        "n": 96
+      },
+      "cut": 94,
+      "n": 96,
+      "sent": {
+        "max": 95,
+        "mean": 94.9583,
+        "median": 95.0,
+        "min": 91,
+        "n": 96
+      },
+      "words": {
+        "max": 226,
+        "mean": 161.2917,
+        "median": 167.0,
+        "min": 91,
+        "n": 96
+      },
+      "writer": "sonnet"
+    },
+    {
+      "arm": "observer",
+      "chars": {
+        "max": 650,
+        "mean": 555.7083,
+        "median": 555.0,
+        "min": 486,
+        "n": 96
+      },
+      "cut": 0,
+      "n": 96,
+      "sent": {
+        "max": 94,
+        "mean": 83.2604,
+        "median": 83.0,
+        "min": 73,
+        "n": 96
+      },
+      "words": {
+        "max": 94,
+        "mean": 83.2604,
+        "median": 83.0,
+        "min": 73,
+        "n": 96
+      },
+      "writer": "mini"
+    },
+    {
+      "arm": "observer",
+      "chars": {
+        "max": 696,
+        "mean": 596.2604,
+        "median": 600.0,
+        "min": 512,
+        "n": 96
+      },
+      "cut": 83,
+      "n": 96,
+      "sent": {
+        "max": 95,
+        "mean": 94.7292,
+        "median": 95.0,
+        "min": 90,
+        "n": 96
+      },
+      "words": {
+        "max": 179,
+        "mean": 121.6875,
+        "median": 120.0,
+        "min": 90,
+        "n": 96
+      },
+      "writer": "sonnet"
+    },
+    {
+      "arm": "ordinary",
+      "chars": {
+        "max": 676,
+        "mean": 583.4792,
+        "median": 581.5,
+        "min": 509,
+        "n": 96
+      },
+      "cut": 1,
+      "n": 96,
+      "sent": {
+        "max": 95,
+        "mean": 84.875,
+        "median": 85.0,
+        "min": 77,
+        "n": 96
+      },
+      "words": {
+        "max": 96,
+        "mean": 84.8854,
+        "median": 85.0,
+        "min": 77,
+        "n": 96
+      },
+      "writer": "mini"
+    },
+    {
+      "arm": "ordinary",
+      "chars": {
+        "max": 727,
+        "mean": 602.4271,
+        "median": 606.5,
+        "min": 522,
+        "n": 96
+      },
+      "cut": 79,
+      "n": 96,
+      "sent": {
+        "max": 95,
+        "mean": 94.5833,
+        "median": 95.0,
+        "min": 89,
+        "n": 96
+      },
+      "words": {
+        "max": 155,
+        "mean": 111.6667,
+        "median": 111.5,
+        "min": 89,
+        "n": 96
+      },
+      "writer": "sonnet"
+    },
+    {
+      "arm": "starter",
+      "chars": {
+        "max": 636,
+        "mean": 555.5729,
+        "median": 557.5,
+        "min": 472,
+        "n": 96
+      },
+      "cut": 0,
+      "n": 96,
+      "sent": {
+        "max": 92,
+        "mean": 82.3229,
+        "median": 82.0,
+        "min": 73,
+        "n": 96
+      },
+      "words": {
+        "max": 92,
+        "mean": 82.3229,
+        "median": 82.0,
+        "min": 73,
+        "n": 96
+      },
+      "writer": "mini"
+    },
+    {
+      "arm": "starter",
+      "chars": {
+        "max": 707,
+        "mean": 602.5833,
+        "median": 600.5,
+        "min": 517,
+        "n": 96
+      },
+      "cut": 87,
+      "n": 96,
+      "sent": {
+        "max": 95,
+        "mean": 94.7708,
+        "median": 95.0,
+        "min": 88,
+        "n": 96
+      },
+      "words": {
+        "max": 164,
+        "mean": 124.8229,
+        "median": 126.0,
+        "min": 88,
+        "n": 96
+      },
+      "writer": "sonnet"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "source": {
+    "change.py": "c0cbca25d8e567fbca10b6f0b34b730f99d21cce635cb7dfc1ecfd422c4fc403",
+    "protocol/change-reservation.json": "2201e0fb1d26cef62427c89f24efe82f4b266a30e3292f1e76320c679bf97a88",
+    "protocol/change.md": "9bce258915aa1c323e88a566a0534aa254702f9323c5af6afb2059420eed6cd7",
+    "teach.py": "ae80ba87e0e2eed1722ead417fdaf1cceb9e55c8ff86debb9d0e9e65d68e9abc",
+    "tutor_sensitivity.py": "05511ae8fea9f163ba1ca480f4301975c4c701f9d8eda524b793fddb613441fe"
+  },
+  "timing": "After the initial tutoring test and before any new arithmetic generation",
+  "when": "2026-12-19T11:19:14.183+00:00"
+}

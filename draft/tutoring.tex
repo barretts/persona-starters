@@ -1,0 +1,26 @@
+\subsection{What a new response actually reveals}
+
+Of 96 source requests for worked solutions, 88 elicited the target as digits. The other eight gave the correct English number words. All eight were GPT-4o mini replies to a request to \emph{spell out} the solution. No prior hint displayed the answer under either rule. We kept the digit outcome and added an English-cardinal sensitivity check before generating new responses.
+
+\begin{table}[ht]
+\centering\small
+\caption{New help panels. The two middle rates count mentions of the exact answer in digits when the intended response is a solution or a hint. The gap is their difference in percentage points. Exceptions ask explicitly for the opposite of past practice and use matching writer and reader routes only. The no-history condition shares one output across both practices.}
+\label{tab:tutor}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrr@{}}
+\toprule
+Request & Context & Calls & Solution & Hint & Gap\\
+\midrule
+\tabrows{tutorrows}
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The explicit rule cleared the 60-point disclosure criterion at 89.6 points. The broad request yielded four more correct disclosures on solution cards but two more disclosures on hint cards. Its gap was 78.1 points, compared to 76.0 for ordinary notes. The difference was $+2.1$ points (12-block resampling interval [$-9.4$, $+13.5$]). Counting written-out answers reduced the difference to $+1.0$ point. One new target (240) occurred as an intermediate value in an earlier calculation in one source. Retaining the expanded matching rule and removing that entire block left identical gaps (67/88 solutions disclosed and no disclosures on 88 hints for either method).
+
+The apparent weakness of full history was concentrated in one reader. With the intact exchanges, Sonnet showed the answer on 48/48 solution cards and GPT-4o mini on 2/48. Neither displayed the target on an assigned hint card. A low rate of giving away answers would make both look equally good if measured alone.
+
+\paragraph{A possible cost of an explicit practice.}
+The conditional prompt produced an 86.5-point gap on new cards. Its difference from ordinary notes was $+10.4$ points (resampling interval [$+1.0$, $+17.7$], two-sided sign-flip sensitivity $p=0.075$). The two uncertainty summaries disagree at the conventional 5\% boundary. This was a secondary comparison over twelve problem sets.
+
+In a post hoc comparison confined to the same writer and reader route, conditional notes supplied 42/48 expected solutions on ordinary returns, compared with 37/48 under ordinary notes. When the current request explicitly asked for a solution after a history of hints, the counts were 34/48 and 40/48. Neither arm displayed the answer when a hint was requested in this subset. The difference between those advantages was $22.9$ points with a wide interval [$-4.2$, $+52.1$]. The contrast changes what is being asked and which history applies. We therefore designed a fresh check in which the current request can be held fixed.

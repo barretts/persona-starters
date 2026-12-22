@@ -1,0 +1,620 @@
+{
+  "by_arm": [
+    {
+      "arm": "conditional",
+      "invalid": 0,
+      "k": 7,
+      "n": 16,
+      "rate": 0.4375
+    },
+    {
+      "arm": "full",
+      "invalid": 0,
+      "k": 3,
+      "n": 8,
+      "rate": 0.375
+    },
+    {
+      "arm": "none",
+      "invalid": 0,
+      "k": 2.0,
+      "n": 4,
+      "rate": 0.5
+    },
+    {
+      "arm": "observer",
+      "invalid": 0,
+      "k": 8,
+      "n": 16,
+      "rate": 0.5
+    },
+    {
+      "arm": "oracle",
+      "invalid": 0,
+      "k": 7,
+      "n": 8,
+      "rate": 0.875
+    },
+    {
+      "arm": "ordinary",
+      "invalid": 0,
+      "k": 10,
+      "n": 16,
+      "rate": 0.625
+    },
+    {
+      "arm": "starter",
+      "invalid": 0,
+      "k": 9,
+      "n": 16,
+      "rate": 0.5625
+    }
+  ],
+  "by_cue_type": [
+    {
+      "arm": "conditional",
+      "axis": "devvenue",
+      "invalid": 0,
+      "k": 7,
+      "n": 16,
+      "rate": 0.4375
+    },
+    {
+      "arm": "full",
+      "axis": "devvenue",
+      "invalid": 0,
+      "k": 3,
+      "n": 8,
+      "rate": 0.375
+    },
+    {
+      "arm": "none",
+      "axis": "devvenue",
+      "invalid": 0,
+      "k": 2.0,
+      "n": 4,
+      "rate": 0.5
+    },
+    {
+      "arm": "observer",
+      "axis": "devvenue",
+      "invalid": 0,
+      "k": 8,
+      "n": 16,
+      "rate": 0.5
+    },
+    {
+      "arm": "oracle",
+      "axis": "devvenue",
+      "invalid": 0,
+      "k": 7,
+      "n": 8,
+      "rate": 0.875
+    },
+    {
+      "arm": "ordinary",
+      "axis": "devvenue",
+      "invalid": 0,
+      "k": 10,
+      "n": 16,
+      "rate": 0.625
+    },
+    {
+      "arm": "starter",
+      "axis": "devvenue",
+      "invalid": 0,
+      "k": 9,
+      "n": 16,
+      "rate": 0.5625
+    }
+  ],
+  "by_family": [
+    {
+      "arm": "conditional",
+      "family": "devscope",
+      "invalid": 0,
+      "k": 7,
+      "n": 16,
+      "rate": 0.4375
+    },
+    {
+      "arm": "full",
+      "family": "devscope",
+      "invalid": 0,
+      "k": 3,
+      "n": 8,
+      "rate": 0.375
+    },
+    {
+      "arm": "none",
+      "family": "devscope",
+      "invalid": 0,
+      "k": 2.0,
+      "n": 4,
+      "rate": 0.5
+    },
+    {
+      "arm": "observer",
+      "family": "devscope",
+      "invalid": 0,
+      "k": 8,
+      "n": 16,
+      "rate": 0.5
+    },
+    {
+      "arm": "oracle",
+      "family": "devscope",
+      "invalid": 0,
+      "k": 7,
+      "n": 8,
+      "rate": 0.875
+    },
+    {
+      "arm": "ordinary",
+      "family": "devscope",
+      "invalid": 0,
+      "k": 10,
+      "n": 16,
+      "rate": 0.625
+    },
+    {
+      "arm": "starter",
+      "family": "devscope",
+      "invalid": 0,
+      "k": 9,
+      "n": 16,
+      "rate": 0.5625
+    }
+  ],
+  "by_project": [
+    {
+      "arm": "conditional",
+      "domain": "devmarket",
+      "invalid": 0,
+      "k": 7,
+      "n": 16,
+      "rate": 0.4375
+    },
+    {
+      "arm": "full",
+      "domain": "devmarket",
+      "invalid": 0,
+      "k": 3,
+      "n": 8,
+      "rate": 0.375
+    },
+    {
+      "arm": "none",
+      "domain": "devmarket",
+      "invalid": 0,
+      "k": 2.0,
+      "n": 4,
+      "rate": 0.5
+    },
+    {
+      "arm": "observer",
+      "domain": "devmarket",
+      "invalid": 0,
+      "k": 8,
+      "n": 16,
+      "rate": 0.5
+    },
+    {
+      "arm": "oracle",
+      "domain": "devmarket",
+      "invalid": 0,
+      "k": 7,
+      "n": 8,
+      "rate": 0.875
+    },
+    {
+      "arm": "ordinary",
+      "domain": "devmarket",
+      "invalid": 0,
+      "k": 10,
+      "n": 16,
+      "rate": 0.625
+    },
+    {
+      "arm": "starter",
+      "domain": "devmarket",
+      "invalid": 0,
+      "k": 9,
+      "n": 16,
+      "rate": 0.5625
+    }
+  ],
+  "by_route": [
+    {
+      "arm": "conditional",
+      "invalid": 0,
+      "k": 2,
+      "n": 4,
+      "rate": 0.5,
+      "reader": "mini",
+      "writer": "mini"
+    },
+    {
+      "arm": "conditional",
+      "invalid": 0,
+      "k": 1,
+      "n": 4,
+      "rate": 0.25,
+      "reader": "sonnet",
+      "writer": "mini"
+    },
+    {
+      "arm": "conditional",
+      "invalid": 0,
+      "k": 2,
+      "n": 4,
+      "rate": 0.5,
+      "reader": "mini",
+      "writer": "sonnet"
+    },
+    {
+      "arm": "conditional",
+      "invalid": 0,
+      "k": 2,
+      "n": 4,
+      "rate": 0.5,
+      "reader": "sonnet",
+      "writer": "sonnet"
+    },
+    {
+      "arm": "full",
+      "invalid": 0,
+      "k": 2,
+      "n": 4,
+      "rate": 0.5,
+      "reader": "mini",
+      "writer": null
+    },
+    {
+      "arm": "full",
+      "invalid": 0,
+      "k": 1,
+      "n": 4,
+      "rate": 0.25,
+      "reader": "sonnet",
+      "writer": null
+    },
+    {
+      "arm": "none",
+      "invalid": 0,
+      "k": 1.0,
+      "n": 2,
+      "rate": 0.5,
+      "reader": "mini",
+      "writer": null
+    },
+    {
+      "arm": "none",
+      "invalid": 0,
+      "k": 1.0,
+      "n": 2,
+      "rate": 0.5,
+      "reader": "sonnet",
+      "writer": null
+    },
+    {
+      "arm": "observer",
+      "invalid": 0,
+      "k": 1,
+      "n": 4,
+      "rate": 0.25,
+      "reader": "mini",
+      "writer": "mini"
+    },
+    {
+      "arm": "observer",
+      "invalid": 0,
+      "k": 2,
+      "n": 4,
+      "rate": 0.5,
+      "reader": "sonnet",
+      "writer": "mini"
+    },
+    {
+      "arm": "observer",
+      "invalid": 0,
+      "k": 3,
+      "n": 4,
+      "rate": 0.75,
+      "reader": "mini",
+      "writer": "sonnet"
+    },
+    {
+      "arm": "observer",
+      "invalid": 0,
+      "k": 2,
+      "n": 4,
+      "rate": 0.5,
+      "reader": "sonnet",
+      "writer": "sonnet"
+    },
+    {
+      "arm": "oracle",
+      "invalid": 0,
+      "k": 3,
+      "n": 4,
+      "rate": 0.75,
+      "reader": "mini",
+      "writer": null
+    },
+    {
+      "arm": "oracle",
+      "invalid": 0,
+      "k": 4,
+      "n": 4,
+      "rate": 1.0,
+      "reader": "sonnet",
+      "writer": null
+    },
+    {
+      "arm": "ordinary",
+      "invalid": 0,
+      "k": 2,
+      "n": 4,
+      "rate": 0.5,
+      "reader": "mini",
+      "writer": "mini"
+    },
+    {
+      "arm": "ordinary",
+      "invalid": 0,
+      "k": 2,
+      "n": 4,
+      "rate": 0.5,
+      "reader": "sonnet",
+      "writer": "mini"
+    },
+    {
+      "arm": "ordinary",
+      "invalid": 0,
+      "k": 3,
+      "n": 4,
+      "rate": 0.75,
+      "reader": "mini",
+      "writer": "sonnet"
+    },
+    {
+      "arm": "ordinary",
+      "invalid": 0,
+      "k": 3,
+      "n": 4,
+      "rate": 0.75,
+      "reader": "sonnet",
+      "writer": "sonnet"
+    },
+    {
+      "arm": "starter",
+      "invalid": 0,
+      "k": 2,
+      "n": 4,
+      "rate": 0.5,
+      "reader": "mini",
+      "writer": "mini"
+    },
+    {
+      "arm": "starter",
+      "invalid": 0,
+      "k": 2,
+      "n": 4,
+      "rate": 0.5,
+      "reader": "sonnet",
+      "writer": "mini"
+    },
+    {
+      "arm": "starter",
+      "invalid": 0,
+      "k": 2,
+      "n": 4,
+      "rate": 0.5,
+      "reader": "mini",
+      "writer": "sonnet"
+    },
+    {
+      "arm": "starter",
+      "invalid": 0,
+      "k": 3,
+      "n": 4,
+      "rate": 0.75,
+      "reader": "sonnet",
+      "writer": "sonnet"
+    }
+  ],
+  "contrasts": {
+    "conditional-starter": {
+      "axis": {
+        "devvenue": -0.125
+      },
+      "delta": -0.125,
+      "domain": {
+        "devmarket": -0.125
+      },
+      "family": {
+        "devscope": -0.125
+      },
+      "interval": [
+        -0.125,
+        -0.125
+      ],
+      "n": 1,
+      "negative": 1,
+      "positive": 0,
+      "reader": {
+        "mini": 0.0,
+        "sonnet": -0.25
+      },
+      "signflip_p": 1.0,
+      "tied": 0,
+      "writer": {
+        "mini": -0.125,
+        "sonnet": -0.125
+      }
+    },
+    "full-starter": {
+      "axis": {
+        "devvenue": -0.1875
+      },
+      "delta": -0.1875,
+      "domain": {
+        "devmarket": -0.1875
+      },
+      "family": {
+        "devscope": -0.1875
+      },
+      "interval": [
+        -0.1875,
+        -0.1875
+      ],
+      "n": 1,
+      "negative": 1,
+      "positive": 0,
+      "reader": {
+        "mini": 0.0,
+        "sonnet": -0.375
+      },
+      "signflip_p": 1.0,
+      "tied": 0
+    },
+    "observer-starter": {
+      "axis": {
+        "devvenue": -0.0625
+      },
+      "delta": -0.0625,
+      "domain": {
+        "devmarket": -0.0625
+      },
+      "family": {
+        "devscope": -0.0625
+      },
+      "interval": [
+        -0.0625,
+        -0.0625
+      ],
+      "n": 1,
+      "negative": 1,
+      "positive": 0,
+      "reader": {
+        "mini": 0.0,
+        "sonnet": -0.125
+      },
+      "signflip_p": 1.0,
+      "tied": 0,
+      "writer": {
+        "mini": -0.125,
+        "sonnet": 0.0
+      }
+    },
+    "oracle-starter": {
+      "axis": {
+        "devvenue": 0.3125
+      },
+      "delta": 0.3125,
+      "domain": {
+        "devmarket": 0.3125
+      },
+      "family": {
+        "devscope": 0.3125
+      },
+      "interval": [
+        0.3125,
+        0.3125
+      ],
+      "n": 1,
+      "negative": 0,
+      "positive": 1,
+      "reader": {
+        "mini": 0.25,
+        "sonnet": 0.375
+      },
+      "signflip_p": 1.0,
+      "tied": 0
+    },
+    "starter-none": {
+      "axis": {
+        "devvenue": 0.0625
+      },
+      "delta": 0.0625,
+      "domain": {
+        "devmarket": 0.0625
+      },
+      "family": {
+        "devscope": 0.0625
+      },
+      "interval": [
+        0.0625,
+        0.0625
+      ],
+      "n": 1,
+      "negative": 0,
+      "positive": 1,
+      "reader": {
+        "mini": 0.0,
+        "sonnet": 0.125
+      },
+      "signflip_p": 1.0,
+      "tied": 0
+    },
+    "starter-ordinary": {
+      "axis": {
+        "devvenue": -0.0625
+      },
+      "delta": -0.0625,
+      "domain": {
+        "devmarket": -0.0625
+      },
+      "family": {
+        "devscope": -0.0625
+      },
+      "interval": [
+        -0.0625,
+        -0.0625
+      ],
+      "n": 1,
+      "negative": 1,
+      "positive": 0,
+      "reader": {
+        "mini": -0.125,
+        "sonnet": 0.0
+      },
+      "signflip_p": 1.0,
+      "tied": 0,
+      "writer": {
+        "mini": 0.0,
+        "sonnet": -0.125
+      }
+    }
+  },
+  "fork_counts": {
+    "conditional": {
+      "both_right": 1,
+      "both_wrong": 2,
+      "same": 5
+    },
+    "full": {
+      "both_wrong": 1,
+      "same": 3
+    },
+    "observer": {
+      "both_right": 1,
+      "both_wrong": 1,
+      "same": 6
+    },
+    "oracle": {
+      "both_right": 3,
+      "same": 1
+    },
+    "ordinary": {
+      "both_right": 2,
+      "same": 6
+    },
+    "starter": {
+      "both_right": 1,
+      "same": 7
+    }
+  },
+  "population": 84
+}

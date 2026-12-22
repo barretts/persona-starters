@@ -1,0 +1,45 @@
+{
+  "plan": {
+    "code": {
+      "PLAN.md": "2f60a006b04c953ac9a2f8f82aba24a31ac0b052a8f3d30181b89d1404a9cb45",
+      "decision.json": "79ac2f4e4b18d4166a21098f386ae9438f1344a2a74e9a0a21b1d16d5c90985b",
+      "run_fork.py": "e0a116d1b3e04d83e235cd6a72ee967c8ccd506a8ebd5d821fcbb609a6d564ad"
+    },
+    "direct": "cc5eebeb88e243fd266eb05b3df45f3d591e7e5bd72afb211a2c885675aae480",
+    "native": "8bec4bfee09e91912c7d533dc77f62a09dc109105b3e4cd5687065913ec50af8",
+    "native_report": "6c3a11fe5d38a24f717facf3f9c0bde83c97544c78e164479e48f94048fc3a05",
+    "panels": {
+      "main": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "pilot": [
+        0
+      ]
+    },
+    "reviewed": "9a00611d814fe219f29db3776928bd7e3156f2dfe10537fc4f224ef5e2a6b259"
+  },
+  "utc": "2026-12-20T02:08:04.099098+00:00"
+}

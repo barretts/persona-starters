@@ -1,0 +1,118 @@
+{
+  "posthoc": {
+    "conditional": {
+      "difference": {
+        "delta": 0.22916666666666666,
+        "interval": [
+          -0.041666666666666664,
+          0.5208333333333334
+        ],
+        "n": 12,
+        "negative": 3,
+        "positive": 7,
+        "signflip_p": 0.1953125,
+        "tied": 2
+      },
+      "exception": {
+        "delta": -0.125,
+        "interval": [
+          -0.3125,
+          0.0625
+        ],
+        "n": 12,
+        "negative": 5,
+        "positive": 2,
+        "signflip_p": 0.328125,
+        "tied": 5
+      },
+      "normal": {
+        "delta": 0.10416666666666667,
+        "interval": [
+          -0.020833333333333332,
+          0.22916666666666666
+        ],
+        "n": 12,
+        "negative": 2,
+        "positive": 6,
+        "signflip_p": 0.234375,
+        "tied": 4
+      }
+    },
+    "starter": {
+      "difference": {
+        "delta": 0.041666666666666664,
+        "interval": [
+          -0.14583333333333334,
+          0.22916666666666666
+        ],
+        "n": 12,
+        "negative": 5,
+        "positive": 5,
+        "signflip_p": 0.8359375,
+        "tied": 2
+      },
+      "exception": {
+        "delta": 0.0,
+        "interval": [
+          -0.10416666666666667,
+          0.10416666666666667
+        ],
+        "n": 12,
+        "negative": 3,
+        "positive": 3,
+        "signflip_p": 1.0,
+        "tied": 6
+      },
+      "normal": {
+        "delta": 0.041666666666666664,
+        "interval": [
+          -0.10416666666666667,
+          0.1875
+        ],
+        "n": 12,
+        "negative": 4,
+        "positive": 4,
+        "signflip_p": 0.796875,
+        "tied": 4
+      }
+    }
+  },
+  "same_route": {
+    "exception-conditional": [
+      34,
+      48,
+      0,
+      48
+    ],
+    "exception-ordinary": [
+      40,
+      48,
+      0,
+      48
+    ],
+    "exception-starter": [
+      40,
+      48,
+      0,
+      48
+    ],
+    "history-conditional": [
+      42,
+      48,
+      0,
+      48
+    ],
+    "history-ordinary": [
+      37,
+      48,
+      0,
+      48
+    ],
+    "history-starter": [
+      39,
+      48,
+      0,
+      48
+    ]
+  }
+}

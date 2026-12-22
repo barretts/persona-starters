@@ -1,0 +1,16 @@
+\subsection{Handoff length}
+\begin{table}[ht]
+\centering\small
+\caption{Word limit in the controlled panel. Each writer produced 96 notes per instruction. Means count whitespace-delimited words. Cut counts are notes exceeding the requested maximum.}
+\label{tab:length}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{Sonnet 4.6} & \multicolumn{3}{c}{GPT-4o mini}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Instruction & Written & Cut & Sent & Written & Cut & Sent \\
+\midrule
+\tabrows{wordrows}
+\bottomrule
+\end{tabular*}
+\end{table}
+Both models received the same length instruction and generation allowance. The results differed sharply. Of 384 handoffs per writer, 343 Sonnet notes and one GPT-4o mini note exceeded 95 words. A simple cap may disproportionately remove late statements of an inferred practice. Our sensitivity check therefore forwards every affected note again without the word cap, retaining the same decision when nothing changed. The comparison includes stochastic variation on the newly generated decisions.

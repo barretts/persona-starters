@@ -1,0 +1,5 @@
+cell,eligible,changed,reused,gained,lost,pp_over_all,pp_when_changed,old_before,old_cut
+post/persona/cut,32,8,24,0,0,0.0,0.0,0,3
+post/project/cut,32,16,16,0,0,0.0,0.0,4,15
+pre/persona/cut,32,0,32,0,0,0.0,,0,0
+pre/project/cut,32,0,32,0,0,0.0,,0,0

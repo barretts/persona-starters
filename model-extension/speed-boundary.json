@@ -1,0 +1,13 @@
+{
+  "accepted": 707,
+  "attempts": 712,
+  "failed": {
+    "http-429": 3,
+    "http-503": 1,
+    "local-role-check": 1
+  },
+  "ledger_prefix": "a42470d98c96625106d9727e3101288bcf535355796ff1887f919fbb553b5213",
+  "offset": 5653776,
+  "scheduler": "0221a3d1bd5664c55fce0b2ab4f45fe906e1ece359e5cdfb91152f423eb56847",
+  "utc": "2026-12-20T15:29:33.785333+00:00"
+}

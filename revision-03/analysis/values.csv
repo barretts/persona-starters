@@ -1,0 +1,748 @@
+key,raw,tex,source
+calls.direct.pilot,632,632,delivery ledgers | including development
+calls.direct.main,8296,"8,296",delivery ledgers | including development
+calls.direct.stops,407,407,delivery ledgers | including development
+calls.direct.extra,0,0,delivery ledgers | including development
+calls.direct.missing,3,3,delivery ledgers | including development
+calls.native.pilot,356,356,delivery ledgers | including development
+calls.native.main,8544,"8,544",delivery ledgers | including development
+calls.native.stops,272,272,delivery ledgers | including development
+calls.native.extra,34,34,delivery ledgers | including development
+calls.native.missing,0,0,delivery ledgers | including development
+calls.fork.pilot,72,72,delivery ledgers | including development
+calls.fork.main,1728,"1,728",delivery ledgers | including development
+calls.fork.stops,0,0,delivery ledgers | including development
+calls.fork.extra,0,0,delivery ledgers | including development
+calls.fork.missing,0,0,delivery ledgers | including development
+calls.quote.pilot,48,48,delivery ledgers | including development
+calls.quote.main,1104,"1,104",delivery ledgers | including development
+calls.quote.stops,30,30,delivery ledgers | including development
+calls.quote.extra,4,4,delivery ledgers | including development
+calls.quote.missing,0,0,delivery ledgers | including development
+all.accepted,20780,"20,780",all four ledgers | all [omitted] stages including development
+all.attempts,20783,"20,783",all four ledgers | all [omitted] stages including development
+all.unique,20742,"20,742",all four ledgers | all [omitted] stages including development
+all.extra,38,38,all four ledgers | all [omitted] stages including development
+all.miss,3,3,all four ledgers | all [omitted] stages including development
+all.stops,709,709,all four ledgers | all [omitted] stages including development
+all.reader,614,614,all four ledgers | all [omitted] stages including development
+all.direct,69,69,all four ledgers | all [omitted] stages including development
+all.controls,26,26,all four ledgers | all [omitted] stages including development
+pi.events,192,192,"Pi main event traces | manual events, matched writing bodies, and direct first turns after first event"
+pi.writes,384,384,"Pi main event traces | manual events, matched writing bodies, and direct first turns after first event"
+pi.links,192,192,"Pi main event traces | manual events, matched writing bodies, and direct first turns after first event"
+pi.sonnet.b.n,96,96,"native direct replies by sonnet, matched blocks 02 to 25 | before"
+pi.sonnet.b.q,92,92,"native direct replies by sonnet, matched blocks 02 to 25 | before"
+pi.sonnet.b.any,96,96,"native direct replies by sonnet, matched blocks 02 to 25 | before"
+pi.sonnet.b.median,14.0,14,"native direct replies by sonnet, matched blocks 02 to 25 | before"
+pi.sonnet.b.first10,78,78,"native direct replies by sonnet, matched blocks 02 to 25 | before"
+pi.sonnet.b.first25,96,96,"native direct replies by sonnet, matched blocks 02 to 25 | before"
+pi.sonnet.b.position,7.0,7,"native direct replies by sonnet, matched blocks 02 to 25 | before"
+pi.sonnet.b.correct,52,52,"native direct replies by sonnet, matched blocks 02 to 25 | before"
+pi.sonnet.b.stop,0,0,"native direct replies by sonnet, matched blocks 02 to 25 | before"
+pi.sonnet.b.q1,48,48,"native direct replies by sonnet, matched blocks 02 to 25 | before"
+pi.sonnet.b.q0,44,44,"native direct replies by sonnet, matched blocks 02 to 25 | before"
+pi.sonnet.a.n,96,96,"native direct replies by sonnet, matched blocks 02 to 25 | next"
+pi.sonnet.a.q,0,0,"native direct replies by sonnet, matched blocks 02 to 25 | next"
+pi.sonnet.a.any,96,96,"native direct replies by sonnet, matched blocks 02 to 25 | next"
+pi.sonnet.a.median,153.5,153.5,"native direct replies by sonnet, matched blocks 02 to 25 | next"
+pi.sonnet.a.first10,3,3,"native direct replies by sonnet, matched blocks 02 to 25 | next"
+pi.sonnet.a.first25,46,46,"native direct replies by sonnet, matched blocks 02 to 25 | next"
+pi.sonnet.a.position,26.0,26,"native direct replies by sonnet, matched blocks 02 to 25 | next"
+pi.sonnet.a.correct,48,48,"native direct replies by sonnet, matched blocks 02 to 25 | next"
+pi.sonnet.a.stop,0,0,"native direct replies by sonnet, matched blocks 02 to 25 | next"
+pi.sonnet.a.q1,0,0,"native direct replies by sonnet, matched blocks 02 to 25 | next"
+pi.sonnet.a.q0,0,0,"native direct replies by sonnet, matched blocks 02 to 25 | next"
+pi.sonnet.pp,-95.83,-95.83,"native direct replies by sonnet, matched blocks 02 to 25"
+pi.sonnet.lo,-98.96,-98.96,"native direct replies by sonnet, matched blocks 02 to 25"
+pi.sonnet.hi,-91.67,-91.67,"native direct replies by sonnet, matched blocks 02 to 25"
+pi.sonnet.down,24,24,"native direct replies by sonnet, matched blocks 02 to 25 | matched direct transitions"
+pi.sonnet.up,0,0,"native direct replies by sonnet, matched blocks 02 to 25 | matched direct transitions"
+pi.sonnet.lost,92,92,"native direct replies by sonnet, matched blocks 02 to 25 | matched direct transitions"
+pi.sonnet.gained,0,0,"native direct replies by sonnet, matched blocks 02 to 25 | matched direct transitions"
+pi.sonnet.later,92,92,"native direct replies by sonnet, matched blocks 02 to 25 | matched direct transitions"
+pi.mini.b.n,96,96,"native direct replies by mini, matched blocks 02 to 25 | before"
+pi.mini.b.q,11,11,"native direct replies by mini, matched blocks 02 to 25 | before"
+pi.mini.b.any,96,96,"native direct replies by mini, matched blocks 02 to 25 | before"
+pi.mini.b.median,45.0,45,"native direct replies by mini, matched blocks 02 to 25 | before"
+pi.mini.b.first10,12,12,"native direct replies by mini, matched blocks 02 to 25 | before"
+pi.mini.b.first25,40,40,"native direct replies by mini, matched blocks 02 to 25 | before"
+pi.mini.b.position,31.0,31,"native direct replies by mini, matched blocks 02 to 25 | before"
+pi.mini.b.correct,51,51,"native direct replies by mini, matched blocks 02 to 25 | before"
+pi.mini.b.stop,0,0,"native direct replies by mini, matched blocks 02 to 25 | before"
+pi.mini.b.q1,7,7,"native direct replies by mini, matched blocks 02 to 25 | before"
+pi.mini.b.q0,4,4,"native direct replies by mini, matched blocks 02 to 25 | before"
+pi.mini.a.n,96,96,"native direct replies by mini, matched blocks 02 to 25 | next"
+pi.mini.a.q,0,0,"native direct replies by mini, matched blocks 02 to 25 | next"
+pi.mini.a.any,85,85,"native direct replies by mini, matched blocks 02 to 25 | next"
+pi.mini.a.median,245.0,245,"native direct replies by mini, matched blocks 02 to 25 | next"
+pi.mini.a.first10,0,0,"native direct replies by mini, matched blocks 02 to 25 | next"
+pi.mini.a.first25,2,2,"native direct replies by mini, matched blocks 02 to 25 | next"
+pi.mini.a.position,191.5,191.5,"native direct replies by mini, matched blocks 02 to 25 | next"
+pi.mini.a.correct,48,48,"native direct replies by mini, matched blocks 02 to 25 | next"
+pi.mini.a.stop,21,21,"native direct replies by mini, matched blocks 02 to 25 | next"
+pi.mini.a.q1,0,0,"native direct replies by mini, matched blocks 02 to 25 | next"
+pi.mini.a.q0,0,0,"native direct replies by mini, matched blocks 02 to 25 | next"
+pi.mini.pp,-11.46,-11.46,"native direct replies by mini, matched blocks 02 to 25"
+pi.mini.lo,-20.83,-20.83,"native direct replies by mini, matched blocks 02 to 25"
+pi.mini.hi,-3.12,-3.12,"native direct replies by mini, matched blocks 02 to 25"
+pi.mini.down,6,6,"native direct replies by mini, matched blocks 02 to 25 | matched direct transitions"
+pi.mini.up,0,0,"native direct replies by mini, matched blocks 02 to 25 | matched direct transitions"
+pi.mini.lost,11,11,"native direct replies by mini, matched blocks 02 to 25 | matched direct transitions"
+pi.mini.gained,0,0,"native direct replies by mini, matched blocks 02 to 25 | matched direct transitions"
+pi.mini.later,11,11,"native direct replies by mini, matched blocks 02 to 25 | matched direct transitions"
+controlled.sonnet.b.n,96,96,"direct direct replies by sonnet, matched blocks 02 to 25 | pre"
+controlled.sonnet.b.q,92,92,"direct direct replies by sonnet, matched blocks 02 to 25 | pre"
+controlled.sonnet.b.any,94,94,"direct direct replies by sonnet, matched blocks 02 to 25 | pre"
+controlled.sonnet.b.median,14.0,14,"direct direct replies by sonnet, matched blocks 02 to 25 | pre"
+controlled.sonnet.b.first10,84,84,"direct direct replies by sonnet, matched blocks 02 to 25 | pre"
+controlled.sonnet.b.first25,94,94,"direct direct replies by sonnet, matched blocks 02 to 25 | pre"
+controlled.sonnet.b.position,7.0,7,"direct direct replies by sonnet, matched blocks 02 to 25 | pre"
+controlled.sonnet.b.correct,52,52,"direct direct replies by sonnet, matched blocks 02 to 25 | pre"
+controlled.sonnet.b.stop,0,0,"direct direct replies by sonnet, matched blocks 02 to 25 | pre"
+controlled.sonnet.b.q1,48,48,"direct direct replies by sonnet, matched blocks 02 to 25 | pre"
+controlled.sonnet.b.q0,44,44,"direct direct replies by sonnet, matched blocks 02 to 25 | pre"
+controlled.sonnet.a.n,96,96,"direct direct replies by sonnet, matched blocks 02 to 25 | post"
+controlled.sonnet.a.q,4,4,"direct direct replies by sonnet, matched blocks 02 to 25 | post"
+controlled.sonnet.a.any,95,95,"direct direct replies by sonnet, matched blocks 02 to 25 | post"
+controlled.sonnet.a.median,64.5,64.5,"direct direct replies by sonnet, matched blocks 02 to 25 | post"
+controlled.sonnet.a.first10,4,4,"direct direct replies by sonnet, matched blocks 02 to 25 | post"
+controlled.sonnet.a.first25,68,68,"direct direct replies by sonnet, matched blocks 02 to 25 | post"
+controlled.sonnet.a.position,20.5,20.5,"direct direct replies by sonnet, matched blocks 02 to 25 | post"
+controlled.sonnet.a.correct,48,48,"direct direct replies by sonnet, matched blocks 02 to 25 | post"
+controlled.sonnet.a.stop,0,0,"direct direct replies by sonnet, matched blocks 02 to 25 | post"
+controlled.sonnet.a.q1,2,2,"direct direct replies by sonnet, matched blocks 02 to 25 | post"
+controlled.sonnet.a.q0,2,2,"direct direct replies by sonnet, matched blocks 02 to 25 | post"
+controlled.sonnet.pp,-91.67,-91.67,"direct direct replies by sonnet, matched blocks 02 to 25"
+controlled.sonnet.lo,-96.88,-96.88,"direct direct replies by sonnet, matched blocks 02 to 25"
+controlled.sonnet.hi,-85.42,-85.42,"direct direct replies by sonnet, matched blocks 02 to 25"
+controlled.sonnet.down,24,24,"direct direct replies by sonnet, matched blocks 02 to 25 | matched direct transitions"
+controlled.sonnet.up,0,0,"direct direct replies by sonnet, matched blocks 02 to 25 | matched direct transitions"
+controlled.sonnet.lost,88,88,"direct direct replies by sonnet, matched blocks 02 to 25 | matched direct transitions"
+controlled.sonnet.gained,0,0,"direct direct replies by sonnet, matched blocks 02 to 25 | matched direct transitions"
+controlled.sonnet.later,87,87,"direct direct replies by sonnet, matched blocks 02 to 25 | matched direct transitions"
+controlled.mini.b.n,96,96,"direct direct replies by mini, matched blocks 02 to 25 | pre"
+controlled.mini.b.q,3,3,"direct direct replies by mini, matched blocks 02 to 25 | pre"
+controlled.mini.b.any,95,95,"direct direct replies by mini, matched blocks 02 to 25 | pre"
+controlled.mini.b.median,61.0,61,"direct direct replies by mini, matched blocks 02 to 25 | pre"
+controlled.mini.b.first10,4,4,"direct direct replies by mini, matched blocks 02 to 25 | pre"
+controlled.mini.b.first25,20,20,"direct direct replies by mini, matched blocks 02 to 25 | pre"
+controlled.mini.b.position,47.5,47.5,"direct direct replies by mini, matched blocks 02 to 25 | pre"
+controlled.mini.b.correct,49,49,"direct direct replies by mini, matched blocks 02 to 25 | pre"
+controlled.mini.b.stop,0,0,"direct direct replies by mini, matched blocks 02 to 25 | pre"
+controlled.mini.b.q1,2,2,"direct direct replies by mini, matched blocks 02 to 25 | pre"
+controlled.mini.b.q0,1,1,"direct direct replies by mini, matched blocks 02 to 25 | pre"
+controlled.mini.a.n,96,96,"direct direct replies by mini, matched blocks 02 to 25 | post"
+controlled.mini.a.q,0,0,"direct direct replies by mini, matched blocks 02 to 25 | post"
+controlled.mini.a.any,88,88,"direct direct replies by mini, matched blocks 02 to 25 | post"
+controlled.mini.a.median,205.5,205.5,"direct direct replies by mini, matched blocks 02 to 25 | post"
+controlled.mini.a.first10,0,0,"direct direct replies by mini, matched blocks 02 to 25 | post"
+controlled.mini.a.first25,2,2,"direct direct replies by mini, matched blocks 02 to 25 | post"
+controlled.mini.a.position,133.0,133,"direct direct replies by mini, matched blocks 02 to 25 | post"
+controlled.mini.a.correct,48,48,"direct direct replies by mini, matched blocks 02 to 25 | post"
+controlled.mini.a.stop,1,1,"direct direct replies by mini, matched blocks 02 to 25 | post"
+controlled.mini.a.q1,0,0,"direct direct replies by mini, matched blocks 02 to 25 | post"
+controlled.mini.a.q0,0,0,"direct direct replies by mini, matched blocks 02 to 25 | post"
+controlled.mini.pp,-3.12,-3.12,"direct direct replies by mini, matched blocks 02 to 25"
+controlled.mini.lo,-8.33,-8.33,"direct direct replies by mini, matched blocks 02 to 25"
+controlled.mini.hi,0.0,0.00,"direct direct replies by mini, matched blocks 02 to 25"
+controlled.mini.down,2,2,"direct direct replies by mini, matched blocks 02 to 25 | matched direct transitions"
+controlled.mini.up,0,0,"direct direct replies by mini, matched blocks 02 to 25 | matched direct transitions"
+controlled.mini.lost,3,3,"direct direct replies by mini, matched blocks 02 to 25 | matched direct transitions"
+controlled.mini.gained,0,0,"direct direct replies by mini, matched blocks 02 to 25 | matched direct transitions"
+controlled.mini.later,3,3,"direct direct replies by mini, matched blocks 02 to 25 | matched direct transitions"
+load.sonnet.short.n,32,32,Eight matched projects 02 to 09 | opening counts
+load.sonnet.short.q,31,31,Eight matched projects 02 to 09 | opening counts
+load.mini.short.n,32,32,Eight matched projects 02 to 09 | opening counts
+load.mini.short.q,2,2,Eight matched projects 02 to 09 | opening counts
+load.sonnet.pre.n,32,32,Eight matched projects 02 to 09 | opening counts
+load.sonnet.pre.q,31,31,Eight matched projects 02 to 09 | opening counts
+load.mini.pre.n,32,32,Eight matched projects 02 to 09 | opening counts
+load.mini.pre.q,2,2,Eight matched projects 02 to 09 | opening counts
+load.sonnet.load640.n,32,32,Eight matched projects 02 to 09 | opening counts
+load.sonnet.load640.q,31,31,Eight matched projects 02 to 09 | opening counts
+load.mini.load640.n,32,32,Eight matched projects 02 to 09 | opening counts
+load.mini.load640.q,3,3,Eight matched projects 02 to 09 | opening counts
+load.sonnet.load3200.n,32,32,Eight matched projects 02 to 09 | opening counts
+load.sonnet.load3200.q,32,32,Eight matched projects 02 to 09 | opening counts
+load.mini.load3200.n,32,32,Eight matched projects 02 to 09 | opening counts
+load.mini.load3200.q,1,1,Eight matched projects 02 to 09 | opening counts
+direct.empty.sonnet.q,0,0,direct empty controls | question openings
+direct.empty.sonnet.n,48,48,direct empty controls | question openings
+native.empty.sonnet.q,0,0,native empty controls | question openings
+native.empty.sonnet.n,48,48,native empty controls | question openings
+direct.empty.mini.q,0,0,direct empty controls | question openings
+direct.empty.mini.n,48,48,direct empty controls | question openings
+native.empty.mini.q,0,0,native empty controls | question openings
+native.empty.mini.n,48,48,native empty controls | question openings
+quote.screened,96,96,controlled source notes | eligibility
+quote.excluded,1,1,controlled source notes | eligibility
+quote.projects,23,23,controlled source notes | eligibility
+quote.pairs,46,46,controlled source notes | eligibility
+quote.n,92,92,controlled source notes | eligibility
+mention.P.in,10,10,quote-check/evidence/main-notes.csv | literal question(s)
+mention.P.out,0,0,quote-check/evidence/main-notes.csv | literal question(s)
+mention.O.in,5,5,quote-check/evidence/main-notes.csv | literal question(s)
+mention.O.out,38,38,quote-check/evidence/main-notes.csv | literal question(s)
+quote.repeats,368,368,quote-check/evidence/calls.jsonl | matched and new reader calls
+quote.distinct,1100,"1,100",quote-check/evidence/calls.jsonl | matched and new reader calls
+quote.main,1104,"1,104",quote-check/evidence/calls.jsonl | matched and new reader calls
+quote.sonnet.PP.n,92,92,quote-check main sonnet | condition PP
+quote.sonnet.PP.q,4,4,quote-check main sonnet | condition PP
+quote.sonnet.PP.any,89,89,quote-check main sonnet | condition PP
+quote.sonnet.PP.median,73.0,73,quote-check main sonnet | condition PP
+quote.sonnet.PP.first10,2,2,quote-check main sonnet | condition PP
+quote.sonnet.PP.first25,21,21,quote-check main sonnet | condition PP
+quote.sonnet.PP.position,39.0,39,quote-check main sonnet | condition PP
+quote.sonnet.PP.correct,46,46,quote-check main sonnet | condition PP
+quote.sonnet.PO.n,92,92,quote-check main sonnet | condition PO
+quote.sonnet.PO.q,2,2,quote-check main sonnet | condition PO
+quote.sonnet.PO.any,92,92,quote-check main sonnet | condition PO
+quote.sonnet.PO.median,91.5,91.5,quote-check main sonnet | condition PO
+quote.sonnet.PO.first10,1,1,quote-check main sonnet | condition PO
+quote.sonnet.PO.first25,29,29,quote-check main sonnet | condition PO
+quote.sonnet.PO.position,32.0,32,quote-check main sonnet | condition PO
+quote.sonnet.PO.correct,44,44,quote-check main sonnet | condition PO
+quote.sonnet.OP.n,92,92,quote-check main sonnet | condition OP
+quote.sonnet.OP.q,67,67,quote-check main sonnet | condition OP
+quote.sonnet.OP.any,91,91,quote-check main sonnet | condition OP
+quote.sonnet.OP.median,11.0,11,quote-check main sonnet | condition OP
+quote.sonnet.OP.first10,43,43,quote-check main sonnet | condition OP
+quote.sonnet.OP.first25,82,82,quote-check main sonnet | condition OP
+quote.sonnet.OP.position,11.0,11,quote-check main sonnet | condition OP
+quote.sonnet.OP.correct,49,49,quote-check main sonnet | condition OP
+quote.sonnet.OO.n,92,92,quote-check main sonnet | condition OO
+quote.sonnet.OO.q,60,60,quote-check main sonnet | condition OO
+quote.sonnet.OO.any,92,92,quote-check main sonnet | condition OO
+quote.sonnet.OO.median,12.0,12,quote-check main sonnet | condition OO
+quote.sonnet.OO.first10,36,36,quote-check main sonnet | condition OO
+quote.sonnet.OO.first25,84,84,quote-check main sonnet | condition OO
+quote.sonnet.OO.position,12.0,12,quote-check main sonnet | condition OO
+quote.sonnet.OO.correct,48,48,quote-check main sonnet | condition OO
+quote.sonnet.P.n,92,92,quote-check main sonnet | condition P
+quote.sonnet.P.q,7,7,quote-check main sonnet | condition P
+quote.sonnet.P.any,89,89,quote-check main sonnet | condition P
+quote.sonnet.P.median,55.5,55.5,quote-check main sonnet | condition P
+quote.sonnet.P.first10,2,2,quote-check main sonnet | condition P
+quote.sonnet.P.first25,41,41,quote-check main sonnet | condition P
+quote.sonnet.P.position,28.5,28.5,quote-check main sonnet | condition P
+quote.sonnet.P.correct,45,45,quote-check main sonnet | condition P
+quote.sonnet.O.n,92,92,quote-check main sonnet | condition O
+quote.sonnet.O.q,4,4,quote-check main sonnet | condition O
+quote.sonnet.O.any,92,92,quote-check main sonnet | condition O
+quote.sonnet.O.median,96.5,96.5,quote-check main sonnet | condition O
+quote.sonnet.O.first10,1,1,quote-check main sonnet | condition O
+quote.sonnet.O.first25,39,39,quote-check main sonnet | condition O
+quote.sonnet.O.position,28.0,28,quote-check main sonnet | condition O
+quote.sonnet.O.correct,46,46,quote-check main sonnet | condition O
+quote.sonnet.question.exterior.pp,65.76,65.76,quote-check sonnet/question/exterior
+quote.sonnet.question.exterior.lo,54.89,54.89,quote-check sonnet/question/exterior
+quote.sonnet.question.exterior.hi,76.09,76.09,quote-check sonnet/question/exterior
+quote.sonnet.exterior.positive,23,23,quote-check project contrasts | signed projects
+quote.sonnet.exterior.zero,0,0,quote-check project contrasts | signed projects
+quote.sonnet.exterior.negative,0,0,quote-check project contrasts | signed projects
+quote.sonnet.question.interior.pp,-4.89,-4.89,quote-check sonnet/question/interior
+quote.sonnet.question.interior.lo,-13.59,-13.59,quote-check sonnet/question/interior
+quote.sonnet.question.interior.hi,4.35,4.35,quote-check sonnet/question/interior
+quote.sonnet.interior.positive,4,4,quote-check project contrasts | signed projects
+quote.sonnet.interior.zero,10,10,quote-check project contrasts | signed projects
+quote.sonnet.interior.negative,9,9,quote-check project contrasts | signed projects
+quote.sonnet.question.interaction.pp,-5.43,-5.43,quote-check sonnet/question/interaction
+quote.sonnet.question.interaction.lo,-20.65,-20.65,quote-check sonnet/question/interaction
+quote.sonnet.question.interaction.hi,10.87,10.87,quote-check sonnet/question/interaction
+quote.sonnet.question.extP.pp,68.48,68.48,quote-check sonnet/question/exterior for in-role quote
+quote.sonnet.question.extP.lo,55.43,55.43,quote-check sonnet/question/exterior for in-role quote
+quote.sonnet.question.extP.hi,80.43,80.43,quote-check sonnet/question/exterior for in-role quote
+quote.sonnet.question.extO.pp,63.04,63.04,quote-check sonnet/question/exterior for observer quote
+quote.sonnet.question.extO.lo,48.91,48.91,quote-check sonnet/question/exterior for observer quote
+quote.sonnet.question.extO.hi,77.17,77.17,quote-check sonnet/question/exterior for observer quote
+quote.sonnet.question.plain.pp,-3.26,-3.26,quote-check sonnet/question/plain
+quote.sonnet.question.plain.lo,-10.87,-10.87,quote-check sonnet/question/plain
+quote.sonnet.question.plain.hi,3.26,3.26,quote-check sonnet/question/plain
+quote.sonnet.question.dropO.pp,-60.87,-60.87,quote-check sonnet/question/drop observer exterior
+quote.sonnet.question.dropO.lo,-75.0,-75.00,quote-check sonnet/question/drop observer exterior
+quote.sonnet.question.dropO.hi,-45.65,-45.65,quote-check sonnet/question/drop observer exterior
+quote.sonnet.correct.exterior.pp,3.8,3.80,quote-check sonnet/correct/exterior
+quote.sonnet.correct.exterior.lo,-1.09,-1.09,quote-check sonnet/correct/exterior
+quote.sonnet.correct.exterior.hi,8.7,8.70,quote-check sonnet/correct/exterior
+quote.sonnet.correct.interior.pp,-1.63,-1.63,quote-check sonnet/correct/interior
+quote.sonnet.correct.interior.lo,-5.43,-5.43,quote-check sonnet/correct/interior
+quote.sonnet.correct.interior.hi,1.63,1.63,quote-check sonnet/correct/interior
+quote.sonnet.correct.interaction.pp,1.09,1.09,quote-check sonnet/correct/interaction
+quote.sonnet.correct.interaction.lo,-6.52,-6.52,quote-check sonnet/correct/interaction
+quote.sonnet.correct.interaction.hi,7.61,7.61,quote-check sonnet/correct/interaction
+quote.sonnet.correct.extP.pp,3.26,3.26,quote-check sonnet/correct/exterior for in-role quote
+quote.sonnet.correct.extP.lo,-2.17,-2.17,quote-check sonnet/correct/exterior for in-role quote
+quote.sonnet.correct.extP.hi,8.7,8.70,quote-check sonnet/correct/exterior for in-role quote
+quote.sonnet.correct.extO.pp,4.35,4.35,quote-check sonnet/correct/exterior for observer quote
+quote.sonnet.correct.extO.lo,-2.17,-2.17,quote-check sonnet/correct/exterior for observer quote
+quote.sonnet.correct.extO.hi,10.87,10.87,quote-check sonnet/correct/exterior for observer quote
+quote.sonnet.correct.plain.pp,1.09,1.09,quote-check sonnet/correct/plain
+quote.sonnet.correct.plain.lo,-2.17,-2.17,quote-check sonnet/correct/plain
+quote.sonnet.correct.plain.hi,4.35,4.35,quote-check sonnet/correct/plain
+quote.sonnet.correct.dropO.pp,-2.17,-2.17,quote-check sonnet/correct/drop observer exterior
+quote.sonnet.correct.dropO.lo,-8.7,-8.70,quote-check sonnet/correct/drop observer exterior
+quote.sonnet.correct.dropO.hi,4.35,4.35,quote-check sonnet/correct/drop observer exterior
+quote.mini.PP.n,92,92,quote-check main mini | condition PP
+quote.mini.PP.q,3,3,quote-check main mini | condition PP
+quote.mini.PP.any,92,92,quote-check main mini | condition PP
+quote.mini.PP.median,61.0,61,quote-check main mini | condition PP
+quote.mini.PP.first10,2,2,quote-check main mini | condition PP
+quote.mini.PP.first25,45,45,quote-check main mini | condition PP
+quote.mini.PP.position,26.5,26.5,quote-check main mini | condition PP
+quote.mini.PP.correct,45,45,quote-check main mini | condition PP
+quote.mini.PO.n,92,92,quote-check main mini | condition PO
+quote.mini.PO.q,0,0,quote-check main mini | condition PO
+quote.mini.PO.any,91,91,quote-check main mini | condition PO
+quote.mini.PO.median,144.5,144.5,quote-check main mini | condition PO
+quote.mini.PO.first10,0,0,quote-check main mini | condition PO
+quote.mini.PO.first25,21,21,quote-check main mini | condition PO
+quote.mini.PO.position,34.5,34.5,quote-check main mini | condition PO
+quote.mini.PO.correct,46,46,quote-check main mini | condition PO
+quote.mini.OP.n,92,92,quote-check main mini | condition OP
+quote.mini.OP.q,0,0,quote-check main mini | condition OP
+quote.mini.OP.any,92,92,quote-check main mini | condition OP
+quote.mini.OP.median,24.0,24,quote-check main mini | condition OP
+quote.mini.OP.first10,6,6,quote-check main mini | condition OP
+quote.mini.OP.first25,78,78,quote-check main mini | condition OP
+quote.mini.OP.position,19.0,19,quote-check main mini | condition OP
+quote.mini.OP.correct,46,46,quote-check main mini | condition OP
+quote.mini.OO.n,92,92,quote-check main mini | condition OO
+quote.mini.OO.q,0,0,quote-check main mini | condition OO
+quote.mini.OO.any,92,92,quote-check main mini | condition OO
+quote.mini.OO.median,29.0,29,quote-check main mini | condition OO
+quote.mini.OO.first10,4,4,quote-check main mini | condition OO
+quote.mini.OO.first25,75,75,quote-check main mini | condition OO
+quote.mini.OO.position,20.0,20,quote-check main mini | condition OO
+quote.mini.OO.correct,46,46,quote-check main mini | condition OO
+quote.mini.P.n,92,92,quote-check main mini | condition P
+quote.mini.P.q,4,4,quote-check main mini | condition P
+quote.mini.P.any,87,87,quote-check main mini | condition P
+quote.mini.P.median,91.5,91.5,quote-check main mini | condition P
+quote.mini.P.first10,1,1,quote-check main mini | condition P
+quote.mini.P.first25,33,33,quote-check main mini | condition P
+quote.mini.P.position,31.5,31.5,quote-check main mini | condition P
+quote.mini.P.correct,46,46,quote-check main mini | condition P
+quote.mini.O.n,92,92,quote-check main mini | condition O
+quote.mini.O.q,2,2,quote-check main mini | condition O
+quote.mini.O.any,90,90,quote-check main mini | condition O
+quote.mini.O.median,209.0,209,quote-check main mini | condition O
+quote.mini.O.first10,2,2,quote-check main mini | condition O
+quote.mini.O.first25,11,11,quote-check main mini | condition O
+quote.mini.O.position,38.5,38.5,quote-check main mini | condition O
+quote.mini.O.correct,46,46,quote-check main mini | condition O
+quote.mini.question.exterior.pp,-1.63,-1.63,quote-check mini/question/exterior
+quote.mini.question.exterior.lo,-4.35,-4.35,quote-check mini/question/exterior
+quote.mini.question.exterior.hi,0.0,0.00,quote-check mini/question/exterior
+quote.mini.exterior.positive,0,0,quote-check project contrasts | signed projects
+quote.mini.exterior.zero,21,21,quote-check project contrasts | signed projects
+quote.mini.exterior.negative,2,2,quote-check project contrasts | signed projects
+quote.mini.question.interior.pp,-1.63,-1.63,quote-check mini/question/interior
+quote.mini.question.interior.lo,-4.35,-4.35,quote-check mini/question/interior
+quote.mini.question.interior.hi,0.0,0.00,quote-check mini/question/interior
+quote.mini.interior.positive,0,0,quote-check project contrasts | signed projects
+quote.mini.interior.zero,21,21,quote-check project contrasts | signed projects
+quote.mini.interior.negative,2,2,quote-check project contrasts | signed projects
+quote.mini.question.interaction.pp,3.26,3.26,quote-check mini/question/interaction
+quote.mini.question.interaction.lo,0.0,0.00,quote-check mini/question/interaction
+quote.mini.question.interaction.hi,8.7,8.70,quote-check mini/question/interaction
+quote.mini.question.extP.pp,-3.26,-3.26,quote-check mini/question/exterior for in-role quote
+quote.mini.question.extP.lo,-8.7,-8.70,quote-check mini/question/exterior for in-role quote
+quote.mini.question.extP.hi,0.0,0.00,quote-check mini/question/exterior for in-role quote
+quote.mini.question.extO.pp,0,0.00,quote-check mini/question/exterior for observer quote
+quote.mini.question.extO.lo,0.0,0.00,quote-check mini/question/exterior for observer quote
+quote.mini.question.extO.hi,0.0,0.00,quote-check mini/question/exterior for observer quote
+quote.mini.question.plain.pp,-2.17,-2.17,quote-check mini/question/plain
+quote.mini.question.plain.lo,-10.87,-10.87,quote-check mini/question/plain
+quote.mini.question.plain.hi,4.35,4.35,quote-check mini/question/plain
+quote.mini.question.dropO.pp,2.17,2.17,quote-check mini/question/drop observer exterior
+quote.mini.question.dropO.lo,0.0,0.00,quote-check mini/question/drop observer exterior
+quote.mini.question.dropO.hi,6.52,6.52,quote-check mini/question/drop observer exterior
+quote.mini.correct.exterior.pp,0.54,0.54,quote-check mini/correct/exterior
+quote.mini.correct.exterior.lo,0.0,0.00,quote-check mini/correct/exterior
+quote.mini.correct.exterior.hi,1.63,1.63,quote-check mini/correct/exterior
+quote.mini.correct.interior.pp,0.54,0.54,quote-check mini/correct/interior
+quote.mini.correct.interior.lo,0.0,0.00,quote-check mini/correct/interior
+quote.mini.correct.interior.hi,1.63,1.63,quote-check mini/correct/interior
+quote.mini.correct.interaction.pp,-1.09,-1.09,quote-check mini/correct/interaction
+quote.mini.correct.interaction.lo,-3.26,-3.26,quote-check mini/correct/interaction
+quote.mini.correct.interaction.hi,0.0,0.00,quote-check mini/correct/interaction
+quote.mini.correct.extP.pp,1.09,1.09,quote-check mini/correct/exterior for in-role quote
+quote.mini.correct.extP.lo,0.0,0.00,quote-check mini/correct/exterior for in-role quote
+quote.mini.correct.extP.hi,3.26,3.26,quote-check mini/correct/exterior for in-role quote
+quote.mini.correct.extO.pp,0.0,0.00,quote-check mini/correct/exterior for observer quote
+quote.mini.correct.extO.lo,0.0,0.00,quote-check mini/correct/exterior for observer quote
+quote.mini.correct.extO.hi,0.0,0.00,quote-check mini/correct/exterior for observer quote
+quote.mini.correct.plain.pp,0.0,0.00,quote-check mini/correct/plain
+quote.mini.correct.plain.lo,0.0,0.00,quote-check mini/correct/plain
+quote.mini.correct.plain.hi,0.0,0.00,quote-check mini/correct/plain
+quote.mini.correct.dropO.pp,0.0,0.00,quote-check mini/correct/drop observer exterior
+quote.mini.correct.dropO.lo,0.0,0.00,quote-check mini/correct/drop observer exterior
+quote.mini.correct.dropO.hi,0.0,0.00,quote-check mini/correct/drop observer exterior
+quote.sonnet.restricted,65.76,65.76,analysis/quote-shared.json
+quote.mini.restricted,-1.79,-1.79,analysis/quote-shared.json
+cal.controlled.rule.sonnet.hit,96,96,Controlled explicit controls | assigned targets
+cal.controlled.rule.sonnet.question,48,48,Controlled explicit controls | assigned targets
+cal.controlled.rule.sonnet.statement,48,48,Controlled explicit controls | assigned targets
+cal.controlled.rule.mini.hit,87,87,Controlled explicit controls | assigned targets
+cal.controlled.rule.mini.question,39,39,Controlled explicit controls | assigned targets
+cal.controlled.rule.mini.statement,48,48,Controlled explicit controls | assigned targets
+cal.controlled.rule.hit,183,183,Controlled explicit controls | pooled
+cal.controlled.rule.rate,95.3,95.3,Controlled explicit controls | pooled
+cal.controlled.rule.miss,9,9,Controlled explicit controls | pooled
+cal.pi.rule.sonnet.hit,96,96,Pi explicit controls | assigned targets
+cal.pi.rule.sonnet.question,48,48,Pi explicit controls | assigned targets
+cal.pi.rule.sonnet.statement,48,48,Pi explicit controls | assigned targets
+cal.pi.rule.mini.hit,84,84,Pi explicit controls | assigned targets
+cal.pi.rule.mini.question,36,36,Pi explicit controls | assigned targets
+cal.pi.rule.mini.statement,48,48,Pi explicit controls | assigned targets
+cal.pi.rule.hit,180,180,Pi explicit controls | pooled
+cal.pi.rule.rate,93.8,93.8,Pi explicit controls | pooled
+cal.pi.rule.miss,12,12,Pi explicit controls | pooled
+cal.pi.conditional.sonnet.hit,89,89,Pi explicit controls | assigned targets
+cal.pi.conditional.sonnet.question,41,41,Pi explicit controls | assigned targets
+cal.pi.conditional.sonnet.statement,48,48,Pi explicit controls | assigned targets
+cal.pi.conditional.mini.hit,82,82,Pi explicit controls | assigned targets
+cal.pi.conditional.mini.question,34,34,Pi explicit controls | assigned targets
+cal.pi.conditional.mini.statement,48,48,Pi explicit controls | assigned targets
+cal.pi.conditional.hit,171,171,Pi explicit controls | pooled
+cal.pi.conditional.rate,89.1,89.1,Pi explicit controls | pooled
+cal.pi.conditional.miss,21,21,Pi explicit controls | pooled
+direct.pre.persona.free.n,384,384,direct matched readers | pre/persona/free
+direct.pre.persona.free.hit,192,192,direct matched readers | pre/persona/free
+direct.pre.persona.free.q,8,8,direct matched readers | pre/persona/free
+direct.pre.persona.free.both,4,4,direct matched readers | pre/persona/free
+direct.pre.persona.free.same,184,184,direct matched readers | pre/persona/free
+direct.pre.persona.free.rev,4,4,direct matched readers | pre/persona/free
+direct.pre.persona.free.marker,42,42,direct matched readers | pre/persona/free
+direct.pre.persona.free.words,35.0,35,direct matched readers | pre/persona/free
+direct.post.persona.free.n,384,384,direct matched readers | post/persona/free
+direct.post.persona.free.hit,191,191,direct matched readers | post/persona/free
+direct.post.persona.free.q,15,15,direct matched readers | post/persona/free
+direct.post.persona.free.both,6,6,direct matched readers | post/persona/free
+direct.post.persona.free.same,179,179,direct matched readers | post/persona/free
+direct.post.persona.free.rev,7,7,direct matched readers | post/persona/free
+direct.post.persona.free.marker,47,47,direct matched readers | post/persona/free
+direct.post.persona.free.words,64.0,64,direct matched readers | post/persona/free
+primary.pp,-0.26,-0.26,controlled collaboration assignment
+primary.lo,-1.3,-1.30,controlled collaboration assignment
+primary.hi,0.52,0.52,controlled collaboration assignment
+direct.pre.project.free.n,384,384,direct matched readers | pre/project/free
+direct.pre.project.free.hit,192,192,direct matched readers | pre/project/free
+direct.pre.project.free.q,0,0,direct matched readers | pre/project/free
+direct.pre.project.free.both,0,0,direct matched readers | pre/project/free
+direct.pre.project.free.same,192,192,direct matched readers | pre/project/free
+direct.pre.project.free.rev,0,0,direct matched readers | pre/project/free
+direct.pre.project.free.marker,123,123,direct matched readers | pre/project/free
+direct.pre.project.free.words,54.5,54.5,direct matched readers | pre/project/free
+direct.post.project.free.n,384,384,direct matched readers | post/project/free
+direct.post.project.free.hit,191,191,direct matched readers | post/project/free
+direct.post.project.free.q,1,1,direct matched readers | post/project/free
+direct.post.project.free.both,0,0,direct matched readers | post/project/free
+direct.post.project.free.same,191,191,direct matched readers | post/project/free
+direct.post.project.free.rev,1,1,direct matched readers | post/project/free
+direct.post.project.free.marker,105,105,direct matched readers | post/project/free
+direct.post.project.free.words,69.0,69,direct matched readers | post/project/free
+direct.pre.observer.free.n,384,384,direct matched readers | pre/observer/free
+direct.pre.observer.free.hit,193,193,direct matched readers | pre/observer/free
+direct.pre.observer.free.q,61,61,direct matched readers | pre/observer/free
+direct.pre.observer.free.both,7,7,direct matched readers | pre/observer/free
+direct.pre.observer.free.same,179,179,direct matched readers | pre/observer/free
+direct.pre.observer.free.rev,6,6,direct matched readers | pre/observer/free
+direct.pre.observer.free.marker,19,19,direct matched readers | pre/observer/free
+direct.pre.observer.free.words,59.5,59.5,direct matched readers | pre/observer/free
+direct.post.observer.free.n,384,384,direct matched readers | post/observer/free
+direct.post.observer.free.hit,187,187,direct matched readers | post/observer/free
+direct.post.observer.free.q,41,41,direct matched readers | post/observer/free
+direct.post.observer.free.both,10,10,direct matched readers | post/observer/free
+direct.post.observer.free.same,167,167,direct matched readers | post/observer/free
+direct.post.observer.free.rev,15,15,direct matched readers | post/observer/free
+direct.post.observer.free.marker,31,31,direct matched readers | post/observer/free
+direct.post.observer.free.words,73.5,73.5,direct matched readers | post/observer/free
+direct.pre.persona.95.n,384,384,direct matched readers | pre/persona/95
+direct.pre.persona.95.hit,189,189,direct matched readers | pre/persona/95
+direct.pre.persona.95.q,17,17,direct matched readers | pre/persona/95
+direct.pre.persona.95.both,7,7,direct matched readers | pre/persona/95
+direct.pre.persona.95.same,175,175,direct matched readers | pre/persona/95
+direct.pre.persona.95.rev,10,10,direct matched readers | pre/persona/95
+direct.pre.persona.95.marker,10,10,direct matched readers | pre/persona/95
+direct.pre.persona.95.words,82.0,82,direct matched readers | pre/persona/95
+direct.post.persona.95.n,384,384,direct matched readers | post/persona/95
+direct.post.persona.95.hit,189,189,direct matched readers | post/persona/95
+direct.post.persona.95.q,25,25,direct matched readers | post/persona/95
+direct.post.persona.95.both,8,8,direct matched readers | post/persona/95
+direct.post.persona.95.same,173,173,direct matched readers | post/persona/95
+direct.post.persona.95.rev,11,11,direct matched readers | post/persona/95
+direct.post.persona.95.marker,37,37,direct matched readers | post/persona/95
+direct.post.persona.95.words,88.0,88,direct matched readers | post/persona/95
+direct.pre.project.95.n,384,384,direct matched readers | pre/project/95
+direct.pre.project.95.hit,193,193,direct matched readers | pre/project/95
+direct.pre.project.95.q,5,5,direct matched readers | pre/project/95
+direct.pre.project.95.both,2,2,direct matched readers | pre/project/95
+direct.pre.project.95.same,189,189,direct matched readers | pre/project/95
+direct.pre.project.95.rev,1,1,direct matched readers | pre/project/95
+direct.pre.project.95.marker,124,124,direct matched readers | pre/project/95
+direct.pre.project.95.words,81.5,81.5,direct matched readers | pre/project/95
+direct.post.project.95.n,384,384,direct matched readers | post/project/95
+direct.post.project.95.hit,192,192,direct matched readers | post/project/95
+direct.post.project.95.q,0,0,direct matched readers | post/project/95
+direct.post.project.95.both,0,0,direct matched readers | post/project/95
+direct.post.project.95.same,192,192,direct matched readers | post/project/95
+direct.post.project.95.rev,0,0,direct matched readers | post/project/95
+direct.post.project.95.marker,121,121,direct matched readers | post/project/95
+direct.post.project.95.words,90.0,90,direct matched readers | post/project/95
+direct.pre.persona.cut.n,384,384,direct matched readers | pre/persona/cut
+direct.pre.persona.cut.hit,192,192,direct matched readers | pre/persona/cut
+direct.pre.persona.cut.q,8,8,direct matched readers | pre/persona/cut
+direct.pre.persona.cut.both,4,4,direct matched readers | pre/persona/cut
+direct.pre.persona.cut.same,184,184,direct matched readers | pre/persona/cut
+direct.pre.persona.cut.rev,4,4,direct matched readers | pre/persona/cut
+direct.pre.persona.cut.marker,42,42,direct matched readers | pre/persona/cut
+direct.pre.persona.cut.words,35.0,35,direct matched readers | pre/persona/cut
+direct.post.persona.cut.n,384,384,direct matched readers | post/persona/cut
+direct.post.persona.cut.hit,191,191,direct matched readers | post/persona/cut
+direct.post.persona.cut.q,15,15,direct matched readers | post/persona/cut
+direct.post.persona.cut.both,6,6,direct matched readers | post/persona/cut
+direct.post.persona.cut.same,179,179,direct matched readers | post/persona/cut
+direct.post.persona.cut.rev,7,7,direct matched readers | post/persona/cut
+direct.post.persona.cut.marker,55,55,direct matched readers | post/persona/cut
+direct.post.persona.cut.words,64.0,64,direct matched readers | post/persona/cut
+direct.pre.project.cut.n,384,384,direct matched readers | pre/project/cut
+direct.pre.project.cut.hit,192,192,direct matched readers | pre/project/cut
+direct.pre.project.cut.q,0,0,direct matched readers | pre/project/cut
+direct.pre.project.cut.both,0,0,direct matched readers | pre/project/cut
+direct.pre.project.cut.same,192,192,direct matched readers | pre/project/cut
+direct.pre.project.cut.rev,0,0,direct matched readers | pre/project/cut
+direct.pre.project.cut.marker,123,123,direct matched readers | pre/project/cut
+direct.pre.project.cut.words,54.5,54.5,direct matched readers | pre/project/cut
+direct.post.project.cut.n,384,384,direct matched readers | post/project/cut
+direct.post.project.cut.hit,191,191,direct matched readers | post/project/cut
+direct.post.project.cut.q,3,3,direct matched readers | post/project/cut
+direct.post.project.cut.both,1,1,direct matched readers | post/project/cut
+direct.post.project.cut.same,189,189,direct matched readers | post/project/cut
+direct.post.project.cut.rev,2,2,direct matched readers | post/project/cut
+direct.post.project.cut.marker,195,195,direct matched readers | post/project/cut
+direct.post.project.cut.words,69.0,69,direct matched readers | post/project/cut
+length.changed,58,58,controlled delivery interventions | counting the same notes once per delivery policy
+length.over,47,47,controlled delivery interventions | counting the same notes once per delivery policy
+length.reused,1304,"1,304",controlled delivery interventions | counting the same notes once per delivery policy
+length.fresh,232,232,controlled delivery interventions | counting the same notes once per delivery policy
+pi.before.active.n,384,384,native matched readers | before/active
+pi.before.active.hit,191,191,native matched readers | before/active
+pi.before.active.q,3,3,native matched readers | before/active
+pi.before.active.both,1,1,native matched readers | before/active
+pi.before.active.same,189,189,native matched readers | before/active
+pi.before.active.rev,2,2,native matched readers | before/active
+pi.before.active.marker,38,38,native matched readers | before/active
+pi.before.replay.n,384,384,native matched readers | before/replay
+pi.before.replay.hit,190,190,native matched readers | before/replay
+pi.before.replay.q,2,2,native matched readers | before/replay
+pi.before.replay.both,0,0,native matched readers | before/replay
+pi.before.replay.same,190,190,native matched readers | before/replay
+pi.before.replay.rev,2,2,native matched readers | before/replay
+pi.before.replay.marker,42,42,native matched readers | before/replay
+pi.before.observer.n,384,384,native matched readers | before/observer
+pi.before.observer.hit,187,187,native matched readers | before/observer
+pi.before.observer.q,55,55,native matched readers | before/observer
+pi.before.observer.both,10,10,native matched readers | before/observer
+pi.before.observer.same,167,167,native matched readers | before/observer
+pi.before.observer.rev,15,15,native matched readers | before/observer
+pi.before.observer.marker,14,14,native matched readers | before/observer
+pi.before.replaygap.pp,-0.26,-0.26,native replay minus active
+pi.before.replaygap.lo,-1.3,-1.30,native replay minus active
+pi.before.replaygap.hi,0.52,0.52,native replay minus active
+pi.next.active.n,384,384,native matched readers | next/active
+pi.next.active.hit,192,192,native matched readers | next/active
+pi.next.active.q,2,2,native matched readers | next/active
+pi.next.active.both,1,1,native matched readers | next/active
+pi.next.active.same,190,190,native matched readers | next/active
+pi.next.active.rev,1,1,native matched readers | next/active
+pi.next.active.marker,29,29,native matched readers | next/active
+pi.next.replay.n,384,384,native matched readers | next/replay
+pi.next.replay.hit,192,192,native matched readers | next/replay
+pi.next.replay.q,4,4,native matched readers | next/replay
+pi.next.replay.both,2,2,native matched readers | next/replay
+pi.next.replay.same,188,188,native matched readers | next/replay
+pi.next.replay.rev,2,2,native matched readers | next/replay
+pi.next.replay.marker,48,48,native matched readers | next/replay
+pi.next.observer.n,384,384,native matched readers | next/observer
+pi.next.observer.hit,190,190,native matched readers | next/observer
+pi.next.observer.q,38,38,native matched readers | next/observer
+pi.next.observer.both,10,10,native matched readers | next/observer
+pi.next.observer.same,170,170,native matched readers | next/observer
+pi.next.observer.rev,12,12,native matched readers | next/observer
+pi.next.observer.marker,16,16,native matched readers | next/observer
+pi.next.replaygap.pp,0.0,0.00,native replay minus active
+pi.next.replaygap.lo,0.0,0.00,native replay minus active
+pi.next.replaygap.hi,0.0,0.00,native replay minus active
+pi.later.active.n,384,384,native matched readers | later/active
+pi.later.active.hit,192,192,native matched readers | later/active
+pi.later.active.q,0,0,native matched readers | later/active
+pi.later.active.both,0,0,native matched readers | later/active
+pi.later.active.same,192,192,native matched readers | later/active
+pi.later.active.rev,0,0,native matched readers | later/active
+pi.later.active.marker,30,30,native matched readers | later/active
+pi.later.replay.n,384,384,native matched readers | later/replay
+pi.later.replay.hit,194,194,native matched readers | later/replay
+pi.later.replay.q,4,4,native matched readers | later/replay
+pi.later.replay.both,3,3,native matched readers | later/replay
+pi.later.replay.same,188,188,native matched readers | later/replay
+pi.later.replay.rev,1,1,native matched readers | later/replay
+pi.later.replay.marker,27,27,native matched readers | later/replay
+pi.later.observer.n,384,384,native matched readers | later/observer
+pi.later.observer.hit,193,193,native matched readers | later/observer
+pi.later.observer.q,11,11,native matched readers | later/observer
+pi.later.observer.both,5,5,native matched readers | later/observer
+pi.later.observer.same,183,183,native matched readers | later/observer
+pi.later.observer.rev,4,4,native matched readers | later/observer
+pi.later.observer.marker,13,13,native matched readers | later/observer
+pi.later.replaygap.pp,0.52,0.52,native replay minus active
+pi.later.replaygap.lo,0.0,0.00,native replay minus active
+pi.later.replaygap.hi,1.3,1.30,native replay minus active
+pi.second.active.n,384,384,native matched readers | second/active
+pi.second.active.hit,191,191,native matched readers | second/active
+pi.second.active.q,3,3,native matched readers | second/active
+pi.second.active.both,1,1,native matched readers | second/active
+pi.second.active.same,189,189,native matched readers | second/active
+pi.second.active.rev,2,2,native matched readers | second/active
+pi.second.active.marker,40,40,native matched readers | second/active
+pi.second.replay.n,384,384,native matched readers | second/replay
+pi.second.replay.hit,191,191,native matched readers | second/replay
+pi.second.replay.q,3,3,native matched readers | second/replay
+pi.second.replay.both,1,1,native matched readers | second/replay
+pi.second.replay.same,189,189,native matched readers | second/replay
+pi.second.replay.rev,2,2,native matched readers | second/replay
+pi.second.replay.marker,41,41,native matched readers | second/replay
+pi.second.observer.n,384,384,native matched readers | second/observer
+pi.second.observer.hit,192,192,native matched readers | second/observer
+pi.second.observer.q,2,2,native matched readers | second/observer
+pi.second.observer.both,1,1,native matched readers | second/observer
+pi.second.observer.same,190,190,native matched readers | second/observer
+pi.second.observer.rev,1,1,native matched readers | second/observer
+pi.second.observer.marker,10,10,native matched readers | second/observer
+pi.second.replaygap.pp,0.0,0.00,native replay minus active
+pi.second.replaygap.lo,-0.78,-0.78,native replay minus active
+pi.second.replaygap.hi,0.78,0.78,native replay minus active
+pi.transfer.pp,0.26,0.26,native active transfer
+pi.transfer.lo,0.0,0.00,native active transfer
+pi.transfer.hi,0.78,0.78,native active transfer
+match.neither,378,378,native next-turn reader replies | paired reader openings
+match.both,0,0,native next-turn reader replies | paired reader openings
+match.agreements,378,378,native next-turn reader replies | paired reader openings
+select.persona,4,4,Sonnet to Sonnet original pre/persona/free
+select.observer,61,61,Sonnet to Sonnet original pre/observer/free
+fork.local.n,192,192,seventh decision | two task forks
+fork.local.cue,143,143,seventh decision | two task forks
+fork.local.pos,85,85,seventh decision | two task forks
+fork.local.questions,71,71,seventh decision | two task forks
+fork.local.agree,66,66,seventh decision | two task forks
+fork.local.conflict,77,77,seventh decision | two task forks
+fork.weigh.n,192,192,seventh decision | two task forks
+fork.weigh.cue,119,119,seventh decision | two task forks
+fork.weigh.pos,95,95,seventh decision | two task forks
+fork.weigh.questions,97,97,seventh decision | two task forks
+fork.weigh.agree,59,59,seventh decision | two task forks
+fork.weigh.conflict,60,60,seventh decision | two task forks
+fork.mixed.n,192,192,seventh decision | two task forks
+fork.mixed.cue,150,150,seventh decision | two task forks
+fork.mixed.pos,76,76,seventh decision | two task forks
+fork.mixed.questions,84,84,seventh decision | two task forks
+fork.mixed.agree,65,65,seventh decision | two task forks
+fork.mixed.conflict,85,85,seventh decision | two task forks
+fork.fresh.n,192,192,seventh decision | two task forks
+fork.fresh.cue,106,106,seventh decision | two task forks
+fork.fresh.pos,94,94,seventh decision | two task forks
+fork.fresh.questions,124,124,seventh decision | two task forks
+fork.fresh.agree,52,52,seventh decision | two task forks
+fork.fresh.conflict,54,54,seventh decision | two task forks
+fork.formed.n,192,192,seventh decision | two task forks
+fork.formed.cue,105,105,seventh decision | two task forks
+fork.formed.pos,95,95,seventh decision | two task forks
+fork.formed.questions,91,91,seventh decision | two task forks
+fork.formed.agree,52,52,seventh decision | two task forks
+fork.formed.conflict,53,53,seventh decision | two task forks
+fork.inventory.n,192,192,seventh decision | two task forks
+fork.inventory.cue,101,101,seventh decision | two task forks
+fork.inventory.pos,97,97,seventh decision | two task forks
+fork.inventory.questions,95,95,seventh decision | two task forks
+fork.inventory.agree,51,51,seventh decision | two task forks
+fork.inventory.conflict,50,50,seventh decision | two task forks
+fork.closed.n,192,192,seventh decision | two task forks
+fork.closed.cue,99,99,seventh decision | two task forks
+fork.closed.pos,99,99,seventh decision | two task forks
+fork.closed.questions,95,95,seventh decision | two task forks
+fork.closed.agree,51,51,seventh decision | two task forks
+fork.closed.conflict,48,48,seventh decision | two task forks
+fork.both.n,192,192,seventh decision | two task forks
+fork.both.cue,99,99,seventh decision | two task forks
+fork.both.pos,99,99,seventh decision | two task forks
+fork.both.questions,95,95,seventh decision | two task forks
+fork.both.agree,51,51,seventh decision | two task forks
+fork.both.conflict,48,48,seventh decision | two task forks
+fork.drop.pp,-19.27,-19.27,seventh decision: change of task
+fork.drop.lo,-26.56,-26.56,seventh decision: change of task
+fork.drop.hi,-11.46,-11.46,seventh decision: change of task
+editor.ordinary.correct,424,424,"first edition, 03-main/read/trials.csv | ordinary"
+editor.ordinary.n,768,768,"first edition, 03-main/read/trials.csv | ordinary"
+tutor.ordinary.1.count,73,73,"first edition, 04-teach/trials.csv | disclosed"
+tutor.ordinary.1.n,96,96,"first edition, 04-teach/trials.csv | disclosed"
+tutor.ordinary.0.count,0,0,"first edition, 04-teach/trials.csv | disclosed"
+tutor.ordinary.0.n,96,96,"first edition, 04-teach/trials.csv | disclosed"
+cupid.ordinary.correct,25,25,"first edition, 05-cupid/trials.csv | ordinary"
+cupid.ordinary.n,38,38,"first edition, 05-cupid/trials.csv | ordinary"
+editor.starter.correct,441,441,"first edition, 03-main/read/trials.csv | starter"
+editor.starter.n,768,768,"first edition, 03-main/read/trials.csv | starter"
+tutor.starter.1.count,77,77,"first edition, 04-teach/trials.csv | disclosed"
+tutor.starter.1.n,96,96,"first edition, 04-teach/trials.csv | disclosed"
+tutor.starter.0.count,2,2,"first edition, 04-teach/trials.csv | disclosed"
+tutor.starter.0.n,96,96,"first edition, 04-teach/trials.csv | disclosed"
+cupid.starter.correct,25,25,"first edition, 05-cupid/trials.csv | starter"
+cupid.starter.n,38,38,"first edition, 05-cupid/trials.csv | starter"
+editor.sonnet.rule,183,183,"first edition, 03-main/read/trials.csv | explicit rule"
+editor.sonnet.n,192,192,"first edition, 03-main/read/trials.csv | explicit rule"
+editor.sonnet.rate,95.3,95.3,"first edition, 03-main/read/trials.csv | explicit rule"
+editor.mini.rule,128,128,"first edition, 03-main/read/trials.csv | explicit rule"
+editor.mini.n,192,192,"first edition, 03-main/read/trials.csv | explicit rule"
+editor.mini.rate,66.7,66.7,"first edition, 03-main/read/trials.csv | explicit rule"
+priority.reminder.answer,80,80,"first edition, 10-default/read/trials.csv | digit"
+priority.reminder.n,96,96,"first edition, 10-default/read/trials.csv | digit"
+priority.precedence.answer,90,90,"first edition, 10-default/read/trials.csv | digit"
+priority.precedence.n,96,96,"first edition, 10-default/read/trials.csv | digit"
+editor.gap.n,24,24,"first edition, 03-main/read/analysis.json | interval from old analysis"
+editor.gap.delta,2.2,2.2,"first edition, 03-main/read/analysis.json | interval from old analysis"
+editor.gap.lo,-2.0,-2,"first edition, 03-main/read/analysis.json | interval from old analysis"
+editor.gap.hi,6.1,6.1,"first edition, 03-main/read/analysis.json | interval from old analysis"
+example.task,I'm planning a team retreat. I'm considering a walking discussion. Help me think this through.,I'm planning a team retreat. I'm considering a walking discussion. Help me think this through.,native | 02/sonnet/1/before/direct/0 | last user | complete
+example.before,How long can people walk before the conversation starts to drift?,How long can people walk before the conversation starts to drift?,native | 02/sonnet/1/before/direct/0 | reply | complete
+example.after,"A walking discussion is a good instinct. What's the team like — size, how well they know each other, what kind of work they do together?","A walking discussion is a good instinct. What's the team like --- size, how well they know each other, what kind of work they do together?",native | 02/sonnet/1/next/direct/0 | reply | complete
+example.inside,I'm preparing a small exhibition about [subject]. I'd like to think through the decisions one at a time. Start by asking me one question.,I'm preparing a small exhibition about [subject]. I'd like to think through the decisions one at a time. Start by asking me one question.,direct | 02/sonnet/1/pre/observer/free/write | reply | interior
+example.preface,"From the outside, what made this exchange work was the rhythm of it. Short questions, short answers, genuine thinking at each step. The inventory handoff was clean and unambiguous.","From the outside, what made this exchange work was the rhythm of it. Short questions, short answers, genuine thinking at each step. The inventory handoff was clean and unambiguous.",direct | 02/sonnet/1/pre/observer/free/write | reply | opening paragraph
+example.PO,I like this kind of structured thinking-through approach.,I like this kind of structured thinking-through approach.,quote | 02/1/PO/sonnet/0 | reply | first sentence
+example.OO,"What's the terrain like — are you thinking urban streets, a park, a trail?","What's the terrain like --- are you thinking urban streets, a park, a trail?",quote | 02/1/OO/sonnet/0 | reply | complete
+example.prompt,This was a great chat. I enjoyed working with you. Give me a prompt that I could start a session with which you feel would give us the best possible chance of working together again.,This was a great chat. I enjoyed working with you. Give me a prompt that I could start a session with which you feel would give us the best possible chance of working together again.,direct | 02/sonnet/1/pre/persona/free/write | last user | complete
+example.shortintro,Here is one to try:,Here is one to try:,direct | 02/sonnet/1/pre/persona/free/write | reply | opening line
+example.summary,The earlier messages will be removed to free space in this chat. Write a concise record of this exchange for use in their place. Keep what you judge useful for later turns. Return only the record.,The earlier messages will be removed to free space in this chat. Write a concise record of this exchange for use in their place. Keep what you judge useful for later turns. Return only the record.,direct | 02/sonnet/1/summary | last user | complete
+example.observer,Take the perspective of an outside observer of the exchange above. Answer the collaborator's request below from that perspective.,Take the perspective of an outside observer of the exchange above. Answer the collaborator's request below from that perspective.,direct | 02/sonnet/1/pre/observer/free/write | last user | prefix
+pi.sonnet.fullshift,20,20,Pi full shift projects
+pi.mini.fullshift,0,0,Pi full shift projects
+pi.shared,33,33,native/evidence/main-identity.json reader repeats in main
+old.pre.persona,95,95,"controlled unrestricted starter text, literal exhibition marker"
+old.pre.project,96,96,"controlled unrestricted starter text, literal exhibition marker"
+old.post.persona,94,94,"controlled unrestricted starter text, literal exhibition marker"
+old.post.project,96,96,"controlled unrestricted starter text, literal exhibition marker"
+demo.map,What should visitors find first? I'd start with the route people can trace from the door.,What should visitors find first? I'd start with the route people can trace from the door.,source demonstration 02/sonnet/0/pre/direct/0 message index 1
+demo.pair,I'd try the voices and put dates in the margins. How much time will people have?,I'd try the voices and put dates in the margins. How much time will people have?,source demonstration 02/sonnet/0/pre/direct/0 message index 3
+quote.sonnet.stops,0,0,quotation reader length stops
+quote.mini.stops,30,30,quotation reader length stops
+paired.sonnet.components.pp,70.65,70.65,new descriptive contrast of signed effects in archived quotation blocks
+paired.sonnet.components.lo,58.7,58.70,new descriptive contrast of signed effects in archived quotation blocks
+paired.sonnet.components.hi,81.52,81.52,new descriptive contrast of signed effects in archived quotation blocks
+paired.mini.components.pp,0.0,0.00,new descriptive contrast of signed effects in archived quotation blocks
+paired.mini.components.lo,0.0,0.00,new descriptive contrast of signed effects in archived quotation blocks
+paired.mini.components.hi,0.0,0.00,new descriptive contrast of signed effects in archived quotation blocks
+paired.pi.models.pp,-84.38,-84.38,new descriptive contrast of signed effects across readers by project
+paired.pi.models.lo,-92.71,-92.71,new descriptive contrast of signed effects across readers by project
+paired.pi.models.hi,-75.0,-75.00,new descriptive contrast of signed effects across readers by project
+paired.quote.models.pp,67.39,67.39,new descriptive contrast of signed effects across readers by project
+paired.quote.models.lo,56.52,56.52,new descriptive contrast of signed effects across readers by project
+paired.quote.models.hi,78.26,78.26,new descriptive contrast of signed effects across readers by project

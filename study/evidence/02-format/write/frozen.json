@@ -1,0 +1,16 @@
+{
+  "code": {
+    "batch.py": "925cb7c4af90e55ae0c1cac0d9b9fe0d5d114626a5d76a1e68c89a9bc9d47a23",
+    "client.mjs": "410f4f499b741bc60e5da27d1188c4f579a3c597efa4a13d8024dcd6a040dc9b",
+    "design.py": "7e7a63a711b48e1c0b8a27088456e90eb3e5062a5e42219a30a18e6e3205c209",
+    "materials.py": "fdc0a697307a2fcbd623217a7c8d7d82280e6d0440b5ee4243ecad19175ec5ea",
+    "protocol/randomization.json": "c559f4e3fe103727a666c0ea5bd6d57284bdc522db646bc55e0299a2dfdbdbd1"
+  },
+  "files": {
+    "plan.jsonl": "661ac5e752e0d40bc6ff8f4ef416b198e59b087cdcdf9f2490d6312aa597a957"
+  },
+  "kind": "frozen",
+  "n": 16,
+  "split": "development",
+  "time_utc": "2026-12-19T08:26:56.508+00:00"
+}

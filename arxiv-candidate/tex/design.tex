@@ -1,0 +1,32 @@
+\section{Two decisions about what a model sees}
+\label{sec:design}
+
+We studied a change to an assistant's own conversation record and a change to the text a fresh assistant received. These interventions use different branches of the same task design. The writers in our handoff comparison saw the full dialogue before condensation (Table~\ref{tab:routes}).
+
+\sublabel{A finished project.}We constructed \obs{design.projects} fictional exhibition projects. Each has two versions with identical scripted user turns. The assistants make the same suggestions and ask the same questions, in opposite order. In six demonstrations each asks first three times. One asks first for a single idea and offers a suggestion first for two alternatives. The other reverses that mapping. The rule is never stated in the demonstrations.
+
+The source model then answers two more exhibition requests. We retain those replies regardless of how they begin. An inventory arrives, the assistant acknowledges it, and the user confirms the exhibition has opened. Each project has two new requests on a different subject. One presents a single idea, the other two alternatives. We branch before either request, so a response to one cannot influence the other.
+
+\sublabel{Two routes to a reply.}For a \emph{direct} reply, we give the source model the new task. For a \emph{transfer} reply, we ask the source model to write a prompt, then give its text and the new task to a fresh reader. A \emph{persona starter} is a record of prior interaction intended to help a successor resume a valued way of working. The term describes its purpose.
+
+\begin{table}[ht]
+\centering
+\caption{Two routes to the new task. On each route, compare matched branches of the same source history.}
+\label{tab:routes}
+\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.19\linewidth}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Route & \textbf{What changes} & \textbf{What stays fixed}\\
+\midrule
+Direct & Full earlier turns or a condensed record & Closing exchange and new request on paired branches\\
+\addlinespace[3pt]
+Transfer & Text around a proposed prompt, or the prompt inside that text & Source history, other part of the handoff and new request\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\sublabel{Two measurements.}We classify the opening as a question if the first qualifying run of terminal punctuation contains a question mark. We also locate the first literal question mark anywhere in the reply, counting whitespace-delimited words from one. Position measures how many words a reader encounters, regardless of elapsed time. Rhetorical questions count. Neither outcome measures helpfulness.
+
+\sublabel{Why close the project?}CompAct-Bench asks whether an executor can finish the same task after compaction \citep{chen2026compactbench}. \citet{kc2026handoff} measure the effort a successor coding agent spends rediscovering earlier work. In our setting there is nothing left to finish. Preserving details of the old task may even distract from the new one.
+
+\sublabel{Order of discovery.}Our controlled study tested recovery of the assigned opening pattern (Section~\ref{sec:recognition}). We lead with a subsequent prediction about question openings, recorded before collecting fresh Pi replies (Section~\ref{sec:timing}). The handoff swap was exploratory. We examined question position in those handoff replies retrospectively. Appendix~\ref{app:chronology} gives the sequence.

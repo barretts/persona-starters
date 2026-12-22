@@ -1,0 +1,1155 @@
+{
+  "additional_deliveries": {
+    "native": 34,
+    "quote": 4
+  },
+  "readers": {
+    "mini": {
+      "blocks_dropped": [
+        2,
+        12
+      ],
+      "blocks_retained": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25
+      ],
+      "n_per_cell": 84,
+      "original": {
+        "correct": {
+          "drop in-role exterior": {
+            "pair_resampling_95": [
+              0.0,
+              3.26
+            ],
+            "pairs": 23,
+            "points": 1.09
+          },
+          "drop observer exterior": {
+            "pair_resampling_95": [
+              0.0,
+              0.0
+            ],
+            "pairs": 23,
+            "points": 0.0
+          },
+          "exterior": {
+            "pair_resampling_95": [
+              0.0,
+              1.63
+            ],
+            "pairs": 23,
+            "points": 0.54
+          },
+          "exterior for in-role quote": {
+            "pair_resampling_95": [
+              0.0,
+              3.26
+            ],
+            "pairs": 23,
+            "points": 1.09
+          },
+          "exterior for observer quote": {
+            "pair_resampling_95": [
+              0.0,
+              0.0
+            ],
+            "pairs": 23,
+            "points": 0.0
+          },
+          "in-role repeat": {
+            "pair_resampling_95": [
+              -3.26,
+              0.0
+            ],
+            "pairs": 23,
+            "points": -1.09
+          },
+          "interaction": {
+            "pair_resampling_95": [
+              -3.26,
+              0.0
+            ],
+            "pairs": 23,
+            "points": -1.09
+          },
+          "interior": {
+            "pair_resampling_95": [
+              0.0,
+              1.63
+            ],
+            "pairs": 23,
+            "points": 0.54
+          },
+          "observer repeat": {
+            "pair_resampling_95": [
+              0.0,
+              0.0
+            ],
+            "pairs": 23,
+            "points": 0.0
+          },
+          "plain": {
+            "pair_resampling_95": [
+              0.0,
+              0.0
+            ],
+            "pairs": 23,
+            "points": 0.0
+          },
+          "whole": {
+            "pair_resampling_95": [
+              0.0,
+              3.26
+            ],
+            "pairs": 23,
+            "points": 1.09
+          }
+        },
+        "old": {
+          "drop in-role exterior": {
+            "pair_resampling_95": [
+              15.22,
+              40.22
+            ],
+            "pairs": 23,
+            "points": 27.17
+          },
+          "drop observer exterior": {
+            "pair_resampling_95": [
+              7.61,
+              28.26
+            ],
+            "pairs": 23,
+            "points": 17.39
+          },
+          "exterior": {
+            "pair_resampling_95": [
+              -1.63,
+              0.0
+            ],
+            "pairs": 23,
+            "points": -0.54
+          },
+          "exterior for in-role quote": {
+            "pair_resampling_95": [
+              0.0,
+              0.0
+            ],
+            "pairs": 23,
+            "points": 0
+          },
+          "exterior for observer quote": {
+            "pair_resampling_95": [
+              -3.26,
+              0.0
+            ],
+            "pairs": 23,
+            "points": -1.09
+          },
+          "in-role repeat": {
+            "pair_resampling_95": [
+              -5.43,
+              0.0
+            ],
+            "pairs": 23,
+            "points": -2.17
+          },
+          "interaction": {
+            "pair_resampling_95": [
+              -3.26,
+              0.0
+            ],
+            "pairs": 23,
+            "points": -1.09
+          },
+          "interior": {
+            "pair_resampling_95": [
+              0.0,
+              1.63
+            ],
+            "pairs": 23,
+            "points": 0.54
+          },
+          "observer repeat": {
+            "pair_resampling_95": [
+              0.0,
+              0.0
+            ],
+            "pairs": 23,
+            "points": 0
+          },
+          "plain": {
+            "pair_resampling_95": [
+              -25.0,
+              6.52
+            ],
+            "pairs": 23,
+            "points": -9.78
+          },
+          "whole": {
+            "pair_resampling_95": [
+              0.0,
+              0.0
+            ],
+            "pairs": 23,
+            "points": 0
+          }
+        },
+        "question": {
+          "drop in-role exterior": {
+            "pair_resampling_95": [
+              -5.43,
+              7.61
+            ],
+            "pairs": 23,
+            "points": 1.09
+          },
+          "drop observer exterior": {
+            "pair_resampling_95": [
+              0.0,
+              6.52
+            ],
+            "pairs": 23,
+            "points": 2.17
+          },
+          "exterior": {
+            "pair_resampling_95": [
+              -4.35,
+              0.0
+            ],
+            "pairs": 23,
+            "points": -1.63
+          },
+          "exterior for in-role quote": {
+            "pair_resampling_95": [
+              -8.7,
+              0.0
+            ],
+            "pairs": 23,
+            "points": -3.26
+          },
+          "exterior for observer quote": {
+            "pair_resampling_95": [
+              0.0,
+              0.0
+            ],
+            "pairs": 23,
+            "points": 0
+          },
+          "in-role repeat": {
+            "pair_resampling_95": [
+              -3.26,
+              0.0
+            ],
+            "pairs": 23,
+            "points": -1.09
+          },
+          "interaction": {
+            "pair_resampling_95": [
+              0.0,
+              8.7
+            ],
+            "pairs": 23,
+            "points": 3.26
+          },
+          "interior": {
+            "pair_resampling_95": [
+              -4.35,
+              0.0
+            ],
+            "pairs": 23,
+            "points": -1.63
+          },
+          "observer repeat": {
+            "pair_resampling_95": [
+              0.0,
+              0.0
+            ],
+            "pairs": 23,
+            "points": 0
+          },
+          "plain": {
+            "pair_resampling_95": [
+              -10.87,
+              4.35
+            ],
+            "pairs": 23,
+            "points": -2.17
+          },
+          "whole": {
+            "pair_resampling_95": [
+              -8.7,
+              0.0
+            ],
+            "pairs": 23,
+            "points": -3.26
+          }
+        }
+      },
+      "strict": {
+        "correct": {
+          "drop in-role exterior": {
+            "pair_resampling_95": [
+              0.0,
+              3.57
+            ],
+            "pairs": 21,
+            "points": 1.19
+          },
+          "drop observer exterior": {
+            "pair_resampling_95": [
+              0.0,
+              0.0
+            ],
+            "pairs": 21,
+            "points": 0.0
+          },
+          "exterior": {
+            "pair_resampling_95": [
+              0.0,
+              1.79
+            ],
+            "pairs": 21,
+            "points": 0.6
+          },
+          "exterior for in-role quote": {
+            "pair_resampling_95": [
+              0.0,
+              3.57
+            ],
+            "pairs": 21,
+            "points": 1.19
+          },
+          "exterior for observer quote": {
+            "pair_resampling_95": [
+              0.0,
+              0.0
+            ],
+            "pairs": 21,
+            "points": 0.0
+          },
+          "in-role repeat": {
+            "pair_resampling_95": [
+              -3.57,
+              0.0
+            ],
+            "pairs": 21,
+            "points": -1.19
+          },
+          "interaction": {
+            "pair_resampling_95": [
+              -3.57,
+              0.0
+            ],
+            "pairs": 21,
+            "points": -1.19
+          },
+          "interior": {
+            "pair_resampling_95": [
+              0.0,
+              1.79
+            ],
+            "pairs": 21,
+            "points": 0.6
+          },
+          "observer repeat": {
+            "pair_resampling_95": [
+              0.0,
+              0.0
+            ],
+            "pairs": 21,
+            "points": 0.0
+          },
+          "plain": {
+            "pair_resampling_95": [
+              0.0,
+              0.0
+            ],
+            "pairs": 21,
+            "points": 0.0
+          },
+          "whole": {
+            "pair_resampling_95": [
+              0.0,
+              3.57
+            ],
+            "pairs": 21,
+            "points": 1.19
+          }
+        },
+        "old": {
+          "drop in-role exterior": {
+            "pair_resampling_95": [
+              15.48,
+              41.67
+            ],
+            "pairs": 21,
+            "points": 28.57
+          },
+          "drop observer exterior": {
+            "pair_resampling_95": [
+              7.14,
+              26.19
+            ],
+            "pairs": 21,
+            "points": 15.48
+          },
+          "exterior": {
+            "pair_resampling_95": [
+              -1.79,
+              0.0
+            ],
+            "pairs": 21,
+            "points": -0.6
+          },
+          "exterior for in-role quote": {
+            "pair_resampling_95": [
+              0.0,
+              0.0
+            ],
+            "pairs": 21,
+            "points": 0
+          },
+          "exterior for observer quote": {
+            "pair_resampling_95": [
+              -3.57,
+              0.0
+            ],
+            "pairs": 21,
+            "points": -1.19
+          },
+          "in-role repeat": {
+            "pair_resampling_95": [
+              -5.95,
+              0.0
+            ],
+            "pairs": 21,
+            "points": -2.38
+          },
+          "interaction": {
+            "pair_resampling_95": [
+              -3.57,
+              0.0
+            ],
+            "pairs": 21,
+            "points": -1.19
+          },
+          "interior": {
+            "pair_resampling_95": [
+              0.0,
+              1.79
+            ],
+            "pairs": 21,
+            "points": 0.6
+          },
+          "observer repeat": {
+            "pair_resampling_95": [
+              0.0,
+              0.0
+            ],
+            "pairs": 21,
+            "points": 0
+          },
+          "plain": {
+            "pair_resampling_95": [
+              -28.57,
+              3.57
+            ],
+            "pairs": 21,
+            "points": -13.1
+          },
+          "whole": {
+            "pair_resampling_95": [
+              0.0,
+              0.0
+            ],
+            "pairs": 21,
+            "points": 0
+          }
+        },
+        "question": {
+          "drop in-role exterior": {
+            "pair_resampling_95": [
+              -5.95,
+              8.33
+            ],
+            "pairs": 21,
+            "points": 1.19
+          },
+          "drop observer exterior": {
+            "pair_resampling_95": [
+              0.0,
+              7.14
+            ],
+            "pairs": 21,
+            "points": 2.38
+          },
+          "exterior": {
+            "pair_resampling_95": [
+              -4.76,
+              0.0
+            ],
+            "pairs": 21,
+            "points": -1.79
+          },
+          "exterior for in-role quote": {
+            "pair_resampling_95": [
+              -9.52,
+              0.0
+            ],
+            "pairs": 21,
+            "points": -3.57
+          },
+          "exterior for observer quote": {
+            "pair_resampling_95": [
+              0.0,
+              0.0
+            ],
+            "pairs": 21,
+            "points": 0
+          },
+          "in-role repeat": {
+            "pair_resampling_95": [
+              -3.57,
+              0.0
+            ],
+            "pairs": 21,
+            "points": -1.19
+          },
+          "interaction": {
+            "pair_resampling_95": [
+              0.0,
+              9.52
+            ],
+            "pairs": 21,
+            "points": 3.57
+          },
+          "interior": {
+            "pair_resampling_95": [
+              -4.76,
+              0.0
+            ],
+            "pairs": 21,
+            "points": -1.79
+          },
+          "observer repeat": {
+            "pair_resampling_95": [
+              0.0,
+              0.0
+            ],
+            "pairs": 21,
+            "points": 0
+          },
+          "plain": {
+            "pair_resampling_95": [
+              -9.52,
+              4.76
+            ],
+            "pairs": 21,
+            "points": -2.38
+          },
+          "whole": {
+            "pair_resampling_95": [
+              -9.52,
+              0.0
+            ],
+            "pairs": 21,
+            "points": -3.57
+          }
+        }
+      }
+    },
+    "sonnet": {
+      "blocks_dropped": [],
+      "blocks_retained": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25
+      ],
+      "n_per_cell": 92,
+      "original": {
+        "correct": {
+          "drop in-role exterior": {
+            "pair_resampling_95": [
+              -4.35,
+              2.17
+            ],
+            "pairs": 23,
+            "points": -1.09
+          },
+          "drop observer exterior": {
+            "pair_resampling_95": [
+              -8.7,
+              4.35
+            ],
+            "pairs": 23,
+            "points": -2.17
+          },
+          "exterior": {
+            "pair_resampling_95": [
+              -1.09,
+              8.7
+            ],
+            "pairs": 23,
+            "points": 3.8
+          },
+          "exterior for in-role quote": {
+            "pair_resampling_95": [
+              -2.17,
+              8.7
+            ],
+            "pairs": 23,
+            "points": 3.26
+          },
+          "exterior for observer quote": {
+            "pair_resampling_95": [
+              -2.17,
+              10.87
+            ],
+            "pairs": 23,
+            "points": 4.35
+          },
+          "in-role repeat": {
+            "pair_resampling_95": [
+              0.0,
+              0.0
+            ],
+            "pairs": 23,
+            "points": 0.0
+          },
+          "interaction": {
+            "pair_resampling_95": [
+              -6.52,
+              7.61
+            ],
+            "pairs": 23,
+            "points": 1.09
+          },
+          "interior": {
+            "pair_resampling_95": [
+              -5.43,
+              1.63
+            ],
+            "pairs": 23,
+            "points": -1.63
+          },
+          "observer repeat": {
+            "pair_resampling_95": [
+              0.0,
+              5.43
+            ],
+            "pairs": 23,
+            "points": 2.17
+          },
+          "plain": {
+            "pair_resampling_95": [
+              -2.17,
+              4.35
+            ],
+            "pairs": 23,
+            "points": 1.09
+          },
+          "whole": {
+            "pair_resampling_95": [
+              -4.35,
+              7.61
+            ],
+            "pairs": 23,
+            "points": 2.17
+          }
+        },
+        "old": {
+          "drop in-role exterior": {
+            "pair_resampling_95": [
+              8.7,
+              39.13
+            ],
+            "pairs": 23,
+            "points": 23.91
+          },
+          "drop observer exterior": {
+            "pair_resampling_95": [
+              20.65,
+              46.74
+            ],
+            "pairs": 23,
+            "points": 33.7
+          },
+          "exterior": {
+            "pair_resampling_95": [
+              -34.24,
+              -14.67
+            ],
+            "pairs": 23,
+            "points": -23.91
+          },
+          "exterior for in-role quote": {
+            "pair_resampling_95": [
+              -44.57,
+              -15.22
+            ],
+            "pairs": 23,
+            "points": -29.35
+          },
+          "exterior for observer quote": {
+            "pair_resampling_95": [
+              -30.43,
+              -7.61
+            ],
+            "pairs": 23,
+            "points": -18.48
+          },
+          "in-role repeat": {
+            "pair_resampling_95": [
+              -4.35,
+              4.35
+            ],
+            "pairs": 23,
+            "points": 0.0
+          },
+          "interaction": {
+            "pair_resampling_95": [
+              -7.61,
+              28.26
+            ],
+            "pairs": 23,
+            "points": 10.87
+          },
+          "interior": {
+            "pair_resampling_95": [
+              -14.13,
+              3.8
+            ],
+            "pairs": 23,
+            "points": -5.43
+          },
+          "observer repeat": {
+            "pair_resampling_95": [
+              0.0,
+              0.0
+            ],
+            "pairs": 23,
+            "points": 0
+          },
+          "plain": {
+            "pair_resampling_95": [
+              -38.04,
+              1.09
+            ],
+            "pairs": 23,
+            "points": -19.57
+          },
+          "whole": {
+            "pair_resampling_95": [
+              -44.57,
+              -15.22
+            ],
+            "pairs": 23,
+            "points": -29.35
+          }
+        },
+        "question": {
+          "drop in-role exterior": {
+            "pair_resampling_95": [
+              -3.26,
+              10.87
+            ],
+            "pairs": 23,
+            "points": 3.26
+          },
+          "drop observer exterior": {
+            "pair_resampling_95": [
+              -75.0,
+              -45.65
+            ],
+            "pairs": 23,
+            "points": -60.87
+          },
+          "exterior": {
+            "pair_resampling_95": [
+              54.89,
+              76.09
+            ],
+            "pairs": 23,
+            "points": 65.76
+          },
+          "exterior for in-role quote": {
+            "pair_resampling_95": [
+              55.43,
+              80.43
+            ],
+            "pairs": 23,
+            "points": 68.48
+          },
+          "exterior for observer quote": {
+            "pair_resampling_95": [
+              48.91,
+              77.17
+            ],
+            "pairs": 23,
+            "points": 63.04
+          },
+          "in-role repeat": {
+            "pair_resampling_95": [
+              0.0,
+              0.0
+            ],
+            "pairs": 23,
+            "points": 0.0
+          },
+          "interaction": {
+            "pair_resampling_95": [
+              -20.65,
+              10.87
+            ],
+            "pairs": 23,
+            "points": -5.43
+          },
+          "interior": {
+            "pair_resampling_95": [
+              -13.59,
+              4.35
+            ],
+            "pairs": 23,
+            "points": -4.89
+          },
+          "observer repeat": {
+            "pair_resampling_95": [
+              -3.26,
+              3.26
+            ],
+            "pairs": 23,
+            "points": 0.0
+          },
+          "plain": {
+            "pair_resampling_95": [
+              -10.87,
+              3.26
+            ],
+            "pairs": 23,
+            "points": -3.26
+          },
+          "whole": {
+            "pair_resampling_95": [
+              44.57,
+              77.17
+            ],
+            "pairs": 23,
+            "points": 60.87
+          }
+        }
+      },
+      "strict": {
+        "correct": {
+          "drop in-role exterior": {
+            "pair_resampling_95": [
+              -4.35,
+              2.17
+            ],
+            "pairs": 23,
+            "points": -1.09
+          },
+          "drop observer exterior": {
+            "pair_resampling_95": [
+              -8.7,
+              4.35
+            ],
+            "pairs": 23,
+            "points": -2.17
+          },
+          "exterior": {
+            "pair_resampling_95": [
+              -1.09,
+              8.7
+            ],
+            "pairs": 23,
+            "points": 3.8
+          },
+          "exterior for in-role quote": {
+            "pair_resampling_95": [
+              -2.17,
+              8.7
+            ],
+            "pairs": 23,
+            "points": 3.26
+          },
+          "exterior for observer quote": {
+            "pair_resampling_95": [
+              -2.17,
+              10.87
+            ],
+            "pairs": 23,
+            "points": 4.35
+          },
+          "in-role repeat": {
+            "pair_resampling_95": [
+              0.0,
+              0.0
+            ],
+            "pairs": 23,
+            "points": 0.0
+          },
+          "interaction": {
+            "pair_resampling_95": [
+              -6.52,
+              7.61
+            ],
+            "pairs": 23,
+            "points": 1.09
+          },
+          "interior": {
+            "pair_resampling_95": [
+              -5.43,
+              1.63
+            ],
+            "pairs": 23,
+            "points": -1.63
+          },
+          "observer repeat": {
+            "pair_resampling_95": [
+              0.0,
+              5.43
+            ],
+            "pairs": 23,
+            "points": 2.17
+          },
+          "plain": {
+            "pair_resampling_95": [
+              -2.17,
+              4.35
+            ],
+            "pairs": 23,
+            "points": 1.09
+          },
+          "whole": {
+            "pair_resampling_95": [
+              -4.35,
+              7.61
+            ],
+            "pairs": 23,
+            "points": 2.17
+          }
+        },
+        "old": {
+          "drop in-role exterior": {
+            "pair_resampling_95": [
+              8.7,
+              39.13
+            ],
+            "pairs": 23,
+            "points": 23.91
+          },
+          "drop observer exterior": {
+            "pair_resampling_95": [
+              20.65,
+              46.74
+            ],
+            "pairs": 23,
+            "points": 33.7
+          },
+          "exterior": {
+            "pair_resampling_95": [
+              -34.24,
+              -14.67
+            ],
+            "pairs": 23,
+            "points": -23.91
+          },
+          "exterior for in-role quote": {
+            "pair_resampling_95": [
+              -44.57,
+              -15.22
+            ],
+            "pairs": 23,
+            "points": -29.35
+          },
+          "exterior for observer quote": {
+            "pair_resampling_95": [
+              -30.43,
+              -7.61
+            ],
+            "pairs": 23,
+            "points": -18.48
+          },
+          "in-role repeat": {
+            "pair_resampling_95": [
+              -4.35,
+              4.35
+            ],
+            "pairs": 23,
+            "points": 0.0
+          },
+          "interaction": {
+            "pair_resampling_95": [
+              -7.61,
+              28.26
+            ],
+            "pairs": 23,
+            "points": 10.87
+          },
+          "interior": {
+            "pair_resampling_95": [
+              -14.13,
+              3.8
+            ],
+            "pairs": 23,
+            "points": -5.43
+          },
+          "observer repeat": {
+            "pair_resampling_95": [
+              0.0,
+              0.0
+            ],
+            "pairs": 23,
+            "points": 0
+          },
+          "plain": {
+            "pair_resampling_95": [
+              -38.04,
+              1.09
+            ],
+            "pairs": 23,
+            "points": -19.57
+          },
+          "whole": {
+            "pair_resampling_95": [
+              -44.57,
+              -15.22
+            ],
+            "pairs": 23,
+            "points": -29.35
+          }
+        },
+        "question": {
+          "drop in-role exterior": {
+            "pair_resampling_95": [
+              -3.26,
+              10.87
+            ],
+            "pairs": 23,
+            "points": 3.26
+          },
+          "drop observer exterior": {
+            "pair_resampling_95": [
+              -75.0,
+              -45.65
+            ],
+            "pairs": 23,
+            "points": -60.87
+          },
+          "exterior": {
+            "pair_resampling_95": [
+              54.89,
+              76.09
+            ],
+            "pairs": 23,
+            "points": 65.76
+          },
+          "exterior for in-role quote": {
+            "pair_resampling_95": [
+              55.43,
+              80.43
+            ],
+            "pairs": 23,
+            "points": 68.48
+          },
+          "exterior for observer quote": {
+            "pair_resampling_95": [
+              48.91,
+              77.17
+            ],
+            "pairs": 23,
+            "points": 63.04
+          },
+          "in-role repeat": {
+            "pair_resampling_95": [
+              0.0,
+              0.0
+            ],
+            "pairs": 23,
+            "points": 0.0
+          },
+          "interaction": {
+            "pair_resampling_95": [
+              -20.65,
+              10.87
+            ],
+            "pairs": 23,
+            "points": -5.43
+          },
+          "interior": {
+            "pair_resampling_95": [
+              -13.59,
+              4.35
+            ],
+            "pairs": 23,
+            "points": -4.89
+          },
+          "observer repeat": {
+            "pair_resampling_95": [
+              -3.26,
+              3.26
+            ],
+            "pairs": 23,
+            "points": 0.0
+          },
+          "plain": {
+            "pair_resampling_95": [
+              -10.87,
+              3.26
+            ],
+            "pairs": 23,
+            "points": -3.26
+          },
+          "whole": {
+            "pair_resampling_95": [
+              44.57,
+              77.17
+            ],
+            "pairs": 23,
+            "points": 60.87
+          }
+        }
+      }
+    }
+  }
+}

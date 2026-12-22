@@ -1,0 +1,13 @@
+{
+  "development_ids": [
+    "130+software_engineer",
+    "66+horticulturist",
+    "139+comic_book_artist_and_illustrator"
+  ],
+  "reason": "Reserve before any row text read. Only public schema, group and split metadata read so far. No external user logs.",
+  "revision": "f6e5fdae9b31f2b400d6ceb281a6a6760cc00309",
+  "sha256": "6d68af09f7fbe52df0a3bd621604104696d0f481f166be5c06dd65bbb089aaae",
+  "sorted_by": "sha256(external seed + persona_id)",
+  "source": "kixlab/CUPID",
+  "time_utc": "2026-12-19T08:28:21.443+00:00"
+}

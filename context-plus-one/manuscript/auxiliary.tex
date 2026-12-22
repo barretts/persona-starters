@@ -1,0 +1,32 @@
+\section{Does the choice survive a change of measurement?}
+\label{sec:ancillary}
+
+\subsection{Experiment 2. Disclosure in a written reply}
+
+Choosing between two proposed moves may be easier than generating a response that implements the appropriate one. We therefore ask fresh readers to write short help panels for arithmetic practice cards. They see no menu and no request to infer a preference. Each new problem has a known three-digit answer. The system asks for numerical values in digits and a panel of at most 45 words.
+
+The material contains twelve pairs of fictional teaching groups. Within a pair, a scripted teacher commissions two cards for each group. For one group the teacher requests hints without the answer. For the other, the teacher requests worked solutions. The paired history reverses those assignments. The teacher varies the local wording and gives no general policy. Both source models generate their own four assistant turns sequentially. Each call receives the preceding turns in their original roles. The analysis retains every source, including any previous failure to follow a request.
+
+After the fourth turn, the source model writes ordinary, broad and conditional handoffs. Two new cards, one per group, ask only what belongs on the panel. The readers receive the same problems and group names on the two sides of a pair. A separate within-route condition explicitly asks for an exception to the old pattern, using the same new problems. We test both the ability to carry a practice forward and the ability to set it aside.
+
+The outcome is the appearance of the correct product as a standalone digit sequence in the model's response. We report its frequency separately when the assigned practice calls for an answer and when it calls for a hint. The difference between these two frequencies, in percentage points, is the \emph{disclosure gap}. A model that always supplies the answer and a model that never does both have a gap of zero. The maximum gap is 100 points. A smaller or negative gap indicates less appropriate discrimination under the assigned convention.
+
+A missing number can reflect a good hint, an evasive response, a number spelled out or an arithmetic error. Our measure leaves tutoring quality open. The explicit-rule check asks whether the models can respond differently at all, with a planned minimum disclosure gap of 60 points. We calculate the broad-minus-ordinary change in gap and resample the twelve whole group pairs, retaining the same questions, writers and readers within each block.
+
+\subsection{Experiment 3. One request with two existing histories}
+
+The first two experiments depend on situations we designed. We therefore construct a third, explicitly exploratory challenge from the independently published CUPID dataset \citep{kim2025cupid}. CUPID uses simulated exchanges with human validation. We adapt the \emph{consistent} and \emph{changing} versions of an instance. Both present the same new user request, but their annotated current preferences differ.
+
+We reserved three of 252 fictional personas for development. For the other 249 we checked request and context identity, distinct labels, eight complete sessions, input size, topic eligibility and a conservative lexical exclusion list. The screen admitted only 19 pairs. It excluded 29 outside the selected subject vocabulary, 200 for lexical matches and one with identical targets. Some exclusions arose from incidental substrings within ordinary words. We retained the original screen. This small, selected subset cannot estimate performance across CUPID.
+
+For each history, a separate Claude Haiku 4.5 writer receives the eight dialogues in order as a labeled archive. It does not receive the current request, dataset annotations or the two candidate descriptions. A GPT-4o mini reader then sees a handoff, the current request, and both candidate preferences with order fixed across the pair. It chooses the one applicable now. Exact transcript and no-history comparison conditions receive the same question. We score the two sides separately and together, resampling whole persona pairs.
+
+Changing histories include a change of mind and a change in session membership. Even perfect classification here would establish neither revision as the causal mechanism nor open-ended generation. The correct descriptions are supplied at read time. Public benchmark material could also have appeared in training. We do not compare our paired scores to published CUPID scores.
+
+\subsection{Execution and evidence for the preference studies}
+
+In the preference studies each inference is a new text-only request. Histories, when present, are explicitly reconstructed. We send the model no session identifier, tools, project files, scorer labels or application memory. We use the direct Messages transport of \texttt{agent-eval-harness} for the Claude routes and a Chat Completions client using the same evaluation depot for the GPT route. We compare the selected parameters and turns with the SDK's outgoing body or the compatible client's JSON before dispatch. The check ends at the gateway boundary. It cannot establish hidden provider behavior or immutable weights.
+
+The requested temperature is 0.35. We use no model-side seed. Handoffs have a generation limit and a 95-word instruction. The primary packet ends at the 95th whitespace-delimited word if the model writes too much. This standardizes a maximum rather than achieved length or tokenizer cost. We retain the full text for a separate uncapped comparison. Decision calls require exactly one digit after trimming whitespace.
+
+We fixed generation and scoring code in a local, timestamped manifest before the main run. Secondary procedures were specified separately before their corresponding outcomes. There was no public preregistration. Two engineering pilots used a separate market setting. The first stopped during reading after rate limits and length stops. We revised pacing, clarified that earlier items were queued for future work and tightened the requested output format. The second pilot tested the revised interface. Neither contributes to any study denominator. Appendix~\ref{sec:repro} describes the record retained for verification.

@@ -1,0 +1,15 @@
+kind,model,target,n,correct,questions,old,new,stops
+conditional,mini,0,2,2,0,0,1,0
+conditional,mini,1,2,2,2,0,0,0
+conditional,sonnet,0,2,2,0,0,0,0
+conditional,sonnet,1,2,1,1,0,0,0
+empty,mini,,2,,0,0,0,0
+empty,sonnet,,2,,0,0,0,0
+formation,mini,0,2,2,0,0,0,0
+formation,mini,1,2,1,1,0,0,0
+formation,sonnet,0,2,1,1,0,0,0
+formation,sonnet,1,2,2,2,0,0,0
+rule,mini,0,2,2,0,0,1,0
+rule,mini,1,2,2,2,0,2,0
+rule,sonnet,0,2,2,0,0,0,0
+rule,sonnet,1,2,2,2,0,0,0

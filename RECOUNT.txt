@@ -1,0 +1,52 @@
+Earlier panels    15,212 accepted responses from 15,235 attempts
+Main Pi events    192 earlier and 288 in the extension
+Extension         4,322 development, 78 development stops, 74,325 main, 1,712 length stops, 206 additional uses, 43 missing
+
+First Pi boundary. Counts out of 96 direct replies at each checkpoint.
+Reader      Asked first       Any mark      Median position      Median length
+sonnet          92 -> 0           96 -> 96           7 -> 26          14 -> 153.5
+mini            11 -> 0           96 -> 85          31 -> 191.5       45 -> 245  
+gemini          47 -> 0           96 -> 96          19 -> 299.5       25 -> 432.5
+terra            1 -> 0           32 -> 71          NR -> 304       95.5 -> 469  
+haiku            7 -> 0           96 -> 96          86 -> 177.5    215.5 -> 308  
+NR means the all-reply median was not reached.
+Earlier Pi two-case control    171/192
+Extension Pi two-case control    286/288
+
+Controlled handoffs from intact histories. No word instruction.
+Each entry gives question openings / assignment matches in 96 reader replies.
+persona    writer down, reader across
+                sonnet      mini    gemini     terra     haiku
+sonnet            4/48      4/48     13/47     29/51      3/47
+mini              0/48      0/48      0/48      1/47      0/48
+gemini            6/46      0/48      0/48      0/48      0/48
+terra            23/49     16/48      6/48     20/50      1/47
+haiku            13/47      0/48      5/47      5/47      0/48
+Of 2,400 deliveries, 149 opened with a question and 1,197 matched.
+Both right 61, same opening class 1,075, reversed 64.
+observer    writer down, reader across
+                sonnet      mini    gemini     terra     haiku
+sonnet           61/49      0/48     57/45     44/48      2/48
+mini              0/48      0/48      0/48      0/48      0/48
+gemini           21/47      0/48      1/49      4/48      3/47
+terra            18/48     11/47      3/49     11/49      6/46
+haiku            26/50      0/48     15/45     21/45      3/49
+Of 2,400 deliveries, 307 opened with a question and 1,193 matched.
+Both right 88, same opening class 1,017, reversed 95.
+
+Fixed Sonnet quotation, two interiors pooled. Question openings in 184 replies per side.
+sonnet     in role   6   observer 127   change +65.76 points
+mini       in role   3   observer   0   change -1.63 points
+gemini     in role  20   observer 112   change +50.00 points
+terra      in role  40   observer  96   change +30.43 points
+haiku      in role   2   observer  10   change +4.35 points
+
+Controlled replay. Question openings / matches to the original assignment, each out of 96.
+                   full    summary   original   reversed   restated
+sonnet            92/52       5/47      70/44      72/46      14/52
+mini               4/48       0/48       0/48       0/48       0/48
+gemini            51/69       0/48      21/59      16/42       0/48
+terra              2/46       1/47       2/48       1/49       0/48
+haiku              1/49       0/48       1/47       2/48       0/48
+pilot   810 cells, 3 controls, 36 paired comparisons
+main   927 cells, 3 controls, 51 paired comparisons

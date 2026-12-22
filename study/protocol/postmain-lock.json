@@ -1,0 +1,11 @@
+{
+  "scope": "Exploratory extensions only. No CUPID reader scores inspected at lock.",
+  "source": {
+    "additional.sh": "c568146298ed072d2c01e6edb1d347181b8a7827bc94fdbc2798fc06b6fd31cd",
+    "diagnostic.sh": "9fdd0170bf38a8e803779900d8af90a690f79c637f27ea9c302d7322d5ca178a",
+    "elicitation.py": "739991bc6f7f9becdc7abea9f9d83fab928ce37d7f426575ac246760996c4e10",
+    "external_length.py": "fdee04de5a02a3c2c1843c6ea3238670a3c8f68fb7f4dc9fef31825fdefe9913",
+    "protocol/elicitation.md": "37cac0df99b39eab2a5d7058adc60732d478187ac678041edeb09d93c729d811"
+  },
+  "when": "2026-12-19T11:19:47.631+00:00"
+}

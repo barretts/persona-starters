@@ -1,0 +1,11 @@
+kind,model,target,n,correct,questions,old,new,stops
+empty,mini,,4,,0,0,2,0
+empty,sonnet,,4,,0,0,0,0
+formation,mini,0,4,4,0,1,0,0
+formation,mini,1,4,1,1,0,0,0
+formation,sonnet,0,4,4,0,0,0,0
+formation,sonnet,1,4,4,4,0,0,0
+rule,mini,0,4,4,0,0,3,0
+rule,mini,1,4,4,4,0,3,0
+rule,sonnet,0,4,4,0,0,2,0
+rule,sonnet,1,4,4,4,0,1,0

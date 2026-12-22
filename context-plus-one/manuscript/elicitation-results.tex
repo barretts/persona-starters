@@ -1,0 +1,18 @@
+\begin{table}[ht]
+\centering\small
+\caption{Exploratory reader check on new briefs with the original records. The prediction frame names the relevant circumstance. Both frames passed calibration on these items. History and explicit-rule rows have no separate writer, hence half as many decisions.}
+\label{tab:elicitation}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrr@{}}
+\toprule
+Question & Input & Sonnet & GPT-4o mini & Combined (\%)\\
+\midrule
+\tabrows{forecastrows}
+\bottomrule
+\end{tabular*}
+\end{table}
+
+On these new briefs, even the original first-move question cleared the explicit-rule threshold (176/192, 91.7\%). The prediction question yielded 184/192 (95.8\%). Both readers cleared 80\% under each frame. Two of 2,304 decisions were malformed, one per frame in the broad arm, and counted as misses. The difference in calibration between the original and new item sets is itself a caution against attributing success to the prediction wording alone.
+
+The broad handoff scored 217/384 on the first-move question, versus 229/384 for the ordinary note ($-3.1$ points, interval [$-8.1$, $+1.8$]). With the prediction question, the corresponding counts were 236 and 238 ($-0.5$ points, [$-4.9$, $+4.2$]). Neither establishes an advantage for the broad request.
+
+The largest frame difference occurred with full history: 110/192 decisions agreed with the assigned practice under the action frame, compared with 136/192 under the prediction frame ($+13.5$ points, [$+8.9$, $+18.2$]). Of the 26 extra matches, 24 came from Sonnet and two from GPT-4o mini. A reader can have the relevant turns available yet still respond differently when prompted to consult them. This comparison changes both the named cue and the question, was designed after seeing the primary result, and reuses its histories.

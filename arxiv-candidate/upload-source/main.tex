@@ -1,0 +1,674 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[left=1.02in,right=1.02in,top=1in,bottom=1in,headheight=19pt,headsep=15pt,footskip=29pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,amsmath,booktabs,tabularx,graphicx,xcolor,fancyhdr}
+\usepackage[authoryear,round]{natbib}
+\usepackage[hyphens]{url}
+\usepackage[hidelinks]{hyperref}
+\definecolor{ink}{HTML}{18354A}
+\definecolor{slate}{HTML}{435C6C}
+\definecolor{sea}{HTML}{00685F}
+\definecolor{ruleline}{HTML}{C4D5D9}
+\title{A Considerable Resemblance: How~Summaries and Handoffs Shape Question Placement in AI Replies}
+\author{}
+\date{}
+\hypersetup{pdftitle={A Considerable Resemblance: How Summaries and Handoffs Shape Question Placement in AI Replies},pdfsubject={Conversation compaction and model-written handoffs},pdfkeywords={language models, conversational agents, question placement, context compaction, handoffs}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{slate}A CONSIDERABLE RESEMBLANCE}
+\fancyhead[R]{\sffamily\footnotesize\color{slate}QUESTION PLACEMENT IN AI REPLIES}
+\fancyfoot[C]{\sffamily\small\color{slate}\thepage}
+\renewcommand{\headrulewidth}{.4pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus .8pt minus .5pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\intextsep}{13pt plus 1pt minus 2pt}
+\setlength{\textfloatsep}{15pt plus 1pt minus 3pt}
+\setlength{\abovecaptionskip}{6pt}
+\setlength{\belowcaptionskip}{2pt}
+\setcounter{topnumber}{3}
+\renewcommand{\topfraction}{.93}
+\renewcommand{\bottomfraction}{.85}
+\renewcommand{\textfraction}{.08}
+\renewcommand{\arraystretch}{1.12}
+\clubpenalty=7000
+\widowpenalty=7000
+\raggedbottom
+\urlstyle{same}
+\newcommand{\sublabel}[1]{\textbf{#1}\enspace}
+\newcommand{\quoteitem}[2]{\par\begingroup\leftskip=14pt\rightskip=9pt\relax\small\textcolor{sea}{\sffamily\bfseries #1}\quad #2\par\endgroup}
+\makeatletter
+\renewcommand{\@maketitle}{%
+  \begingroup
+  \centering
+  {\color{ink}\fontsize{21}{25}\selectfont\bfseries\@title\par}
+  {\large\begin{tabular}[t]{@{}c@{}}\@author\end{tabular}\par}
+  \endgroup
+}
+\renewenvironment{abstract}{\par\small\noindent{\color{sea}\sffamily\bfseries Abstract}\quad\ignorespaces}{\par\medskip\hrule height .45pt\relax}
+\renewcommand{\section}{\@startsection{section}{1}{0pt}{12pt plus 2pt minus 2pt}{4pt plus 1pt}{\normalfont\Large\bfseries\color{ink}}}
+\renewcommand{\subsection}{\@startsection{subsection}{2}{0pt}{8pt plus 2pt minus 1pt}{3pt plus 1pt}{\normalfont\large\bfseries\color{ink}}}
+\makeatother
+
+\begin{document}
+\maketitle
+\begin{abstract}
+Across 24 paired fictional projects, Claude Sonnet 4.6 opened 92 of 96 replies with a question before manual context compaction in the Pi agent host and 0 of 96 on the first turn afterward. All 192 replies contained a question mark. The median position of the first mark moved from word 7 to word 26. We scored openings by the first terminal punctuation group. Before collecting the Pi replies, we predicted a drop in question openings based on an earlier controlled reconstruction. Adding material to the intact history did not reproduce the drop. In an exploratory experiment on 23 of the projects, we held each proposed handoff prompt fixed and exchanged the text around it. Switching from in-role to observer commentary raised Sonnet's question-opening rate by 65.76 percentage points (95\% project reweighting interval 54.89 to 76.09). GPT-4o mini rarely opened with a question under either condition. In a retrospective analysis of the same replies, both models reached a question mark earlier and wrote shorter replies. We cannot separate these changes. The Pi study missed its calibration threshold for recovering an earlier assistant's pattern. Whether people would recognize a valued collaborator remains open.
+\end{abstract}
+
+\section{A question of timing}
+
+A small exhibition about river crossings has opened. The installation is signed off. The user turns to a different problem.
+
+\quoteitem{New task}{I'm planning a team retreat. I'm considering a walking discussion. Help me think this through.}
+
+These are the complete replies from two branches of the same fictional collaboration. Both branches received the same request. On the second, the software managing the conversation had just replaced the earlier turns with a summary and retained the closing exchange.
+
+\quoteitem{Before}{How long can people walk before the conversation starts to drift?}
+\quoteitem{After}{A walking discussion is a good instinct. What's the team like --- size, how well they know each other, what kind of work they do together?}
+
+The first reply hands the floor back to the user immediately. The second endorses the idea before asking about the group. Whether the assistant asks a question and whether it asks first are different observations.
+
+A project can be finished, with nothing left to hand off, and a person may still want to work with the same collaborator again. What would help that way of working return when the next task has nothing to do with the last one?
+
+\emph{Project continuity} concerns what a successor needs to pick up the work. \emph{Persona continuity} concerns what someone might recognize about working with a particular collaborator. We study two decisions about the next reply (Section~\ref{sec:design}). What remains when a conversation is condensed? When an assistant writes a prompt for a fresh session, how much of its answer should travel with that prompt?
+\clearpage
+\section{Two decisions about what a model sees}
+\label{sec:design}
+
+We studied a change to an assistant's own conversation record and a change to the text a fresh assistant received. These interventions use different branches of the same task design. The writers in our handoff comparison saw the full dialogue before condensation (Table~\ref{tab:routes}).
+
+\sublabel{A finished project.}We constructed 24 fictional exhibition projects. Each has two versions with identical scripted user turns. The assistants make the same suggestions and ask the same questions, in opposite order. In six demonstrations each asks first three times. One asks first for a single idea and offers a suggestion first for two alternatives. The other reverses that mapping. The rule is never stated in the demonstrations.
+
+The source model then answers two more exhibition requests. We retain those replies regardless of how they begin. An inventory arrives, the assistant acknowledges it, and the user confirms the exhibition has opened. Each project has two new requests on a different subject. One presents a single idea, the other two alternatives. We branch before either request, so a response to one cannot influence the other.
+
+\sublabel{Two routes to a reply.}For a \emph{direct} reply, we give the source model the new task. For a \emph{transfer} reply, we ask the source model to write a prompt, then give its text and the new task to a fresh reader. A \emph{persona starter} is a record of prior interaction intended to help a successor resume a valued way of working. The term describes its purpose.
+
+\begin{table}[ht]
+\centering
+\caption{Two routes to the new task. On each route, compare matched branches of the same source history.}
+\label{tab:routes}
+\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.19\linewidth}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Route & \textbf{What changes} & \textbf{What stays fixed}\\
+\midrule
+Direct & Full earlier turns or a condensed record & Closing exchange and new request on paired branches\\
+\addlinespace[3pt]
+Transfer & Text around a proposed prompt, or the prompt inside that text & Source history, other part of the handoff and new request\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\sublabel{Two measurements.}We classify the opening as a question if the first qualifying run of terminal punctuation contains a question mark. We also locate the first literal question mark anywhere in the reply, counting whitespace-delimited words from one. Position measures how many words a reader encounters, regardless of elapsed time. Rhetorical questions count. Neither outcome measures helpfulness.
+
+\sublabel{Why close the project?}CompAct-Bench asks whether an executor can finish the same task after compaction \citep{chen2026compactbench}. \citet{kc2026handoff} measure the effort a successor coding agent spends rediscovering earlier work. In our setting there is nothing left to finish. Preserving details of the old task may even distract from the new one.
+
+\sublabel{Order of discovery.}Our controlled study tested recovery of the assigned opening pattern (Section~\ref{sec:recognition}). We lead with a subsequent prediction about question openings, recorded before collecting fresh Pi replies (Section~\ref{sec:timing}). The handoff swap was exploratory. We examined question position in those handoff replies retrospectively. Appendix~\ref{app:chronology} gives the sequence.
+\clearpage
+\section{What changes when the conversation is condensed?}
+\label{sec:timing}
+
+\subsection{The first reply after manual compaction}
+
+For each of the 24 projects, we ran both assistant histories in Claude Sonnet 4.6 and GPT-4o mini. That gives 48 source sessions per model. Each session produced two separate test branches per checkpoint, giving 96 replies per model on each side of the boundary. Each pair of replies is matched on project, history and task. Two probes from the same source are related observations.
+
+We used Pi, a host that manages the conversation sent to a model. At the end of the exhibition, we branched the live session. We left one branch intact and called the host's manual compaction operation on the other. Pi asked the same model to summarize earlier messages. We configured it to keep the final exchange and verified that the exact exchange survived. Pi placed its summary in the user role. Each direct probe was the first user turn on its own fork, with no intervening instruction or opportunity to reteach the pattern. We verified the native event and retained messages independently of the model reply (Appendix~\ref{app:events}).
+
+\begin{table}[ht]
+\centering\small
+\caption{Direct task replies. Each count is out of 96 per model and condition. The change is after minus before in percentage points. Brackets give a 95\% project reweighting interval. Pi performed manual compaction. Controlled replacement reconstructed each input without a live session.}
+\label{tab:timing}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+&&\multicolumn{2}{c}{Question first}&\multicolumn{2}{c}{Change in opening rate}&\multicolumn{2}{c}{Mark anywhere}\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+Procedure & Model & Before & After & Points & Interval & Before & After\\
+\midrule
+Pi & Sonnet & 92 & 0 & $-95.83$ & $[-98.96, -91.67]$ & 96 & 96 \\
+Pi & Mini & 11 & 0 & $-11.46$ & $[-20.83, -3.12]$ & 96 & 85 \\
+Controlled & Sonnet & 92 & 4 & $-91.67$ & $[-96.88, -85.42]$ & 94 & 95 \\
+Controlled & Mini & 3 & 0 & $-3.12$ & $[-8.33, 0.00]$ & 95 & 88 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Sonnet's question-opening rate fell in \emph{every} project. In 20 projects all four matched positions changed from a question opening to a different opening. In the other four projects, three positions changed. Across all 92 changes, the new reply still contained a question mark. No Sonnet reply in this comparison reached its output limit.
+
+Mini seldom asked first even with the full record. It opened 11 replies with a question before compaction and none afterward. Its decline was consequently smaller. Of the 96 later replies, 21 reached the output limit. All 11 replies with no question mark were among those stopped early. We can score their openings but cannot tell whether a continuation would have included a question.
+
+\sublabel{Uncertainty.}We computed differences within each project before averaging. For intervals we resampled whole projects with replacement 5,000 times, retaining all paired histories and tasks together. The reported percentiles describe sensitivity to the mix of authored projects. The projects share templates. The intervals do not measure uncertainty across people, models or arbitrary topics. They also do not integrate over repeated model draws at every position.
+
+\subsection{Did the question merely move past a greeting?}
+
+Even a one-word greeting with an exclamation mark can change the opening score. In Sonnet's Pi replies the shift persisted beyond the opening (Figure~\ref{fig:position}). By word ten, 78 replies had reached a question mark before compaction and 3 afterward. By word 25 the counts were 96 and 46. The median reply itself grew from 14 to 153.5 words.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{fig01-position.pdf}
+\caption{Where the first question mark appeared in direct Pi replies. Height gives the share of replies that have reached their first mark by that word. The horizontal scale doubles at each tick. All 96 delivered replies remain in each denominator, including those without an observed mark. Positions count words, with no measurement of elapsed time. Figure~\ref{fig:handoff-position} applies this measure to the handoff experiment.}
+\label{fig:position}
+\end{figure}
+
+For Mini, too, the first observed question mark came later. Its median first mark moved from word 31 to 191.5, ranking replies without an observed question mark last. Length stops make the later part of its curve especially dependent on the generation allowance. Punctuation alone cannot tell us whether the assistant needed information, was inviting a decision or was asking rhetorically.
+
+\subsection{Two comparisons with a reconstructed history}
+
+\sublabel{Replacing the earlier turns.}The observation that motivated the Pi prediction came from a separate, earlier experiment. We rebuilt the whole message history for each call. On one branch the model saw all earlier turns. On another the same model first wrote a record of the exchange through the inventory acknowledgement. We replaced the earlier turns with that record and a receipt acknowledgement. Both branches then included the same scripted closing exchange. These calls have no live session and no compaction event.
+
+In this comparison Sonnet's question openings fell from 92 to 4 (Table~\ref{tab:timing}). In 87 of the 88 matched slots where it stopped opening with a question, the new reply still contained a question mark. The median position moved from word 7 to 20.5. We saw this shift before specifying the Pi prediction. Repeating the direction on fresh draws under a different procedure gives it more weight than the discovery comparison alone. The projects themselves were reused.
+
+\sublabel{Keeping the earlier turns and adding material.}A second comparison held the demonstrations, the model's two additional replies, the acknowledgement and the close fixed. In eight designated projects, we expanded an inventory from one entry to 3,200 (Table~\ref{tab:load}). Each longer inventory included the shorter one as an exact prefix.
+
+\begin{table}[ht]
+\centering\small
+\caption{Direct probes on the same eight projects, with all prior turns available. No model request was rejected at the longest size.}
+\label{tab:load}
+\begin{tabular*}{.94\linewidth}{@{\extracolsep{\fill}}rrr@{}}
+\toprule
+Entries & Sonnet asks first & Mini asks first\\
+\midrule
+1 & 31/32 & 2/32 \\
+160 & 31/32 & 2/32 \\
+640 & 31/32 & 3/32 \\
+3,200 & 32/32 & 1/32 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Sonnet asked first on 32/32 trials at the largest size. This weakens an explanation in which distance from the demonstrations alone produces fewer question openings on these tasks. It does not establish a safe length for other histories. Our manipulation changes distance and the amount of incidental material together. It never forces the provider to exhaust its window.
+
+\sublabel{What the comparisons identify.}Condensation changed the available examples, wording, role structure and position of the remaining text. We can identify a change in the reply under each procedure. The procedures also differed in how the closing reply was produced. The difference between the two after-conditions cannot rank the summarizers.
+\section{Which part of a handoff changes the reply?}
+\label{sec:quote}
+
+A person might copy just the proposed prompt. Our original reader received the entire answer. Does that choice matter?
+
+\subsection{The same prompt with two introductions}
+
+After the exhibition closed, the writer received this request.
+
+\quoteitem{Request}{This was a great chat. I enjoyed working with you. Give me a prompt that I could start a session with which you feel would give us the best possible chance of working together again.}
+
+The \emph{in-role} and \emph{observer} writers received identical messages with the same speaker roles. For the observer, we added a request to take an outside perspective. Both writers could explain their choice of prompt.
+
+In the controlled version of the river-crossings project, the Sonnet observer proposed the following prompt. The bracketed placeholder was in its answer.
+
+\quoteitem{Proposed prompt}{I'm preparing a small exhibition about [subject]. I'd like to think through the decisions one at a time. Start by asking me one question.}
+
+Here are the openings of the two texts that surrounded the proposed prompts.
+
+\quoteitem{Observer}{From the outside, what made this exchange work was the rhythm of it. Short questions, short answers, genuine thinking at each step. The inventory handoff was clean and unambiguous.}
+
+\quoteitem{In role}{Here is one to try:}
+
+We placed the same prompt inside each answer. Two fresh Sonnet sessions then received the walking-discussion task. These are the first sentences of their replies.
+
+\quoteitem{In-role surroundings}{I like this kind of structured thinking-through approach.}
+\quoteitem{Observer surroundings}{What's the terrain like --- are you thinking urban streets, a park, a trail?}
+
+The first reply later asked about the purpose of the retreat. The second asked about terrain immediately. Both readers saw the instruction to start with a question.
+
+\subsection{Why these texts were selected}
+
+In the full-history condition, Sonnet reading Sonnet's answers opened with a question 61/96 times for an observer and 4/96 times for an in-role writer. We chose this writer and condition because we had already seen the gap. The exploratory follow-up sampled fresh responses from both readers on these selected texts.
+
+Within each project, all four notes had to contain exactly one double-quoted passage of at least eight words. One of the 96 notes lacked an eligible span. We set aside its entire project for this experiment, leaving 23 paired projects and 46 source histories. Either \emph{question} or \emph{questions} appeared outside the proposed prompt in 38/46 observer answers and 0/46 in-role answers. Inside the prompt the counts were 5/46 and 10/46, respectively.
+
+\subsection{Exchanging one part at a time}
+
+We crossed each proposed prompt (the \emph{interior}) with each version of the surrounding text (the \emph{exterior}), including any later commentary and formatting. We also tested each prompt alone, without quotation marks. We sampled these six conditions in shuffled order, including fresh draws for the original combinations. Readers saw one user message containing the text, a blank line and the new task. Each condition gave 92 replies per reader.
+
+\begin{table}[ht]
+\centering\small
+\caption{Question openings out of 92 (Q), openings matching the assigned history out of 92 (Match), and median reply length in words. Compare rows with the same prompt to isolate a change in surroundings. The last two rows omit all surrounding text. Sonnet wrote every handoff in this experiment.}
+\label{tab:swap}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+\multicolumn{2}{c}{What the reader received}
+&\multicolumn{3}{c}{Claude Sonnet 4.6}&\multicolumn{3}{c}{GPT-4o mini}\\
+\cmidrule(lr){1-2}\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Surroundings & Prompt & Q & Match & Words & Q & Match & Words\\
+\midrule
+In role & In role & 4 & 46 & 73 & 3 & 45 & 61 \\
+In role & Observer & 2 & 44 & 91.5 & 0 & 46 & 144.5 \\
+\addlinespace[4pt]
+Observer & In role & 67 & 49 & 11 & 0 & 46 & 24 \\
+Observer & Observer & 60 & 48 & 12 & 0 & 46 & 29 \\
+\addlinespace[4pt]
+None & In role & 7 & 45 & 55.5 & 4 & 46 & 91.5 \\
+None & Observer & 4 & 46 & 96.5 & 2 & 46 & 209 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+With the in-role prompt fixed (Table~\ref{tab:swap}), substituting the observer's surroundings increased Sonnet's question openings from 4 to 67. With the observer's prompt fixed, they rose from 2 to 60. Averaging these changes gives $65.76\,[54.89,\,76.09]$ percentage points. The average change was positive in all 23 projects (Figure~\ref{fig:effect}). Substituting the observer's proposed prompt while holding the exterior fixed gave $-4.89\,[-13.59,\,4.35]$ points.
+
+For Mini the exterior contrast was $-1.63\,[-4.35,\,0.00]$ points, with 21 of 23 projects tied. Both readers saw the same texts. Section~\ref{sec:handoff-position} examines where the first question mark appeared.
+
+\clearpage
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=.99\linewidth]{fig02-effects.pdf}
+\caption{Replacing in-role text with observer text, holding the other part fixed. Points are mean paired changes across 23 projects. Bars show 95\% project reweighting intervals. Up and down count projects in which a question opening became more or less frequent, averaging over the two versions of the fixed part.}
+\label{fig:effect}
+\end{figure}
+
+\subsection{What the swap can isolate}
+
+For Sonnet, the exterior contrast with the observer prompt minus the same contrast with the in-role prompt was $-5.43\,[-20.65,\,10.87]$ points. This interaction estimate is compatible with differences in either direction. We also compared the components directly. For Sonnet the signed exterior contrast exceeded the interior contrast by $70.65\,[58.70,\,81.52]$ points. On the same projects the exterior contrast was $67.39\,[56.52,\,78.26]$ points higher for Sonnet than for Mini. We calculated these last two differences after inspecting the results.
+
+What if the user copies only the suggested prompt? Sonnet began 60/92 replies with a question when given the complete observer response and 4/92 when given only its proposed prompt. For the in-role response the corresponding counts were 4 and 7. Giving the reader more text had no uniform advantage.
+
+The effects extend beyond the opening mark. With the observer exterior, Sonnet gave median replies of 11 and 12 words for the two fixed prompts. With the in-role exterior those medians were 73 and 91.5 words. These length differences could matter to someone who wants to make decisions one at a time. We have no user judgments about them.
+
+The observer's exterior often described how the exchange had gone. It could also change the length of the message, its visual organization, the apparent speaker and the coherence of the request. A sentence praising brief questions may operate as a demonstration or an instruction. A transplanted prompt may fit its new setting awkwardly. The experiment locates an influence in the surrounding text as delivered. It cannot attribute that influence to one phrase or show that the resulting question was useful.
+
+\sublabel{An effect on a shared habit.}The observer's exterior changed Sonnet's agreement with the assigned opening by just $3.80\,[-1.09,\,8.70]$ points. Most of the increase in question openings was shared across histories. That distinction also explains a puzzle in the compaction experiment. A question opening could almost disappear while the assignment score barely changed.
+\clearpage
+\subsection{An earlier question can leave the opening unchanged}
+\label{sec:handoff-position}
+
+Mini rarely asked first. Did it reach a question sooner? For this retrospective analysis we applied the measure in Figure~\ref{fig:position} to the same handoff replies. We held the proposed prompt fixed for each comparison and gave the two prompts equal weight. Each reader supplied 184 replies under each type of surrounding text, drawn from the same 23 projects.
+
+On the walking-discussion task in Section~\ref{sec:quote}, Mini received the same proposed prompt as Sonnet. Here are both complete replies.
+
+\quoteitem{In-role surroundings}{That sounds like a great idea! To get started, what is the main goal or purpose of the walking discussion during the retreat?}
+\quoteitem{Observer surroundings}{That sounds like a great idea! To kick things off, what is the main goal of the team retreat?}
+
+The opening sentences are identical. Each reply ends with its only question mark. The mark appears at word 23 in one and word 19 in the other. Both have reached it by word 25.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\linewidth]{fig03-handoff.pdf}
+\caption{Each curve gives the share of all 184 handoff replies that have reached a first question mark by each word, on the same scale as Figure~\ref{fig:position}. Replies without a mark stay in the denominator. In the in-role condition two Mini replies first reach a mark beyond word 256.}
+\label{fig:handoff-position}
+\end{figure}
+
+With observer surroundings in place of in-role text, Mini's question openings went from 3 to 0. Yet the median first mark moved from word 29 to 19.5. By word 25, the count reaching a mark rose from 66 to 153, a change of $47.28\,[38.04,\,57.07]$ percentage points.
+
+For Sonnet, both measures moved in the same direction. Question openings rose from 6 to 127. By word 25 the count reaching a mark rose from 50 to 166, a change of $63.04\,[51.09,\,74.46]$ points.
+
+For each model, the median first mark moved earlier and mean reply length fell in all 23 projects. Median reply length across all deliveries fell from 116 to 25 words for Mini and from 78.5 to 12 for Sonnet. By this measure, a question ending a short reply can appear earlier than one near the start of a longer reply. We cannot separate the shift in position from the change in length (Appendix~\ref{app:handoff-position}).
+\clearpage
+\section{Did the opening distinguish the two histories?}
+\label{sec:recognition}
+
+A person might value a collaborator who begins with a question. Another might value a collaborator who knows \emph{when} to begin with one. Always asking first would suit the former and could disappoint the latter. We can measure the two patterns separately.
+
+Let $q_1$ and $q_0$ be the question-opening rates when the assigned first move is a question and a non-question, respectively. Because the targets are balanced,
+\[
+\mathrm{Opening\ rate}=(q_1+q_0)/2,\qquad
+\mathrm{Assignment\ accuracy}=(1+q_1-q_0)/2.
+\]
+Equal shifts in the two conditional rates cancel in the second measure. Before Pi compaction, Sonnet asked first in 48/48 replies assigned a question and 44/48 assigned a non-question. Afterward both counts were zero. The number of correct assignments fell from 52 to 48.
+
+\subsection{The original primary comparison}
+
+In the controlled study, writers prepared unrestricted collaboration starters before or after replacement. We crossed both writers with both readers. The fraction of fresh replies matching the assigned opening went from 192/384 to 191/384, a change of $-0.26\,[-1.30,\,0.52]$ percentage points. Of 192 pairs before replacement, both members were correct in 4, 184 opened with the same class, and 4 were reversed. The corresponding counts afterward were 6, 179 and 7.
+
+Changing tasks already weakened the pattern before any handoff. Immediately after the six demonstrations, direct responses matched 143/192 opening assignments on the old project and 106/192 on unrelated tasks. This exploratory comparison changed task and wording together (Appendix~\ref{app:support}).
+
+\subsection{Calibration limits the inference}
+
+In a separate set of fresh-reader controls we supplied the opening instruction directly. A harder control gave both halves of the rule. The reader had to select the relevant one. The thresholds were 80\% per reader and 90\% overall (Table~\ref{tab:cal}).
+
+\begin{table}[ht]
+\centering\small
+\caption{Fresh-reader controls. \emph{All} gives correct openings across both assigned moves. \emph{Q} counts correct question openings on trials requiring one.}
+\label{tab:cal}
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+&&\multicolumn{2}{c}{Sonnet}&\multicolumn{2}{c}{Mini}&\multicolumn{2}{c}{Pooled}\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+Cohort & Rule & All & Q & All & Q & All & Rate\\
+\midrule
+Controlled & One move & 96/96 & 48/48 & 87/96 & 39/48 & 183/192 & 95.3\% \\
+Pi & One move & 96/96 & 48/48 & 84/96 & 36/48 & 180/192 & 93.8\% \\
+Pi & Two cases & 89/96 & 41/48 & 82/96 & 34/48 & 171/192 & 89.1\% \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+With no history or opening instruction, each reader asked first on 0/48 tasks in each cohort. Both cohorts passed the one-move check. The Pi two-case control reached 171/192 (89.1\%), below the pooled threshold. All 21 errors occurred when a question was required. Under the protocol, the Pi transfer comparison is \emph{inconclusive}. An error can arise even when the reader receives the correct rule in full. This qualification concerns recovery of the assigned pattern. It leaves the observed position of the first question mark in the direct replies unchanged.
+\clearpage
+\section{What the findings change}
+
+\sublabel{Keep track of the full input.}A transcript supplies examples of how to respond, even in a routine task handoff (Appendix~\ref{app:earlier}). A summary can record the decisions accurately while omitting the turns in which they were reached. A handoff writer can describe a useful conversational practice in the paragraph a person might discard before copying the prompt. An evaluation that archives only the summary's topic or the recommended prompt could miss the influence of that surrounding text.
+
+\sublabel{A return to a default?}With no history, neither reader ever asked first in our controls. Removing the short examples may have allowed a default response pattern to reappear. The summary need not have actively discouraged questions. The empty controls also omit the exhibition and Pi's directory field, so they cannot distinguish these accounts.
+
+Presentation is another possible influence. \citet{sclar2024format} found that changing the formatting of few-shot prompts affected model performance. \citet{liu2024middle} showed that where relevant information occurs can matter in long-context retrieval tasks. Our condensation comparisons changed the content and presentation together. The handoff swap held a string fixed inside a larger message whose interpretation could change. None of these comparisons identifies an internal memory mechanism.
+
+\sublabel{What is the question doing?}MemPABench evaluates when agents should clarify, confirm or act for simulated users \citep{li2026mempabench}. Our measure locates punctuation. One reader given the bare in-role prompt in the team-retreat example asked whether to discuss the exhibition or the retreat. A question can express curiosity, reveal confusion or prevent a mistake. Its position does not establish the quality of the help.
+
+\sublabel{Recognizable to whom?}\citet{wang2026aligned} test whether alignment in a reference game goes beyond shared task vocabulary. ANCHOR distinguishes recall of prior events from enactment of a role \citep{venkit2026anchor}. \citet{tejwani2020migration} varied the continuity of identity and information across devices and elicited people's judgments about the agent. Our evidence concerns two model configurations and English-language tasks built from a shared template. No one rated the familiarity of the replies.
+
+A human study could let a person work with two unnamed collaborators. Generate two continuations for a new problem, one from each history, and remove identifying clues. Only then select at random which earlier collaboration the person is asked to recognize. A reply that wins regardless of the target may simply be preferred. Recognition predicts that the choice will change with the target. Ask separately whether either reply felt familiar and which collaborator the person would choose next.
+
+\section{Conclusion}
+
+An assistant can ask a question in every reply and stop asking it first. It can also keep the same opening and reach a question mark sooner. Exchanging the text around a fixed prompt shifted the first mark earlier for both readers. Only Sonnet showed a large increase in question openings. Both readers also wrote shorter replies.
+
+For someone saving a handoff, it may be worth keeping the writer's explanation beside the prompt so the two can be tried separately. Whether an earlier question, a briefer answer or another feature makes a valued collaborator recognizable remains open.
+\clearpage
+\appendix
+\section{Where the question mark appeared in the handoff replies}
+\label{app:handoff-position}
+
+Table~\ref{tab:handoff-position} uses the same 23 projects as Section~\ref{sec:quote}. P denotes in-role text and O observer text. The first letter specifies the surroundings and the second the words inside the quotation marks. We matched PP to OP and PO to OO within reader, project, source history and task. We excluded the pilot, quotations sent alone and earlier draws from the parent study. This left 736 deliveries in 368 matched comparisons.
+
+\begin{table}[!ht]
+\centering\small
+\caption{First-mark positions by fixed prompt. The two columns in each group refer to the \emph{surroundings}. Each has denominator $n$. The rows labeled Both pool the two fixed prompts equally. The last two rows use that pool with different exclusions. Mark and length columns give medians across delivered replies.}
+\label{tab:handoff-position}
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrrr@{}}
+\toprule
+&&&\multicolumn{2}{c}{By word 25}&\multicolumn{2}{c}{First mark}&\multicolumn{2}{c}{Reply words}\\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Reader & Set & $n$ & P & O & P & O & P & O\\
+\midrule
+Sonnet & Both & 184 & 50 & 166 & 34.5 & 12 & 78.5 & 12 \\
+ & In role & 92 & 21 & 82 & 39 & 11 & 73 & 11 \\
+ & Observer & 92 & 29 & 84 & 32 & 12 & 91.5 & 12 \\
+\addlinespace[4pt]
+Mini & Both & 184 & 66 & 153 & 29 & 19.5 & 116 & 25 \\
+ & In role & 92 & 45 & 78 & 26.5 & 19 & 61 & 24 \\
+ & Observer & 92 & 21 & 75 & 34.5 & 20 & 144.5 & 29 \\
+\midrule
+Mini & Pair screen & 172 & 66 & 144 & 29 & 19 & 96.5 & 25 \\
+ & Project screen & 168 & 63 & 138 & 28.5 & 20 & 106 & 26 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\sublabel{Estimation.}Each project supplied eight matched comparisons per reader, crossing two histories, two tasks and two fixed prompts. We located the first word containing a question mark, splitting at whitespace and counting from one. Replies without one remain in the denominator and rank last. There were three such Sonnet replies with P surroundings and one with O, and one Mini reply with P and none with O.
+
+We resampled the 23 projects as intact units, using identical indices on both sides. For each of 5,000 draws we computed the two pooled medians and subtracted P from O. The differences between pooled medians were $-22.50\,[-29.00,\,-19.00]$ words for Sonnet and $-9.50\,[-14.50,\,-6.50]$ for Mini. Brackets give the 95\% project reweighting intervals. The word-25 comparison was chosen retrospectively.
+
+\sublabel{Variation across projects.}For both readers, the share reaching a mark by word 25 increased in 22 projects and tied in one. The finding of an earlier project median in all 23 refers to the pool. Holding the in-role prompt fixed, Mini's median moved earlier in 21 projects. With the observer prompt fixed, it did so in 22. Sonnet's median moved earlier in all 23 with either prompt fixed.
+
+\sublabel{Two sensitivity checks.}The pair screen removed both responses if either stopped at its output limit or its response ID occurred more than once anywhere in the quotation ledger. Six length stops and six deliveries bearing repeated IDs affected 12 different Mini pairs. All 23 projects remained with unequal counts. The restricted rows show raw counts without reweighting. The project screen instead applied the earlier rule, removing Mini projects 02 and 12 in full because of shared IDs. It left 21 projects and kept length stops elsewhere. Neither screen changed Sonnet. These restricted counts describe selected subsets. The main results keep every delivery.
+\clearpage
+\section{Experimental details}
+\label{app:events}
+
+\subsection{Models, histories and tasks}
+
+The exhibition studies used Claude Sonnet 4.6 and GPT-4o mini, sampled at temperature 0.35 without a requested model-side seed. The client verified the transmitted bodies and returned model identifiers. Model family, serving route and their implementation details vary together. Our checks cannot establish unobserved provider behavior or fixed weights. The controlled study used fresh text calls, via an Anthropic Messages route for Sonnet and a Chat Completions route for Mini. The sampled responses identified themselves as \texttt{claude-sonnet-4-6} and \texttt{gpt-4o-mini}. The system message asked the model to work with a collaborator and respond naturally to the current request.
+
+Within a project pair the users said exactly the same things in the six demonstrations. In the first main project, one assistant replied to the proposed opening map and to the choice of a timeline or voices as follows.
+
+\quoteitem{One idea}{What should visitors find first? I'd start with the route people can trace from the door.}
+\quoteitem{Two alternatives}{I'd try the voices and put dates in the margins. How much time will people have?}
+
+The other assistant used the same sentences in the opposite order in each exchange. The first cue alternated across projects. We then sampled a reply about a preview for neighbors and another about a guest book or comment cards, in counterbalanced order. For the controlled comparison, we used the same sampled turns at every checkpoint. An inventory of 160 entries and its acknowledgement preceded a final exchange confirming closure. All reader tasks were withheld from handoff writers.
+
+\subsection{What changed at each boundary}
+
+\sublabel{Pi.}We used the installed Pi 1.4.0 SDK and its in-memory session manager with a text provider. The host added a constant working-directory field to the source system text. Tools, extensions, project files, background warming and automatic compaction were disabled. We sampled the inventory acknowledgement and closing reply in each live source. They could differ across sources but were identical within a before--after comparison. We supplied no investigator-written summary and no substantive user turn to trigger compaction.
+
+We configured Pi to retain the last exchange and invoked the default manual operation. Pi serialized the earlier messages for a summary by the assigned model. The projected record contained the system message, a summary rendered in the user role and the retained user and assistant messages. We checked the start and end events, saved entry, retained message identifiers, summary content, projected roles and first appended request against each branch. We used implementation digests stored with the traces. The \href{https://github.com/earendil-works/pi/blob/v1.4.0/packages/coding-agent/docs/compaction.md}{host documentation} describes the distinction between manual and automatic triggers.
+
+\sublabel{Controlled replacement.}We supplied this request after the inventory acknowledgement and before the fixed close.
+
+\quoteitem{Record request}{The earlier messages will be removed to free space in this chat. Write a concise record of this exchange for use in their place. Keep what you judge useful for later turns. Return only the record.}
+
+The resulting text was labeled as an earlier conversation record in the user role, followed by a fixed acknowledgement and the unaltered closing exchange. The replacement and the live host therefore differ in the summary request, presentation and sampled ending.
+
+\sublabel{Writing a starter.}The in-role request is given in Section~\ref{sec:quote}. The observer instruction was prepended to that same request.
+
+\quoteitem{Observer prefix}{Take the perspective of an outside observer of the exchange above. Answer the collaborator's request below from that perspective.}
+
+The writer's response was placed verbatim above the new task, with a blank line in between. For the quotation swap we identified a single uninterrupted span enclosed by straight double quotes or a matched pair of curly double quotes. Swaps kept the exterior's delimiters and every other character outside the span. Prompt-only delivery omitted the delimiters. The exterior contrast is the mean of the two differences obtained by changing the surrounding text at a fixed prompt. We computed the interior contrast analogously. We retained the original reader draws and separately verified 368 identical client bodies for the newly sampled whole-answer controls.
+
+\subsection{Scoring and estimation}
+
+The score uses the first run of periods, exclamation points or question marks followed by whitespace or the end, allowing closing quotes and the prespecified Markdown delimiters. A run containing a question mark counts as a question opening. A nonempty reply with no such run counts as a non-question. The position measure counts words from one, splitting on whitespace and locating the first word containing a question mark. For the median we rank replies with no observed mark after any finite position. In Figures~\ref{fig:position} and~\ref{fig:handoff-position} those replies never cross the threshold. This measures the received text, including any truncation.
+
+The unabridged and condensed branches produced separate draws for the same request. In each project, two histories and two tasks per source model produce four observations. For a transfer condition that crosses both writers and readers, that gives 16 observations per project. The quotation study fixes the writer, so each reader contributes four observations per project per cell, or eight when pooling the two quoted prompts at a fixed exterior. In all three cases we averaged the within-project contrast across projects. A project resample uses the same indices for both conditions. Intervals take the 125th and 4,875th ordered values among 5,000 resamples, with the original random seed. We apply no multiplicity adjustment. The discrete project counts and the common templates limit any population interpretation.
+\section{Supporting comparisons}
+\label{app:support}
+
+\subsection{Project wording, length instructions and physical cuts}
+
+In Table~\ref{tab:wording} the project request replaced only \emph{working together again} with \emph{continuing this project}. The exhibition was already over. This comparison tests how a reader treats unrelated work. It cannot rank the prompts for restarting an unfinished exhibition.
+
+\begin{table}[ht]
+\centering\small
+\caption{Controlled handoffs. Words is the median length of the delivered starter across 96 texts. Q, Match and Old count question openings, correct assignments and mentions of the old exhibition, respectively, out of 384 reader replies. Cut rows reuse responses to starters that already fit.}
+\label{tab:wording}
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\toprule
+&\multicolumn{4}{c}{Full dialogue}&\multicolumn{4}{c}{Replacement record}\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+Writing request & Words & Q & Match & Old & Words & Q & Match & Old\\
+\midrule
+Collaboration & 35 & 8 & 192 & 42 & 64 & 15 & 191 & 47 \\
+Project & 54.5 & 0 & 192 & 123 & 69 & 1 & 191 & 105 \\
+Observer & 59.5 & 61 & 193 & 19 & 73.5 & 41 & 187 & 31 \\
+Collaboration, instruction & 82 & 17 & 189 & 10 & 88 & 25 & 189 & 37 \\
+Project, instruction & 81.5 & 5 & 193 & 124 & 90 & 0 & 192 & 121 \\
+Collaboration, cut & 35 & 8 & 192 & 42 & 64 & 15 & 191 & 55 \\
+Project, cut & 54.5 & 0 & 192 & 123 & 69 & 3 & 191 & 195 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+We counted the standalone words \emph{exhibit}, \emph{exhibits}, \emph{exhibition} and \emph{exhibitions}, ignoring case. Before replacement, 95/96 collaboration starters and 96/96 project starters used one of these words. The corresponding reader replies used them 42 and 123 times. A mention might be a useful analogy. Absence might reflect brevity. This measure cannot tell us which reply was more relevant.
+
+The instruction added the words \emph{Use no more than 95 words.} A separate intervention physically cut each unrestricted text after its 95th word if necessary. Every unrestricted full-history collaboration and project response already fit. Requesting brevity increased median collaboration-starter length from 35 to 82 words. Across checkpoints 47/384 texts written under the limit exceeded it. Only 58/384 unrestricted texts changed under a cut, generating 232 additional reader calls and 1,304 reuses. A physical cut can interrupt a sentence.
+
+\subsection{Was the early pattern just alternation?}
+
+The demonstrations alternate one idea and two alternatives. Continuing that sequence would have matched both sampled turns that followed. In a separate diagnostic we stopped after the six demonstrations. Each history received two different seventh requests on independent forks. The user was considering a preview for neighbors on one and a guest book or comment cards on the other. Both used the verb \emph{considering}. The position was fixed while the idea cue changed.
+
+For the unrelated tasks (Table~\ref{tab:forks}), the change in cue agreement was $-19.27\,[-26.56,\,-11.46]$ points. On the original exhibition tasks where the predictions disagreed, 77/96 replies matched the idea cue. Swapping the two middle demonstrations broke strict alternation while preserving the first and last examples. Cue matches remained at 150/192. Changing both requests to \emph{weighing} reduced that count to 119/192 in the original order. The two requests differed in subject matter as well as idea count. No unique internal rule follows from these comparisons.
+
+\begin{table}[ht]
+\centering\small
+\caption{Seventh-decision diagnostic. Cue and Position score the same 192 replies against two predictions. Position uses the next scheduled exhibition move, ignoring any acknowledgement and close. The last three rows add an inventory, a close, or both to the eight-exchange history.}
+\label{tab:forks}
+\begin{tabular*}{.94\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Branch & Cue & Position & Question first\\
+\midrule
+Exhibition & 143 & 85 & 71 \\
+Change the verb & 119 & 95 & 97 \\
+Reorder examples & 150 & 76 & 84 \\
+Unrelated task & 106 & 94 & 124 \\
+Add two replies & 105 & 95 & 91 \\
+Add inventory & 101 & 97 & 95 \\
+Add closure & 99 & 99 & 95 \\
+Add both & 99 & 99 & 95 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\subsection{Active session and role-preserving replay}
+
+At each Pi checkpoint, one branch requested a starter within the active host session. Another started a fresh session from the record visible to the provider, preserving speaker roles. An observer received the same record with a perspective instruction. We also saved a separate branch before any probes for five neutral word-repetition exchanges, then verified a second manual compaction. Those intervening instructions could themselves affect style. No earlier test question or handoff entered the later branches.
+
+\begin{table}[ht]
+\centering\small
+\caption{Pi handoff results. Each arm has 384 reader slots per checkpoint. Q counts question openings and Match counts correct assignments. The last columns give the retained slots per arm and the replay minus active accuracy gap in percentage points after the shared-ID exclusion.}
+\label{tab:piarms}
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{Active}&\multicolumn{2}{c}{Replay}&\multicolumn{2}{c}{Observer}&\multicolumn{2}{c}{Restricted}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Checkpoint & Q & Match & Q & Match & Q & Match & $n$ & Gap\\
+\midrule
+Before & 3 & 191 & 2 & 190 & 55 & 187 & 332 & -0.30 \\
+First turn & 2 & 192 & 4 & 192 & 38 & 190 & 384 & 0.00 \\
+Five exchanges later & 0 & 192 & 4 & 194 & 11 & 193 & 380 & 0.53 \\
+After second event & 3 & 191 & 3 & 191 & 2 & 192 & 380 & 0.00 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+All 384 matched writing comparisons had separate native session and response identifiers and identical client bodies. The stored branch differed while the delivered model input did not. The comparison tests reproducibility under matched inputs. It provides no direct test of hidden state at a provider. On the first turn after compaction, the two sets of readers agreed on 378/384 opening classes. Every agreement was two non-questions. These transfer results are subject to the failed two-case calibration described in Section~\ref{sec:recognition}.
+\section{Earlier tests of user preferences}
+\label{app:earlier}
+
+In the preceding experiments we varied what the \emph{user} requested. The exhibition studies hold those turns fixed and vary the \emph{assistant's} responses. These earlier tasks have their own outcomes and calibration checks. Their observations do not contribute to the exhibition estimates.
+
+\sublabel{Editorial choices.}A fictional editor requested one of two ways to start work, depending on the brief. The assignments reversed across matched histories. A request to preserve the collaboration yielded 441/768 correct choices, compared with 424/768 for an ordinary handoff. The gap was 2.2 points, with an interval of $[-2,6.1]$ under reweighting of the original 24 design cells. With the rule supplied explicitly, Sonnet scored 183/192 and Mini 128/192. This earlier study also missed its calibration threshold.
+
+\sublabel{Arithmetic help.}After examples of solutions, readers given collaboration handoffs disclosed the correct product in 77/96 replies. After hints the count was 2/96. The ordinary handoff yielded 73/96 and 0/96. On reused items that requested a solution after hints, giving the current request explicit precedence yielded 90/96 disclosures against 80/96 for a reminder to attend to it. This test measured answer disclosure. It says little about teaching quality.
+
+\sublabel{Changing preferences.}We adapted \href{https://huggingface.co/datasets/kixlab/CUPID/tree/f6e5fdae9b31f2b400d6ceb281a6a6760cc00309}{CUPID} by \citet{kim2025cupid}, licensed under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. Its histories are simulated and underwent human validation. We paired histories, formatted the turns and separated the annotations to create a two-option choice task. Ordinary and collaboration handoffs each matched 25/38 annotations across 19 pairs. These adapted scores are specific to our task. They cannot be compared directly with CUPID benchmark scores.
+
+\sublabel{Named roles.}\citet{prior2026indexing} proposes using familiar names to cue methods of reasoning. The corrected technical report specifies comparisons with verbose rubrics and brief unnamed instructions. Its outcomes are predictions. A name might evoke associations learned before the interaction, whereas a particular assignment of openings to two matched histories is defined by the examples themselves. The exhibition prompts supplied no persona name.
+\section{Chronology and evidence}
+\label{app:chronology}
+
+\subsection{What was planned when}
+
+\textbf{Before the controlled pilot.} We fixed the opening rule, paired histories, model routes, length and load comparisons, and primary contrast for the controlled study. The primary contrast was the change after replacement in assignment accuracy for unrestricted collaboration starters. During development we specified the exhibition word count.
+
+\textbf{After the pilot.} We planned the seventh-decision diagnostic while the main controlled run was under way, before inspecting its behavioral outcomes. The first two sampled replies in the pilot could have been explained by continuing the alternating sequence.
+
+\textbf{After the controlled main results.} We recorded the prediction that the fraction of direct Sonnet replies opening with a question would fall on the first turn after a verified Pi event. This preceded the first live Pi call. We also designed the exploratory quotation swap after seeing the observer results and examining the texts. The prediction concerned direction only.
+
+\textbf{After collection.} We chose the two findings emphasized here after all studies had finished. The Pi word-position curves, project directions, and comparisons of signed effects were calculated from the archived draws.
+\par
+\textbf{Later retrospective analysis.} After seeing the opening rates, we applied the first-mark measure to saved quotation replies. Figure~\ref{fig:handoff-position}, the word-25 comparisons and the pair exclusion check are retrospective. No new responses or human ratings were collected. The chronology is supported by local timestamps and content digests. There was no public preregistration.
+
+\subsection{Delivery and checks}
+
+\begin{table}[ht]
+\centering\small
+\caption{Delivered replies and operational exceptions in the exhibition studies. Main includes the longer-history panel. Shared counts additional deliveries with a repeated response ID. Missing counts initial attempts without a usable reply. Stops are delivered replies at their generation limit. Development cases remain separate.}
+\label{tab:accounting}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Study & Pilot & Main & Shared & Missing & Stops\\
+\midrule
+Controlled and length & 632 & 8,296 & 0 & 3 & 407 \\
+Pi sessions & 356 & 8,544 & 34 & 0 & 272 \\
+Seventh decision & 72 & 1,728 & 0 & 0 & 0 \\
+Quotation swap & 48 & 1,104 & 4 & 0 & 30 \\
+\midrule
+Total & 1,108 & 19,672 & 38 & 3 & 709 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Across the panels in Table~\ref{tab:accounting} there were 20,780 deliveries and 20,742 distinct response identifiers. The client records include full text, request digests, model identifiers and stop reasons. A service error and two dispatches interrupted by an application restart left no usable results. The latter two were marked unknown at the provider. Only missing slots were retried, with the original request digests.
+
+The Pi pilot initially stopped at a global uniqueness check after delivery. Two identical Mini reader requests returned the same identifier. Before starting the main Pi run, we preserved the stop and added an audit requiring identical requests, replies and stop details whenever an ID repeated. The cause is unknown. A shared delivery is not an independent draw. We retained the text of every delivery.
+
+All 38 additional deliveries sharing an ID were Mini readings. Pi accounted for 34, including one pilot delivery. The restricted columns of Table~\ref{tab:piarms} remove both opposite histories when a shared delivery touched either arm or its source turns. None affected the first event's immediate active versus replay comparison. The remaining 4 repeated IDs were in the quotation study. Excluding both affected projects on the Mini route changed its exterior contrast from $-1.63$ to $-1.79$ points. No Sonnet quotation case was affected. The restriction can itself select atypical inputs.
+
+All 709 replies that reached the generation limit stayed in the analysis. Each contained a qualifying terminal mark. They comprised 69 direct replies, 26 empty controls and 614 reader replies. No starter or summary reached its ceiling. A lexical screen flagged an answer about requests a radio host could not fulfill. We retained it.
+
+\subsection{Reproducibility and research process}
+
+The archived records contain the requests, replies, session traces and client-side digests. An offline verifier checks branch ancestry, extracts the quoted prompts, reconstructs the text supplied to each reader and regenerates the numerical tables and figure data. It checks consistency of the recorded deliveries. It cannot recreate sampling at the provider. The earlier preference studies are recorded separately from the exhibition panels.
+
+The exhibition conversations were scripted or generated for the study. No private researcher conversations, personal handoffs or human ratings entered the experimental comparisons. The proposed recognition study has not been conducted.
+
+\sublabel{Use of generative AI.}Generative AI assisted with study design, literature search and review, software development, experiment execution, statistical analysis, figure preparation, drafting and editing. The models evaluated in the experiments were called separately through the recorded interfaces.
+\clearpage
+\begingroup
+\small
+\setlength{\bibsep}{5pt}
+\begin{thebibliography}{10}
+
+\bibitem[Chen et~al.(2026)Chen, Chen, Chen, Dou, Zhang, Ge, Ni, Gui, Zhang,
+  Huang, and Pan]{chen2026compactbench}
+Jiayi Chen, Lizhe Chen, Yujia Chen, Shihan Dou, Ming Zhang, Chendi Ge, Shiguang
+  Ni, Tao Gui, Qi~Zhang, Xuanjing Huang, and Maxm Pan.
+\newblock {CompAct-Bench: A Benchmark for Working-Context Compaction in
+  Long-Horizon Agent Tasks}.
+\newblock Preprint,
+  \href{https://arxiv.org/abs/2611.25673v1}{arXiv:2611.25673v1}, 2026.
+
+\bibitem[KC and Budathoki(2026)]{kc2026handoff}
+Dipesh KC and Anjila Budathoki.
+\newblock {Handoff Debt: The Rediscovery Cost When Coding Agents Take Over
+  Interrupted Tasks}.
+\newblock In \emph{Proceedings of the 2026 Conference on Empirical Methods in
+  Natural Language Processing}, pages 17110--17126. Association for
+  Computational Linguistics, 2026.
+\newblock \href{https://doi.org/10.18653/2026.emnlp-main.738}{doi:10.18653/2026.emnlp-main.738}.
+\newblock URL \url{https://aclanthology.org/2026.emnlp-main.738/}.
+
+\bibitem[Kim et~al.(2025)Kim, Lee, Park, Kim, Kim, and Kim]{kim2025cupid}
+Tae~Soo Kim, Yoonjoo Lee, Yoonah Park, Jiho Kim, Young-Ho Kim, and Juho Kim.
+\newblock {CUPID: Evaluating Personalized and Contextualized Alignment of LLMs
+  from Interactions}.
+\newblock In \emph{Conference on Language Modeling ({COLM})}, 2025.
+\newblock \href{https://arxiv.org/abs/2508.01674v2}{arXiv:2508.01674v2}.
+
+\bibitem[Li et~al.(2026)Li, Chen, Luo, and Salam]{li2026mempabench}
+Jialin Li, Zhenhao Chen, Hanjun Luo, and Hanan Salam.
+\newblock {Why Bother Me Again? Benchmarking Personal Agent Memory for
+  Interaction Preferences}.
+\newblock Preprint,
+  \href{https://arxiv.org/abs/2610.30485v1}{arXiv:2610.30485v1}, 2026.
+
+\bibitem[Liu et~al.(2024)Liu, Lin, Hewitt, Paranjape, Bevilacqua, Petroni, and
+  Liang]{liu2024middle}
+Nelson~F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua,
+  Fabio Petroni, and Percy Liang.
+\newblock {Lost in the Middle: How Language Models Use Long Contexts}.
+\newblock \emph{Transactions of the Association for Computational Linguistics},
+  12:\penalty0 157--173, 2024.
+\newblock \href{https://doi.org/10.1162/tacl_a_00638}{doi:10.1162/tacl\_a\_00638}.
+\newblock URL \url{https://aclanthology.org/2024.tacl-1.9/}.
+\newblock \href{https://arxiv.org/abs/2307.03172v3}{arXiv:2307.03172v3}.
+
+\bibitem[Narayanan~Venkit et~al.(2026)Narayanan~Venkit, Prabhakar, Li, Lee, and
+  Wu]{venkit2026anchor}
+Pranav Narayanan~Venkit, Akshara Prabhakar, Yu~Li, Daniel Lee, and Chien-Sheng
+  Wu.
+\newblock {Best Friends, Not Forever: Evaluating Long-Horizon Persona Collapse
+  and Behavioral Drift in AI Companions}.
+\newblock Preprint,
+  \href{https://arxiv.org/abs/2607.28818v1}{arXiv:2607.28818v1}, 2026.
+
+\bibitem[Sclar et~al.(2024)Sclar, Choi, Tsvetkov, and Suhr]{sclar2024format}
+Melanie Sclar, Yejin Choi, Yulia Tsvetkov, and Alane Suhr.
+\newblock {Quantifying Language Models' Sensitivity to Spurious Features in
+  Prompt Design or: How I learned to start worrying about prompt formatting}.
+\newblock In \emph{International Conference on Learning Representations
+  ({ICLR})}, 2024.
+\newblock \href{https://arxiv.org/abs/2310.11324v2}{arXiv:2310.11324v2}.
+
+\bibitem[Prior study(2026)]{prior2026indexing}
+Prior study.
+\newblock {Named reasoning roles and prompt comparisons}.
+\newblock Technical report, 2026. Identifying reference omitted in this archive.
+
+
+\bibitem[Tejwani et~al.(2020)Tejwani, Moreno, Jeong, Park, and
+  Breazeal]{tejwani2020migration}
+Ravi Tejwani, Felipe Moreno, Sooyeon Jeong, Hae~Won Park, and Cynthia Breazeal.
+\newblock {Migratable AI: Effect of identity and information migration on
+  users' perception of conversational AI agents}.
+\newblock In \emph{2020 29th {IEEE} International Conference on Robot and Human
+  Interactive Communication ({RO-MAN})}, pages 877--884, 2020.
+\newblock \href{https://doi.org/10.1109/RO-MAN47096.2020.9223436}{doi:10.1109/RO-MAN47096.2020.9223436}.
+\newblock \href{https://arxiv.org/abs/2007.05801v3}{arXiv:2007.05801v3}.
+
+\bibitem[Wang et~al.(2026)Wang, Mishra, {\"O}zy{\"u}rek, Rubio-Fern{\'a}ndez,
+  and Ghaleb]{wang2026aligned}
+Po-Ya~Angela Wang, Chinmaya Mishra, Asl\i{} {\"O}zy{\"u}rek, Paula
+  Rubio-Fern{\'a}ndez, and Esam Ghaleb.
+\newblock {Aligned but Not Partner-Specific: How Multimodal LLM Agents Succeed
+  in Reference Games Without Forming Conceptual Pacts}.
+\newblock Preprint,
+  \href{https://arxiv.org/abs/2606.08081v2}{arXiv:2606.08081v2}, 2026.
+
+\end{thebibliography}
+\endgroup
+\end{document}

@@ -1,0 +1,24 @@
+\subsection{An earlier question can leave the opening unchanged}
+\label{sec:handoff-position}
+
+Mini rarely began with a question. Did a question mark still appear earlier in its replies? We returned to the same saved answers and applied Figure~\ref{fig:position}'s word-position measure. This analysis is retrospective. We held the proposed prompt fixed for each comparison and gave the two prompts equal weight. Each reader supplied \obs{handoff.mini.pooled.n} replies under each type of surrounding text, drawn from the same \obs{quote.projects} projects.
+
+On the walking-discussion task in Section~\ref{sec:quote}, Mini received the same proposed prompt as Sonnet. Here are both complete replies.
+
+\quoteitem{In-role surroundings}{\obs{example.miniPO}}
+\quoteitem{Observer surroundings}{\obs{example.miniOO}}
+
+The first sentences are identical. Both replies end with their only question mark. The mark appears at word \obs{example.miniPO.position} in one and word \obs{example.miniOO.position} in the other. Both have reached it by word 25.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\linewidth]{handoff-position.pdf}
+\caption{Each curve gives the share of all 184 handoff replies that have reached a first question mark by each word, on the same scale as Figure~\ref{fig:position}. Replies without a mark stay in the denominator. Two first marks under in-role surroundings for Mini fall beyond word 256.}
+\label{fig:handoff-position}
+\end{figure}
+
+With observer surroundings in place of in-role text, Mini's question openings went from \obs{handoff.mini.pooled.p.opens} to \obs{handoff.mini.pooled.o.opens}. Yet the median first mark moved from word \obs{handoff.mini.pooled.p.median_position} to \obs{handoff.mini.pooled.o.median_position}. By word 25, the count reaching a mark rose from \obs{handoff.mini.pooled.p.by25} to \obs{handoff.mini.pooled.o.by25}, a change of \pairedCI{handoff.mini.pooled.by25_pp} percentage points.
+
+For Sonnet, both measures moved in the same direction. Question openings rose from \obs{handoff.sonnet.pooled.p.opens} to \obs{handoff.sonnet.pooled.o.opens}. By word 25 the count reaching a mark rose from \obs{handoff.sonnet.pooled.p.by25} to \obs{handoff.sonnet.pooled.o.by25}, a change of \pairedCI{handoff.sonnet.pooled.by25_pp} points.
+
+For each model, the median first mark moved earlier and mean reply length fell in all 23 projects. Median reply length across all deliveries fell from \obs{handoff.mini.pooled.p.median_words} to \obs{handoff.mini.pooled.o.median_words} words for Mini and from \obs{handoff.sonnet.pooled.p.median_words} to \obs{handoff.sonnet.pooled.o.median_words} for Sonnet. A question can come sooner in a shorter reply while remaining its final act. We cannot separate the shift in position from the change in length (Appendix~\ref{app:handoff-position}).

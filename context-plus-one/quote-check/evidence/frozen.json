@@ -1,0 +1,41 @@
+{
+  "plan": {
+    "cases": {
+      "main": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25
+      ],
+      "pilot": [
+        0
+      ]
+    },
+    "inputs": {
+      "PLAN.md": "012ac2d9e685506e9665479bf89a2a8e860ffafdda76343a97b2c6ccfec67363",
+      "decision.json": "7e5654ee018ad3d8c411b3d0332fba40de2b7b59542eccb82a94aef3ea06f121",
+      "run_quote.py": "e385ae2fab22a56c2a9ef30573468135db15876c1abafc3fb6c84d4c45273b20"
+    },
+    "prior_ledger": "62ad21e1fdb9f319dfaca38e821c4059a7715035f7e92c81088f8e67ea21d1ce"
+  },
+  "utc": "2026-12-20T02:56:00.523225+00:00"
+}

@@ -1,0 +1,67 @@
+\section{What the supporting comparisons can rule out}
+\label{app:support}
+
+\subsection{Project wording, length instructions and physical cuts}
+
+The project request replaced only \emph{working together again} with \emph{continuing this project}. The exhibition was already over. This comparison tests how a reader treats unrelated work. It cannot rank the prompts for restarting an unfinished exhibition.
+
+\begin{table}[ht]
+\centering\small
+\caption{Controlled handoffs. Words is the median length of the delivered starter across 96 texts. Q, Match and Old count question openings, correct assignments and mentions of the old exhibition, respectively, out of 384 reader replies. Cut rows reuse responses to starters that already fit.}
+\label{tab:wording}
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\toprule
+&\multicolumn{4}{c}{Full dialogue}&\multicolumn{4}{c}{Replacement record}\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+Writing request & Words & Q & Match & Old & Words & Q & Match & Old\\
+\midrule
+\rows{delivery}
+\bottomrule
+\end{tabular*}
+\end{table}
+
+We counted the standalone words \emph{exhibit}, \emph{exhibits}, \emph{exhibition} and \emph{exhibitions}, ignoring case. Before replacement, \obs{old.pre.persona}/96 collaboration starters and \obs{old.pre.project}/96 project starters used one of these words. The corresponding reader replies used them \obs{direct.pre.persona.free.marker} and \obs{direct.pre.project.free.marker} times. A mention might be a useful analogy. Absence might reflect brevity. This measure cannot tell us which reply was more relevant.
+
+The instruction added the words \emph{Use no more than 95 words.} A separate intervention physically cut each unrestricted text after its 95th word if necessary. Every unrestricted full-history collaboration and project response already fit. Requesting brevity increased median collaboration-starter length from \obs{direct.pre.persona.free.words} to \obs{direct.pre.persona.95.words} words. Across checkpoints \obs{length.over}/384 texts written under the limit exceeded it. Only \obs{length.changed}/384 unrestricted texts changed under a cut, generating \obs{length.fresh} additional reader calls and \obs{length.reused} reuses. A physical cut can interrupt a sentence.
+
+\subsection{Was the early pattern just alternation?}
+
+The initial demonstrations alternate one idea and two alternatives. Continuing that sequence would have matched both sampled turns that followed. In a separate diagnostic we stopped after the six demonstrations. Each history received two different seventh requests on independent forks. The user was considering a preview for neighbors on one and a guest book or comment cards on the other. Both used the verb \emph{considering}. The position was fixed while the idea cue changed.
+
+For the unrelated tasks, the change in cue agreement was \statci{fork.drop} points. When the cue and position predictions disagreed on the original exhibition tasks, \obs{fork.local.conflict}/96 replies matched the idea cue. Swapping the two middle demonstrations broke strict alternation while preserving the first and last examples. Cue matches remained at \obs{fork.mixed.cue}/192. Changing both requests to \emph{weighing} reduced that count to \obs{fork.weigh.cue}/192 in the original order. The two requests differed in subject matter as well as idea count. No unique internal rule follows from these comparisons.
+
+\begin{table}[ht]
+\centering\small
+\caption{Seventh-decision diagnostic. Cue and Position score the same 192 replies against two predictions. Position uses the next scheduled exhibition move, ignoring any acknowledgement and close. The last three rows modify the eight-exchange history separately.}
+\label{tab:forks}
+\begin{tabular*}{.94\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Branch & Cue & Position & Question first\\
+\midrule
+\rows{forks}
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\subsection{Active session and role-preserving replay}
+
+At each Pi checkpoint, one branch requested a starter within the active host session. Another started a fresh session from the record visible to the provider, preserving speaker roles. An observer received the same record with a perspective instruction. We also saved a separate branch before any probes for five neutral word-repetition exchanges, then verified a second manual compaction. Those intervening instructions could themselves affect style. No earlier test question or handoff entered the later branches.
+
+\begin{table}[ht]
+\centering\small
+\caption{Pi handoff results. Each arm has 384 reader slots per checkpoint. Q and Match are counts. The last columns restrict active and replay comparisons to groups with distinct underlying response identifiers and give the resulting replay minus active difference in assignment accuracy, in percentage points.}
+\label{tab:piarms}
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{Active}&\multicolumn{2}{c}{Replay}&\multicolumn{2}{c}{Observer}&\multicolumn{2}{c}{Restricted}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Checkpoint & Q & Match & Q & Match & Q & Match & $n$ & Gap\\
+\midrule
+\rows{native}
+\bottomrule
+\end{tabular*}
+\end{table}
+
+All \obs{pi.writes} matched writing comparisons had separate native session and response identifiers and identical client bodies. The stored branch differed while the delivered model input did not. The comparison tests reproducibility under matched inputs. It provides no direct test of hidden state at a provider. On the first turn after compaction, the two sets of readers agreed on \obs{match.agreements}/384 opening classes. Every agreement was two non-questions. These transfer results are subject to the failed two-case calibration described in Section~\ref{sec:recognition}.

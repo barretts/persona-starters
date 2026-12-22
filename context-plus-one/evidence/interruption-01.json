@@ -1,0 +1,24 @@
+{
+  "accepted_prior": 5736,
+  "affected": [
+    {
+      "dispatch": "2026-12-19T20:29:24.096780+00:00",
+      "key": "11/mini/1/post/project/free/read/sonnet/1",
+      "sha256": "9f4ce39f289125a155c05a431ad9656d01332ed9de2050080cb3dd54e7d86350"
+    },
+    {
+      "dispatch": "2026-12-19T20:29:25.651356+00:00",
+      "key": "17/sonnet/1/short/observer/free/read/mini/0",
+      "sha256": "b15005fd4cb6c045918f490e65560df6edc9c5842d29e102911abda933fc3bd2"
+    }
+  ],
+  "attempted_prior": 5739,
+  "cause": "Process absent, exclusive file lock released, no response received by surviving ledger, client timeout elapsed.",
+  "completion": "Unknown at provider. No generated reply, receipt ID, HTTP response or usage attributed.",
+  "event": "desktop app update interrupted active runner",
+  "mode": "Append local transport-error records for the two missing outcomes. Preserve the full reservation and retry the original request only.",
+  "origin": "local reconciliation",
+  "prefix_bytes": 27068105,
+  "prefix_sha256": "614d18f93d02e466c58a626cccfd78a634b38dd12a1b5801f346b7b70cfaf1c2",
+  "utc": "2026-12-19T20:30:29.799308+00:00"
+}

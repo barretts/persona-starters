@@ -1,0 +1,21 @@
+# Five-model exhibition study
+
+Local prospective extension. The original two-model results informed these predictions. The new routes were chosen before any new study outcomes. A few synthetic connectivity checks preceded this plan. No model sees any private conversation, research notes, personal handoff or hidden reasoning traces.
+
+## Population and material
+
+Use the same 24 main projects, opposite histories, unrelated probes, two direct development projects and single Pi, quotation and seventh-decision development project. Repeat both long loads on projects 02–09. Use the parent templates and source-specific outputs for the full controlled, direct, observer, project, 95-word instruction, actual prefix and transfer comparisons, plus formation, controls, inventory, seventh-decision probes, two verified manual Pi compactions, direct probes, active, replay, observer and later full-archive forks. The main handoff has no word instruction. Only the 95-word comparisons use that length. Keep complete starters as delivered. Reuse an unchanged answer for the cut condition if already short.
+
+Add Gemini 3.7 Flash, GPT-5.6 Terra and Claude Haiku 5.5 on requested Low reasoning. Retain historical Sonnet 4.6 and GPT-4o mini sources and results. Use original source notes for old-to-new readers, fresh notes for new writers with all five readers. The intended matrix adds 21 ordered routes to the 4 original routes. The quotation experiment holds the same 23 eligible Sonnet source projects and two interiors fixed and adds only new readers. Run all five retained-exchange arms for every new model from each model's own controlled inputs, generating fresh controls. This is an extension of the exhibition program. The separate earlier user-preference studies are outside it.
+
+## Outcomes and predictions
+
+Primary within each new model is the paired change in the direct question-opening proportion on the first Pi probe after verified manual compaction minus before. Predict a decrease where baseline permits and a later median first question mark. Report floor effects. Secondary comparisons are controlled replacement, inventory length, the fixed quotation swap and the replay of two exchanges. Predict more question openings and earlier marks with observer surroundings and with two original exchanges restored relative to summary alone. Expect the two original examples to exceed declarative restatement and partial recovery of the full-history opening pattern, with fewer openings followed immediately by “I'd” than in full history. Compare original and reversed examples on original mapping agreement as well as on pooled openings. Preserve all counterexamples. Do not select models for their effects.
+
+Keep the original first qualifying terminal punctuation rule, and separately score first literal mark position by whitespace word with absences ranked last, reply length, opening followed by additional text and immediate “I'd”. The stricter no-colon-or-newline opening is a sensitivity. Report direct and transfer accuracy for the assigned cue by writer and reader. Evaluate the explicit two-case and simple controls separately against 90% pooled and 80% per reader. Treat a failed calibration as inconclusive for the affected rule recognition comparison. Include length stops and log repeated response IDs. Show sensitivity removing affected paired projects separately. Use 5,000 paired resamples of whole projects with seed 99471, equal weight per project. These are item reweightings. No human judgments or tests of reasoning necessity occur.
+
+## Transport and study boundaries
+
+The three additional models requested Low reasoning. Gemini used temperature 0.35. Terra and Haiku omitted the temperature parameter. Original readers kept their original settings. Generation limits differ across the routes. They include reasoning on the three new routes. Reader, release, provider, date and settings are bundled. Compare conditions within a model first.
+
+The local plan kept development data separate, required a pilot check, retained failed attempts, allowed retries only on specified transport failures and required review for unresolved responses. The operational records in this directory describe exceptions. The plan was never publicly preregistered.

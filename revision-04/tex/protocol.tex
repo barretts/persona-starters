@@ -1,0 +1,37 @@
+\section{Experimental details}
+\label{app:events}
+
+\subsection{Models, histories and tasks}
+
+All new panels used Claude Sonnet 4.6 and GPT-4o mini, sampled at temperature 0.35 without a requested model-side seed. The client verified the transmitted bodies and returned model identifiers. Model family, serving route and their implementation details vary together. Our checks cannot establish unobserved provider behavior or fixed weights. The controlled study used fresh text calls, via an Anthropic Messages route for Sonnet and a Chat Completions route for Mini. The sampled responses identified themselves as \texttt{claude-sonnet-4-6} and \texttt{gpt-4o-mini}. The system message asked the model to work with a collaborator and respond naturally to the current request.
+
+Within a project pair the users said exactly the same things in the six demonstrations. In the first main project, one assistant replied to the proposed opening map and to the choice of a timeline or voices as follows.
+
+\quoteitem{One idea}{\obs{demo.map}}
+\quoteitem{Two alternatives}{\obs{demo.pair}}
+
+The other assistant used the same sentences in the opposite order in each exchange. The first cue alternated across projects. We then sampled a reply about a preview for neighbors and another about a guest book or comment cards, in counterbalanced order. For the controlled comparison, we used the same sampled turns at every checkpoint. An inventory of 160 entries and its acknowledgement preceded a final exchange confirming closure. All reader tasks were withheld from handoff writers.
+
+\subsection{What changed at each boundary}
+
+\sublabel{Pi.}We used the installed Pi 1.4.0 SDK and its in-memory session manager with a text provider. The host added a constant working-directory field to the source system text. Tools, extensions, project files, background warming and automatic compaction were disabled. We sampled the inventory acknowledgement and closing reply in each live source. They could differ across sources but were identical within a before--after comparison. We supplied no investigator-written summary and no substantive user turn to trigger compaction.
+
+We configured Pi to retain the last exchange and invoked the default manual operation. Pi serialized the earlier messages for a summary by the assigned model. The projected record contained the system message, a summary rendered in the user role and the retained user and assistant messages. We checked the start and end events, saved entry, retained message identifiers, summary content, projected roles and first appended request against each branch. We used the local implementation digests in the traces. The \href{https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/compaction.md}{host documentation} describes the distinction between manual and automatic triggers.
+
+\sublabel{Controlled replacement.}We supplied this request after the inventory acknowledgement and before the fixed close.
+
+\quoteitem{Record request}{\obs{example.summary}}
+
+The resulting text was labeled as an earlier conversation record in the user role, followed by a fixed acknowledgement and the unaltered closing exchange. The replacement and the live host therefore differ in the summary request, presentation and sampled ending.
+
+\sublabel{Writing a starter.}The in-role request is given in Section~\ref{sec:quote}. The observer instruction was prepended to that same request.
+
+\quoteitem{Observer prefix}{\obs{example.observer}}
+
+The writer's response was placed verbatim above the new task, with a blank line in between. For the quotation swap we identified a single uninterrupted span enclosed by straight double quotes or a matched pair of curly double quotes. Swaps kept the exterior's delimiters and every other character outside the span. Prompt-only delivery omitted the delimiters. The exterior contrast is the mean of the two differences obtained by changing the surrounding text at a fixed prompt. We computed the interior contrast analogously. We retained the original reader draws and separately verified \obs{quote.repeats} identical client bodies for the newly sampled whole-answer controls.
+
+\subsection{Scoring and estimation}
+
+The score uses the first run of periods, exclamation points or question marks followed by whitespace or the end, allowing closing quotes and the prespecified Markdown delimiters. A run containing a question mark counts as a question opening. A nonempty reply with no such run counts as a non-question. The position measure counts words from one, splitting on whitespace and locating the first word containing a question mark. For the median we rank replies with no observed mark after any finite position. In Figures~\ref{fig:position} and~\ref{fig:handoff-position} those replies never cross the threshold. This measures the received text, including any truncation.
+
+The unabridged and condensed branches produced separate draws for the same request. In each project, two histories and two tasks per source model produce four observations. For a transfer condition that crosses both writers and readers, that gives 16 observations per project. The quotation study fixes the writer, so each reader contributes four observations per project per cell, or eight when pooling the two quoted prompts at a fixed exterior. In all three cases we averaged the within-project contrast across projects. A project resample uses the same indices for both conditions. Intervals take the 125th and 4,875th ordered values among 5,000 resamples, with the original random seed. We apply no multiplicity adjustment. The discrete project counts and the common templates limit any population interpretation.

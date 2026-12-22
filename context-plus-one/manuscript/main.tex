@@ -1,0 +1,69 @@
+% Working manuscript. Source, results tables and bibliography are self-contained.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[left=1.06in,right=1.06in,top=1.02in,bottom=1.02in,headheight=15pt,headsep=18pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amsfonts,booktabs,tabularx,graphicx,xcolor}
+\usepackage[authoryear,round]{natbib}
+\usepackage{fancyhdr}
+\usepackage[hyphens]{url}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={A Considerable Resemblance: Persona Starters Across Sessions and Tasks},pdfsubject={Preliminary model study, December 2026},pdfauthor={Working manuscript}}
+\definecolor{deep}{HTML}{173447}
+\definecolor{teal}{HTML}{00655E}
+\definecolor{faint}{HTML}{CBD9DB}
+\definecolor{muted}{HTML}{405965}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\textcolor{muted}{A CONSIDERABLE RESEMBLANCE}}
+\fancyhead[R]{\sffamily\footnotesize\textcolor{muted}{PRELIMINARY DRAFT\quad / \quad DECEMBER 2026}}
+\fancyfoot[C]{\textcolor{muted}{\small \thepage}}
+\renewcommand{\headrulewidth}{.35pt}
+\renewcommand{\arraystretch}{1.17}
+\setlength{\parskip}{4.0pt plus 1pt}
+\setlength{\parindent}{0pt}
+\setlength{\bibsep}{4pt}
+\setlength{\belowcaptionskip}{6pt}
+\setlength{\abovecaptionskip}{1pt}
+\setlength{\emergencystretch}{2.4em}
+\setcounter{topnumber}{3}
+\renewcommand{\textfraction}{.12}
+\renewcommand{\topfraction}{.91}
+\renewcommand{\bottomfraction}{.82}
+\clubpenalty=5000
+\widowpenalty=5000
+\raggedbottom
+\urlstyle{same}
+\makeatletter\def\tabrows#1{\@@input #1.tex }\makeatother
+\input{prompts}
+\begin{document}
+\thispagestyle{empty}
+{\small\sffamily\bfseries\color{teal} HUMAN--AI INTERACTION\hfill PRELIMINARY DRAFT\quad / \quad DECEMBER 2026}\\[-3pt]
+{\color{teal}\rule{\linewidth}{1pt}}\par
+\vspace{12pt}
+{\fontsize{30}{33}\selectfont\color{deep}\bfseries A Considerable Resemblance\par}
+{\fontsize{16}{21}\selectfont\color{deep} Persona Starters Across Sessions and Tasks\par}
+\vspace{13pt}
+\textcolor{teal}{\sffamily\bfseries ABSTRACT}\par
+\begin{small}
+\input{abstract}\par
+\end{small}
+\vspace{3pt}
+{\color{faint}\rule{\linewidth}{.7pt}}\par
+\input{opening}
+\input{controlled}
+\input{auxiliary}
+\input{results}
+\input{after-close}
+\input{discussion}
+\input{human}
+\input{conclusion}
+\clearpage
+\appendix
+\input{appendix}
+\clearpage
+\begingroup
+\small
+\bibliographystyle{plainnat}
+\bibliography{references}
+\endgroup
+\end{document}

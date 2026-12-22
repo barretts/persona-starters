@@ -1,0 +1,35 @@
+{
+  "at": "2026-12-22T04:29:25.150727+00:00",
+  "compactions_main": 288,
+  "distinct_response_ids": 78441,
+  "length_stops": {
+    "gemini": 32,
+    "haiku": 5,
+    "mini": 1616,
+    "sonnet": 137
+  },
+  "main_missing_text": 43,
+  "main_text_deliveries": 74325,
+  "n": 74368,
+  "non_deliveries": {
+    "TimeoutError": 1,
+    "UND_ERR_CONNECT_TIMEOUT": 108,
+    "http-400": 1,
+    "http-429": 13,
+    "http-503": 12,
+    "local-role-check": 1,
+    "rate": 6,
+    "transport-error": 20,
+    "verified-no-text": 43
+  },
+  "per_study": {
+    "direct": 37144,
+    "fork": 2592,
+    "native": 31536,
+    "quote": 1656,
+    "retained": 1440
+  },
+  "pilot_excluded": 4322,
+  "resolved_main_slots": 74368,
+  "validation": "receipt, job and native tape replay"
+}

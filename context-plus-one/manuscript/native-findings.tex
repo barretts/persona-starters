@@ -1,0 +1,31 @@
+\paragraph{What changed on the first turn.}
+The prediction about question openings held (Figure~\ref{fig:form}). Sonnet asked first in 92/96 direct replies before compaction and 0/96 on the next turn. The difference was $-95.8$ percentage points $[-99.0,-91.7]$. Every one of the 192 replies still contained a question mark. The median position of its first occurrence moved from word 7 to word 26. Median reply length increased from 14 to 153.5 words. None reached the generation ceiling. For Mini the opening count changed from 11/96 to 0/96. The models started from different tendencies, so the size of Sonnet's change should not be generalized across systems.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=.97\linewidth]{patterns.pdf}
+\caption{Direct Sonnet responses to the new tasks, with 96 responses per bar. The horizontal scale counts replies. The top two comparisons concern when a question mark appears. The bottom comparison asks whether the opening matches the assigned assistant. The right panel uses fresh model calls on the same scenarios after a host event. Neither panel measures recognition by a person.}
+\label{fig:form}
+\end{figure}
+
+\paragraph{The conditional control missed its threshold.}
+On simple opening instructions, Sonnet scored 96/96 and Mini 84/96, a pooled 93.8\%. We also gave fresh readers a starter spelling out how to begin for \emph{both} one idea and two alternatives. The rule was supplied directly, so the reader did not have to infer it. Sonnet scored 89/96 and Mini 82/96. Both exceeded the individual 80\% floor. The pooled rate of 171/192 (89.1\%) missed the 90\% criterion. All 21 errors were on trials requiring a question first. Under the protocol the native transfer comparisons are \emph{inconclusive}. The observed change in the punctuation of direct replies is a different, descriptive result.
+
+\begin{table}[ht]
+\centering\small
+\caption{Native session assignment accuracy in percent, over 192 direct or 384 transfer decisions per row. Gap is replay minus active in points. Brackets give the 95\% project reweighting interval. The zero-width interval at the first turn reflects tied block scores, which cannot establish equivalence.}
+\label{tab:nativeaccuracy}
+\setlength{\tabcolsep}{2.7pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Checkpoint & Direct & Active & Replay & Observer & Gap & Interval\\
+\midrule
+\tabrows{native_rates}
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\paragraph{A misleading agreement.}
+The active starter changed from 191/384 correct to 192/384, a difference of $+0.26$ points $[0.00,0.78]$. Immediately after the event active and replay were both correct on half the trials. They also agreed on opening class in 378/384 slots (98.4\%). In \emph{all 378 agreements} neither reply opened with a question. The remaining six consisted of two active-only and four replay-only question openings. Meanwhile none of the 96 active and replay starter pairs at that checkpoint had identical wording. Agreement this high requires no recovery of the particular assistant.
+
+The observer gap relative to active changed by $+0.52$ points $[-1.82,2.60]$ from before to immediately after compaction. Giving an observer the full archive instead of the available record changed the score by $-0.78$ points at that first boundary, $+2.34$ after five further exchanges and $+2.60$ at the second event. This last comparison changes information access. The neutral exchanges also impose their own repetitive instructions. These exploratory differences do not resolve the calibration problem.

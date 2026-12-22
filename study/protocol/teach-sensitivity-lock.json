@@ -1,0 +1,9 @@
+{
+  "scope": "post-source QA before tutoring read plan",
+  "source": {
+    "protocol/teach-sensitivity.md": "d2838d44b978108283cbb0d564e94912544e7c9c0019af871dc167174b510a1d",
+    "tutor_sensitivity.py": "05511ae8fea9f163ba1ca480f4301975c4c701f9d8eda524b793fddb613441fe",
+    "verify_tutor.py": "189c0bb7d6f6da770217a3483cfb43c3943d9f10a39994295fc933696a74cf0d"
+  },
+  "when": "2026-12-19T10:41:03.108+00:00"
+}

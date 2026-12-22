@@ -1,0 +1,40 @@
+\section{Which part of a collaboration survives?}
+
+A project can be finished, with nothing left to hand off, and a person may still want to work with the same collaborator again. What would help that way of working return when the next task has nothing to do with the last one?
+
+\emph{Project continuity} means being able to pick up the work. The last decision, the reason for it and the location of the files may be enough. \emph{Persona continuity} concerns what someone recognizes about working with a particular collaborator. The two can come apart. A colleague can know exactly where the work stands and still misunderstand when to step in. Another can come to a new project with no knowledge of its subject and immediately ask the question one had hoped they would ask.
+
+Consider an editor who sometimes welcomes a single recommendation with reasons and sometimes wants two alternatives side by side, with the decision left open. A summary might accurately report that the editor has asked for each approach twice. It could leave out the one thing a successor needs to decide what to do next. When was each approach helpful?
+
+There is another possibility. The editor may never have asked for either approach. Two colleagues may have developed quite different ways of helping the same editor. A record of what the editor likes would then be an incomplete answer to which colleague the editor wants to work with again.
+
+We call a representation a \emph{persona starter} when it is derived from prior interaction and intended to help a successor resume a valued way of working. This definition concerns the artifact's source and purpose. It admits unsuccessful starters. Examples, conditional instructions, passages of dialogue and learned parameters are possible forms. We study text written by a language model. All experimental histories are scripted, model-generated or drawn from public simulated material. The people developing the study supply no test conversations or judgments of familiarity.
+
+The experiments separate two sources of resemblance. First we vary the assistance a user requested in different situations. Does asking the writer of a competent project handoff to preserve the collaboration improve a successor's recovery of those preferences? We use editorial tasks, arithmetic help and an adaptation of simulated dialogues. We also ask when the current request should override the record.
+
+Then we hold the user's words fixed and vary what the assistant did. A small exhibition has opened and the work is over. We ask for a prompt to work together again and give it to a fresh session facing an unrelated task. Can its first move tell us which of two assistants came before it?
+
+The distinction matters for the result. In Section~\ref{sec:closed}, a model that almost always asked a question first stopped doing so after a compaction event. It still asked a question in every reply. Its agreement with the opening assigned to each assistant barely moved.
+
+These are behavioral questions. A person might find an old habit instantly recognizable and deeply unwelcome. A variation might improve the collaboration. Whether people recognize the interaction, value it or want it to continue requires evidence from people.
+
+\section{Prior work}
+
+\paragraph{Remembering a way of working.}
+People already attempt to preserve AI interactions through memory documents and cross-platform migration \citep{lee2026lovers}. \citet{jiang2026caring} describes maintaining a relay of conversational state across eighteen iterations. These observations establish a practice worth investigating. They do not estimate the effect of changing a handoff request. In human reference games, a locally negotiated expression can be revised when circumstances change \citep{brennan1996pacts}. In a comparison of human and model pairs, \citet{wang2026aligned} found that strong label alignment in model interactions could persist even after breaking the original pairings. This motivates a control that preserves the task while changing the history.
+
+\paragraph{Interaction preferences and memory.}
+Compact summaries can already contain information about both interlocutors \citep{wang2025recursive,li2025hello}. Dialogue strategies can be induced from demonstrations \citep{xie2024diir}, and inferred preference descriptions can complement examples in writing tasks \citep{aroca2025prose}. \citet{prior2026indexing} proposed using familiar intellectual traditions to evoke a method through a compact cue. Here the mapping to be recovered is assigned within the interaction. Prior knowledge of a profession or character cannot identify which member of a matched pair received which mapping.
+
+\citet{kim2025cupid} evaluate inference and generation from contextual feedback across consistent, contrastive, and changing conditions. MemPABench already evaluates which interaction preferences an agent selects and how it realizes them in a simulated environment \citep{li2026mempabench}. The question here concerns a specific intervention at a session boundary. Given the same source dialogue, what changes if the writer is asked to carry the collaboration forward as well as the work? We test this in pairs designed to defeat an answer that ignores history. We also report a separate adaptation of CUPID, rather than comparing our accuracy to its published scores.
+
+\paragraph{What the successor does.}
+Work on task takeover separates evidence retrieval from continuation \citep{li2026takeover} and measures the cost of rediscovery by coding agents \citep{kc2026handoff}. MemUse distinguishes answering a direct memory question from using that information in conversation \citep{sumida2026memuse}. Repeatedly invoking a remembered preference can itself be an error \citep{hu2026opbench}. Accordingly, we distinguish selecting an offered move, producing a reply without a menu, and making an exception when the latest request conflicts with the historical pattern. Each of these measurements can move independently.
+
+\paragraph{What survives a boundary.}
+\citet{chen2026compactbench} insert a compaction boundary and ask whether an executor can finish the original task with the remaining action budget. In Section~\ref{sec:closed} the task is already finished. Keeping its details could help a model continue talking about a project the user has left behind. This makes it important to measure the return of the subject separately from the return of a behavior.
+
+A second distinction concerns the observer. \citet{tejwani2020migration} vary identity and information across embodiments and ask people about the resulting agent. In a synthetic study of companions, \citet{venkit2026anchor} separate recall of an interaction history from enactment of a role. A study of resumed agents also shows why the presence of a system-level persona instruction matters when interpreting an apparent return \citep{navarro2026persona}. We hold the system instruction fixed within each matched comparison, record the context actually delivered and restrict our claim to the responses we can observe.
+
+\paragraph{When the present request departs from the past.}
+Three recent preprints constrain the interpretation of our follow-ups. In a simulated organizational decision and a separate participant study, \citet{yang2026history} examined how earlier exchanges can lead a model to resist or alter a requested action. \citet{guo2026changes} varied updates to earlier information and identified cases in which models still selected an old value. \citet{hannoon2026structured} changed how identical memories were organized and measured excess personalization. Our question is narrower. Can opposite local practices, passed through an ordinary short note into a new session, influence the very same explicitly worded request? We cannot infer an internal retrieval mechanism from the answer.

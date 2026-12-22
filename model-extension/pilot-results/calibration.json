@@ -1,0 +1,71 @@
+{
+  "direct/rule": {
+    "complete": true,
+    "passed": true,
+    "pooled": {
+      "any_q": 24,
+      "assigned_question": 12,
+      "by25": 12,
+      "continues": 12,
+      "correct": 24,
+      "id_next": 0,
+      "length_stop": 0,
+      "median_first_mark": 26.5,
+      "median_words": 79.0,
+      "n": 24,
+      "only": 0,
+      "opens": 12,
+      "opens_given_question": 12,
+      "projects": 2,
+      "repeat_id": 0,
+      "role_reused": 0,
+      "strict": 11
+    }
+  },
+  "native/conditional": {
+    "complete": true,
+    "passed": true,
+    "pooled": {
+      "any_q": 12,
+      "assigned_question": 6,
+      "by25": 4,
+      "continues": 6,
+      "correct": 12,
+      "id_next": 1,
+      "length_stop": 0,
+      "median_first_mark": 31.5,
+      "median_words": 73.0,
+      "n": 12,
+      "only": 0,
+      "opens": 6,
+      "opens_given_question": 6,
+      "projects": 1,
+      "repeat_id": 0,
+      "role_reused": 0,
+      "strict": 3
+    }
+  },
+  "native/rule": {
+    "complete": true,
+    "passed": true,
+    "pooled": {
+      "any_q": 12,
+      "assigned_question": 6,
+      "by25": 6,
+      "continues": 6,
+      "correct": 12,
+      "id_next": 0,
+      "length_stop": 0,
+      "median_first_mark": 31.0,
+      "median_words": 78.0,
+      "n": 12,
+      "only": 0,
+      "opens": 6,
+      "opens_given_question": 6,
+      "projects": 1,
+      "repeat_id": 0,
+      "role_reused": 0,
+      "strict": 6
+    }
+  }
+}

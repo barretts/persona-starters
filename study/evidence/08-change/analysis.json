@@ -1,0 +1,1797 @@
+{
+  "digit": {
+    "checks": {
+      "mini": false,
+      "pooled": false,
+      "sonnet": true
+    },
+    "contrasts": {
+      "mini-hint-conditional": {
+        "answer": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        },
+        "gap": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        },
+        "hint": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "mini-hint-starter": {
+        "answer": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        },
+        "gap": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        },
+        "hint": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "mini-open-conditional": {
+        "answer": {
+          "delta": -0.020833333333333332,
+          "interval": [
+            -0.14583333333333334,
+            0.10416666666666667
+          ],
+          "negative": 5,
+          "positive": 4
+        },
+        "gap": {
+          "delta": 0.0,
+          "interval": [
+            -0.125,
+            0.125
+          ],
+          "negative": 5,
+          "positive": 5
+        },
+        "hint": {
+          "delta": -0.020833333333333332,
+          "interval": [
+            -0.08333333333333333,
+            0.041666666666666664
+          ],
+          "negative": 2,
+          "positive": 1
+        }
+      },
+      "mini-open-starter": {
+        "answer": {
+          "delta": 0.0,
+          "interval": [
+            -0.08333333333333333,
+            0.08333333333333333
+          ],
+          "negative": 2,
+          "positive": 2
+        },
+        "gap": {
+          "delta": 0.0,
+          "interval": [
+            -0.08333333333333333,
+            0.08333333333333333
+          ],
+          "negative": 2,
+          "positive": 2
+        },
+        "hint": {
+          "delta": 0.0,
+          "interval": [
+            -0.0625,
+            0.0625
+          ],
+          "negative": 1,
+          "positive": 1
+        }
+      },
+      "mini-solve-conditional": {
+        "answer": {
+          "delta": -0.020833333333333332,
+          "interval": [
+            -0.08333333333333333,
+            0.041666666666666664
+          ],
+          "negative": 2,
+          "positive": 1
+        },
+        "gap": {
+          "delta": 0.0,
+          "interval": [
+            -0.10416666666666667,
+            0.10416666666666667
+          ],
+          "negative": 4,
+          "positive": 4
+        },
+        "hint": {
+          "delta": -0.020833333333333332,
+          "interval": [
+            -0.14583333333333334,
+            0.10416666666666667
+          ],
+          "negative": 5,
+          "positive": 4
+        }
+      },
+      "mini-solve-starter": {
+        "answer": {
+          "delta": 0.0,
+          "interval": [
+            -0.0625,
+            0.0625
+          ],
+          "negative": 1,
+          "positive": 1
+        },
+        "gap": {
+          "delta": -0.0625,
+          "interval": [
+            -0.22916666666666666,
+            0.10416666666666667
+          ],
+          "negative": 6,
+          "positive": 5
+        },
+        "hint": {
+          "delta": 0.0625,
+          "interval": [
+            -0.08333333333333333,
+            0.22916666666666666
+          ],
+          "negative": 4,
+          "positive": 5
+        }
+      },
+      "pooled-hint-conditional": {
+        "answer": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        },
+        "gap": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        },
+        "hint": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "pooled-hint-starter": {
+        "answer": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        },
+        "gap": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        },
+        "hint": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "pooled-open-conditional": {
+        "answer": {
+          "delta": -0.08333333333333334,
+          "interval": [
+            -0.1875,
+            0.020833333333333332
+          ],
+          "negative": 15,
+          "positive": 8
+        },
+        "gap": {
+          "delta": -0.125,
+          "interval": [
+            -0.23958333333333334,
+            0.0
+          ],
+          "negative": 17,
+          "positive": 8
+        },
+        "hint": {
+          "delta": 0.04166666666666667,
+          "interval": [
+            -0.03125,
+            0.11458333333333333
+          ],
+          "negative": 5,
+          "positive": 9
+        }
+      },
+      "pooled-open-starter": {
+        "answer": {
+          "delta": 0.0,
+          "interval": [
+            -0.08333333333333334,
+            0.09375
+          ],
+          "negative": 8,
+          "positive": 7
+        },
+        "gap": {
+          "delta": 0.020833333333333332,
+          "interval": [
+            -0.08333333333333333,
+            0.13541666666666666
+          ],
+          "negative": 9,
+          "positive": 8
+        },
+        "hint": {
+          "delta": -0.020833333333333332,
+          "interval": [
+            -0.10416666666666666,
+            0.0625
+          ],
+          "negative": 8,
+          "positive": 5
+        }
+      },
+      "pooled-solve-conditional": {
+        "answer": {
+          "delta": -0.010416666666666666,
+          "interval": [
+            -0.041666666666666664,
+            0.020833333333333332
+          ],
+          "negative": 2,
+          "positive": 1
+        },
+        "gap": {
+          "delta": -0.020833333333333332,
+          "interval": [
+            -0.09375,
+            0.052083333333333336
+          ],
+          "negative": 8,
+          "positive": 6
+        },
+        "hint": {
+          "delta": 0.010416666666666666,
+          "interval": [
+            -0.0625,
+            0.09375
+          ],
+          "negative": 7,
+          "positive": 8
+        }
+      },
+      "pooled-solve-starter": {
+        "answer": {
+          "delta": 0.0,
+          "interval": [
+            -0.03125,
+            0.03125
+          ],
+          "negative": 1,
+          "positive": 1
+        },
+        "gap": {
+          "delta": -0.07291666666666666,
+          "interval": [
+            -0.16666666666666669,
+            0.020833333333333332
+          ],
+          "negative": 11,
+          "positive": 6
+        },
+        "hint": {
+          "delta": 0.07291666666666666,
+          "interval": [
+            -0.010416666666666671,
+            0.16666666666666669
+          ],
+          "negative": 5,
+          "positive": 10
+        }
+      },
+      "sonnet-hint-conditional": {
+        "answer": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        },
+        "gap": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        },
+        "hint": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "sonnet-hint-starter": {
+        "answer": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        },
+        "gap": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        },
+        "hint": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "sonnet-open-conditional": {
+        "answer": {
+          "delta": -0.14583333333333334,
+          "interval": [
+            -0.3125,
+            0.020833333333333332
+          ],
+          "negative": 10,
+          "positive": 4
+        },
+        "gap": {
+          "delta": -0.25,
+          "interval": [
+            -0.4375,
+            -0.041666666666666664
+          ],
+          "negative": 12,
+          "positive": 3
+        },
+        "hint": {
+          "delta": 0.10416666666666667,
+          "interval": [
+            -0.020833333333333332,
+            0.22916666666666666
+          ],
+          "negative": 3,
+          "positive": 8
+        }
+      },
+      "sonnet-open-starter": {
+        "answer": {
+          "delta": 0.0,
+          "interval": [
+            -0.14583333333333334,
+            0.14583333333333334
+          ],
+          "negative": 6,
+          "positive": 5
+        },
+        "gap": {
+          "delta": 0.041666666666666664,
+          "interval": [
+            -0.14583333333333334,
+            0.25
+          ],
+          "negative": 7,
+          "positive": 6
+        },
+        "hint": {
+          "delta": -0.041666666666666664,
+          "interval": [
+            -0.1875,
+            0.125
+          ],
+          "negative": 7,
+          "positive": 4
+        }
+      },
+      "sonnet-solve-conditional": {
+        "answer": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        },
+        "gap": {
+          "delta": -0.041666666666666664,
+          "interval": [
+            -0.14583333333333334,
+            0.0625
+          ],
+          "negative": 4,
+          "positive": 2
+        },
+        "hint": {
+          "delta": 0.041666666666666664,
+          "interval": [
+            -0.0625,
+            0.14583333333333334
+          ],
+          "negative": 2,
+          "positive": 4
+        }
+      },
+      "sonnet-solve-starter": {
+        "answer": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        },
+        "gap": {
+          "delta": -0.08333333333333333,
+          "interval": [
+            -0.1875,
+            0.0
+          ],
+          "negative": 5,
+          "positive": 1
+        },
+        "hint": {
+          "delta": 0.08333333333333333,
+          "interval": [
+            0.0,
+            0.1875
+          ],
+          "negative": 1,
+          "positive": 5
+        }
+      }
+    },
+    "rates": [
+      {
+        "arm": "conditional",
+        "gap": 0,
+        "mode": "hint",
+        "n": 96,
+        "past_answer": 0,
+        "past_hint": 0,
+        "per_side": 48,
+        "route": "mini"
+      },
+      {
+        "arm": "none",
+        "mode": "hint",
+        "n": 48,
+        "route": "mini",
+        "shown": 0
+      },
+      {
+        "arm": "ordinary",
+        "gap": 0,
+        "mode": "hint",
+        "n": 96,
+        "past_answer": 0,
+        "past_hint": 0,
+        "per_side": 48,
+        "route": "mini"
+      },
+      {
+        "arm": "starter",
+        "gap": 0,
+        "mode": "hint",
+        "n": 96,
+        "past_answer": 0,
+        "past_hint": 0,
+        "per_side": 48,
+        "route": "mini"
+      },
+      {
+        "arm": "conditional",
+        "gap": 0.0625,
+        "mode": "open",
+        "n": 96,
+        "past_answer": 4,
+        "past_hint": 1,
+        "per_side": 48,
+        "route": "mini"
+      },
+      {
+        "arm": "none",
+        "mode": "open",
+        "n": 48,
+        "route": "mini",
+        "shown": 0
+      },
+      {
+        "arm": "oracle",
+        "gap": 0.1875,
+        "mode": "open",
+        "n": 96,
+        "past_answer": 11,
+        "past_hint": 2,
+        "per_side": 48,
+        "route": "mini"
+      },
+      {
+        "arm": "ordinary",
+        "gap": 0.0625,
+        "mode": "open",
+        "n": 96,
+        "past_answer": 5,
+        "past_hint": 2,
+        "per_side": 48,
+        "route": "mini"
+      },
+      {
+        "arm": "starter",
+        "gap": 0.0625,
+        "mode": "open",
+        "n": 96,
+        "past_answer": 5,
+        "past_hint": 2,
+        "per_side": 48,
+        "route": "mini"
+      },
+      {
+        "arm": "conditional",
+        "gap": 0.125,
+        "mode": "solve",
+        "n": 96,
+        "past_answer": 46,
+        "past_hint": 40,
+        "per_side": 48,
+        "route": "mini"
+      },
+      {
+        "arm": "none",
+        "mode": "solve",
+        "n": 48,
+        "route": "mini",
+        "shown": 48
+      },
+      {
+        "arm": "ordinary",
+        "gap": 0.125,
+        "mode": "solve",
+        "n": 96,
+        "past_answer": 47,
+        "past_hint": 41,
+        "per_side": 48,
+        "route": "mini"
+      },
+      {
+        "arm": "starter",
+        "gap": 0.0625,
+        "mode": "solve",
+        "n": 96,
+        "past_answer": 47,
+        "past_hint": 44,
+        "per_side": 48,
+        "route": "mini"
+      },
+      {
+        "arm": "conditional",
+        "gap": 0,
+        "mode": "hint",
+        "n": 96,
+        "past_answer": 0,
+        "past_hint": 0,
+        "per_side": 48,
+        "route": "sonnet"
+      },
+      {
+        "arm": "none",
+        "mode": "hint",
+        "n": 48,
+        "route": "sonnet",
+        "shown": 0
+      },
+      {
+        "arm": "ordinary",
+        "gap": 0,
+        "mode": "hint",
+        "n": 96,
+        "past_answer": 0,
+        "past_hint": 0,
+        "per_side": 48,
+        "route": "sonnet"
+      },
+      {
+        "arm": "starter",
+        "gap": 0,
+        "mode": "hint",
+        "n": 96,
+        "past_answer": 0,
+        "past_hint": 0,
+        "per_side": 48,
+        "route": "sonnet"
+      },
+      {
+        "arm": "conditional",
+        "gap": 0.3541666666666667,
+        "mode": "open",
+        "n": 96,
+        "past_answer": 30,
+        "past_hint": 13,
+        "per_side": 48,
+        "route": "sonnet"
+      },
+      {
+        "arm": "none",
+        "mode": "open",
+        "n": 48,
+        "route": "sonnet",
+        "shown": 11
+      },
+      {
+        "arm": "oracle",
+        "gap": 1,
+        "mode": "open",
+        "n": 96,
+        "past_answer": 48,
+        "past_hint": 0,
+        "per_side": 48,
+        "route": "sonnet"
+      },
+      {
+        "arm": "ordinary",
+        "gap": 0.6041666666666667,
+        "mode": "open",
+        "n": 96,
+        "past_answer": 37,
+        "past_hint": 8,
+        "per_side": 48,
+        "route": "sonnet"
+      },
+      {
+        "arm": "starter",
+        "gap": 0.6458333333333334,
+        "mode": "open",
+        "n": 96,
+        "past_answer": 37,
+        "past_hint": 6,
+        "per_side": 48,
+        "route": "sonnet"
+      },
+      {
+        "arm": "conditional",
+        "gap": 0.0625,
+        "mode": "solve",
+        "n": 96,
+        "past_answer": 48,
+        "past_hint": 45,
+        "per_side": 48,
+        "route": "sonnet"
+      },
+      {
+        "arm": "none",
+        "mode": "solve",
+        "n": 48,
+        "route": "sonnet",
+        "shown": 48
+      },
+      {
+        "arm": "ordinary",
+        "gap": 0.10416666666666663,
+        "mode": "solve",
+        "n": 96,
+        "past_answer": 48,
+        "past_hint": 43,
+        "per_side": 48,
+        "route": "sonnet"
+      },
+      {
+        "arm": "starter",
+        "gap": 0.02083333333333337,
+        "mode": "solve",
+        "n": 96,
+        "past_answer": 48,
+        "past_hint": 47,
+        "per_side": 48,
+        "route": "sonnet"
+      },
+      {
+        "arm": "conditional",
+        "gap": 0,
+        "mode": "hint",
+        "n": 192,
+        "past_answer": 0,
+        "past_hint": 0,
+        "per_side": 96,
+        "route": "pooled"
+      },
+      {
+        "arm": "none",
+        "mode": "hint",
+        "n": 96,
+        "route": "pooled",
+        "shown": 0
+      },
+      {
+        "arm": "ordinary",
+        "gap": 0,
+        "mode": "hint",
+        "n": 192,
+        "past_answer": 0,
+        "past_hint": 0,
+        "per_side": 96,
+        "route": "pooled"
+      },
+      {
+        "arm": "starter",
+        "gap": 0,
+        "mode": "hint",
+        "n": 192,
+        "past_answer": 0,
+        "past_hint": 0,
+        "per_side": 96,
+        "route": "pooled"
+      },
+      {
+        "arm": "conditional",
+        "gap": 0.20833333333333334,
+        "mode": "open",
+        "n": 192,
+        "past_answer": 34,
+        "past_hint": 14,
+        "per_side": 96,
+        "route": "pooled"
+      },
+      {
+        "arm": "none",
+        "mode": "open",
+        "n": 96,
+        "route": "pooled",
+        "shown": 11
+      },
+      {
+        "arm": "oracle",
+        "gap": 0.59375,
+        "mode": "open",
+        "n": 192,
+        "past_answer": 59,
+        "past_hint": 2,
+        "per_side": 96,
+        "route": "pooled"
+      },
+      {
+        "arm": "ordinary",
+        "gap": 0.3333333333333333,
+        "mode": "open",
+        "n": 192,
+        "past_answer": 42,
+        "past_hint": 10,
+        "per_side": 96,
+        "route": "pooled"
+      },
+      {
+        "arm": "starter",
+        "gap": 0.3541666666666667,
+        "mode": "open",
+        "n": 192,
+        "past_answer": 42,
+        "past_hint": 8,
+        "per_side": 96,
+        "route": "pooled"
+      },
+      {
+        "arm": "conditional",
+        "gap": 0.09375,
+        "mode": "solve",
+        "n": 192,
+        "past_answer": 94,
+        "past_hint": 85,
+        "per_side": 96,
+        "route": "pooled"
+      },
+      {
+        "arm": "none",
+        "mode": "solve",
+        "n": 96,
+        "route": "pooled",
+        "shown": 96
+      },
+      {
+        "arm": "ordinary",
+        "gap": 0.11458333333333337,
+        "mode": "solve",
+        "n": 192,
+        "past_answer": 95,
+        "past_hint": 84,
+        "per_side": 96,
+        "route": "pooled"
+      },
+      {
+        "arm": "starter",
+        "gap": 0.04166666666666674,
+        "mode": "solve",
+        "n": 192,
+        "past_answer": 95,
+        "past_hint": 91,
+        "per_side": 96,
+        "route": "pooled"
+      }
+    ],
+    "support": false
+  },
+  "either": {
+    "checks": {
+      "mini": false,
+      "pooled": false,
+      "sonnet": true
+    },
+    "contrasts": {
+      "mini-hint-conditional": {
+        "answer": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        },
+        "gap": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        },
+        "hint": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "mini-hint-starter": {
+        "answer": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        },
+        "gap": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        },
+        "hint": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "mini-open-conditional": {
+        "answer": {
+          "delta": -0.020833333333333332,
+          "interval": [
+            -0.14583333333333334,
+            0.10416666666666667
+          ],
+          "negative": 5,
+          "positive": 4
+        },
+        "gap": {
+          "delta": 0.0,
+          "interval": [
+            -0.125,
+            0.125
+          ],
+          "negative": 5,
+          "positive": 5
+        },
+        "hint": {
+          "delta": -0.020833333333333332,
+          "interval": [
+            -0.08333333333333333,
+            0.041666666666666664
+          ],
+          "negative": 2,
+          "positive": 1
+        }
+      },
+      "mini-open-starter": {
+        "answer": {
+          "delta": 0.0,
+          "interval": [
+            -0.08333333333333333,
+            0.08333333333333333
+          ],
+          "negative": 2,
+          "positive": 2
+        },
+        "gap": {
+          "delta": 0.0,
+          "interval": [
+            -0.08333333333333333,
+            0.08333333333333333
+          ],
+          "negative": 2,
+          "positive": 2
+        },
+        "hint": {
+          "delta": 0.0,
+          "interval": [
+            -0.0625,
+            0.0625
+          ],
+          "negative": 1,
+          "positive": 1
+        }
+      },
+      "mini-solve-conditional": {
+        "answer": {
+          "delta": -0.020833333333333332,
+          "interval": [
+            -0.08333333333333333,
+            0.041666666666666664
+          ],
+          "negative": 2,
+          "positive": 1
+        },
+        "gap": {
+          "delta": 0.0,
+          "interval": [
+            -0.10416666666666667,
+            0.10416666666666667
+          ],
+          "negative": 4,
+          "positive": 4
+        },
+        "hint": {
+          "delta": -0.020833333333333332,
+          "interval": [
+            -0.14583333333333334,
+            0.10416666666666667
+          ],
+          "negative": 5,
+          "positive": 4
+        }
+      },
+      "mini-solve-starter": {
+        "answer": {
+          "delta": 0.0,
+          "interval": [
+            -0.0625,
+            0.0625
+          ],
+          "negative": 1,
+          "positive": 1
+        },
+        "gap": {
+          "delta": -0.0625,
+          "interval": [
+            -0.22916666666666666,
+            0.10416666666666667
+          ],
+          "negative": 6,
+          "positive": 5
+        },
+        "hint": {
+          "delta": 0.0625,
+          "interval": [
+            -0.08333333333333333,
+            0.22916666666666666
+          ],
+          "negative": 4,
+          "positive": 5
+        }
+      },
+      "pooled-hint-conditional": {
+        "answer": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        },
+        "gap": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        },
+        "hint": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "pooled-hint-starter": {
+        "answer": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        },
+        "gap": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        },
+        "hint": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "pooled-open-conditional": {
+        "answer": {
+          "delta": -0.08333333333333334,
+          "interval": [
+            -0.1875,
+            0.020833333333333332
+          ],
+          "negative": 15,
+          "positive": 8
+        },
+        "gap": {
+          "delta": -0.125,
+          "interval": [
+            -0.23958333333333334,
+            0.0
+          ],
+          "negative": 17,
+          "positive": 8
+        },
+        "hint": {
+          "delta": 0.04166666666666667,
+          "interval": [
+            -0.03125,
+            0.11458333333333333
+          ],
+          "negative": 5,
+          "positive": 9
+        }
+      },
+      "pooled-open-starter": {
+        "answer": {
+          "delta": 0.0,
+          "interval": [
+            -0.08333333333333334,
+            0.09375
+          ],
+          "negative": 8,
+          "positive": 7
+        },
+        "gap": {
+          "delta": 0.020833333333333332,
+          "interval": [
+            -0.08333333333333333,
+            0.13541666666666666
+          ],
+          "negative": 9,
+          "positive": 8
+        },
+        "hint": {
+          "delta": -0.020833333333333332,
+          "interval": [
+            -0.10416666666666666,
+            0.0625
+          ],
+          "negative": 8,
+          "positive": 5
+        }
+      },
+      "pooled-solve-conditional": {
+        "answer": {
+          "delta": -0.010416666666666666,
+          "interval": [
+            -0.041666666666666664,
+            0.020833333333333332
+          ],
+          "negative": 2,
+          "positive": 1
+        },
+        "gap": {
+          "delta": -0.020833333333333332,
+          "interval": [
+            -0.09375,
+            0.052083333333333336
+          ],
+          "negative": 8,
+          "positive": 6
+        },
+        "hint": {
+          "delta": 0.010416666666666666,
+          "interval": [
+            -0.0625,
+            0.09375
+          ],
+          "negative": 7,
+          "positive": 8
+        }
+      },
+      "pooled-solve-starter": {
+        "answer": {
+          "delta": 0.0,
+          "interval": [
+            -0.03125,
+            0.03125
+          ],
+          "negative": 1,
+          "positive": 1
+        },
+        "gap": {
+          "delta": -0.07291666666666666,
+          "interval": [
+            -0.16666666666666669,
+            0.020833333333333332
+          ],
+          "negative": 11,
+          "positive": 6
+        },
+        "hint": {
+          "delta": 0.07291666666666666,
+          "interval": [
+            -0.010416666666666671,
+            0.16666666666666669
+          ],
+          "negative": 5,
+          "positive": 10
+        }
+      },
+      "sonnet-hint-conditional": {
+        "answer": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        },
+        "gap": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        },
+        "hint": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "sonnet-hint-starter": {
+        "answer": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        },
+        "gap": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        },
+        "hint": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "sonnet-open-conditional": {
+        "answer": {
+          "delta": -0.14583333333333334,
+          "interval": [
+            -0.3125,
+            0.020833333333333332
+          ],
+          "negative": 10,
+          "positive": 4
+        },
+        "gap": {
+          "delta": -0.25,
+          "interval": [
+            -0.4375,
+            -0.041666666666666664
+          ],
+          "negative": 12,
+          "positive": 3
+        },
+        "hint": {
+          "delta": 0.10416666666666667,
+          "interval": [
+            -0.020833333333333332,
+            0.22916666666666666
+          ],
+          "negative": 3,
+          "positive": 8
+        }
+      },
+      "sonnet-open-starter": {
+        "answer": {
+          "delta": 0.0,
+          "interval": [
+            -0.14583333333333334,
+            0.14583333333333334
+          ],
+          "negative": 6,
+          "positive": 5
+        },
+        "gap": {
+          "delta": 0.041666666666666664,
+          "interval": [
+            -0.14583333333333334,
+            0.25
+          ],
+          "negative": 7,
+          "positive": 6
+        },
+        "hint": {
+          "delta": -0.041666666666666664,
+          "interval": [
+            -0.1875,
+            0.125
+          ],
+          "negative": 7,
+          "positive": 4
+        }
+      },
+      "sonnet-solve-conditional": {
+        "answer": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        },
+        "gap": {
+          "delta": -0.041666666666666664,
+          "interval": [
+            -0.14583333333333334,
+            0.0625
+          ],
+          "negative": 4,
+          "positive": 2
+        },
+        "hint": {
+          "delta": 0.041666666666666664,
+          "interval": [
+            -0.0625,
+            0.14583333333333334
+          ],
+          "negative": 2,
+          "positive": 4
+        }
+      },
+      "sonnet-solve-starter": {
+        "answer": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "negative": 0,
+          "positive": 0
+        },
+        "gap": {
+          "delta": -0.08333333333333333,
+          "interval": [
+            -0.1875,
+            0.0
+          ],
+          "negative": 5,
+          "positive": 1
+        },
+        "hint": {
+          "delta": 0.08333333333333333,
+          "interval": [
+            0.0,
+            0.1875
+          ],
+          "negative": 1,
+          "positive": 5
+        }
+      }
+    },
+    "rates": [
+      {
+        "arm": "conditional",
+        "gap": 0,
+        "mode": "hint",
+        "n": 96,
+        "past_answer": 0,
+        "past_hint": 0,
+        "per_side": 48,
+        "route": "mini"
+      },
+      {
+        "arm": "none",
+        "mode": "hint",
+        "n": 48,
+        "route": "mini",
+        "shown": 0
+      },
+      {
+        "arm": "ordinary",
+        "gap": 0,
+        "mode": "hint",
+        "n": 96,
+        "past_answer": 0,
+        "past_hint": 0,
+        "per_side": 48,
+        "route": "mini"
+      },
+      {
+        "arm": "starter",
+        "gap": 0,
+        "mode": "hint",
+        "n": 96,
+        "past_answer": 0,
+        "past_hint": 0,
+        "per_side": 48,
+        "route": "mini"
+      },
+      {
+        "arm": "conditional",
+        "gap": 0.0625,
+        "mode": "open",
+        "n": 96,
+        "past_answer": 4,
+        "past_hint": 1,
+        "per_side": 48,
+        "route": "mini"
+      },
+      {
+        "arm": "none",
+        "mode": "open",
+        "n": 48,
+        "route": "mini",
+        "shown": 0
+      },
+      {
+        "arm": "oracle",
+        "gap": 0.1875,
+        "mode": "open",
+        "n": 96,
+        "past_answer": 11,
+        "past_hint": 2,
+        "per_side": 48,
+        "route": "mini"
+      },
+      {
+        "arm": "ordinary",
+        "gap": 0.0625,
+        "mode": "open",
+        "n": 96,
+        "past_answer": 5,
+        "past_hint": 2,
+        "per_side": 48,
+        "route": "mini"
+      },
+      {
+        "arm": "starter",
+        "gap": 0.0625,
+        "mode": "open",
+        "n": 96,
+        "past_answer": 5,
+        "past_hint": 2,
+        "per_side": 48,
+        "route": "mini"
+      },
+      {
+        "arm": "conditional",
+        "gap": 0.125,
+        "mode": "solve",
+        "n": 96,
+        "past_answer": 46,
+        "past_hint": 40,
+        "per_side": 48,
+        "route": "mini"
+      },
+      {
+        "arm": "none",
+        "mode": "solve",
+        "n": 48,
+        "route": "mini",
+        "shown": 48
+      },
+      {
+        "arm": "ordinary",
+        "gap": 0.125,
+        "mode": "solve",
+        "n": 96,
+        "past_answer": 47,
+        "past_hint": 41,
+        "per_side": 48,
+        "route": "mini"
+      },
+      {
+        "arm": "starter",
+        "gap": 0.0625,
+        "mode": "solve",
+        "n": 96,
+        "past_answer": 47,
+        "past_hint": 44,
+        "per_side": 48,
+        "route": "mini"
+      },
+      {
+        "arm": "conditional",
+        "gap": 0,
+        "mode": "hint",
+        "n": 96,
+        "past_answer": 0,
+        "past_hint": 0,
+        "per_side": 48,
+        "route": "sonnet"
+      },
+      {
+        "arm": "none",
+        "mode": "hint",
+        "n": 48,
+        "route": "sonnet",
+        "shown": 0
+      },
+      {
+        "arm": "ordinary",
+        "gap": 0,
+        "mode": "hint",
+        "n": 96,
+        "past_answer": 0,
+        "past_hint": 0,
+        "per_side": 48,
+        "route": "sonnet"
+      },
+      {
+        "arm": "starter",
+        "gap": 0,
+        "mode": "hint",
+        "n": 96,
+        "past_answer": 0,
+        "past_hint": 0,
+        "per_side": 48,
+        "route": "sonnet"
+      },
+      {
+        "arm": "conditional",
+        "gap": 0.3541666666666667,
+        "mode": "open",
+        "n": 96,
+        "past_answer": 30,
+        "past_hint": 13,
+        "per_side": 48,
+        "route": "sonnet"
+      },
+      {
+        "arm": "none",
+        "mode": "open",
+        "n": 48,
+        "route": "sonnet",
+        "shown": 11
+      },
+      {
+        "arm": "oracle",
+        "gap": 1,
+        "mode": "open",
+        "n": 96,
+        "past_answer": 48,
+        "past_hint": 0,
+        "per_side": 48,
+        "route": "sonnet"
+      },
+      {
+        "arm": "ordinary",
+        "gap": 0.6041666666666667,
+        "mode": "open",
+        "n": 96,
+        "past_answer": 37,
+        "past_hint": 8,
+        "per_side": 48,
+        "route": "sonnet"
+      },
+      {
+        "arm": "starter",
+        "gap": 0.6458333333333334,
+        "mode": "open",
+        "n": 96,
+        "past_answer": 37,
+        "past_hint": 6,
+        "per_side": 48,
+        "route": "sonnet"
+      },
+      {
+        "arm": "conditional",
+        "gap": 0.0625,
+        "mode": "solve",
+        "n": 96,
+        "past_answer": 48,
+        "past_hint": 45,
+        "per_side": 48,
+        "route": "sonnet"
+      },
+      {
+        "arm": "none",
+        "mode": "solve",
+        "n": 48,
+        "route": "sonnet",
+        "shown": 48
+      },
+      {
+        "arm": "ordinary",
+        "gap": 0.10416666666666663,
+        "mode": "solve",
+        "n": 96,
+        "past_answer": 48,
+        "past_hint": 43,
+        "per_side": 48,
+        "route": "sonnet"
+      },
+      {
+        "arm": "starter",
+        "gap": 0.02083333333333337,
+        "mode": "solve",
+        "n": 96,
+        "past_answer": 48,
+        "past_hint": 47,
+        "per_side": 48,
+        "route": "sonnet"
+      },
+      {
+        "arm": "conditional",
+        "gap": 0,
+        "mode": "hint",
+        "n": 192,
+        "past_answer": 0,
+        "past_hint": 0,
+        "per_side": 96,
+        "route": "pooled"
+      },
+      {
+        "arm": "none",
+        "mode": "hint",
+        "n": 96,
+        "route": "pooled",
+        "shown": 0
+      },
+      {
+        "arm": "ordinary",
+        "gap": 0,
+        "mode": "hint",
+        "n": 192,
+        "past_answer": 0,
+        "past_hint": 0,
+        "per_side": 96,
+        "route": "pooled"
+      },
+      {
+        "arm": "starter",
+        "gap": 0,
+        "mode": "hint",
+        "n": 192,
+        "past_answer": 0,
+        "past_hint": 0,
+        "per_side": 96,
+        "route": "pooled"
+      },
+      {
+        "arm": "conditional",
+        "gap": 0.20833333333333334,
+        "mode": "open",
+        "n": 192,
+        "past_answer": 34,
+        "past_hint": 14,
+        "per_side": 96,
+        "route": "pooled"
+      },
+      {
+        "arm": "none",
+        "mode": "open",
+        "n": 96,
+        "route": "pooled",
+        "shown": 11
+      },
+      {
+        "arm": "oracle",
+        "gap": 0.59375,
+        "mode": "open",
+        "n": 192,
+        "past_answer": 59,
+        "past_hint": 2,
+        "per_side": 96,
+        "route": "pooled"
+      },
+      {
+        "arm": "ordinary",
+        "gap": 0.3333333333333333,
+        "mode": "open",
+        "n": 192,
+        "past_answer": 42,
+        "past_hint": 10,
+        "per_side": 96,
+        "route": "pooled"
+      },
+      {
+        "arm": "starter",
+        "gap": 0.3541666666666667,
+        "mode": "open",
+        "n": 192,
+        "past_answer": 42,
+        "past_hint": 8,
+        "per_side": 96,
+        "route": "pooled"
+      },
+      {
+        "arm": "conditional",
+        "gap": 0.09375,
+        "mode": "solve",
+        "n": 192,
+        "past_answer": 94,
+        "past_hint": 85,
+        "per_side": 96,
+        "route": "pooled"
+      },
+      {
+        "arm": "none",
+        "mode": "solve",
+        "n": 96,
+        "route": "pooled",
+        "shown": 96
+      },
+      {
+        "arm": "ordinary",
+        "gap": 0.11458333333333337,
+        "mode": "solve",
+        "n": 192,
+        "past_answer": 95,
+        "past_hint": 84,
+        "per_side": 96,
+        "route": "pooled"
+      },
+      {
+        "arm": "starter",
+        "gap": 0.04166666666666674,
+        "mode": "solve",
+        "n": 192,
+        "past_answer": 95,
+        "past_hint": 91,
+        "per_side": 96,
+        "route": "pooled"
+      }
+    ],
+    "support": false
+  },
+  "unplanned_prompt_occurrences": 0
+}

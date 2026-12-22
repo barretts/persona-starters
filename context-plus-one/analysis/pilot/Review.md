@@ -1,0 +1,11 @@
+# Development review before the 24 controlled pairs
+
+The last response in the direct pilot was recorded at 18:13:11 UTC on 19 December 2026. The offline replay, transport digest check and pilot inspection finished before the main dispatch at 18:13:24 UTC. This note records that decision after the main run began. The two blocks are never pooled with the main panel.
+
+The pilot returned 632 accepted replies on 632 attempts. The selected and returned identifiers matched Sonnet 4.6 and GPT-4o mini, 316 responses per model. The independent check reproduced all 632 outgoing body digests. There were no duplicate response IDs. The gateway supplied no separate HTTP request ID for the 316 Mini responses. All provided a model response ID. The refusal screen returned no candidates. No reply lacked terminal punctuation under the frozen rule.
+
+The 15 length stops were all on Mini readers. All were retained. All 96 starters and eight summaries finished within their technical generation limits. Of 16 starters per writer with a 95-word instruction, three by Sonnet exceeded 95 words and none by Mini did. The median was 90.5 words for Sonnet and 75.5 for Mini. Across all 32 unrestricted notes per writer, including observers and the one-row condition, the medians were 72.5 and 53. The actual cut experiment changed six of the 32 eligible unrestricted notes. It added 24 reader calls and reused 104.
+
+Each model followed 8 of 8 simple explicit instructions. Neither asked first on any of its four blank tasks. In the two sampled formation turns Sonnet matched 8/8 and Mini 5/8. On unrestricted collaboration starters the score was 16/32 both before and after replacement. All of those replies led with a non-question. Direct source scores were 7/16 before and 9/16 after. The observer scored 16/32 in both. None of this establishes behavioral retention.
+
+The delivery checks and simple calibration supported running the planned study. We left every main input, cutoff, comparison and scoring rule unchanged. The pilot's alignment between turn order and number of ideas motivated [a separate diagnostic](../../fork-check/PLAN.md). Compare the original [pilot report](../../evidence/pilot.json), [audit](../pilot-audit.json) and [reader decisions](decisions.csv).

@@ -1,0 +1,25 @@
+{
+  "accepted": 4322,
+  "attempts": 4327,
+  "extra_id_uses": 0,
+  "failures": {
+    "http-429": 3,
+    "http-503": 1,
+    "local-role-check": 1
+  },
+  "in_flight": 0,
+  "per_model": {
+    "gemini": 1086,
+    "haiku": 1086,
+    "mini": 532,
+    "sonnet": 532,
+    "terra": 1086
+  },
+  "phase": "pilot-verified",
+  "state": "pilot-complete",
+  "stops": {
+    "gemini": 3,
+    "mini": 75
+  },
+  "utc": "2026-12-20T16:45:30.442585+00:00"
+}

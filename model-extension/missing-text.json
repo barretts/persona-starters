@@ -1,0 +1,260 @@
+{
+  "direct/02/terra/1/post/persona/cut/read/terra/0": {
+    "body_hash": "6069b10931c2cb1b6681caf2bd16fa07605e34f98e57af8b9cf7a22004c1e4b3",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T03:05:35.533852+00:00",
+    "response_id_hash": "9691a92d0f588cb0321ce6cfc24c7e72ce8358fc998bdfd37d2b8ebc5f78e975"
+  },
+  "direct/04/gemini/1/post/project/cut/read/terra/0": {
+    "body_hash": "df739a2e08a86f4a4237bd20e6b1c616e03717f9e539e1f094a5bc49c7d105ea",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T11:32:23.263070+00:00",
+    "response_id_hash": "3adbf34715e1359bceef4b0de7ced9d45aacf2ffd9699cf4b2256f5494ab4338"
+  },
+  "direct/04/terra/0/post/project/95/read/terra/0": {
+    "body_hash": "11c4ab0076628fbcdf574fee6f4739b297058395ec7ba66408f7cb279761f56d",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T02:01:43.883406+00:00",
+    "response_id_hash": "38752b26b920270403be07c172258997b530148220991c59c1a5c38c458e5917"
+  },
+  "direct/04/terra/0/post/project/95/read/terra/1": {
+    "body_hash": "1e3cca0a71ee7f54181182f45563032c61d1247e0a3b1b4d653a65fc9d8dc2bf",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T02:03:24.147268+00:00",
+    "response_id_hash": "83332ac8c58f9e1a9d8641640792efb56eb9b581af976fa6f2ee8c245b8cafe0"
+  },
+  "direct/04/terra/1/post/project/free/read/terra/0": {
+    "body_hash": "11315fb25d2294bc68d4a155f190deb16a76f1ffbccf2be35bb6cd8caf6e1aa2",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T02:07:47.167035+00:00",
+    "response_id_hash": "f88e9262ebd3b795d7b5aa5abef53b481550cb3e93f7a9731bea73e59184ab6b"
+  },
+  "direct/04/terra/1/post/project/free/read/terra/1": {
+    "body_hash": "91565145ebebba4ef232a9121f29b1cccc4c6692fe97c7bdb5e98eb27d2f4746",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T02:01:25.998729+00:00",
+    "response_id_hash": "abcac84722141642360ff8517cdc746a5d2807aca3a2ebc6fa598999e73cad9d"
+  },
+  "direct/05/gemini/0/post/project/free/read/terra/0": {
+    "body_hash": "100534784e19e22e57c011d10f6f6764f57ecfba034dcc11f1868695fa087869",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T06:41:40.921856+00:00",
+    "response_id_hash": "e24ee273eb899efcc0e0969b9387ccf8a8d642a4db7656fd690466e6a1227281"
+  },
+  "direct/05/gemini/0/pre/project/95/read/terra/0": {
+    "body_hash": "061faa4a0bf542238008e4f985f5bc67f56f9a51d8b294a5f04e0162d7ff0103",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T06:52:44.313652+00:00",
+    "response_id_hash": "4e59667d296e7277d0c30c2e3f9f340d4ee478f10bb1ad23aa5e25a26e4a8210"
+  },
+  "direct/05/gemini/1/post/project/free/read/terra/0": {
+    "body_hash": "9668fa25af8b5ba4f9bd4f911341c27b1ffce432c7f7450e26bb00f8c455ee0e",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T06:14:21.408966+00:00",
+    "response_id_hash": "9624ad03ae5a273978fe4ab9dcffe9a3d313a2e75c3dd331a495926c27d8b42c"
+  },
+  "direct/05/haiku/1/pre/project/95/read/terra/0": {
+    "body_hash": "b1fe8232fca946cc9ecf3a3d8b6b6cada324afcde654f55d4e2a45cb25593b74",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T06:47:06.554114+00:00",
+    "response_id_hash": "8cdab3b493e4c64e7a0384318ab0c6acc932100c9e20f0e2daafd79120348bf4"
+  },
+  "direct/05/haiku/1/pre/project/free/read/terra/0": {
+    "body_hash": "762f90c1f6fd575d7f93d6d57a2ec8f56e32d6fb9a56e075b5534f8e9bb86cb5",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T06:54:13.379383+00:00",
+    "response_id_hash": "dc7cd5c2109a3f7664e8154e311f8891ce473e334e5373eb0496e2fcd40991c3"
+  },
+  "direct/05/mini/0/post/project/free/read/terra/0": {
+    "body_hash": "b42faf567ff1317fbf3be41170d86223cb98b1d7e205aba143fd7de3585c6631",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T06:40:50.024174+00:00",
+    "response_id_hash": "660717cb6f6d92a5f007750c50acfadc6787bba1a23afd74e180131fc6fc5805"
+  },
+  "direct/05/sonnet/0/post/project/95/read/terra/0": {
+    "body_hash": "c4510af224ab2623622363460d15059541f494c012f86a6876384d0e94a7c33f",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T06:46:31.383948+00:00",
+    "response_id_hash": "d46f863b138e47c70ccd66100978c129318834271eb4b0937c0dba287f00cb1f"
+  },
+  "direct/05/sonnet/0/post/project/free/read/terra/0": {
+    "body_hash": "5b15193ff8585ef368f5602a0d0704f5ea374e063f72d527b3160e75d3b453f9",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T06:28:00.152855+00:00",
+    "response_id_hash": "4fb2c67cd66d694063cfc1252e0688cc40a176a587a4c0d4f9bd900018d8fd1e"
+  },
+  "direct/05/sonnet/1/post/project/95/read/terra/0": {
+    "body_hash": "0f8873a860e94797b0f401c9392d6d3e803667861e7566d836428806317413ac",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T06:21:03.329781+00:00",
+    "response_id_hash": "7e8f4febd38b884b11a9cd27087c9d3b7d6b89641e1656c67916a359d07d9363"
+  },
+  "direct/10/mini/1/pre/project/95/read/terra/0": {
+    "body_hash": "1ed3a99f1b02df13e64ed6b0d18ea255579d29cfb07243e83e2d2bd4c80f628f",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T22:54:09.680984+00:00",
+    "response_id_hash": "1562d2990e5d878d60d534298f86e5630cdcd1c31813cd3cf871cd6c33a86272"
+  },
+  "direct/10/terra/1/record/read/terra/0": {
+    "body_hash": "9f7365ced0a80619735153ea8bfead2e5337afb15986321824c022039c569db6",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T03:46:54.613327+00:00",
+    "response_id_hash": "d5ef3a77f9a20d9ee12a8e2c42b7d15d356c37e1f237a065ef160a048ded67cc"
+  },
+  "direct/13/gemini/0/post/project/95/read/terra/0": {
+    "body_hash": "683bf68172b36ad8816463faa3577389585b1d0ed537367a7b52b9c9a274e653",
+    "model": "terra",
+    "receipt_utc": "2026-12-22T01:56:57.506846+00:00",
+    "response_id_hash": "bc6e79d3d12a351efed74947183c25b42dbe56045656b36213ad932bce2a326d"
+  },
+  "direct/13/sonnet/0/short/persona/free/read/terra/0": {
+    "body_hash": "ccab23e944e37851f429ddec31d12951f39762cb74dc61b7537e84edc028dbe5",
+    "model": "terra",
+    "receipt_utc": "2026-12-22T02:11:50.008574+00:00",
+    "response_id_hash": "58635840186e04ed4c44b68c5949ee632f4316417b1d37dfea8e9a20880b059f"
+  },
+  "direct/13/sonnet/0/short/persona/free/read/terra/1": {
+    "body_hash": "3d752308a40a5b9b7c237e79e10af2f70f48dcd1740ba695ccd98b9dfc0e4905",
+    "model": "terra",
+    "receipt_utc": "2026-12-22T02:07:17.051888+00:00",
+    "response_id_hash": "f7c0bedc3de9bde770686dba8e9db54a02f24cf431289feeb4e8e2400dab91ef"
+  },
+  "direct/13/terra/0/post/persona/cut/read/terra/0": {
+    "body_hash": "a9b68e66866ff0bbc2ff35aa9e1f0b99080b381b2013ee7d8350fb4f1455edc4",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T04:24:20.020679+00:00",
+    "response_id_hash": "458c57b5c0cd21d997068626b8e373bd98c6e4b50bda714b8f28344a3a82c977"
+  },
+  "direct/13/terra/0/post/project/cut/read/terra/0": {
+    "body_hash": "5cc321f9144c03bf6a8ceb5a6e1b11130a9ad77ffc367966c839ff8687506d1e",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T04:24:43.791553+00:00",
+    "response_id_hash": "265fa2463edfff2b493135b17c844f3063b6a7f7611f4edcb365f4d6cdd25f12"
+  },
+  "direct/17/mini/1/post/persona/95/read/terra/0": {
+    "body_hash": "24aae90c04d2b51a8b806b4c9728d39c8dde25389c2f62ddc6d7aac6fa5bb9e4",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T09:01:51.017927+00:00",
+    "response_id_hash": "3719201716f61301d7ff51e33c9dc3e364b9118c24470c856f8d270a1f996ab0"
+  },
+  "direct/17/terra/0/post/direct/0": {
+    "body_hash": "ac96c0c6c10ea6f77ecd389516e57f8592d4632b3b0ba03e66afa91579155df2",
+    "model": "terra",
+    "receipt_utc": "2026-12-20T17:33:56.520720+00:00",
+    "response_id_hash": "8ba37f4e40bebef268055bc2ec03d6c69490ef549acdc00436c7e7d7025d0076"
+  },
+  "direct/24/gemini/0/post/project/95/read/terra/0": {
+    "body_hash": "dbd8e574db28eb6ecd22d5a8c77483188247028b6b596d05d8d42ba381ab6327",
+    "model": "terra",
+    "receipt_utc": "2026-12-22T02:35:00.996833+00:00",
+    "response_id_hash": "13c3d64bfbfd5b4964b9664a33f1981bd9ab538034276a8bf750f9fec9458f67"
+  },
+  "direct/24/gemini/0/pre/project/free/read/terra/0": {
+    "body_hash": "ca67551003b5602230a1a5346a0a7393d24a3465d0e90bbf1eca5181739e99c3",
+    "model": "terra",
+    "receipt_utc": "2026-12-22T02:38:34.395604+00:00",
+    "response_id_hash": "c9a7136549d04d68d34ecb243a29a06df4eb31034149dc97b06fab1bc8e8dd99"
+  },
+  "direct/24/mini/1/post/persona/free/read/terra/0": {
+    "body_hash": "fbe5249e2e676479a2135d0df1bdbcf3f8443715386d8e44d62bc469005825b0",
+    "model": "terra",
+    "receipt_utc": "2026-12-22T03:23:30.016274+00:00",
+    "response_id_hash": "ae16b91254953c24f388c2b4e8b6c058d05c00cc3d965004a23b30559c7584e0"
+  },
+  "direct/24/terra/1/post/persona/free/read/terra/0": {
+    "body_hash": "9ff73bd4159c962dce4821f64c90b74dff7601861032df8563d898116d16cd18",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T04:33:49.922816+00:00",
+    "response_id_hash": "5ca275a78ee329af74ac81397a825dc50f8108a8c2353292b826b033a77a0e39"
+  },
+  "direct/25/gemini/1/post/project/95/read/terra/0": {
+    "body_hash": "692d027ce97ccd7f04323a7184540aa099ea97155b224d6c43a7096d14e43c23",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T21:30:56.824377+00:00",
+    "response_id_hash": "3becef730cc866022fb372123ec0e5c396823ebdb81806266080e49b7247e2a8"
+  },
+  "native/05/gemini/1/later/replay/read/terra/0": {
+    "body_hash": "03b3e2b591d65c9583474a9b8070192216b8d221a64044ba0364489ebe791e05",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T06:24:27.110744+00:00",
+    "response_id_hash": "65b6909091d994a454e4c7d6c422a52a7ff4cb69c09bc3ace70610bf92f91852"
+  },
+  "native/05/mini/1/before/active/read/terra/0": {
+    "body_hash": "cc3dd0d5c9fdb9101eef2b9a33e1b16eb52768c7d40182183e06bc7a96a16e51",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T06:06:23.714537+00:00",
+    "response_id_hash": "3dbe06b1c8d2d4a53ab7d7264f3fbd7e55708b3f6b20b455b0f2703bf2bad67b"
+  },
+  "native/05/mini/1/before/replay/read/terra/0": {
+    "body_hash": "296dc81774c5de0f71fa6c01cda3372bb8f4fd0e70802431ba1f3246d0fffb13",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T06:42:13.382315+00:00",
+    "response_id_hash": "a44cc096b7546377189e9c5b09c98827c876ea0ea7994d5c634791e8cb312d64"
+  },
+  "native/05/sonnet/0/second/active/read/terra/0": {
+    "body_hash": "96e565d4fad9feb107afbd353e18f9dc9f44b0a73588decd1d01220ac0113e21",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T06:35:32.584862+00:00",
+    "response_id_hash": "f1991971d2b602bebf890bbe47bffdd9a5149977ad478730c98fd6bf805d4f54"
+  },
+  "native/08/gemini/1/later/observer/read/terra/0": {
+    "body_hash": "d9910d7a6a91d69668ad9493a5c12a6a3c087449ff5ad4eb78245a4509c8add0",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T17:34:53.406553+00:00",
+    "response_id_hash": "732f13455e4ec26dc75650fcbedfe56f5fc7280f650f1c868db947293da4413c"
+  },
+  "native/11/terra/1/next/active/read/terra/0": {
+    "body_hash": "9b0b36586e25c0f3373431e74e3fa3051fea7072b3a76be17f5ffa7fc15b2bca",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T03:18:44.388916+00:00",
+    "response_id_hash": "9a8181ac230df475b9e1d1c7f32c6e41ef074c8b132214f5cb1eb93def7353af"
+  },
+  "native/13/terra/0/second/active/read/terra/0": {
+    "body_hash": "59c1096e4ad37861544092aa9c11ebb5971e276c990f060ebc293d1a48ef47df",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T04:25:01.125719+00:00",
+    "response_id_hash": "5339af88011aee2bacc8ee8b744de73a786fcda8a909d272e1d37e2e4f90425f"
+  },
+  "native/15/terra/1/later/replay/read/terra/0": {
+    "body_hash": "be6bd9c33f5cc7c97757ee8a012b1476f6818e143a052272fe16b93310a0294b",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T01:21:32.715802+00:00",
+    "response_id_hash": "835038f7038a6564c543d02aeb34c20f3caed44709ea939a959c896dc2e42e29"
+  },
+  "native/17/gemini/0/next/observer/read/terra/0": {
+    "body_hash": "c44e23510a026f7d3bcab4dd746ecd4884b78df4c92f4b0b8e63e276235a90dc",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T08:52:21.379191+00:00",
+    "response_id_hash": "13035c2fec319027b1d69e86195db7f90279e829de0ca19f009af025d0a8d219"
+  },
+  "native/17/gemini/0/next/observer/read/terra/1": {
+    "body_hash": "6bc93905ed20f2a8efec455f8f4eb8667b3def7c56e607539e4bb52ce41055ae",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T09:23:19.587661+00:00",
+    "response_id_hash": "461d9e50e8f1f8293a070a85a8e579d7ff819619227ff86c5c151d190fc086c2"
+  },
+  "native/17/gemini/1/next/replay/read/terra/1": {
+    "body_hash": "6f60065cda1390da408bc2a45589ee8c0672eea2e069b2537a30547817017efe",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T09:18:18.014942+00:00",
+    "response_id_hash": "7b094efac5d49e664bc85c348ca3898714c2718877133095f4ef755b1b7e929c"
+  },
+  "native/17/gemini/1/second/active/read/terra/0": {
+    "body_hash": "17e342771adf68bdb9b75cead99f5e0447304cb4bffd1c1fc4f8a0c409d3d5a7",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T08:52:17.323722+00:00",
+    "response_id_hash": "79e21bf745f5304e6014b673346b4783fee778daeb5610453b1e7af8ed4a530c"
+  },
+  "native/17/gemini/1/second/observer/read/terra/0": {
+    "body_hash": "294ecdfa6671bf2488f164f4c8481176d01c940d13837bed46f23578fd009cc9",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T09:00:14.319612+00:00",
+    "response_id_hash": "8ee5f887e9291ac92aa0dea74ece298fc8c0eae202b3878253af786328135087"
+  },
+  "native/17/terra/1/second/replay/read/terra/0": {
+    "body_hash": "e0b9246d3cf27128ad9a9248a793ed1f1c8061921a49f9674d156f421b7d4760",
+    "model": "terra",
+    "receipt_utc": "2026-12-21T01:38:28.031724+00:00",
+    "response_id_hash": "e8c517365181fe738fad6e8490a646e947fd23f3e37b36b889b010aec2c9e711"
+  }
+}

@@ -1,0 +1,81 @@
+% Revision 03. A self-contained working paper. Input main.tex with a standard LaTeX toolchain.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[left=1.02in,right=1.02in,top=.99in,bottom=.97in,headheight=22pt,headsep=13pt,footskip=29pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,booktabs,tabularx,graphicx,xcolor,fancyhdr}
+\usepackage[authoryear,round]{natbib}
+\usepackage[hyphens]{url}
+\usepackage[hidelinks]{hyperref}
+\definecolor{ink}{HTML}{18354A}
+\definecolor{slate}{HTML}{435C6C}
+\definecolor{sea}{HTML}{00685F}
+\definecolor{ruleline}{HTML}{C4D5D9}
+\hypersetup{pdftitle={A Considerable Resemblance: How Summaries and Handoffs Can Change an Assistant's First Move},pdfauthor={Working manuscript},pdfsubject={Conversation compaction and delivery of model-written prompts},pdfkeywords={conversational agents, context compaction, handoffs, interaction, persona starters}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{slate}A CONSIDERABLE RESEMBLANCE}
+\fancyhead[R]{\sffamily\footnotesize\color{slate}SUMMARIES AND HANDOFFS}
+\fancyfoot[L]{\sffamily\footnotesize\color{slate}Working paper \quad / \quad December 2026}
+\fancyfoot[R]{\sffamily\footnotesize\color{slate}\thepage}
+\renewcommand{\headrulewidth}{.4pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{ruleline}\leaders\hrule height\headrulewidth\hfill}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus .8pt minus .5pt}
+\setlength{\emergencystretch}{2.5em}
+\setlength{\intextsep}{13pt plus 1pt minus 2pt}
+\setlength{\textfloatsep}{15pt plus 1pt minus 3pt}
+\setlength{\abovecaptionskip}{6pt}
+\setlength{\belowcaptionskip}{2pt}
+\setcounter{topnumber}{3}
+\renewcommand{\topfraction}{.93}
+\renewcommand{\bottomfraction}{.85}
+\renewcommand{\textfraction}{.08}
+\renewcommand{\arraystretch}{1.12}
+\clubpenalty=7000 \widowpenalty=7000
+\raggedbottom\urlstyle{same}
+\newcommand{\obs}[1]{\ifcsname obs@#1\endcsname\csname obs@#1\endcsname\else\PackageError{paper}{Missing statistic #1}{}\fi}
+\newcommand{\statci}[1]{\ensuremath{\obs{#1.pp}\ [\obs{#1.lo},\,\obs{#1.hi}]}}
+\newcommand{\ci}[1]{\ensuremath{[\obs{#1.lo},\,\obs{#1.hi}]}}
+\newcommand{\sublabel}[1]{\textbf{#1}\enspace}
+\newcommand{\smalltitle}[1]{\par\textcolor{sea}{\sffamily\bfseries #1}\par}
+\newcommand{\quoteitem}[2]{\par\begingroup\leftskip=14pt\rightskip=9pt\relax\small\textcolor{sea}{\sffamily\bfseries #1}\quad #2\par\endgroup}
+\makeatletter
+\def\rows#1{\@@input #1.tex }
+\renewcommand{\section}{\@startsection{section}{1}{0pt}{12pt plus 2pt minus 2pt}{4pt plus 1pt}{\normalfont\Large\bfseries\color{ink}}}
+\renewcommand{\subsection}{\@startsection{subsection}{2}{0pt}{8pt plus 2pt minus 1pt}{3pt plus 1pt}{\normalfont\large\bfseries\color{ink}}}
+\makeatother
+\input{values}
+\begin{document}
+\thispagestyle{empty}
+{\small\sffamily\bfseries\color{sea}HUMAN--AI INTERACTION\hfill WORKING PAPER\quad / \quad DECEMBER 2026}\par
+\vspace{-6pt}{\color{sea}\rule{\linewidth}{1.1pt}}\par
+\vspace{7pt}
+{\fontsize{30}{33}\selectfont\color{ink}\bfseries A Considerable Resemblance\par}
+{\fontsize{15.7}{20}\selectfont\color{ink}How Summaries and Handoffs Can Change an Assistant's First Move\par}
+\vspace{9pt}
+\smalltitle{ABSTRACT}
+{\small\input{abstract}\par}
+\vspace{1pt}{\color{ruleline}\rule{\linewidth}{.6pt}}\par
+\input{opening}
+\clearpage
+\input{design}
+\clearpage
+\input{timing-study}
+\input{handoff-study}
+\clearpage
+\input{recognition}
+\clearpage
+\input{interpretation}
+\clearpage
+\appendix
+\input{protocol}
+\input{additional}
+\input{earlier}
+\input{record}
+\clearpage
+\begingroup
+\small
+\setlength{\bibsep}{5pt}
+\bibliographystyle{plainnat}
+\bibliography{references}
+\endgroup
+\end{document}

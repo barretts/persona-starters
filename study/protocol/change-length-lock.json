@@ -1,0 +1,7 @@
+{
+  "posthoc": "Inspect whole paired blocks without cuts to either ordinary or conditional documents. Conditioned on writer lengths, not for inference. Before new reader results opened.",
+  "source": {
+    "change_length.py": "a7b6e3bb9b71cf035e9302dc1e902aed42ab0cf2dc91359255edc0066e4f2403"
+  },
+  "when": "2026-12-19T14:04:00.253+00:00"
+}

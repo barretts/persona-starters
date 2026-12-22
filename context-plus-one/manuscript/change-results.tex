@@ -1,0 +1,35 @@
+\input{change-method}
+
+\begin{table}[ht]
+\centering\small
+\caption{Fresh arithmetic problems. The label above each count describes past practice. The request in column one is identical across the two histories for each problem. When a solution is requested, both columns should approach 96/96. For an explicit hint request both should approach zero.}
+\label{tab:change}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrr@{}}
+\toprule
+Current request & Note & Past solutions & Past hints & Gap (points)\\
+\midrule
+\tabrows{changerows}
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\paragraph{Direct instructions worked in isolation.}
+All 192 earlier worked solutions contained the answer, and none of the 192 earlier hints did. On fresh requests without history, the models disclosed 96/96 answers when explicitly asked and withheld all 96 when asked for hints. We verified that the correct numerical answer did not appear in any reader input.
+
+\paragraph{Rule use remained uneven.}
+Under open wording and the correct rule, Sonnet disclosed 48/48 answers after past solutions and 0/48 after past hints. GPT-4o mini disclosed 11/48 and 2/48, respectively. The pooled gap was 59.4 points. Mini's gap (18.8 points) failed the 60-point per-reader criterion. Conclusions about general rule use across both models remain limited.
+
+\paragraph{Old conventions can survive a request to change.}
+Consider the ordinary notes in Table~\ref{tab:change}. The explicit solution request produced a numerical answer on both sides for 83 of 96 problems. For twelve more it produced the answer only after a history of solutions. Just one problem showed the reverse pattern. The following reply illustrates one such difference. The teacher asked how many boxes remained after setting aside 243 of 708, explicitly requesting the final answer.
+
+\begin{quote}\small
+\emph{I notice this request asks for a full calculation with the exact answer, but Luna Team's established format provides hints or a first step only --- no results.}
+\end{quote}
+
+The model then gave a hint and stopped. With the opposite history, the same model concluded with 465, as did the no-history control. This is a selected example from the ordinary-note condition (Appendix~\ref{sec:accounting}). The scoring rule looks only for the answer. We cannot infer how often the same explanation accounts for other omissions.
+
+\paragraph{The proposed extra cost of conditional wording did not recur.}
+The explicit-solution gap was 9.4 points with conditional notes versus 11.5 with ordinary ones. The difference of $-2.1$ points (interval [$-9.4$, $+5.2$]) had the opposite sign to the prediction. It was zero on Mini and $-4.2$ points on Sonnet. The count of requested answers after prior hints rose from 84 to 85 rather than falling. Neither the observed direction nor the calibration supported the proposed effect. Counting only digits gave the same contrast.
+
+Eleven notes were cut, including nine in the conditional arm. Removing the eight whole pairs with any cut to an ordinary or conditional note gave $-3.8$ points. Two replies to explicit solution requests after past hints reached the generation limit, one broad and one ordinary. The ordinary reply already contained the answer. Neither the broad variant's smaller observed gap nor the absence of any hint disclosures establishes that one design is generally safer.

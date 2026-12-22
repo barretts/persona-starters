@@ -1,0 +1,63 @@
+\section{Results for the preference studies}
+\label{sec:results}
+\input{studiovalues}
+
+\subsection{The reader calibration missed its threshold}
+
+All 4,032 primary reader calls returned valid choices. Giving the reader the correct rule explicitly yielded 311/384 correct decisions (\studioRule\%). Sonnet chose correctly on 183/192 (95.3\%) and GPT-4o mini on 128/192 (66.7\%). This missed both the pooled threshold of 90\% and the reader minimum of 80\%. \textbf{The primary experiment is therefore inconclusive about handoff efficacy under its own plan.} We retain both readers throughout. The descriptive results locate the uncertainty and motivate a separate diagnostic.
+
+The discrepancy matters because readers might treat a prior preference as optional, struggle to connect a paraphrase with its situation, or favor an action for reasons unrelated to the history. Supplying the correct rule eliminates handoff writing as a necessary cause of these errors. It does not identify which of these other explanations is correct.
+
+\subsection{The broad request and the ordinary handoff}
+
+\begin{table}[ht]
+\centering\small
+\caption{Decisions on matched editorial briefs. The last three paired outcomes count \emph{pairs} of responses, not individual trials. Each no-history reply is reused for both sides by design. No decision was excluded.}
+\label{tab:main}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{Individual choices}&\multicolumn{3}{c}{After reversing history}&\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-6}
+Input & Correct & \% & Both right & Same move & Both wrong & Invalid\\
+\midrule
+\tabrows{studiorows}
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The broad request produced 17 more correct decisions than the ordinary handoff across 768 decisions per arm (\starterRate\% versus \ordinaryRate\%). The grid difference was \studioDelta{} percentage points, with a block-resampling interval of \studioInterval{} points and a two-sided sign-flip sensitivity value of $p=\studioP$. The difference was positive in \positiveCells{} of 24 cells, negative in \negativeCells{}, and zero in \tiedCells{}. The interval contains both a loss and an improvement. The data do not establish equivalence.
+
+From the ordinary to the broad condition, 104 individual choices changed from wrong to right and 87 went the other way. Repeated sampling can contribute to either change. The paired outcomes in Table~\ref{tab:main} ask a different question, namely what happens when the history is reversed within one method. Of 384 matched comparisons under the broad instruction, the reader chose the same move 251 times. It switched correctly 95 times and in the wrong direction 38 times. Against the ordinary handoff, that amounts to 20 more appropriate switches and three more inappropriate ones. A positive score above a fixed choice is compatible with little advantage over an ordinary handoff.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{recovery.pdf}
+\caption{Effect of changing the handoff instruction, by decision and cue. Positive entries indicate more choices consistent with the assigned history. Cells share models, templates and tasks. Each comparison is descriptive.}
+\label{fig:grid}
+\end{figure}
+
+A single cue accounts for more than the total difference. For spoken versus printed material, the count rose from 91 to 113 out of 192. For the other three cues combined it fell from 333 to 328 out of 576. Excluding the delivery channel thus changes the sign to $-0.9$ points. We did not predict that specific cue effect. It is a hypothesis for a fresh test.
+
+\begin{table}[ht]
+\centering\small
+\caption{Writer and reader combinations. Each percentage is based on 192 decisions. Mini denotes GPT-4o mini. The final column is broad minus ordinary in percentage points.}
+\label{tab:routes}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+\toprule
+Writer & Reader & Ordinary & Broad & Conditional & Observer & Change\\
+\midrule
+\tabrows{routerows}
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The direction varied even for the same writer (Table~\ref{tab:routes}). We found no consistent ordering in favor of an assistant writing from inside the dialogue. The observer scored \studioObserver\% and the conditional instruction \studioSpecific\%. Neither of those exploratory comparisons establishes that one framing is superior. The full scripted history scored \studioFull\%, including 96/192 for GPT-4o mini and 132/192 for Sonnet. The available context and the ability to act on it are separable questions.
+
+\input{sensitivity}
+
+\input{diagnostic-method}
+\input{elicitation-results}
+
+\input{secondary}

@@ -1,0 +1,35 @@
+{
+  "accepted": 78647,
+  "attempts": 78852,
+  "extra_id_uses": 206,
+  "failures": {
+    "TimeoutError": 1,
+    "UND_ERR_CONNECT_TIMEOUT": 108,
+    "http-400": 1,
+    "http-429": 13,
+    "http-503": 12,
+    "local-role-check": 1,
+    "rate": 6,
+    "transport-error": 20,
+    "verified-no-text": 43
+  },
+  "in_flight": 0,
+  "missing_text": 43,
+  "per_model": {
+    "gemini": 20086,
+    "haiku": 20086,
+    "mini": 9216,
+    "sonnet": 9216,
+    "terra": 20043
+  },
+  "phase": "scheduled-panels-finished",
+  "resolved_slots": 78690,
+  "state": "collected",
+  "stops": {
+    "gemini": 32,
+    "haiku": 5,
+    "mini": 1616,
+    "sonnet": 137
+  },
+  "utc": "2026-12-22T04:29:09.110426+00:00"
+}

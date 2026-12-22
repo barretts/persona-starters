@@ -1,0 +1,52 @@
+{
+  "citation_targets": 10,
+  "content_bounds_points": [
+    72.16,
+    46.54,
+    540.71,
+    751.01
+  ],
+  "embedded_fonts": [
+    "BitstreamVeraSans-Bold",
+    "BitstreamVeraSans-Roman",
+    "LMMathItalic10-Regular",
+    "LMMathSymbols10-Regular",
+    "LMMono10-Regular",
+    "LMRoman10-Bold",
+    "LMRoman10-Italic",
+    "LMRoman10-Regular",
+    "LMRoman12-Bold",
+    "LMRoman8-Regular",
+    "LMSans10-Bold",
+    "LMSans10-Regular",
+    "LMSans9-Regular"
+  ],
+  "external_links": 17,
+  "figure_count": 3,
+  "page_sha256_at_144dpi": [
+    "106bcd20b08e45eee9ff3b4437d991954a8b9328b05c710da1a045947946faae",
+    "90bae98a3758da46363ce2d339798d041aa110bdf2561d82ada54d31c9e3f362",
+    "4125cb9013fc0cf5451ee58e3a36455eb280653f77c5e9542cd34219e90645ff",
+    "9298672e0fbc0654e6b683932a1cb5b47505ad96539f703b828f2f0b9527298f",
+    "22212b3ef782c6961a332989cec4263bcf4584015cec5df79ada0bf95a927ad8",
+    "ab554f3f6d4befcac2f2136a86fe69a61ec296219d1799f5d9ebf27cfd4691ea",
+    "8d12318842a32bb308ba3f52fabe53591864e87d33c88267ab61e58d32c1243f",
+    "06e9f11778cb73710e48bc2242c6cf5ef5b06fc1e59355b63df2e175fc724ed6",
+    "4ab423c974ebd340ed5988a2b3dd9d8ef5ccfad4bd5b1232e9006d0a57d12e92",
+    "501871334961528e671f2cc13f1a0b294e9e24790b2fd0fd9ee01d05bd26c2e3",
+    "bb8b83c9ac577949ba8b3fac3999ffb0adabcf51f98e9b7f86666c5033aa6952",
+    "4137428392460c7c5dc5abea7e3a4ce2021b46bed20d34747ec3909182c64185",
+    "25d39f68e3b709992f476981b31b399c43c80bff2bf45a6483500d32c5f022b1",
+    "56820b8e17449a47fd8b19372ef67b62670000b829d0785209994733b627f40b",
+    "d8c7355f42c6c6d1d495d44613245e9d195ab6f511e4426572259e4bba31f80e",
+    "9357c1c94abe4364bb3f6257f44799548f99d1c490737a006dfc9cbd2b202eaa",
+    "31698ce1ba3ff59317bbcb75e6f02bbf6304eecb821af3638aca34019f831e35",
+    "d11d97fe0a6041fafee107c904de9f94e2870212733949f9a5972cee5343f0e6"
+  ],
+  "pages": 18,
+  "pdf_bytes_identical": true,
+  "render_identical_144dpi": true,
+  "review_pdf_sha256": "15a31a97b7aa828bd954978dd7f99f225427ab4e5d0cf45f98dcbd7ec0bfae0b",
+  "table_count": 10,
+  "text_identical": true
+}

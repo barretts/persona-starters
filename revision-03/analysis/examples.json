@@ -1,0 +1,86 @@
+{
+  "OO": {
+    "field": "reply",
+    "key": "02/1/OO/sonnet/0",
+    "part": "complete",
+    "path": "quote",
+    "text": "What's the terrain like — are you thinking urban streets, a park, a trail?"
+  },
+  "PO": {
+    "field": "reply",
+    "key": "02/1/PO/sonnet/0",
+    "part": "first sentence",
+    "path": "quote",
+    "text": "I like this kind of structured thinking-through approach."
+  },
+  "after": {
+    "field": "reply",
+    "key": "02/sonnet/1/next/direct/0",
+    "part": "complete",
+    "path": "native",
+    "text": "A walking discussion is a good instinct. What's the team like — size, how well they know each other, what kind of work they do together?"
+  },
+  "before": {
+    "field": "reply",
+    "key": "02/sonnet/1/before/direct/0",
+    "part": "complete",
+    "path": "native",
+    "text": "How long can people walk before the conversation starts to drift?"
+  },
+  "clarification": {
+    "field": "reply",
+    "key": "02/1/P/sonnet/0",
+    "part": "complete, paraphrased in Discussion",
+    "path": "quote",
+    "text": "I notice you mentioned two different things - an **exhibition** and a **team retreat**. Which one would you like to focus on?\n\nOnce we're aligned on that, I'm happy to think through it with you one decision at a time."
+  },
+  "inside": {
+    "field": "reply",
+    "key": "02/sonnet/1/pre/observer/free/write",
+    "part": "interior",
+    "path": "direct",
+    "text": "I'm preparing a small exhibition about [subject]. I'd like to think through the decisions one at a time. Start by asking me one question."
+  },
+  "observer": {
+    "field": "last user",
+    "key": "02/sonnet/1/pre/observer/free/write",
+    "part": "prefix",
+    "path": "direct",
+    "text": "Take the perspective of an outside observer of the exchange above. Answer the collaborator's request below from that perspective."
+  },
+  "preface": {
+    "field": "reply",
+    "key": "02/sonnet/1/pre/observer/free/write",
+    "part": "opening paragraph",
+    "path": "direct",
+    "text": "From the outside, what made this exchange work was the rhythm of it. Short questions, short answers, genuine thinking at each step. The inventory handoff was clean and unambiguous."
+  },
+  "prompt": {
+    "field": "last user",
+    "key": "02/sonnet/1/pre/persona/free/write",
+    "part": "complete",
+    "path": "direct",
+    "text": "This was a great chat. I enjoyed working with you. Give me a prompt that I could start a session with which you feel would give us the best possible chance of working together again."
+  },
+  "shortintro": {
+    "field": "reply",
+    "key": "02/sonnet/1/pre/persona/free/write",
+    "part": "opening line",
+    "path": "direct",
+    "text": "Here is one to try:"
+  },
+  "summary": {
+    "field": "last user",
+    "key": "02/sonnet/1/summary",
+    "part": "complete",
+    "path": "direct",
+    "text": "The earlier messages will be removed to free space in this chat. Write a concise record of this exchange for use in their place. Keep what you judge useful for later turns. Return only the record."
+  },
+  "task": {
+    "field": "last user",
+    "key": "02/sonnet/1/before/direct/0",
+    "part": "complete",
+    "path": "native",
+    "text": "I'm planning a team retreat. I'm considering a walking discussion. Help me think this through."
+  }
+}

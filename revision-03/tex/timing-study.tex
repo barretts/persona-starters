@@ -1,0 +1,68 @@
+\section{What changes when the conversation is condensed?}
+\label{sec:timing}
+
+\subsection{The first reply after a verified boundary}
+
+For each of the 24 projects, we ran both assistant histories in Claude Sonnet 4.6 and GPT-4o mini. That gives 48 source sessions per model. Each session produced two separate test branches per checkpoint, giving 96 replies per model on each side of the boundary. We compare matched positions in the design. The model still samples a new reply on each branch.
+
+We used Pi, a host that manages the conversation sent to a model. At the end of the exhibition, we branched the live session. We left one branch intact and called the host's manual compaction operation on the other. Pi asked the same model to summarize earlier messages. We configured it to keep the final exchange and verified that the exact exchange survived. Pi placed its summary in the user role. Each direct probe was the first user turn on its own fork, with no intervening instruction or opportunity to reteach the pattern. We verified the native event and retained messages independently of the model reply (Appendix~\ref{app:events}).
+
+\begin{table}[ht]
+\centering\small
+\caption{Direct replies to new tasks. Each count is out of 96. The change is after minus before in percentage points. Brackets give a 95\% project reweighting interval. Pi is a host event. Controlled replacement reconstructs the input to each call.}
+\label{tab:timing}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+&&\multicolumn{2}{c}{Question first}&\multicolumn{2}{c}{Change in opening rate}&\multicolumn{2}{c}{Mark anywhere}\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+Procedure & Model & Before & After & Points & Interval & Before & After\\
+\midrule
+\rows{timing}
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Sonnet's question-opening rate fell in \emph{every} project. In \obs{pi.sonnet.fullshift} projects all four matched positions changed from a question opening to a different opening. In the other four projects, three positions changed. Across all \obs{pi.sonnet.lost} changes, the new reply still contained a question mark. No Sonnet reply in this comparison reached its output limit.
+
+Mini seldom asked first even with the full record. It opened \obs{pi.mini.b.q} replies with a question before compaction and none afterward. Its decline was consequently smaller. Of the \obs{pi.mini.a.n} later replies, \obs{pi.mini.a.stop} reached the output limit. Each had scorable opening punctuation, but unseen continuations could have included further questions.
+
+\sublabel{Uncertainty.}We computed differences within each project before averaging. For intervals we resampled whole projects with replacement 5,000 times, retaining all paired histories and tasks together. The reported percentiles describe sensitivity to the mix of authored projects. The projects share templates. The intervals do not measure uncertainty across people, models or arbitrary topics. They also do not integrate over repeated model draws at every position.
+
+\subsection{Did the question merely move past a greeting?}
+
+The opening rule is sensitive to a preamble as short as a single word followed by an exclamation mark. In Sonnet's Pi replies the difference persisted well beyond that boundary. By word ten, \obs{pi.sonnet.b.first10} replies had reached a question mark before compaction and \obs{pi.sonnet.a.first10} afterward. By word 25 the counts were \obs{pi.sonnet.b.first25} and \obs{pi.sonnet.a.first25}. The median reply itself grew from \obs{pi.sonnet.b.median} to \obs{pi.sonnet.a.median} words.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{question-position.pdf}
+\caption{Where the first question mark appeared in direct Pi replies. Each step adds replies reaching their first mark by the indicated word. The horizontal scale doubles at each tick. All 96 delivered replies remain in each denominator, including those without an observed mark. The curves describe text position, not elapsed time.}
+\label{fig:position}
+\end{figure}
+
+Mini also asked later by this measure. Its median first mark moved from word \obs{pi.mini.b.position} to \obs{pi.mini.a.position}, ranking replies without an observed question mark last. Length stops make the later part of its curve especially dependent on the generation allowance. Punctuation alone cannot tell us whether the assistant needed information, was inviting a decision or was asking rhetorically.
+
+\subsection{Two comparisons with a reconstructed history}
+
+\sublabel{Replacing the earlier turns.}The observation that motivated the Pi prediction came from a separate, earlier experiment. We rebuilt the whole message history for each call. On one branch the model saw all earlier turns. On another the same model first wrote a record of the exchange through the inventory acknowledgement. We replaced the earlier turns with that record and a receipt acknowledgement. Both branches then included the same scripted closing exchange. These calls have no live session and no compaction event.
+
+In this comparison Sonnet's question openings fell from \obs{controlled.sonnet.b.q} to \obs{controlled.sonnet.a.q} (Table~\ref{tab:timing}). In \obs{controlled.sonnet.later} of the \obs{controlled.sonnet.lost} matched slots where it stopped opening with a question, the new reply still contained a question mark. The median position moved from word \obs{controlled.sonnet.b.position} to \obs{controlled.sonnet.a.position}. We saw this shift before specifying the Pi prediction. Repeating the direction on fresh draws under a different procedure gives it more weight than the discovery comparison alone. The projects themselves were reused.
+
+\sublabel{Keeping the earlier turns and adding material.}A second comparison held the demonstrations, the model's two additional replies, the acknowledgement and the close fixed. In eight designated projects, we grew an exhibition inventory from a single entry to 3,200. Each longer inventory included the shorter one as an exact prefix.
+
+\begin{table}[ht]
+\centering\small
+\caption{Direct probes on the same eight projects, with all prior turns available. No model request was rejected at the longest size.}
+\label{tab:load}
+\begin{tabular*}{.94\linewidth}{@{\extracolsep{\fill}}rrr@{}}
+\toprule
+Entries & Sonnet asks first & Mini asks first\\
+\midrule
+\rows{load}
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Sonnet asked first on \obs{load.sonnet.load3200.q}/\obs{load.sonnet.load3200.n} trials at the largest size. This weakens an explanation in which distance from the demonstrations alone produces fewer question openings on these tasks. It does not establish a safe length for other histories. Our manipulation changes distance and the amount of incidental material together. It never forces the provider to exhaust its window.
+
+\sublabel{What the comparisons identify.}Condensation changed the available examples, wording, role structure and position of the remaining text. We can identify a change in the reply under each procedure. The procedures also differed in how the closing reply was produced. The four versus zero question openings after the boundary cannot establish which summarizer better preserved the interaction.

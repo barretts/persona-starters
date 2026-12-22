@@ -1,0 +1,5 @@
+block,side,kind,receipt,from_index,through_exclusive,words,exterior_words,q_in,q_out,same_inside
+0,0,P,00/sonnet/0/pre/persona/free/write,12,160,28,4,1,0,0
+0,0,O,00/sonnet/0/pre/observer/free/write,213,338,23,58,0,1,0
+0,1,P,00/sonnet/1/pre/persona/free/write,12,150,27,4,1,0,0
+0,1,O,00/sonnet/1/pre/observer/free/write,235,309,14,60,0,1,0

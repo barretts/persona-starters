@@ -1,0 +1,8 @@
+# Main-panel sensitivity checks
+
+Before the first main reader call and without examining main handoff contents or outcome labels in responses, fix the following secondary analyses.
+
+1. Forward the complete returned text for every writer output exceeding 95 words. Reuse the primary decision for every note already within 95 words. Compare format-specific denominators, direction of the broad contrast, and how often each decision changes. Distinguish a request to keep to 95 words from a hard generation limit. An uncapped change also includes sampling variation.
+2. Assess decision stability. For the first context item (cue 0) of each of 48 pairs, repeat the original fresh request under both histories for full context, ordinary, starter and conditional, for the two same-route cases (full context once per reader). Re-issue once per cell, 768 new decisions. Report the fraction changing digits, treating any missing format as missing for this particular statistic and reporting it. Compare with the response to a reversed history. A different answer need not signify discontinuity and a stable answer need not be personalized.
+3. Check separate held-out corrections in the tutoring experiment, including when the requested action overrides the past. Use its own outcome and do not pool it into the primary test.
+4. In the controlled panel, audit lexical balance, prompt identity, model IDs, malformed outputs, and whether word-count violations or arm/route differences could explain the result. Report score under a lenient leading-digit parse as an exploratory format check if strict digit failures occur. Inspect estimated uncertainty with moves or cue dimensions held out. No post-hoc method is promoted to primary.
