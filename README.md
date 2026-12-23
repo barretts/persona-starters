@@ -1,10 +1,12 @@
 # Persona Starters
 
-Two technical reports examine narrower questions about response length, the location of questions, and what a handoff carries into a new task. Both are available below.
+**Published on Zenodo, 23 December 2026** · Barrett Sonntag
 
-- [The First Reply After Context Compaction in Five Language Models](papers/Reports-01/01-First-Reply.pdf)
-- [A Considerable Resemblance — What Model-Written Handoffs Carry Across Tasks](papers/Reports-01/02-Considerable-Resemblance.pdf)
-- [Both papers, sources, analysis and checks](papers/)
+- [The First Reply After Context Compaction in Five Language Models](https://doi.org/10.5281/zenodo.25547594)
+- [A Considerable Resemblance: What Model-Written Handoffs Carry Across Tasks](https://doi.org/10.5281/zenodo.25547608)
+- [PDFs, editable sources, analysis and checks](papers/) · [BibTeX](papers/Zenodo-Records/citations.bib)
+
+The reports measure response length, question placement and transfer across tasks. The broader question of human recognition remains open.
 
 ## The original research question
 
