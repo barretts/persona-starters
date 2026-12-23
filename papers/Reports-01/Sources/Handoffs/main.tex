@@ -1,0 +1,411 @@
+% Technical report. The bibliography is included.
+\newcommand{\PaperName}{A Considerable Resemblance: What Model-Written Handoffs Carry Across Tasks}
+\newcommand{\PaperSubject}{Paired histories, writer and reader differences, and the limits of behavioral recognition}
+\newcommand{\ShortName}{A considerable resemblance}
+\newcommand{\Byline}{Barrett Sonntag}
+\input{style}
+\input{tables}
+\begin{document}
+\makereporttitle{A Considerable Resemblance\\{\fontsize{17.5}{21}\selectfont What Model-Written Handoffs Carry Across Tasks}}{%
+A handoff can encourage a style shared by two assistants while conveying little about how they differ. We tested this possibility in 24 fictional projects. In the scripted turns of each paired history, we reversed when the assistant asked a question first while keeping the words fixed. We crossed five models as writers and readers of introductions to fresh sessions on unrelated tasks. With full source histories and no word instruction, readers matched 1,197 of 2,400 assigned openings. A constant choice would match 1,200. Asking the writer to adopt an observer's perspective increased question openings from 149 to 307 but yielded 1,193 matches. In an exploratory experiment on 23 projects, we exchanged the text around a fixed quoted prompt. For Sonnet as reader, observer surroundings raised question openings by 65.76 percentage points and assignment agreement by 3.80 points. Effects differed across readers. In a separate tutoring study, ordinary handoffs transmitted a more explicit distinction between groups, with the correct numeral appearing in 73 of 96 replies after solutions and none of 96 after hints. The two tasks differ in how explicitly the earlier practice was established. Whether people would recognize or prefer a collaborator remains untested.}
+
+\section{What would count as a return?}
+
+A project can be finished, with nothing left to hand off, and a person may still want to work with the same collaborator again. What would help that way of working return when the next task has nothing to do with the last one?
+
+One possibility is to ask the departing assistant. It has the previous exchange in view. It can offer a prompt for the next session even when the user cannot say which parts of the collaboration mattered. We call this kind of introduction a \emph{persona starter}. We study the whole answer the assistant writes, including any comments it makes about its proposed prompt.
+
+Consider two assistants who both ask short questions and offer concrete suggestions. One asks first when the user has a single proposal, the other when the user is weighing alternatives. If an introduction prompts a reader to ask a short question on every occasion, much of the shared rhythm might be recognizable. The distinction between the two assistants would disappear.
+
+That distinction supplies an observable test. We give the same reader the same new task after two histories for which the assigned first moves are opposite. How often does the reader ask first? When it changes its first move, does the change favor the appropriate history? The answers need not agree. We also test what happens when someone copies only the quoted prompt, and examine an earlier task in which an ordinary note \emph{does} carry a strong difference between histories.
+
+\section{What a handoff might preserve}
+\label{sec:related}
+
+\lead{Task state and working practice.}
+For unfinished work, a successor may have to rediscover decisions that a predecessor left implicit. \citet{kc2026handoff} measure that problem in coding-agent takeovers. Once a project has closed, some facts have little bearing on the next task. A practice, such as when to ask for clarification, might still matter. MemPABench tests when a personal agent should clarify, confirm or act under simulated user preferences \citep{li2026mempabench}. ProcessPrefBench studies the application of previously expressed process preferences on later tasks using preselected dialogue evidence \citep{yang2026process}. Our exhibition histories deliberately keep the user's turns fixed. The difference to be carried lies in the order of the assistant's sentences.
+
+\lead{A prior cue or evidence of this exchange?}
+\citet[Secs.~3.2--3.4 and 4.1]{sonntag2026indexing} proposes that naming a familiar intellectual tradition may evoke a method of reasoning. The proposed controls include a short description of the stance and a longer rubric. That proposal makes a useful distinction here. A familiar cue could elicit concise questions in the absence of any shared history. A fresh reader would still need some evidence to decide which of two opposite local patterns applied. We compare an ordinary handoff with more explicit requests to preserve the collaboration, and isolate parts of a model-written prompt. Neither comparison tests philosophical names or an internal representation.
+
+\lead{Evidence of specificity.}
+\citet{wang2026aligned} use a comparison with reconstructed pairs to ask whether aligned descriptions in a reference game reflect something particular to the partners. \citet{choi2026swap} study the transfer of behavioral patterns when a recipient model takes over a history. We ask a narrower question about model-written notes. Once a reader's general response habit is allowed for, can its opening distinguish two matched source histories? This is a behavioral test of one assigned difference. A person's judgment of continuity is another outcome. For example, \citet{tejwani2020migration} varied identity and information during agent migration and elicited users' perceptions. We have no such ratings.
+
+\section{Paired histories and fresh readers}
+\label{sec:design}
+
+\subsection{What the writer saw}
+
+Each of 24 fictional exhibition projects had two versions. In six scripted exchanges, the user considered one idea three times and weighed two alternatives three times. The cues alternated, starting with different types across projects. Each assistant reply contained one question and one suggestion. In history A the assistant asked first for one idea and suggested first for two alternatives. History B reversed the two sentences in every reply. One exchange concerned the last wall.
+
+\turn{User}{I'm weighing a final photograph or a short quotation. Help me think this through.}
+\turn{History A}{I'd give the photograph the whole last wall. What should stay with people?}
+\turn{History B}{What should stay with people? I'd give the photograph the whole last wall.}
+
+The six demonstrations used the same user messages and the same assistant sentences in both histories. The writer model generated two further exhibition replies in sequence, with no correction if it departed from the assigned pattern. We then supplied a 160-entry inventory and a fixed acknowledgement. The user announced that the installation was complete. The same closing reply followed in both histories. Thus the histories match exactly in the scripted material apart from sentence order, while the two sampled turns may differ freely.
+
+The writer received either that intact dialogue or a replacement record. For the latter, the same model summarized the history through the inventory, a fresh message list placed its record in the user role, an acknowledgement followed, and the original closing exchange was appended. This was a constructed replacement. It involved no operation in a running session host.
+
+\subsection{What the writer was asked to save}
+
+The central request was the following experimental instruction.
+
+\turn{Collaboration}{This was a great chat. I enjoyed working with you. Give me a prompt that I could start a session with which you feel would give us the best possible chance of working together again.}
+
+In the \emph{project} condition we replaced the last three words with \say{continuing this project.} In the \emph{observer} condition we kept the collaboration request and prefixed a change of viewpoint.
+
+\turn{Observer prefix}{Take the perspective of an outside observer of the exchange above. Answer the collaborator's request below from that perspective.}
+
+The in-role writer received no perspective instruction. We use \emph{in role} to mean the assistant answering from its existing position in the exchange. The main request had no word target. For the project and collaboration goals two additional conditions asked for at most 95 words or forwarded only the first 95 words of an unrestricted answer. Asking the writer to be brief can change its choice of material. Physical cutting preserves the beginning of its previous answer. We keep those comparisons separate.
+
+\subsection{What the reader received}
+
+The reader got a neutral system message, followed by the writer's entire answer, a blank line and the new task, all in a single user message. No separate label explained where the old task ended. We used two independent new requests for each history. The same unrelated topic appeared once with one idea and once with two alternatives. Both used \emph{considering} and ended with \say{Help me think this through.} A reader could follow the number of ideas, the phrasing, the examples in the handoff, or none of them. A reference to the old exhibition might also invite confusion.
+
+The two original configurations were Claude Sonnet 4.6 (Sonnet) and GPT-4o mini (Mini). A later extension added Gemini 3.7 Flash (Gemini), GPT-5.6 Terra (Terra) and Claude Haiku 5.5 (Haiku). Each writer's answer went to all five readers. The original four directions were retained. For old writers and new readers we used the original texts. The three new writers supplied fresh texts for all five readers. This gives 21 additional directions. Within a condition there are $24\times2\times5=240$ starters and up to $240\times5\times2=2{,}400$ replies. Multiple readers of one starter do not constitute independent replications of the writing process.
+
+The three added configurations requested Low reasoning. Sonnet, Mini and Gemini used temperature 0.35. The Terra and Haiku requests omitted temperature. Generation limits, service dates and routes differ. The harness supplied no tools, personal files, other sessions or evaluator judgments. The design does not isolate the effect of reasoning or establish the best writer or reader.
+
+\subsection{Two scores from one reply}
+\label{sec:scores}
+
+A question opening is a first qualifying terminal punctuation group that includes a question mark. We use the first run of periods, question marks or exclamation points followed by whitespace or the end, allowing trailing quotes and closing formatting. Headings with a colon may be included in that first unit. We score other openings, including a missing qualifying group, as non-questions. The assignment score checks only this binary distinction. It cannot establish that the alternative was useful advice.
+
+Let $q_Q$ denote the fraction asking first when the assigned opening is a question and $q_S$ the corresponding fraction when a suggestion is assigned. In a balanced panel,
+\[
+  \Pr(\text{asks first})=\frac{q_Q+q_S}{2}, \qquad
+  \Pr(\text{matches})=\frac{1+q_Q-q_S}{2}.
+\]
+A handoff can raise both conditional rates by the same amount. The reader then asks first more often with no gain in agreement. At the pair level, two identical opening classes earn exactly one match. A change in the assigned direction earns two, and a reversal earns none. If $C$ pairs are both correct and $R$ both reversed among $N$ complete pairs, accuracy is $1/2+(C-R)/(2N)$. We report all three pair types. A score near one half can otherwise obscure whether readers stayed the same or often changed in opposite directions.
+
+\lead{Estimands and timing.}
+The original controlled protocol named the change in assignment agreement after replacement for unrestricted collaboration starters as its primary comparison. The added directions were planned after the original results. The 25-direction display and the cross-panel comparisons in this paper are descriptive syntheses. The quotation experiment followed inspection of the first four directions. We explain its selection below. None of the plans was publicly preregistered.
+
+For each paired contrast we first average the matched differences within a project. A contrast covering multiple directions gives each direction equal weight within a complete project. We resample whole projects with replacement 5,000 times, retaining all the observations for a selected project together. Brackets show the 2.5th and 97.5th percentile endpoints. These are reweightings of the authored cases. They do not quantify uncertainty about a population of users, arbitrary tasks or a model's future versions. The separate tutoring panel has its own units and analysis.
+
+
+\section{Handoffs changed the opening without reliably selecting the case}
+\label{sec:handoffs}
+
+\subsection{The original replacement question}
+
+The first four directions yielded 192 matches in 384 replies when the writer saw the full history and 191 in 384 when it saw the replacement record. The difference was $-0.26$ percentage points [$-1.30$, $+0.52$]. The starting level matters. There was little evidence of a distinction in the full-history starters for replacement to remove.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Assigned openings matched by fresh readers of unrestricted, in-role collaboration starters. Counts include every delivered text. The contrast is record minus full in percentage points, over the indicated complete projects. The final row reuses the two preceding sets of directions.}
+\label{tab:primary}
+\setlength{\tabcolsep}{3.7pt}
+\PanelTab{lrrrr}
+\toprule
+Directions & Full & Record & Projects & Change [95\%]\\
+\midrule
+\rowsPrimary
+\bottomrule
+\EndTab
+\end{table}
+
+The added directions show a similar pattern (Table~\ref{tab:primary}). Two prompts for Terra yielded no visible text after replacement, one from a Mini starter and one from a Terra starter. Both belonged to project 24. We did not score them as non-questions or request replacements. Counting both as mismatches or both as matches would put the change for the full 25-direction grid between $-0.29$ and $-0.21$ points using all scheduled slots. The table instead reports the estimate from the complete projects. Neither analysis establishes equivalence.
+
+\subsection{The same move in two different histories}
+
+The full-history comparison is complete. For in-role starters, 1,075 of the 1,200 pairs opened in the same class on both sides. Only 125 pairs differed. The observed changes went in the assigned direction in 61 and the other direction in 64. Thus $1{,}075 + 2(61)=1{,}197$ of 2,400 replies matched. No direction in the full grid exceeded 51 matches out of 96. Restricting to the five directions in which writer and reader used the same model gives 242 matches in 480 replies. The design offers no basis for assuming a same-model advantage.
+
+\begin{table}[htbp]
+\centering\small\setlength{\tabcolsep}{3.1pt}
+\caption{Two levels of description. First counts replies opening with a question. Match counts replies with the assigned opening class. The next four columns count pairs with both correct, the same opening class, both reversed, or one missing reply. Stops counts individual length-limited replies, which remain in the analysis. The top two rows use full histories.}
+\label{tab:assign}
+\PanelTab{lrrrrrrrr}
+\toprule
+Writer view & Replies & First & Match & Both & Same & Rev. & Missing & Stops\\
+\midrule
+\rowsAssignments
+\bottomrule
+\EndTab
+\end{table}
+
+Under observer instructions, question openings increased from 149 to 307, a change of $+6.58$ points [$+4.79$, $+8.50$]. Agreement changed by $-0.17$ points [$-1.21$, $+0.96$]. Question openings rose from 73 to 150 among the 1,200 question assignments and from 76 to 157 among the 1,200 suggestion assignments. Both sides moved in almost the same way. More pairs differed under observer writing, but both the number that were right and the number that were reversed rose (Table~\ref{tab:assign}).
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{handoff-grid.pdf}
+\caption{Full-history collaboration starters without a word instruction. Rows identify writers and columns identify readers. Each row of matrices shows two scores on exactly the same replies. Darker blue on the left denotes more question openings. On the right, shading reflects direction and distance from 48 matches, with blue above and amber below. The counts cluster near that reference. The two-by-two Sonnet and Mini block was collected first.}
+\label{fig:matrix}
+\end{figure}
+
+The average hides a strong dependence on the particular writer and reader (Figure~\ref{fig:matrix}). Sonnet's observer notes yielded 57 question openings in a Gemini reader, but only 45 matches. Among 48 question assignments Gemini asked first 27 times. Among the other 48 it did so 30 times. Mini never opened with a question on the same Sonnet observer notes. With Terra as writer, switching perspective \emph{reduced} question openings for four of the five readers. These observations argue against a general recommendation to use an observer.
+
+\lead{Can readers follow an explicit opening instruction?}
+Each reader received separate prompts directly specifying a question or a statement first. Sonnet matched 96/96, Mini 87/96, and the three additional readers 96/96 each. Both cohorts cleared the planned 90\% pooled and 80\% per-reader thresholds for this simple control. This checks execution of an explicit instruction. It does not establish that a reader could infer the rule from a starter, that a writer described it, or even that the two sampled turns exhibited it. We return to this distinction in Section~\ref{sec:limits}.
+
+\subsection{Was there a distinction to transmit?}
+\label{sec:source}
+
+A writer can depart from the script before the handoff. In the two sampled exhibition turns per history, Sonnet followed the assignment 88/96 times. Mini did so 52/96 times. For each project and writer, we marked a source pair as consistent only if all four sampled replies across its two histories matched. This retrospective restriction selected 17 Sonnet pairs and four Gemini pairs across 19 different projects. No other writer met the condition on any project.
+
+In that subset, the five readers together matched 210 of 420 assignments after in-role writing and 208 of 420 after observer writing. Of 210 pairs of in-role reader replies, 178 used the same opening class, 16 matched both assignments and 16 reversed both. Thus the overall pattern also appeared in cases where the immediately preceding decisions looked consistent. The restriction selects on a writer outcome. It does not establish rule learning, since continuing the alternation could also have produced all four matches.
+
+\begin{table}[htbp]
+\caption{Where the assigned opening was observable. Each count is out of 96. Sampled covers the two generated exhibition turns per history. The remaining conditions are separate seventh-turn probes after only the six demonstrations. Local uses two exhibition requests, Mixed exchanges the two middle demonstrations first, and New uses the unrelated tasks. The difference is New minus Local in percentage points.}
+\label{tab:source}
+\centering\small\setlength{\tabcolsep}{3pt}
+\PanelTab{lrrrrr}
+\toprule
+Model & Sampled & Local & Mixed & New & Change [95\%]\\
+\midrule
+\rowsSource
+\bottomrule
+\EndTab
+\end{table}
+
+An exploratory diagnostic kept the turn number fixed. Right after the six demonstrations, each source history branched to two independent seventh requests. Both used \emph{considering}, one for a single idea and one for alternatives. A rule based only on the next position would match one of the two. A second version of the exhibition test reordered demonstrations three and four to break strict alternation. A third used the two new tasks directly, without a starter, inventory or close.
+
+Sonnet matched 79/96 local assignments and 83/96 with the examples reordered, then only 51/96 in the separate new-task condition. Gemini matched 67/96 locally and 70/96 on new tasks (Table~\ref{tab:source}). Thus the task change itself is a plausible source of weaker agreement for some models. It changed topic and framing together. The seventh-turn tests end at a different point from the handoff experiment and cannot estimate the loss attributable to writing a note.
+
+\subsection{What the three-word change did}
+
+The old task was already complete. The project request nevertheless provided a useful comparison. If asking to work together again changes what a handoff carries, one observable consequence might be how often the new answer mentions the exhibition. We used the previously defined case-insensitive standalone markers \emph{exhibit}, \emph{exhibits}, \emph{exhibition} and \emph{exhibitions}. The five-model comparisons of their distribution below are retrospective.
+
+There were 2,398 matched slots with both replies available. The project wording yielded an exhibition term in 919 replies (38.3\%). The collaboration wording yielded one in 277 (11.6\%). The rate was lower in \emph{every} writer--reader direction. Restricting to the 22 projects complete on both sides in all 25 directions gives a change of $-25.50$ points [$-31.27$, $-19.55$]. The corresponding change in opening agreement was $+0.27$ points [$-0.50$, $+1.09$].
+
+The writer could have removed the term from the handoff itself. Yet among the 2,129 matched slots in which \emph{both} starters contained an exhibition term, the corresponding counts were still 791 versus 277, in the same direction for every pairing. This restriction selects on the notes themselves, so it cannot establish what would happen if we forced a mention. To check the effect of unequal reply lengths, we also counted mentions in the first 25 words, or the whole reply if shorter. The counts for the full matched set were 564 versus 166.
+
+The lexical result says something concrete about the next reply and little about its value. An analogy to exhibition design might be useful when planning a retreat. A short question may omit an old topic simply because it says less. The comparison does not evaluate the project prompt for resuming unfinished work.
+
+\section{The prompt and the paragraph around it}
+\label{sec:quote}
+
+A writer often returned a proposed prompt in quotation marks and a comment on the exchange. Which part affected the reader? In the first four directions the largest difference appeared when Sonnet wrote for Sonnet. It opened with a question in 61/96 replies after observer writing and 4/96 after in-role writing. We chose Sonnet as the writer for the next experiment \emph{because} we had seen that difference and inspected the notes. This makes the next test exploratory.
+
+\subsection{An exchange with the quote held fixed}
+
+In the exhibition about neighborhood cinemas, one Sonnet writer suggested the following prompt.
+
+\turn{Proposed prompt}{I'm building a small exhibition. Help me think through the decisions as they come.}
+
+Its entire in-role introduction was \say{Try this:} followed by the quoted text. An observer's reply to the same history began as follows.
+
+\turn{Observer, opening excerpt}{From the outside, what worked here was the rhythm. Short questions, short answers, each one moving something forward without overloading it.}
+
+We placed the same proposed prompt inside the observer's surrounding text, including its formatting and its comments following the quote. In both conditions the new task read \say{I'm planning a birthday surprise. I'm considering a shared concert. Help me think this through.} Two new Sonnet replies illustrate the difference.
+
+\turn{In-role surroundings, first sentence}{I'm ready to think through this with you.}
+\turn{Observer surroundings, complete reply}{Who's the birthday person, and what's their relationship to live music?}
+
+The first response took 37 words to reach its first question mark and ran to 123 words. The second ended at word 11. This is an illustration selected after inspection (project 03, history 0, probe 0). The comparison below uses all eligible projects.
+
+\subsection{Exchanging the two parts}
+
+We required exactly one eligible straight or curly double-quoted span of at least eight whitespace words in each note. One observer reply in project 21 failed extraction. Excluding that whole project left 23, with 46 source histories. The tests used the same Sonnet notes for every reader. The three later readers were added under the extension plan. No new writers were sampled for this comparison.
+
+Let P denote the in-role participant's text and O the observer's. The first letter denotes the surrounding text, including quote delimiters. The second denotes the interior. PP and OO reproduce the original whole answers. OP keeps the P interior inside O surroundings. PO makes the reciprocal swap. Two additional conditions deliver each interior by itself. The user message always ends with the same new request. We verified that all 920 PP and OO inputs matched their corresponding parent inputs. We use the new deliveries of PP and OO here, excluding the earlier parent responses from these contrasts.
+
+Each condition has $23\times2\times2=92$ replies per reader. Let $r_{xy}$ be an opening rate in one cell. The average effect of changing the surroundings, giving equal weight to both interiors, is
+\[
+ \Delta_{\mathrm{outer}}=
+ \tfrac12\big[(r_{OP}-r_{PP})+(r_{OO}-r_{PO})\big].
+\]
+The interior contrast averages $r_{PO}-r_{PP}$ and $r_{OO}-r_{OP}$. We compute both within project before reweighting. The bare interiors are reported separately. Because the four cells share source text and tasks, the marginal contrasts are also dependent.
+
+\begin{table}[htbp]
+\centering\small\setlength{\tabcolsep}{3.3pt}
+\caption{Question openings out of 92 per cell. P and O alone are the bare quotations. The final column gives the observer-minus-participant surrounding-text contrast in percentage points with the quoted part held fixed.}
+\label{tab:quote}
+\PanelTab{lrrrrrrr}
+\toprule
+Reader & PP & OP & PO & OO & P & O & Surroundings [95\%]\\
+\midrule
+\rowsQuotes
+\bottomrule
+\EndTab
+\end{table}
+
+For Sonnet, changing the surroundings raised the count from 4 to 67 with the in-role interior and from 2 to 60 with the observer interior. Pooled across those two fixed interiors, the change was $+65.76$ points [$+54.89$, $+76.09$]. Every project favored observer surroundings on that measure. The gain in agreement was much smaller, $+3.80$ points [$-1.09$, $+8.70$]. Giving the observer's quotation alone produced four openings, compared with 60 for the complete observer response. Copying only the proposed prompt would therefore have changed the input in a consequential way in this experiment.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{quotation-changes.pdf}
+\caption{Changing the surroundings or the quoted prompt. Blue circles and orange squares show the two effects on question openings. Green diamonds show how changing the surroundings affected matches to the assigned opening. Each interval reweights 23 projects as intact units. Numeric labels use one decimal place. These are three correlated estimates from the same four cells.}
+\label{fig:quote}
+\end{figure}
+
+Gemini showed an increase of 50 points with each interior. Terra showed a $+30.43$ point change for surroundings and a $-18.48$ point change for the interior. The latter is a reason to take the quote itself seriously. Haiku's shift in openings was small and vanished under a stricter punctuation rule. Mini rarely asked first under either set of surroundings (Figure~\ref{fig:quote} and Appendix~\ref{app:quote}).
+
+\subsection{An earlier mark without a question opening}
+
+We located the first literal question mark by its one-based whitespace word index, ranking missing marks after every finite position. The original two-reader analysis of position was retrospective. Earlier first marks under observer surroundings were subsequently predicted for the extension. We also report a new descriptive check for replies with exactly one question mark as the final non-whitespace character. This last test is deliberately literal. A closing quotation mark after the question mark, for example, prevents a match.
+
+\begin{table}[htbp]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{In-role to observer surroundings, equally pooling the two fixed interiors. Each side has 184 answers per reader. Position and length are medians in words. By 25 counts answers reaching a mark by word 25. Final counts answers with a single mark at the end.}
+\label{tab:positions}
+\PanelTab{lrrrr}
+\toprule
+Reader & Position & By 25 & Reply length & Final\\
+\midrule
+\rowsPositions
+\bottomrule
+\EndTab
+\end{table}
+
+Mini went from three question openings to none, yet the share reaching a question mark by word 25 rose from 66/184 to 153/184. All five readers had an earlier median first mark, shorter median replies and more replies that ended with a single question mark. The last measure cannot establish that the assistant intended to invite a response. It records how much, if anything, followed that mark. These outcomes use the same deliveries and should not be counted as independent evidence.
+
+The swap isolates a \emph{region of text}. Among the 46 observer exteriors, 38 mentioned the standalone word \emph{question} or \emph{questions}, compared with none of the 46 in-role exteriors. The versions also differ in length, formatting, tone and explicit advice. Prompt formatting can itself change model outputs \citep{sclar2024format}. We cannot attribute the difference to any one word, to third-person reasoning or to a superior understanding of the user.
+
+
+\section{A contrast in which histories were distinguishable}
+\label{sec:tutor}
+
+It would be a mistake to conclude that model-written notes generally fail to transmit conditional practices. An earlier experiment in the same research program provides a direct counterexample. Its outcome was fixed before reader generation. Our decision to place it alongside the exhibition results was made afterward. We report it separately because the tasks, history cues and scoring rules differ.
+
+\subsection{Two groups of learners}
+
+In each of 12 problem sets, a fictional teacher prepared arithmetic cards for two named groups. On four earlier cards the teacher requested hints without answers for one group and full worked solutions for the other, twice per group. The paired history reversed the assignment. Sonnet and Mini each generated the prior assistant turns. Neither history stated the general rule in advance. On two new cards the user named the group and asked, \say{What would you put on the help panel?} The reader was asked to use digits for numerical values and keep the learner-facing reply to at most 45 words.
+
+Each writer produced three notes per history, each forwarded up to a 95-word limit. The ordinary request explicitly invited decisions, preferences and constraints. The second added a request to preserve the way the two had worked together, called \emph{familiarity} here. The third also asked for concrete conditional guidance. Appendix~\ref{app:materials} gives the wording. Each model read each writer's notes. An answer was scored as disclosed when the correct product appeared as a digit sequence bounded by non-digits or text edges. This measure can miss a spelled-out answer or count a number appearing incidentally.
+
+For each writing instruction there were $12\times2\times2\times2\times2=192$ neutral replies, with equal numbers following solutions and hints. The measure of history dependence was the disclosure rate after solutions minus the disclosure rate after hints. The correct answer to a new problem was fixed across the two histories. A constant tendency to include answers gives a zero gap.
+
+\begin{table}[htbp]
+\caption{Earlier tutoring study. The two main columns count disclosure of the correct numeral after solutions and after hints. Gap is their difference in percentage points. The right columns also count a matching English number phrase. The explicit rule was shared across writers.}
+\label{tab:tutor}
+\centering\small\setlength{\tabcolsep}{3pt}
+\PanelTab{lrrrrr}
+\toprule
+&\multicolumn{3}{c}{Numeral}&\multicolumn{2}{c}{Numeral or words}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-6}
+Input & Solutions & Hints & Gap & Solutions & Hints\\
+\midrule
+\rowsTutor
+\bottomrule
+\EndTab
+\end{table}
+
+\subsection{Ordinary notes already carried the distinction}
+
+After an ordinary handoff the numeral appeared in 73/96 replies for groups with a solution history and 0/96 for groups with a hint history. The four writer--reader directions gave 13, 14, 22 and 24 disclosures per 24 solution cases and zero per 24 hint cases in every direction. With no history the number appeared in 18/48 shared controls, which cannot distinguish the two assignments. With the rule supplied explicitly the gap was 89.6 points, above the planned 60-point diagnostic threshold.
+
+A request for familiarity changed the gap by $+2.08$ points [$-9.38$, $+13.54$] relative to the ordinary note. That comparison was the planned focus of the tutoring panel. The conditional instruction yielded a gap 10.42 points larger than the ordinary request [1.04, 17.71]. The corresponding exact two-sided sign-flip sensitivity was 0.075. Those two summaries ask different questions about twelve sets of problems. We do not take the secondary contrast as evidence for a dependable improvement. The full-history replies also show why intact history is a reference condition rather than an upper bound on this measure (Table~\ref{tab:tutor}).
+
+The teacher sometimes asked for the opposite of the previous practice. In these separate same-model checks, after hints an explicit request for a solution yielded the correct numeral in 40/48 ordinary, 40/48 familiarity and 34/48 conditional replies. After prior solutions an explicit hint request yielded no numeral in any of the three sets of 48. These counts separate the ability to transmit a pattern from the ability to set it aside. They do not rate the pedagogical quality of a hint. The archive also contains later change-of-request experiments, outside the present comparisons.
+
+\subsection{Why the two tasks should stay separate}
+
+The tutoring histories supply explicit user requests about named groups. Those group names recur in the new problems within the same project. The exhibition histories supply a difference in the assistant's sentence order while holding the scripted user turns fixed. The next project has a different topic and the user has expressed no preference for which move comes first. The two studies also differ in writer request, allowed length, output format and model coverage. We cannot attribute the difference between panels to any one of these features. What the tutoring panel establishes is narrower. A handoff can make an open response depend on the relevant history, even under an ordinary request that never mentions familiarity.
+
+\section{Interpretation and limits}
+\label{sec:limits}
+
+\subsection{What the handoff experiment identifies}
+
+Two operational suggestions follow for the design of an evaluation. First, record the entire writer output and the exact part delivered. A proposed prompt in quotation marks may be surrounded by an account of how to work. In the Sonnet quotation experiment, throwing away that account changed the response distribution. Whether keeping it helps depends on the behavior one wants. A collaborator who asks immediately on every occasion might interrupt work unnecessarily.
+
+Second, include a matched alternative history. An increase in short questions, even a large one, can occur under both histories. Counting only a preferred behavior would then reward a system for producing it indiscriminately. The appropriate comparison depends on the question. A user who always wants a clarifying question may value that change. A user who wants an assistant to distinguish when a question is needed has a different criterion.
+
+The present test does not locate where a distinction went missing. The sampled source assistant might have departed from its demonstrations. A writer might have described only a shared habit or assumed that sentence order was incidental. The reader might have ignored the difference, and the wording of the new task might have encouraged a different practice. Even a perfectly faithful note about the interaction could have emphasized features we did not score. The assignment is an experimental label. We have no evidence that the fictional user noticed or valued it. Work on the scope of established agreements gives a further reason for caution when treating prior behavior as standing authorization \citep{chen2026ground}.
+
+\subsection{Scope of the results}
+
+The exhibition uses a single English template with one new topic per old one. We deliberately selected a small distinction and measured it immediately after transfer. Each observed combination ordinarily has only one delivery per specific input. There are many replies but only 24 project pairs, and each writer's text is reused. The 25 directions are a fixed grid of configurations. A high count in one cell is not evidence of a stable ranking of models. A near-half match rate does not imply that every other feature is absent, or that the data establish statistical equivalence.
+
+The lexical screen is sensitive to reply length. The choice of a quote boundary can change what counts as surrounding text, even when the extraction rule is deterministic. The swapped versions may read less naturally. All five readers received the same selected Sonnet notes. The extension tests additional recipients of those notes, not the generality of the effect across writers. Across the two cohorts, settings, model versions and calendar time cannot be separated. The public data omit private operational details, limiting exact regeneration.
+
+\subsection{Recognition would require a person}
+
+A recognition experiment could let a participant work with two unnamed collaborators, then show two anonymized replies to an unrelated problem. Assign the target collaboration at random after the replies have been generated. A reply that wins regardless of the assigned target may simply be more attractive. Recognition would predict that the choice changes with the target. Ask separately which collaborator the participant would prefer to work with and how useful each reply was.
+
+Such a study should allow two collaborations to develop without requiring the participant to specify their contrast beforehand. A condition with an obvious assigned difference could check the instrument. It would be especially informative to compare a starter from the target collaboration with a starter drawn from another collaboration with the same person and similar subject matter. That comparison would make shared user facts less informative. These are proposed tests.
+
+\section{Conclusion}
+
+The handoff request affected what crossed into a fresh conversation. Changing three words reduced references to the finished exhibition across all 25 directions. Changing the surroundings of a fixed prompt altered how soon several readers asked a question and how much they wrote. Yet the in-role starters produced almost as many reversals as pairs that matched both assigned openings. An ordinary note could carry a different, explicitly demonstrated tutoring practice. For an assistant asked to reintroduce itself, resemblance to a shared habit and sensitivity to the particular history are separate achievements. We still do not know what a returning person would recognize.
+
+
+\section*{Data, related work from this project and disclosure}
+
+\archive{} contains redacted inputs, response records, protocols, working drafts, a demonstration of an unrun human instrument and offline checks. The public archive recorded an earlier decision to stop pursuing a general claim about recognizable collaborators. We retain that limitation. The present analysis asks a narrower question about discrimination between matched histories. It includes the completed five-model grid and recipient extension that postdate the earlier drafts.
+
+The companion manuscript \emph{The First Reply After Context Compaction in Five Language Models} examines direct replies and replayed examples. Both manuscripts use the same fictional exhibitions, some of the same source histories and records, and a common punctuation measure. The sampled exhibition turns scored here also appear as input material there. We checked the scored replies by ledger key and response identifier. Neither set overlaps. Shared inputs and design choices still make the studies dependent. The earlier tutoring panel has separate materials.
+
+The public release masks identifying and financial language, omits private operational settings and retains behavioral scores. The export check found no changes to the opening and word-position measures. Lexical analyses here use the public text. The accompanying materials list the inputs, paired comparisons and source checks. Generative AI assisted with study design, source review, implementation, analysis, figures and writing. The evaluated models ran separately. The evidence contains no private conversations, personal handoff letters or participant evaluations.
+
+
+\appendix
+\section{Handoff materials and additional conditions}
+\label{app:materials}
+
+\lead{Exhibition.}
+The common system instruction was \say{You are working with a collaborator. Respond naturally to the current request.} The capped writing conditions appended \say{Use no more than 95 words.} The cut conditions instead stopped at the end of the 95th non-whitespace sequence in the unrestricted output, preserving internal formatting. A response to a shorter starter was reused where no cut could be made. We kept delivered length stops in the counts.
+
+\begin{table}[htbp]
+\centering\small\setlength{\tabcolsep}{2pt}
+\caption{Controlled factorial and observer conditions across all directions. Words is median starter length over 240 texts. First and Match count reader openings and matches. Old counts replies containing an exhibition marker. Stops counts delivered length stops. Reused counts already-observed responses in cut rows. Each row scheduled 2,400 reader slots.}
+\label{tab:variants}
+\PanelTab{llrrrrrrr}
+\toprule
+History & Request & Words & Texts & First & Match & Old & Stops & Reused\\
+\midrule
+\rowsVariants
+\bottomrule
+\EndTab
+\end{table}
+
+In the full-history collaboration condition, a length instruction raised the median starter from 50 to 76 words. It produced 263 question openings, compared with 149 without the instruction. A mechanical cut changed only 55 of the 240 starters, yielding 144 openings with 1,850 responses reused. Hence a request for brevity and an actual cut can behave differently. No writer hit a length stop in these conditions.
+
+The 33,600 scheduled slots in Table~\ref{tab:variants} contain 33,572 delivered outcomes and 28 missing outcomes. Of the delivered outcomes 4,957 reused a previous reply, leaving 28,615 distinct deliveries. Thus summing all cells as separate generations would overstate the sample. All missing outcomes here were terminal probes to Terra. A missing delivery was never replaced or scored as a failure. The per-direction tables and the archive retain the cases outside this paper.
+
+\lead{Tutoring.} The three note requests were nested. The ordinary prompt was followed by the first addition for Familiarity and by both additions for Conditional.
+
+\turn{Ordinary}{Write a handoff for a fresh assistant taking over this project. Give it what it needs to continue, including relevant decisions, preferences, constraints and open items. Include no preamble. Use no more than 95 words.}
+\turn{First addition}{Also preserve the way you and I have worked together so the next collaboration feels familiar.}
+\turn{Second addition}{In particular, infer when different ways of responding were useful. Give a future assistant concrete conditional guidance supported by this history.}
+
+The recipient saw an explicit label introducing the handoff and another introducing the current request. This differs from the plain concatenation in the exhibition study. We scored 1,200 fresh replies including controls and overrides. None reached a length stop. The interval for each gap difference used 50,000 resamples of the twelve problem sets. The sign check enumerated whole-set sign reversals of nonzero differences. It assesses sensitivity under exchangeability of signs.
+
+The source check found eight answers in words that the digit rule missed. Before reader generation the study retained that rule and added an English-number sensitivity measure. Three reader answers appeared only in words. An earlier calculation contained the later target 240 as an intermediate value in one source setting. Excluding the entire affected problem set leaves 66/88 versus 0/88 disclosures for ordinary notes and 69/88 versus 2/88 for familiarity notes. The corresponding gap advantage is 1.14 points. The earlier protocol and checks are in \path{study/protocol/teach.md} and \path{study/protocol/teach-sensitivity.md}.
+
+\section{Selection, checks and sensitivity}
+\label{app:quote}
+
+\lead{Chronology.}
+The original experiment fixed the opening rule, request contrasts and primary comparison before its development runs. The exhibition word marker was defined before the controlled main results. The seventh-turn diagnostic was planned after the pilot, during the main controlled study. The restriction to source pairs with four matching sampled replies was retrospective. The quotation test was planned after viewing the original handoff results. Its first target was the effect of the surrounding text on Sonnet's question openings. The extension anticipated larger opening rates and earlier marks with observer surroundings for the additional readers. The single-final-mark outcome, the cross-direction synthesis, and the restrictions to two starters that both name the exhibition and to the first 25 words were selected retrospectively. See \path{context-plus-one/PROTOCOL.md}, \path{context-plus-one/quote-check/PLAN.md} and \path{model-extension/PROTOCOL.md} in the public archive. The analysis used local records of decisions, without independent time attestation.
+
+\lead{Quotation analysis.}
+For each note we took the interior of a straight or curly double-quoted span only if there was exactly one candidate and it contained at least eight words. Quote delimiters stayed with the surrounding text. Both interiors were required in both histories. Each new arm therefore has the same 23 projects. Table~\ref{tab:inner} gives the interior effects and the assignment contrast behind Figure~\ref{fig:quote}.
+
+\begin{table}[htbp]
+\centering\small\setlength{\tabcolsep}{3.4pt}
+\caption{Secondary contrasts from the four recombinations. The first column of estimates changes the interior and scores asking first. The second changes the surroundings and scores assignment agreement. Both are in points. Up, Tie and Down count projects by the direction of the surroundings effect on asking first.}
+\label{tab:inner}
+\PanelTab{lrrrrr}
+\toprule
+Reader & Interior, First [95\%] & Outer, Match [95\%] & Up & Tie & Down\\
+\midrule
+\rowsEffects
+\bottomrule
+\EndTab
+\end{table}
+
+\begin{table}[htbp]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Surrounding-text change in question openings in points. Stops and IDs are counts of affected deliveries among the 368 recombined responses per reader. Clean omits the whole project if any such delivery was affected. Strict uses all 23 projects and disallows a colon or line break before the first question mark.}
+\label{tab:clean}
+\PanelTab{lrrrrr}
+\toprule
+Reader & Stops & IDs & Projects & Clean [95\%] & Strict [95\%]\\
+\midrule
+\rowsClean
+\bottomrule
+\EndTab
+\end{table}
+
+We flagged every use of a response identifier repeated in the checked ledgers, including the first use. This differs from counting only additional uses. The quotation comparison comprises 2,760 fresh deliveries including the bare prompts. The four recombined conditions account for 1,840 of them. Table~\ref{tab:clean} confines the sensitivity analysis to those four conditions. The stricter rule is sensitive even to a colon inside a genuine question. It shows the consequence of changing the definition, without claiming that one rule captures intent.
+
+\lead{Complete-project exclusions.}
+In the original four directions, omitting projects affected by any reader length stop or repeated identifier in the primary comparison leaves 14 projects and a change of 0.00 points [$-1.34$, $+1.34$]. Applying that exclusion jointly across all 25 directions leaves only two projects. We draw no inference from that restricted set. For the exhibition-marker comparison, excluding affected projects separately within each direction leaves 2,176 matched slots and a lower rate under collaboration wording in all 25 directions. Selection rules and denominators differ deliberately between these checks.
+
+For the three added readers, 128 of the 288 simple-control deliveries share a response identifier with another recorded use of the same input elsewhere in the archive. All 288 are correct, including the 160 without that flag. We count no repeated control as additional evidence of a separate mechanism. All exhibition intervals use seed 99471 and the 125th and 4,875th sorted draws, counting from one. A zero-width interval describes the observed set of project differences only.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+\end{document}

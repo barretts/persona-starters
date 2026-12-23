@@ -1,0 +1,63 @@
+% Review copy. Supply a confirmed human byline locally before any public use.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[left=1.05in,right=1.05in,top=1.00in,bottom=1.00in,headheight=15pt,headsep=16pt,footskip=30pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,graphicx,booktabs,tabularx,xcolor,fancyhdr}
+\usepackage[authoryear,round]{natbib}
+\usepackage[hyphens]{url}
+\usepackage[unicode,colorlinks=true,bookmarksnumbered=true]{hyperref}
+\definecolor{navy}{HTML}{142F41}
+\definecolor{sea}{HTML}{075F71}
+\definecolor{muted}{HTML}{465F6A}
+\definecolor{rule}{HTML}{B6C9CF}
+\hypersetup{linkcolor=sea,citecolor=sea,urlcolor=sea,pdftitle={\PaperName},pdfsubject={\PaperSubject},pdfauthor={}}
+\urlstyle{same}
+\providecommand{\doi}[1]{\href{https://doi.org/#1}{\nolinkurl{doi:#1}}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{muted}\ShortName}
+\fancyhead[R]{\sffamily\small\color{muted}Review manuscript\quad \textbar\quad December 2026}
+\fancyfoot[R]{\sffamily\small\color{muted}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\setlength{\parskip}{4pt plus .7pt minus 1pt}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{1.7em}
+\setlength{\textfloatsep}{12pt plus 2pt minus 2pt}
+\setlength{\floatsep}{11pt}
+\setlength{\intextsep}{11pt plus 2pt minus 1pt}
+\renewcommand{\floatpagefraction}{.72}
+\renewcommand{\topfraction}{.93}
+\renewcommand{\bottomfraction}{.88}
+\renewcommand{\textfraction}{.06}
+\renewcommand{\arraystretch}{1.13}
+\setlength{\bibsep}{6pt}
+\renewcommand{\bibfont}{\small}
+\raggedbottom
+\widowpenalty=8000
+\clubpenalty=8000
+\makeatletter
+\renewcommand{\section}{\@startsection{section}{1}{0pt}{12pt plus 2pt minus 2pt}{4pt plus 1pt}{\sffamily\large\bfseries\color{navy}}}
+\renewcommand{\subsection}{\@startsection{subsection}{2}{0pt}{8pt plus 1pt minus 1pt}{2pt}{\sffamily\normalsize\bfseries\color{sea}}}
+\long\def\@makecaption#1#2{\vskip 5pt\begingroup\small
+  \sffamily\textbf{\color{sea}#1.}\hspace{4pt}\rmfamily #2\par\endgroup\vskip 5pt}
+\makeatother
+\newcommand{\lead}[1]{\textbf{#1}\enspace}
+\newcommand{\say}[1]{\textquotedblleft{}#1\textquotedblright{}}
+\newcommand{\turn}[2]{\par\begingroup\small\leftskip=13pt\rightskip=8pt
+  \textsf{\textbf{\color{sea}#1}}\enspace #2\par\endgroup}
+\newcommand{\archive}{\href{https://github.com/barretts/persona-starters/tree/ca9fcc3226838d572523e4ea4b9debdcdd3354ed}{\emph{Persona Starters}, revision \texttt{ca9fcc3}}}
+\newcommand{\makereviewtitle}[2]{%
+  \thispagestyle{plain}
+  {\noindent\sffamily\small\bfseries\color{sea}REVIEW MANUSCRIPT\quad\textbar\quad DECEMBER 2026\par}
+  \vspace{6pt}
+  {\raggedright\sffamily\bfseries\color{navy}\fontsize{22.5}{25.7}\selectfont #1\par}
+  \ifx\Byline\empty\else\vspace{4pt}{\large\Byline\par}\fi
+  \vspace{6pt}{\color{sea}\hrule height .9pt}\vspace{7pt}
+  {\small\textsf{\bfseries\color{sea}Abstract}\enspace #2\par}
+  \vspace{6pt}{\color{rule}\hrule height .55pt}\vspace{2pt}
+}
+\newcommand{\notreached}{\textsc{nr}}
+\newcommand{\PanelTab}[1]{\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}#1@{}}}
+\newcommand{\EndTab}{\end{tabular*}}
+

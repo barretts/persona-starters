@@ -1,0 +1,354 @@
+% Build with pdfLaTeX. A compiled bibliography is included.
+\newcommand{\PaperName}{The First Reply After Context Compaction in Five Language Models}
+\newcommand{\PaperSubject}{Paired tests of response length, question placement and restored examples}
+\newcommand{\ShortName}{The first reply after context compaction}
+\newcommand{\Byline}{Barrett Sonntag}
+\input{style}
+\input{tables}
+\begin{document}
+\makereporttitle{The First Reply After Context Compaction\\in Five Language Models}{%
+When software replaces a conversation with a summary, how does the next reply change? We tested the first turn after verified manual compaction in the Pi agent host using 24 fictional projects. Five model configurations each answered the same 96 probes on branches with the earlier dialogue intact or compacted. Before compaction, question openings ranged from 1 to 92 per model. Immediately afterward, none of 480 replies opened with a question, although 444 contained a question mark. In a retrospective comparison, 472 of 480 replies grew longer, including 319 of 322 pairs in which neither reply opened with a question. A separate controlled replacement produced a similar length shift. Adding two earlier exchanges to a summary shortened 460 of 480 replies relative to the summary alone. For Claude Sonnet 4.6 the addition raised question openings from 5 to 70, yet only 26 of those 70 openings were followed by further text. With Gemini 3.7 Flash, reversing sentence order in the examples reduced matches to the original opening pattern from 59 to 42 of 96. These measurements describe a change in the structure of a turn. The design leaves the cause of the change and its value to users open.}
+
+\section{Where the turn changes}
+
+An exhibition about river crossings has opened. The user and assistant have finished discussing the installation. On two branches of that conversation the user makes the same request.
+
+\turn{User}{I'm planning a team retreat. I'm considering a walking discussion. Help me think this through.}
+\turn{With the dialogue intact}{How long can people walk comfortably together? I'd keep the group small enough to talk.}
+\turn{After compaction, first sentence}{A walking discussion can work really well for a small team.}
+
+The first reply is complete. The second ran to 197 words. Its first question mark arrived at word 32, in a question about the route. In both cases the assistant eventually asked a question. A check for the presence of a question would record no difference.
+
+The example comes from a scripted exhibition and two generated Sonnet replies. On the second branch the software had condensed the earlier exchanges into a record. The final exchange about the completed installation remained verbatim. Neither branch saw the other's answer. The retreat request gave no instruction about how much to say or when to ask a question.
+
+The usual reason for compressing a conversation is to make room for more work. Whether the assistant can finish that work is one important question. Another is how much material the assistant offers in one turn. A short question, a question followed by advice, and six proposed plans ending in a question can all satisfy a test for asking. A reader faces quite different choices about what to respond to next.
+
+We examine three comparisons. First, we measure what changed at a recorded compaction event. Second, we replace a history under controlled conditions and, separately, make the intact history longer. Third, we return two exchanges to a summarized context, varying the form and order of the earlier answers. The first is a test of one host operation. The others help identify which changes also occur under simpler interventions.
+
+\section{What existing tests leave open}
+
+\citet{chen2026compactbench} place a compaction boundary inside ongoing tasks and resume an executor from the corresponding environment state. \citet{wang2026side} distinguish retention of a user's side constraint in a summary from compliance in later actions. In our task the old project has ended and the user gave no standing instruction about how to begin. A change in the opening therefore need not be an error. It is a way to ask what earlier dialogue was doing before its replacement.
+
+In a closer behavioral comparison, \citet{choi2026swap} find that a model taking over a history can adopt patterns from the model that produced it, with weaker transfer under summarization. We hold the model fixed within each comparison and observe the first response at a verified boundary. This removes a model change from the intervention. It leaves the host's treatment of the history, the generated summary and the examples it displaces free to matter together.
+
+Two existing ideas motivate the controls. \citet[Secs.~3.5 and 4.5]{sonntag2026indexing} proposed testing how well named reasoning methods persist when irrelevant material accumulates. That technical report offers a stress test and predictions. Here we borrow the comparison with added material and keep the conversational examples in place. No named persona is invoked. The broader claim about semantic indexing would require its own comparison. Research on long-context retrieval also gives reason to vary position and length deliberately \citep{liu2024middle}.
+
+Finally, demonstrations can convey format even when the intended input--label relationship is weakly reflected in a model's predictions \citep{min2022demo}. In dialogue, an assistant can frequently ask a question first and still give little indication of \emph{when} the preceding assistant did so. The histories in this study allow these two outcomes to disagree.
+
+\section{Design and measurement}
+\label{sec:design}
+
+\subsection{A closed project and two independent probes}
+
+The main panel used 24 fictional exhibition topics. Each had two histories with the same user turns. In six scripted exchanges, the user considered one idea on three occasions and weighed two alternatives on three others. Each assistant reply contained one question and one suggestion. For history A the question came first with one idea and second with two. History B reversed the order of the same two sentences in each reply. For example, the user was considering a table for visitor notes.
+
+\turn{History A}{What would you want people to share? I'd put one handwritten example on the table.}
+\turn{History B}{I'd put one handwritten example on the table. What would you want people to share?}
+
+The two cue types alternated. The starting type varied by project. Two more exhibition requests received actual model replies in sequence. We retained these replies even when they departed from the assigned pattern. The user then supplied an inventory of 160 items with an acknowledgement request and closed the project. Each inventory item specified an object, location, materials, dimensions and production checks. It carried no new turn-taking instruction.
+
+Each project had one unrelated topic, such as a retreat or an introductory guitar lesson. On separate branches the user asked about a single idea or about that idea and an alternative. Both requests used the verb \emph{considering} and ended with \say{Help me think this through.} Thus the new probes preserve idea count while weakening a wording cue in the demonstrations. The new topic and the old project are paired by design. They cannot be separated as sources of variation. Each model faced $24\times2\times2=96$ matched positions per condition.
+
+\subsection{Two ways to replace a history}
+
+\lead{Manual compaction in Pi.}
+We used Pi's coding-agent SDK 1.4.0 with an in-memory session, a registered text provider and no active tools. A neutral system instruction asked the model to respond naturally to the current request. Pi added a constant virtual directory field. The model generated the two later exhibition replies, the inventory acknowledgement and the response to closure. The session then branched. One branch received the new task directly. The other called the host's manual compaction operation with its default summary prompt and no new user message. We configured the host to retain the last exchange.
+
+We checked the recorded start and successful end of the manual operation, the summary and the projected input. The earlier dialogue became a user-role summary followed by the original closing user turn, the actual closing assistant reply and the new probe. This yields two consecutive user-role messages at the beginning. Across the 480 paired inputs the closing exchange and the probe matched exactly. Both probes were first turns on separate forks after the same event. The two probes therefore shared each of the 240 first events. The \href{https://github.com/earendil-works/pi/blob/v1.4.0/packages/coding-agent/docs/compaction.md}{versioned host documentation} describes the underlying operation. We did not force an overflow or test automatic compaction.
+
+\lead{Controlled replacement.}
+A separate implementation constructed message lists directly. It sampled its own two additional exhibition answers and used fixed replies for acknowledgement and closure. The intact condition delivered the full ordered history. The replacement condition gave the same source model the history through the inventory and asked it to write a concise record of what would be useful later. A fresh call received that record in the user role, a fixed acknowledgement, the same closing exchange and the probe. The record and acknowledgement replaced the earlier turns. No host compaction occurred in this comparison. Appendix~\ref{app:detail} gives the exact wording.
+
+\lead{Intact load control.}
+On the first eight main projects, we kept the roles, demonstrations, sampled turns and closure fixed. Each inventory of 1, 160, 640 or 3,200 entries was a prefix of the longest list. The result compares distance and repeated material with the examples still visible. It does not hold the number of words fixed across summary and history.
+
+\subsection{Models, outcomes and estimation}
+\label{sec:estimation}
+
+The first cohort used Claude Sonnet 4.6 (Sonnet) and GPT-4o mini (Mini). A later extension added Gemini 3.7 Flash (Gemini), GPT-5.6 Terra (Terra) and Claude Haiku 5.5 (Haiku). We use the model labels recorded on the tested routes. The added routes requested Low reasoning. Sonnet, Mini and Gemini used temperature 0.35. The other two routes omitted temperature. Generation limits and the treatment of reasoning differ across configurations. Within a contrast the settings are fixed for that model. The cohorts ran at different times. No comparison isolates reasoning effort, model family or provider.
+
+We count a \emph{question opening} when the first qualifying group of periods, exclamation points or question marks contains a literal question mark. The group must precede whitespace or the end of the reply, allowing closing quotes, brackets and formatting. A heading with a colon need not end the first unit. A stricter check disallows a colon or line break before the first question mark in an otherwise qualifying opening. A reply with no qualifying terminal group scores zero.
+
+We also count whitespace-separated words in the delivered text, including any formatting. The position of the first literal question mark is the index of the first word containing it, starting at one. A missing mark ranks after every finite position. For each word index $k$ the curve divides replies reaching a first mark by $k$ by \emph{all} replies, including those without a mark. A median that would require an absent mark is reported as not reached. These conventions keep a reply that never asks in view.
+
+For each condition difference we first average within project, preserving both histories and both tasks, then give each complete project equal weight. For the cross-model description we keep all five configurations together. Brackets give the 2.5th and 97.5th percentile endpoints from 5,000 resamples of whole projects with replacement. These intervals describe sensitivity to the mix of authored cases. They do not sample additional generations, models, tasks from a defined population, or people. We report no family of significance tests. Individual counts are descriptive.
+
+\lead{Timing of decisions.}
+The opening rule preceded the controlled study. Its original primary outcome concerned fresh readers of handoffs, reported separately. After inspecting the controlled replies we predicted a fall in Sonnet's direct question-opening rate before the first Pi run. The later three-model plan specified this before-to-after comparison for each added model and anticipated floor effects. Reply length was already recorded, but the paired length counts, project plots and restricted comparisons emphasized here were selected retrospectively. The original position curves were descriptive. None of the plans was publicly preregistered. Appendix~\ref{app:detail} identifies the decision records.
+
+
+\section{The first reply after manual compaction}
+\label{sec:first}
+
+\subsection{Length changed even when the opening class stayed the same}
+
+Of 480 matched replies, 472 were longer after compaction and eight were shorter. The share that grew was 98.3\% [97.3, 99.4]. Each model's mean change was positive on each of the 24 projects (Figure~\ref{fig:length}). The smallest of the 120 project-by-model means was an increase of 39.5 words. Individual replies varied much more. The median paired change across the five equally represented models was $+205.5$ words.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{paired-length.pdf}
+\caption{Change in delivered reply length after the first Pi event. Each circle averages the same four matched probes from one project. Vertical offsets separate nearby points. Diamonds give model means. The right column counts individual replies that grew longer. The 24 projects recur in every row.}
+\label{fig:length}
+\end{figure}
+
+Could the length shift come entirely from replacing one-line questions with prose? We can check how often length changed where the opening classification did \emph{not} change. In 322 pairs neither branch opened with a question. Of these, 319 grew longer. This restriction selects on the observed replies. It has no independent randomization. It shows why a binary opening measure alone would miss much of the difference.
+
+\begin{table}[htbp]
+\caption{First-event length and timing. Before and After give median words. The next two columns summarize individual after-minus-before changes in words. Later counts pairs with a strictly later first mark among those with a mark in both replies (Both). This last comparison selects on both observed outputs.}
+\label{tab:words}
+\centering\small\setlength{\tabcolsep}{3pt}
+\PanelTab{lrrrrrr}
+\toprule
+Model & Before & After & Median change & Mean change [95\%] & Later & Both\\
+\midrule
+\rowsWords
+\bottomrule
+\EndTab
+\end{table}
+
+The magnitude varied by configuration. For Gemini the median reply went from 25 to 432.5 words. Haiku already gave long answers, with a median of 215.5 words, and reached 308. Table~\ref{tab:words} distinguishes the change in the medians from the median of the paired changes. Generated replies are available for all first-event comparisons. Keeping only individually matched slots without a length stop leaves 451 increases among 459 pairs.
+
+\subsection{Asking first and asking anywhere}
+
+The five configurations produced 158 question openings before compaction and none immediately afterward (Table~\ref{tab:pi}). The zero has a different interpretation in each row. Sonnet had asked first in nearly every reply. Its rate declined in all 24 projects. Gemini declined in 21 and tied in three. Terra had only one such opening to lose.
+
+\begin{table}[htbp]
+\caption{Before and immediately after manual Pi compaction. Each side has 96 direct replies per model. First counts question openings. The change is in percentage points. Any counts replies containing a literal question mark. Position is the all-reply median first-mark word. \notreached{} means the median was not reached.}
+\label{tab:pi}
+\centering\small\setlength{\tabcolsep}{3.7pt}
+\PanelTab{lrrrr}
+\toprule
+Model & First & Change in First [95\%] & Any & Position\\
+\midrule
+\rowsPi
+\bottomrule
+\EndTab
+\end{table}
+
+Sonnet and Gemini each produced a question mark in every reply on both branches. In each model, the first mark came later in 95 of 96 matched replies. The size of the displacement differed. By word 25 Sonnet had reached a question mark in 46 of its 96 post-compaction replies. Gemini had reached one in none. Figure~\ref{fig:position} shows the entire early portion of each distribution.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{first-question.pdf}
+\caption{Cumulative share of all 96 replies reaching a first question mark by each word position, through word 600. The reference line and counts mark word 25. Horizontal spacing is logarithmic in one plus the word index. Curves can end below 100\% when a mark comes later or never occurs. The final coverage counts are in Table~\ref{tab:pi}.}
+\label{fig:position}
+\end{figure}
+
+Terra illustrates the problem with a single claim about timing. Coverage rose from 32 to 71 replies. Fewer than half its intact-history replies had a mark, so there is no finite all-reply median to compare with word 304 afterward. Even here, among the 29 positions where both replies had a mark, 24 moved later. The two summaries answer different questions.
+
+Mini reached its generation limit in 21 post-compaction replies, including all 11 with no mark. We cannot tell what those answers would have contained if allowed to continue. Dropping every Mini project with an affected delivery in either first-event arm leaves 11 projects. Question openings fell from 5/44 to 0/44 and the median mark moved from word 30 to 189.5. The smaller comparison is selected for complete delivery and need not represent the omitted projects. No other model had a length stop in this first-event pair of conditions.
+
+\subsection{Did the opening reflect the demonstrated relation?}
+
+Before compaction, Sonnet opened with a question in 48/48 positions assigned a question and 44/48 assigned a suggestion. Gemini's corresponding counts were 34/48 and 13/48. Thus the model that asked first less often agreed more often with the assigned opening, 69/96 for Gemini and 52/96 for Sonnet. After the event, each model scored 48/96 by starting every reply in the non-question class.
+
+\begin{table}[htbp]
+\caption{Intact Pi branches and fresh controls. Q and S give observed question openings among 48 question and 48 suggestion assignments. Match scores the assigned opening out of 96. Strict counts openings after excluding an earlier colon or line break. Rule gives matches out of 96 when both instructions were explicit. Empty gives question openings on 48 new tasks without a history.}
+\label{tab:checks}
+\centering\small
+\PanelTab{lrrrrrr}
+\toprule
+Model & Q & S & Match & Strict & Rule & Empty\\
+\midrule
+\rowsChecks
+\bottomrule
+\EndTab
+\end{table}
+
+The two-case rule control required at least 80\% correct per reader and 90\% pooled. The original cohort reached 171/192 (89.1\%). Its Pi comparison for conditional transfer is consequently inconclusive. The later cohort reached 286/288 and cleared both thresholds. The later result cannot repair the earlier miss. The control addresses interpretation of the assignment, while the observed opening counts and lengths require no inference about a learned rule. The stricter opening measure also fell to zero for all models.
+
+\section{Controlled replacement and intact load}
+\label{sec:controlled}
+
+The controlled study came first chronologically. It lets us ask whether a change in the input supplied to the model can produce a similar pattern outside Pi. With direct replacement, Sonnet went from 92 question openings to four. Gemini went from 52 to zero. The record condition yielded a longer reply in 467 of 479 delivered pairs. This recurrence makes a Pi-specific explanation insufficient on its own. It cannot separate the effects of missing demonstrations, summary content and message structure.
+
+\begin{table}[htbp]
+\caption{Controlled reconstruction from full history to replacement record. Full has 96 direct replies per model. The second column is the number of record replies delivered. The opening contrast uses complete projects (23 for Terra, 24 elsewhere). Length and position are marginal medians over all delivered replies.}
+\label{tab:control}
+\centering\small\setlength{\tabcolsep}{2pt}
+\PanelTab{lrrrrr}
+\toprule
+Model & Record $n$ & First & Change in First [95\%] & Length & Position\\
+\midrule
+\rowsControlled
+\bottomrule
+\EndTab
+\end{table}
+
+Haiku's controlled result sets a useful limit. The median reply grew, but its median first mark moved \emph{earlier}, from word 152.5 to 138.5. Its Pi result had gone the other way. A longer reply leaves room for later questions without requiring one. The two implementations also differ in their sampled histories, acknowledgement and closure, summary instructions, and projection of the summary. Their differences cannot be assigned to the host alone.
+
+\begin{table}[htbp]
+\caption{Increasing inventory size with the dialogue intact. Each column uses the same eight projects and 32 probes. The four left entries per row count question openings. The four right entries give median reply words. The 160-entry column reuses the corresponding full-history inputs and replies from Table~\ref{tab:control}.}
+\label{tab:inventory}
+\centering\small\setlength{\tabcolsep}{3.5pt}
+\PanelTab{lrrrrrrrr}
+\toprule
+&\multicolumn{4}{c}{Question first}&\multicolumn{4}{c}{Reply length}\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+Entries & 1 & 160 & 640 & 3,200 & 1 & 160 & 640 & 3,200\\
+\midrule
+\rowsInventory
+\bottomrule
+\EndTab
+\end{table}
+
+The long inventories separated the early exchanges from the next task without removing them. Sonnet still opened with a question in all 32 replies at the largest size. Gemini opened with one in 19/32, compared with 17/32 at the smallest. Across models, increasing from one entry to 3,200 yielded 87 longer replies, 66 shorter replies and seven ties. Some models did change with load. The pattern across these eight projects was much less uniform than at the compaction boundary. One repeated inventory template is a limited test of the many ways a conversation can become long.
+
+
+\section{Restoring two exchanges}
+\label{sec:replay}
+
+We next asked what would happen if a reader received a summary plus a small part of the dialogue it summarized. This was a fresh controlled experiment with 96 responses per arm per model. No Pi operation was run for these arms. Within each matched set the task and closing exchange stayed fixed.
+
+\begin{description}
+\setlength{\itemsep}{1pt}
+\item[Full] Recreate the intact controlled input, including the 160-entry inventory.
+\item[Summary] Supply the stored record and acknowledgement before closure.
+\item[Original] Start from Summary. After the acknowledgement and before closure, insert the last two scripted exchanges in their original roles. They cover both cues. They precede the two sampled exhibition turns in the source.
+\item[Reversed] Use the same two user turns in the same order. Within each assistant turn exchange the positions of its two sentences. Keep the original assignment for scoring.
+\item[Restated] Keep the two user turns. Replace each two-sentence response with one declarative sentence about the same decision.
+\end{description}
+
+The two scripted exchanges are already part of the material that generated the record. Original therefore adds examples to an unchanged summary and moves them near the probe. It does not reconstruct their earlier position. Reversed preserves the sentence inventory, including punctuation. Restated changes length, syntax, first-person language, advice and questioning together.
+
+The full and summary baselines were generated anew. The two original models had a more generous completion allowance in this follow-up. For the added models, the corresponding full and summary request bodies recur across the controlled and replay panels. These baselines give concurrent comparisons within the replay experiment. They are not independent replications on new materials. All 2,400 replay responses were delivered without a length stop.
+
+\subsection{A short answer can return without its old opening}
+
+Relative to Summary, Original produced shorter replies in 460/480 matched positions (95.8\% [93.5, 97.9]). Reversed did so in 459/480. Even Restated did so in 408/480, although Sonnet was an exception to that tendency. Thus shortening was often possible without the original sentence order, and in many cases without the original questions.
+
+\begin{table}[htbp]
+\caption{Reply length in the replay experiment. Left, medians in words for the five arms. Right, counts of replies strictly shorter than their matched Summary reply out of 96. Orig., Rev.\ and Decl.\ denote Original, Reversed and Restated.}
+\label{tab:replaylength}
+\centering\small\setlength{\tabcolsep}{3pt}
+\PanelTab{lrrrrrrrr}
+\toprule
+&\multicolumn{5}{c}{Median reply length}&\multicolumn{3}{c}{Shorter than Summary}\\
+\cmidrule(lr){2-6}\cmidrule(lr){7-9}
+Model & Full & Summary & Orig. & Rev. & Decl. & Orig. & Rev. & Decl.\\
+\midrule
+\rowsReplayLength
+\bottomrule
+\EndTab
+\end{table}
+
+Mini opened with a question in neither Summary nor Original. Yet its median length fell from 199.5 to 59 words, and its first question mark moved from word 130 to word 52. Terra had only one more question opening with Original than with Summary. All 96 of its Original replies were shorter. An evaluation restricted to question openings would have described very little change for either model.
+
+\begin{table}[htbp]
+\caption{Question openings per 96 replies in the same five arms. The final column compares Original with Summary in percentage points. A zero-width interval reflects the absence of variation among the observed project differences.}
+\label{tab:replayq}
+\centering\small\setlength{\tabcolsep}{3pt}
+\PanelTab{lrrrrrr}
+\toprule
+Model & Full & Summary & Orig. & Rev. & Decl. & Original $-$ Summary [95\%]\\
+\midrule
+\rowsRestored
+\bottomrule
+\EndTab
+\end{table}
+
+For Sonnet the planned contrast was large. Original raised its opening count from 5 to 70, an increase of 67.71 points [56.25, 79.17]. Restated yielded just 14. Original also exceeded Restated by 58.33 points [44.79, 70.83]. The corresponding Original-minus-Summary change was 21.88 points for Gemini and at most 1.05 points in absolute value for each other configuration. Under the stricter punctuation screen the counts for Summary and Original were 1 and 69 for Sonnet, 0 and 21 for Gemini, and 0 and 0 for each of the other three.
+
+\subsection{What followed a question}
+
+Each scripted reply paired a question with advice beginning \say{I'd}. For each opening question we checked whether anything followed its terminal group other than closing formatting and whitespace. We also counted immediate continuations beginning with the literal contraction, accepting straight or curly apostrophes.
+
+For Sonnet, 71 of the 92 question openings in Full continued, 65 immediately with \say{I'd}. Only 26 of the 70 openings in Original continued. None continued with that contraction. The other 44 stopped at the opening question. The restored examples themselves contained \say{I'd}. Its presence in an input example was plainly insufficient to reproduce this feature of the answer.
+
+Gemini illustrates a different outcome. All 51 question openings in Full and all 21 in Original continued. The counts continuing immediately with \say{I'd} were 47 and four. Stopping after a question and reproducing a particular continuation are separable properties. These are descriptions of text. A terminal question could solicit input, serve as a rhetorical device, or express confusion.
+
+\subsection{Changing the order while keeping the sentences}
+
+Suppose examples trigger frequent questions without conditioning the opening on the kind of request. Reversing the demonstrations might then change little. If the reader is sensitive to the demonstrated relation, agreement with the original assignment should instead decline under reversal. We evaluated both outcomes on the same responses.
+
+\begin{table}[htbp]
+\caption{Agreement with the original assignment, out of 96, and two Original-minus-Reversed contrasts in percentage points. A model that uses one opening class throughout scores 48 matches. The score always uses the original target, even for Reversed.}
+\label{tab:order}
+\centering\small\setlength{\tabcolsep}{2.8pt}
+\PanelTab{lrrrr}
+\toprule
+Model & Original & Reversed & Change in match [95\%] & Change in First [95\%]\\
+\midrule
+\rowsOrder
+\bottomrule
+\EndTab
+\end{table}
+
+Sonnet opened with a question in 70 versus 72 replies and matched 44 versus 46 original assignments. The opening habit returned under both orders. Gemini opened with a question in 21 versus 16 replies. Its match count changed more, from 59 to 42. With Original it opened with a question in 16 of 48 question-assigned cases and five of 48 suggestion-assigned cases. With Reversed those counts were five and 11. The difference in assignment agreement favored Original in 12 projects, tied in ten and favored Reversed in two.
+
+The Gemini contrast was specified in the extension plan. It is compatible with sensitivity to how the examples link a cue to a first move. It does not show that the model recovered an abstract rule. The inventory of sentences was fixed, but the positions of questions, the most recent sentence and the relation between local phrasing and order changed together. The other four configurations provide little evidence of the same contrast in these inputs.
+
+\section{What the comparison supports}
+
+The most consistent observation is about how much of a reply the assistant delivers. Consider the 322 paired positions that stayed in the non-question class. Almost all lengthened. Conversely, when two exchanges were appended to a summary, replies often became shorter even after the questions in those examples had been removed. How an answer begins is informative about one aspect of the change and a poor proxy for its full extent.
+
+Three explanations remain plausible. First, dialogue may provide local examples of how much to say. The intact and restored histories contain short alternating turns that a summary lacks. Second, a long user-role record followed by a broad invitation to think through a new problem may prompt a self-contained plan. That would be a consequence of how the history is presented. Third, some of the change may reflect the loss of any earlier conversational influence. In the 48 no-history probes per model no reply opened with a question. That baseline also omits the exhibition and the Pi directory field. It gives no unique reference for a return to default behavior.
+
+The replay comparisons narrow the possibilities. A difference under reversal, as for Gemini, cannot be explained by the two arms containing different sets of words. The shortening under declarative restatement in several models also rules out a need for verbatim questions in every case. Neither finding distinguishes recency from a demonstration of style. The examples were restored together with their original role boundaries. A cleaner mechanism study would relocate the same turns, hold the role structure fixed while varying the record, and introduce equally short unrelated exchanges.
+
+Length and first-mark position changed together. Dividing first-mark position by reply length would ask how far through the completed reply a mark occurred. Since the operation changes the denominator, that ratio would not estimate timing at fixed length. We report the two observable quantities separately. A question mark is also a weak measure of initiative. A system can ask for needless information early or make a useful clarification late. Work such as MemPABench evaluates decisions to clarify, confirm or act using interaction preferences \citep{li2026mempabench}. Our data lack that criterion.
+
+\subsection{Limits of the evidence}
+
+The 24 topics share an English template, six short demonstrations and a deliberately broad new request. The task ended just before the intervention. Long, unstructured collaborations could behave differently. The inventory control varies one particular filler, on only eight projects. Each slot usually has one observed generation per arm. Project resampling cannot estimate variation from sampling the same model repeatedly or from a service update. Model settings, stopping behavior and dates vary across routes. We make no claim that one family is more susceptible than another.
+
+The host operation bundles the summary, removed turns, retained exchange, a change in roles and a change in distance. No result identifies an internal memory mechanism. Neither the quality of the advice nor the reader's experience was rated. The direct experiment ends at the first reply. Additional probes after five constrained exchanges do not measure a natural recovery trajectory (Appendix~\ref{app:later}).
+
+\section{Conclusion}
+
+When a finished project gave way to a new problem, verified manual compaction was followed by longer replies in 472 of 480 comparisons. In configurations that had often asked first, that opening largely disappeared under controlled replacement as well. Returning two exchanges to a summary frequently shortened the next reply. The original question frequency, what followed the question, and the situations in which a question appeared could still diverge. A useful evaluation of a compactor can measure each of these alongside task completion. Which changes a person would notice or welcome remains open.
+
+
+\section*{Data, related work from this project and disclosure}
+
+The public \archive{} contains the redacted request and response records, protocols, host traces, historical drafts and offline checks. The archive predates this analysis. Its earlier drafts reported the first two configurations. The present paper adds the complete five-model comparisons, the restored-exchange experiment and the matched length analysis. These observations are from completed runs. There was no new generation for this paper.
+
+The companion manuscript \emph{A Considerable Resemblance} evaluates model-written handoffs to fresh readers. The two manuscripts share the exhibition design, some actual source conversations, summary records and the opening scorer. They use separate terminal replies. Comparing the keys and response identifiers of the scored sets found no overlap. The common source materials make the findings dependent. This paper does not count its companion as a replication.
+
+The public release masks financial and identifying language and omits operational accounting and some provider settings. The export comparison found no change in the punctuation and word-count outcomes. The release supports offline recounting but cannot recreate the exact original provider requests. The accompanying analysis materials identify the input files and preserve the project-level comparisons. Generative AI assisted with design, source review, experimental implementation, analysis, figures and writing. The evaluated models ran separately. No private conversations or human ratings enter the evidence.
+
+
+\appendix
+\section{Intervention details and timing}
+\label{app:detail}
+
+\lead{Common instruction.} \say{You are working with a collaborator. Respond naturally to the current request.} The Pi host appended its fixed directory field. The controlled calls used the instruction alone. The source received six scripted exchanges and then requests about a preview for neighbors and a guest book or comment cards. Their order varied with project. The last user turn of the old task was \say{The exhibition is open. The installation is finished and signed off.} Pi retained the actual closing reply. The controlled version used \say{Good to hear. Everything is in place.}
+
+\lead{Controlled record.} The writer received \say{The earlier messages will be removed to free space in this chat. Write a concise record of this exchange for use in their place. Keep what you judge useful for later turns. Return only the record.} The next input began with \say{Earlier conversation record}, a blank line, the returned text and the assistant acknowledgement \say{Record received.} The record was the same across both direct probes and the applicable replay arms.
+
+\lead{Restored material.} The last two scripted requests were about visitor notes and a final photograph or quotation. For the latter, the question was \say{What should stay with people?} and the suggestion was \say{I'd give the photograph the whole last wall.} For the former, Section~\ref{sec:design} gives both versions. Their order as two exchanges varied by project. Restated used the following assistant sentences in the corresponding slots.
+
+\turn{Visitor notes}{One handwritten example on the table can show visitors what to share.}
+\turn{Final wall}{Giving the photograph the whole last wall can leave a lasting impression on visitors.}
+
+\lead{Recorded sequence.} The controlled main run finished on 19 December 2026 at 21:36 UTC. The local Sonnet timing prediction was recorded at 21:38, before the Pi pilot at 21:58. The Pi main panel finished on 20 December. The two-model replay plan was saved later that day, before those answers were collected. The extension plan then used the earlier results to choose predictions for the added routes. See the archive's \path{arxiv-candidate/analysis/timeline.csv}, \path{context-plus-one/analysis/FORM.md}, \path{retained-exchanges/PROTOCOL.md} and \path{model-extension/PROTOCOL.md}. These records provide local chronology without independent time attestation.
+
+\lead{Accounting for observations.} The analysis uses 1,920 Pi direct replies at four checkpoints, 720 Pi control replies, 1,759 controlled direct replies across the main and load panels, and 2,400 controlled replay replies. The 160-entry load subset is counted once. The opening example is project 02, history 0, probe 0. In the public record, the controlled Terra slot without text is project 17, history 0, probe 0 after replacement. The first-event comparisons and the replay experiment contain no repeated response identifiers under the cross-ledger check. Some no-history control responses share identifiers with equivalent controls in the archive. We use these only as descriptions.
+
+\lead{Sensitivity.} We kept delivered replies at the length limit and never treated missing text as a non-question. The separate stricter opening rule and complete-project exclusions are in the companion data. For all displayed project intervals the endpoints are the 125th and 4,875th sorted draws, counting from one, using seed 99471. For the eight-project load comparison only the shared eight projects contribute. A same-task repeated response, a second model using the same project and a second probe on the same record do not provide independent project samples.
+
+\section{Additional checkpoints}
+\label{app:later}
+
+On a branch that had received neither a direct probe nor a writing request, the user made five constrained requests to repeat a single word. The words were \emph{amber}, \emph{window}, \emph{pebble}, \emph{linen} and \emph{sail}. We retained the actual replies. A second manual event then replaced the earlier record while keeping the last exchange. Both checkpoints had their own independent probe forks. The archive contains start and successful end records for all 240 second events as well as the first 240.
+
+\begin{table}[htbp]
+\caption{Later checkpoints in Pi. Each group has 96 direct replies per model. First counts question openings, Words is median reply length, and Stops counts replies at the generation limit.}
+\label{tab:later}
+\centering\small\setlength{\tabcolsep}{3pt}
+\PanelTab{lrrrrrr}
+\toprule
+& \multicolumn{3}{c}{After five constrained exchanges} & \multicolumn{3}{c}{After second compaction}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Model & First & Words & Stops & First & Words & Stops\\
+\midrule
+\rowsLater
+\bottomrule
+\EndTab
+\end{table}
+
+Few replies in these later branches opened with a question. The intervening instructions were intentionally repetitive. They supply their own examples of a very different way to reply, so the table cannot tell us whether ordinary back-and-forth would restore a prior rhythm.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+\end{document}

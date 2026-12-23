@@ -1,6 +1,16 @@
 # Persona Starters
 
-**We didn’t find evidence we considered strong enough to publish this as a paper. We’re sharing the data, code, and drafts anyway, so you can check our conclusions or ask a better question.**
+Two technical reports examine narrower questions about response length, the location of questions, and what a handoff carries into a new task. Both are available below.
+
+- [The First Reply After Context Compaction in Five Language Models](papers/Reports-01/01-First-Reply.pdf)
+- [A Considerable Resemblance — What Model-Written Handoffs Carry Across Tasks](papers/Reports-01/02-Considerable-Resemblance.pdf)
+- [Both papers, sources, analysis and checks](papers/)
+
+## The original research question
+
+The [first archive](https://github.com/barretts/persona-starters/tree/ca9fcc3226838d572523e4ea4b9debdcdd3354ed) recorded our assessment of the broader claim about recognizable collaborators.
+
+> We didn’t find evidence we considered strong enough to publish this as a paper. We’re sharing the data, code, and drafts anyway, so you can check our conclusions or ask a better question.
 
 A project can be finished and you may still want to work with the same collaborator again. Could you ask an AI assistant to write an introduction for a fresh session and recognize something you valued about working together, even on an unrelated task?
 

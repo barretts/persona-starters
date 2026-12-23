@@ -1,0 +1,71 @@
+\begin{thebibliography}{7}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Chen et~al.(2026)Chen, Chen, Chen, Dou, Zhang, Ge, Ni, Gui, Zhang,
+  Huang, and Pan]{chen2026compactbench}
+Jiayi Chen, Lizhe Chen, Yujia Chen, Shihan Dou, Ming Zhang, Chendi Ge, Shiguang
+  Ni, Tao Gui, Qi~Zhang, Xuanjing Huang, and Maxm Pan.
+\newblock {CompAct-Bench: A Benchmark for Working-Context Compaction in
+  Long-Horizon Agent Tasks}.
+\newblock Preprint,
+  \href{https://arxiv.org/abs/2611.25673v1}{arXiv:2611.25673v1}, 2026.
+
+\bibitem[Choi et~al.(2026)Choi, Hwang, Jun, Lee, Choi, Park, and
+  Kim]{choi2026swap}
+Youngbin Choi, Sehyun Hwang, Suhyeon Jun, Seoyeon Lee, Sunghyun Choi, MoonJeong
+  Park, and Dongwoo Kim.
+\newblock {New Model, Old Habits: Behavior Transfer under Model Swapping in
+  Multi-Session LLM Agents}.
+\newblock Preprint,
+  \href{https://arxiv.org/abs/2610.19712v1}{arXiv:2610.19712v1}, 2026.
+
+\bibitem[Li et~al.(2026)Li, Chen, Luo, and Salam]{li2026mempabench}
+Jialin Li, Zhenhao Chen, Hanjun Luo, and Hanan Salam.
+\newblock {Why Bother Me Again? Benchmarking Personal Agent Memory for
+  Interaction Preferences}.
+\newblock Preprint,
+  \href{https://arxiv.org/abs/2610.30485v1}{arXiv:2610.30485v1}, 2026.
+
+\bibitem[Liu et~al.(2024)Liu, Lin, Hewitt, Paranjape, Bevilacqua, Petroni, and
+  Liang]{liu2024middle}
+Nelson~F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua,
+  Fabio Petroni, and Percy Liang.
+\newblock {Lost in the Middle: How Language Models Use Long Contexts}.
+\newblock \emph{Transactions of the Association for Computational Linguistics},
+  12:\penalty0 157--173, 2024.
+\newblock \doi{10.1162/tacl_a_00638}.
+\newblock URL \url{https://aclanthology.org/2024.tacl-1.9/}.
+\newblock \href{https://arxiv.org/abs/2307.03172v3}{arXiv:2307.03172v3}.
+
+\bibitem[Min et~al.(2022)Min, Lyu, Holtzman, Artetxe, Lewis, Hajishirzi, and
+  Zettlemoyer]{min2022demo}
+Sewon Min, Xinxi Lyu, Ari Holtzman, Mikel Artetxe, Mike Lewis, Hannaneh
+  Hajishirzi, and Luke Zettlemoyer.
+\newblock {Rethinking the Role of Demonstrations: What Makes In-Context
+  Learning Work?}
+\newblock In \emph{Proceedings of the 2022 Conference on Empirical Methods in
+  Natural Language Processing}, pages 11048--11064. Association for
+  Computational Linguistics, 2022.
+\newblock \doi{10.18653/v1/2022.emnlp-main.759}.
+\newblock \href{https://aclanthology.org/2022.emnlp-main.759/}{ACL Anthology,
+  2022.emnlp-main.759}.
+
+\bibitem[Sonntag(2026)]{sonntag2026indexing}
+Barrett Sonntag.
+\newblock {Philosophical Persona Prompting as Semantic Indexing for Latent
+  Representation Steering in Large Language Models}.
+\newblock Technical report, corrected edition. Zenodo, 2026.
+\newblock
+  \href{https://doi.org/10.5281/zenodo.20031605}{doi:10.5281/zenodo.20031605}.
+
+\bibitem[Wang et~al.(2026)Wang, Zhang, Lee, Baracaldo, and Yang]{wang2026side}
+Zhiqi Wang, Yichi Zhang, Dongwon Lee, Nathalie Baracaldo, and Yuchen Yang.
+\newblock {Lost in Context Compaction: When LLM Systems Drop Side Constraints}.
+\newblock Preprint,
+  \href{https://arxiv.org/abs/2608.11242v2}{arXiv:2608.11242v2}, 2026.
+
+\end{thebibliography}

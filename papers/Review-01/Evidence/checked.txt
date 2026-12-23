@@ -1,0 +1,7 @@
+Public files match their archived and derived digests.
+Cross-checked score rows by source: {'extension': 30998, 'main': 4648, 'depth': 128, 'pi-main': 768, 'retained': 960, 'early recombinations': 736}
+Matched archived project contrasts and sensitivities: 240
+All 21 added writer-reader directions and the earlier pooled primary contrast agree.
+First-event opening and length counts agree, including all 120 project-by-model changes.
+All 1,200 tutoring replies and all three original intervals and sign checks agree.
+Handoff rows, source labels, opposite-history pairs, and cross-paper overlap checks passed.

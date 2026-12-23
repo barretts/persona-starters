@@ -1,6 +1,6 @@
 # What is here
 
-This is an archive of a discontinued research project. No paper was submitted from this archive. The files describe model experiments, working drafts and proposed follow-ups. They do not contain a completed human evaluation.
+The original archive contains the experiments, historical drafts and proposed follow-ups. The [two later reports](papers/) revisit those measurements. The question of human recognition remains open.
 
 ## How to read the experiments
 
@@ -31,7 +31,7 @@ The [paired tables](model-extension/main-results/paired.json) keep whole project
 
 ## Drafts and background
 
-The manuscripts are here to show how the question and the analyses changed. These are historical snapshots. The final extension is recorded separately, so the last manuscript covers fewer models.
+The entries below are historical snapshots. They predate the completed model extension. The [new technical reports](papers/) include the five-model results.
 
 - [Original research proposal](Paper.md), [one-page note](Paper.pdf), [early excerpts](research/early/) and [research notes](research/).
 - [Nine background reports](deep-research/) and the [comparative reading notes](research/Reports.md). These are research leads. Claims, proposed studies and example outcomes in them should be checked before reuse.
@@ -57,7 +57,7 @@ The source and reproduction ZIPs from the old releases are represented by their 
 
 [SHA256SUMS](SHA256SUMS) covers the released files other than itself. [compressed.json](compressed.json) lists the ordered gzip parts, their digests and record counts, and the digest and byte size of each reconstructed public ledger. Each part is independently decompressible. Join the decoded bytes without adding separators. The optional restore command in the [README](README.md) does this in a new directory and checks each output. All other ledgers are already expanded.
 
-Three scripts at the repository root provide the supported offline checks.
+Three scripts at the repository root check the archived study. The [manuscript analyses](papers/#reproduce-the-manuscript-results) use the earlier data snapshot and have their own checks.
 
 1. [archive.py](archive.py) verifies file contents and the reconstruction of all three ledgers.
 2. [recount.py](recount.py) reads the archived deliveries, checks the earlier study totals, manual event records and score tables, and reports the main comparisons.
